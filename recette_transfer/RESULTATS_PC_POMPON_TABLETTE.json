@@ -1,0 +1,85 @@
+{
+  "engine": "Chrome/160.0.8195.19",
+  "environment": "Chrome headless, profil dédié, file://, données fictives, mode hors-ligne émulé",
+  "sha256": "96b78c47fc5ee655bd23ab6caee6dde73e691fbef613d28ee22a53f0bf216cd5",
+  "counts": {
+    "PASS": 16,
+    "FAIL": 0
+  },
+  "checks": [
+    {
+      "id": "Téléphone 360×800 strictement identique (styles mesurés)",
+      "result": "PASS"
+    },
+    {
+      "id": "Téléphone 390×844 strictement identique (styles mesurés)",
+      "result": "PASS"
+    },
+    {
+      "id": "Téléphone 844×390 strictement identique (styles mesurés)",
+      "result": "PASS"
+    },
+    {
+      "id": "Accueil tablette 600×960 : colonnes, cibles et aucune coupure",
+      "result": "PASS"
+    },
+    {
+      "id": "Accueil tablette 768×1024 : colonnes, cibles et aucune coupure",
+      "result": "PASS"
+    },
+    {
+      "id": "Accueil tablette 1024×768 : colonnes, cibles et aucune coupure",
+      "result": "PASS"
+    },
+    {
+      "id": "Accueil tablette 1280×800 : colonnes, cibles et aucune coupure",
+      "result": "PASS"
+    },
+    {
+      "id": "Accueil tablette 1024×600 : colonnes, cibles et aucune coupure",
+      "result": "PASS"
+    },
+    {
+      "id": "Cahier portrait et paysage sans changement d’activité",
+      "result": "PASS"
+    },
+    {
+      "id": "Musique : sept touches visibles et accessibles",
+      "result": "PASS"
+    },
+    {
+      "id": "Clairière : treize activités, 4/6 colonnes de recherche et cibles",
+      "result": "PASS"
+    },
+    {
+      "id": "Tracé : refus du vide ; rotation en cours sans changer seuil ni géométrie",
+      "result": "PASS"
+    },
+    {
+      "id": "Tracé : quatre lettres, une seule séance enregistrée",
+      "result": "PASS"
+    },
+    {
+      "id": "Espace parent : progression fictive intacte, accès protégé",
+      "result": "PASS"
+    },
+    {
+      "id": "Rechargement : séance récupérée",
+      "result": "PASS"
+    },
+    {
+      "id": "Aucune exception JavaScript / requête HTTP(S)",
+      "result": "PASS"
+    }
+  ],
+  "issues": [],
+  "req": [],
+  "not_executed": [
+    "Tablette physique",
+    "APK / WebView",
+    "Audio audible",
+    "TalkBack",
+    "Accessibilité à 200%",
+    "Comportement natif de rotation"
+  ]
+}

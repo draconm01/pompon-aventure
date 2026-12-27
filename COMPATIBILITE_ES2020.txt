@@ -1,0 +1,3 @@
+Alpha 1.5 : refus ES2020 attendu : Unexpected token (145:33)
+Alpha 1.5.1 : parseur ES2020 OK et diff JavaScript limité au correctif logique + libellé.
+Relais Capacitor embarqué : parseur ES2020 OK.

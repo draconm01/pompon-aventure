@@ -1,0 +1,59 @@
+{
+  "reference_apk_sha256": "3f4f6777e79a980efb168e8211f700b2692e509ec11c07b864f48fabebc1a2be",
+  "reference_html_sha256": "608c7c250933e194f1fe24330454b0d3252a97e67f9df10cae7f5c279fb36106",
+  "candidat_html_sha256": "96b78c47fc5ee655bd23ab6caee6dde73e691fbef613d28ee22a53f0bf216cd5",
+  "checks": [
+    {
+      "id": "APK de référence authentifiée",
+      "result": "PASS"
+    },
+    {
+      "id": "HTML de référence authentifié",
+      "result": "PASS"
+    },
+    {
+      "id": "HTML de référence exactement embarqué",
+      "result": "PASS"
+    },
+    {
+      "id": "Seule insertion CSS",
+      "result": "PASS"
+    },
+    {
+      "id": "HTML Android et Web identiques",
+      "result": "PASS"
+    },
+    {
+      "id": "Deux scripts JavaScript exactement identiques",
+      "result": "PASS"
+    },
+    {
+      "id": "CSP inchangée et scripts authentifiés",
+      "result": "PASS"
+    },
+    {
+      "id": "Deux media queries dédiées tablette",
+      "result": "PASS"
+    },
+    {
+      "id": "Aucune URL ni ressource ajoutée",
+      "result": "PASS"
+    },
+    {
+      "id": "Géométrie de tracé non modifiée",
+      "result": "PASS"
+    },
+    {
+      "id": "Arborescence de l’application inchangée",
+      "result": "PASS"
+    },
+    {
+      "id": "Seuls les deux HTML changent",
+      "result": "PASS"
+    }
+  ],
+  "counts": {
+    "PASS": 12,
+    "FAIL": 0
+  }
+}

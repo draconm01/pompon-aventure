@@ -1,0 +1,16 @@
+# Pompon Aventure — dépôt de continuité privé
+
+Initialisation du 27 décembre 2026 à partir des archives identifiées dans la Bibliothèque. Projet éducatif V5, Alpha 1.5.1 QA, paquet Android fr.pompon.aventure.qa, versionCode 106 pour la référence du 10 décembre. **Ce dépôt est une sauvegarde de travail, pas une livraison de production.**
+
+## Références distinctes
+
+- **Sources les plus récentes, lot tablette du 20 décembre** : app/ (HTML autonome www/index.html et copie Android, mêmes octets), tools/, recette_transfer/, preuves_tablette/ et rapports. Candidat HTML SHA-256 96b78c47fc5ee655bd23ab6caee6dde73e691fbef613d28ee22a53f0bf216cd5. Aucun APK dédié à cette adaptation n'a été fourni ou reconstruit.
+- **APK Alpha 1.5.1 QA du 10 décembre**, conservée dans artifacts/ : 4 102 645 octets, SHA-256 3f4f6777e79a980efb168e8211f700b2692e509ec11c07b864f48fabebc1a2be ; HTML embarqué de référence 608c7c250933e194f1fe24330454b0d3252a97e67f9df10cae7f5c279fb36106. Ce binaire ne comprend pas le lot tablette.
+- **Archives originales** sous archives/ : version Alpha 1.4 du 6 décembre, lot tablette sources et preuves du 20 décembre, recette PC tablette. L'ancien ZIP peut contenir un exemple de workflow historique inactif tant qu'il reste dans l'archive ; aucun workflow GitHub n'est installé ou lancé dans ce dépôt.
+- Cahier des charges APK de test dans docs/. L'application et le cahier imprimé sont deux projets distincts.
+
+## Reprise
+Consulter PROJECT_STATE.md, NEXT_STEPS.md, REPRODUCTION.md et RAPPORT_POMPON_TABLETTE.md. Les rapports du 10 et 20 décembre décrivent leurs versions respectives ; ne pas leur attribuer une qualification native non réalisée. Les dépendances de compilation doivent être restaurées selon REPRODUCTION.md. Le script historique assemble.py produit la référence sans tablette ; l'adaptation tablette est une étape distincte.
+
+## Gouvernance
+Pas de GitHub Actions, pas de ChatGPT Work, pas de publication Google Play, pas de clé privée, pas d'utilisation de données d'enfants réelles. Toute nouvelle compilation, installation sur appareil ou promotion produit relève d'un mandat distinct. Les sources et preuves sont préservées à l'identique.

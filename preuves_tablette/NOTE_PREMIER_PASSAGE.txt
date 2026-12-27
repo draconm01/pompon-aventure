@@ -1,0 +1,1 @@
+Premier passage : arrêt avant les assertions, délai de disponibilité du banc. Le stockage de démonstration pouvait déjà contenir un profil au second chargement; le banc v2 accepte ce cas. Aucun changement de code application entre les deux passages.

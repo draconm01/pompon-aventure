@@ -1,0 +1,16 @@
+node_modules/
+.gradle/
+build/
+app/android/local.properties
+local.properties
+.env
+.env.*
+*.jks
+*.keystore
+*.p12
+*.pfx
+*.pem
+*.key
+.DS_Store
+.idea/
+*.iml

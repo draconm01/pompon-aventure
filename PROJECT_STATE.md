@@ -1,0 +1,8 @@
+# État de reprise — 27 décembre 2026
+Le dépôt est initialisé à partir de la dernière archive de sources identifiée : POMPON_ALPHA1_5_1_QA_TABLETTE_SOURCES_PREUVES.zip du 20 décembre. Son SHA-256 est 8a522913a73e8c96a196a705a8044fd10ef78930ce5d91bed5d55010a2642940. 93 fichiers source et preuve sont extraits sans modification ; les 89 empreintes de SHA256.txt concordent. Les trois documents annexes et le manifeste lui-même sont également préservés et inclus au manifeste d'import.
+- Alpha 1.5.1 QA (10/12) : 34/34 contrôles Chromium sur le HTML embarqué attestés par le rapport historique, APK debug compilée et vérifiée ; Android physique non qualifié sur cette version.
+- Lot tablette (20/12) : 12/12 statiques + analyse ES2020 et 16/16 contrôles Chrome PC attestés ; le HTML candidat est identique dans www et assets Android. Tablette physique, WebView/APK, audio audible, TalkBack, texte 200 % et rotation Android native non exécutés.
+- L'APK conservée est celle du 10 décembre, pas un APK tablette. Le code de version 106 est préservé dans les sources, à incrémenter explicitement pour une prochaine APK selon le rapport d'origine.
+- Enregistrement Git uniquement : vérification des octets, aucune nouvelle compilation ni recette. Le ZIP Alpha 1.4 et les preuves du lot tablette restent disponibles sous archives/. Aucune donnée réelle ni clé privée identifiée par l'inventaire et la recherche ciblée de secrets ; aucun changement de règles du jeu.
+
+Rapports d'origine : Pompon_Alpha1_5_1_Rapport_correctifs.md, RAPPORT_POMPON_TABLETTE.md, Pompon_Alpha1_5_1_Fiche_essai_Android.md. Le rapport tablette mentionne l'absence de dépôt à la date du 20 décembre ; l'initialisation du 27 décembre supersède uniquement cette situation de stockage.

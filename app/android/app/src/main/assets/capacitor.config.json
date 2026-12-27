@@ -1,0 +1,10 @@
+{
+	"appId": "fr.pompon.aventure.qa",
+	"appName": "Pompon Aventure TEST",
+	"webDir": "www",
+	"server": {
+		"hostname": "localhost",
+		"androidScheme": "https",
+		"cleartext": false
+	}
+}

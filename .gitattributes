@@ -1,0 +1,7 @@
+# Conserver exactement les octets des archives et des sources attestées.
+* -text
+*.zip binary
+*.apk binary
+*.pdf binary
+*.png binary
+*.jar binary

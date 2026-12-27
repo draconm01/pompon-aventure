@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Pompon Aventure TEST</string>
+    <string name="title_activity_main">Pompon Aventure TEST</string>
+    <string name="package_name">fr.pompon.aventure.qa</string>
+    <string name="custom_url_scheme">fr.pompon.aventure.qa</string>
+</resources>
