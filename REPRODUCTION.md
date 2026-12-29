@@ -12,4 +12,8 @@ Un build indépendant peut avoir un certificat debug différent ; la comparaison
 
 Vérification de l’artefact exact : bash tools/verifier-apk.sh /chemin/alpha1.5.1.apk /chemin/alpha1.4.apk avec ANDROID_HOME et Java disponibles. Le dossier evidence contient les journaux bruts (chemins de l’environnement expurgés), manifestes et captures synthétiques.
 
-Vérification syntaxique de la compatibilité : node --expose-internals tools/compat-webview83.cjs tools/alpha15-reference.html app/www/index.html /chemin/alpha1.5.1.apk. Le moteur d’analyse est Acorn embarqué avec Node 24 ; il vérifie un niveau de syntaxe ES2020, et non les API ou l’audio natifs d’un appareil.
+Vérification syntaxique de la compatibilité : node --expose-internals tools/compat-webview83.cjs tools/alpha15-reference.html app/www/index.html /chemin/alpha1.5.1.apk. Le moteur d'analyse est Acorn embarqué avec Node 24 ; il vérifie un niveau de syntaxe ES2020, et non les API ou l'audio natifs d'un appareil.
+
+## Évolution du 29 décembre 2026 (défis de classe)
+
+Le HTML courant (157 915 octets, SHA-256 c1fa7e9f5251dfdac3cccefa67bdf9c61339e8f88cf5cd8299d18d4f67f52e01) ajoute la sélection de classe et l'univers « Mes défis de classe ». Il n'est plus produit par tools/assemble.py ni décrit par tools/controle-statique.py ou tools/compat-webview83.cjs, qui restent valables pour la référence du 20 décembre (96b78c47…). Toute modification du script principal impose de recalculer le hash SHA-256 base64 du script inline et de le reporter dans la balise Content-Security-Policy. Les trois copies app/www/index.html, docs/index.html et app/android/app/src/main/assets/public/index.html doivent rester identiques octet pour octet. Contrôle syntaxique utilisé : extraction des deux scripts inline puis `acorn.parse(source, {ecmaVersion: 2020})` avec `node --expose-internals` (et `node --check`).

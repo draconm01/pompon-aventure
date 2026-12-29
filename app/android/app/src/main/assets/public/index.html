@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="fr"><head><meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-y0pA2pLqZLTX1PBH051y0D+vv0LO4nJWOsDIblTZE0Q=' 'sha256-ocwiVTouZ6C7gz3d7B5GaxeAQBxkdplZg0+91GPCMi0='; style-src 'unsafe-inline'; connect-src 'none'; base-uri 'none'; form-action 'none'; object-src 'none'"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#37b9bd"><title>Pompon Aventure V5 — Alpha 1.5.1 TEST</title><style>:root{
+<html lang="fr"><head><meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-y0pA2pLqZLTX1PBH051y0D+vv0LO4nJWOsDIblTZE0Q=' 'sha256-cGhaXotP7Mfc0jmQDjoGLn0irSPgo9xr/mZ6UGhlot8='; style-src 'unsafe-inline'; connect-src 'none'; base-uri 'none'; form-action 'none'; object-src 'none'"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#37b9bd"><title>Pompon Aventure V5 — Alpha 1.5.1 TEST</title><style>:root{
   --ink:#263451;--muted:#65738f;--paper:#fffdf8;--cream:#fff3cb;--sky:#dff4ff;
   --turq:#37b9bd;--coral:#ff7c73;--honey:#f5c84b;--lilac:#b9a5ee;--green:#8bd49b;
   --edge:#e4c55e;--shadow:0 10px 28px rgba(38,52,81,.13);--radius:24px;
@@ -130,6 +130,46 @@ button,input,select{font:inherit}.hidden{display:none!important}.app-shell{max-w
   .desk-scene{margin-top:52px}
   .pompon-corner{display:block;pointer-events:none}
 }
+/* Défis de classe : Petite, Moyenne et Grande section */
+.section-picker{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:12px 0 4px}
+.section-choice{border:3px solid #e4e9ef;background:#fff;border-radius:22px;padding:12px 6px;text-align:center;font-weight:900;color:var(--ink);cursor:pointer;min-height:108px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px}
+.section-choice .face{font-size:38px;line-height:1}
+.section-choice b{font-size:clamp(13px,3.6vw,16px);line-height:1.15}
+.section-choice small{display:block;color:var(--muted);font-weight:800;font-size:12px;line-height:1.2}
+.section-choice.selected{border-color:var(--turq);background:#effdfd;box-shadow:0 0 0 3px rgba(55,185,189,.15)}
+.section-pill{display:inline-flex;align-items:center;gap:6px;padding:6px 12px;border-radius:999px;background:#fff0ae;border:2px solid #e6c765;font-weight:900;font-size:14px}
+.section-hero p{color:var(--muted);font-weight:750;line-height:1.45;margin:0}
+.section-hero h2{margin:2px 0 6px}
+.section-tabs{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}
+.section-tab{border:3px solid #e4e9ef;background:#fff;border-radius:22px;padding:9px 16px;font-weight:900;color:var(--ink);cursor:pointer;min-height:56px;text-align:left;line-height:1.2}
+.section-tab .mine{display:block;font-size:12px;color:var(--muted);font-weight:800}
+.section-tab.active{border-color:var(--turq);background:#effdfd}
+.world-card.school-world{background:#ffe9f2}
+.section-stars{display:block;margin-top:7px;font-weight:900;color:#8a6d1f;letter-spacing:1px}
+.color-swatch{display:block;width:88px;height:88px;border-radius:50%;margin:6px auto;border:4px solid rgba(38,52,81,.12);box-shadow:inset 0 0 0 4px rgba(255,255,255,.5),0 4px 10px rgba(38,52,81,.15)}
+.shape{display:block;width:88px;height:88px;margin:6px auto}
+.shape-target{display:flex;justify-content:center;margin:8px auto 4px}
+.shape-target .shape{width:78px;height:78px;margin:0}
+.count-grid{display:flex;flex-wrap:wrap;justify-content:center;align-content:center;gap:12px 18px;max-width:560px;min-height:150px;margin:14px auto;padding:18px;background:#fff9e9;border:3px solid #e9d38e;border-radius:25px}
+.count-item{font-size:clamp(40px,9vw,60px);line-height:1}
+.compare-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;max-width:760px;margin:16px auto}
+.compare-grid.two{grid-template-columns:repeat(2,minmax(0,1fr));max-width:520px}
+.compare-option{border:3px solid #e7ca62;background:#fff;border-radius:24px;padding:18px 12px;min-height:150px;display:flex;align-items:center;justify-content:center;box-shadow:0 5px 14px rgba(38,52,81,.08);cursor:pointer;color:var(--ink)}
+.compare-option.correct{border-color:#63c578;background:#edfff0;animation:popSuccess .28s ease}
+.compare-option.dim{opacity:.42}
+.compare-option.hint{outline:4px solid #74cbd0;outline-offset:2px}
+.compare-option.retry{animation:softShake .22s ease}
+.compare-size{line-height:1}
+.compare-group{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:4px;max-width:180px}
+.compare-item{font-size:clamp(26px,5vw,36px);line-height:1}
+.letter-card{width:120px;height:120px;border-radius:26px;background:#fff9e9;border:3px solid #e9d38e;display:grid;place-items:center;margin:10px auto 4px;font-size:78px;font-weight:900;line-height:1}
+.letter-choice{font-family:Arial,sans-serif}
+.calc-scene{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:8px;max-width:720px;margin:14px auto;padding:16px;background:#fff9e9;border:3px solid #e9d38e;border-radius:25px}
+.calc-group{display:flex;flex-wrap:wrap;justify-content:center;gap:4px;max-width:200px;padding:8px;border-radius:16px;background:rgba(255,255,255,.7)}
+.calc-item{font-size:clamp(28px,6vw,40px);line-height:1}
+.calc-op{font-size:34px;font-weight:900;color:var(--muted)}
+.section-sequence{max-width:760px}
+@media(max-width:420px){.compare-grid{gap:8px}.compare-option{padding:12px 6px;min-height:120px}.compare-item{font-size:24px}.section-tab{padding:8px 12px;font-size:15px}.section-choice{min-height:100px;padding:10px 4px}}
 </style></head><body><div id="localStorageNotice" class="storage-notice" role="status" hidden></div><div id="app"><p class="boot-notice">Chargement de Pompon…</p></div><script>(function () {
   var loaded = false;
   window.pomponBootReady = function () { loaded = true; };
@@ -376,7 +416,7 @@ const academySteps = Array.from({length:30}, (_, index) => {
 const KEY = 'pompon-aventure-v4-demo';
 
 const defaults = {
-  profile: { name:'', age:5, character:'girl' },
+  profile: { name:'', age:5, section:'', character:'girl' },
   settings: { focus:false, maxSessionMinutes:5, faith:true, parentPin:'', parentPinHash:null, voiceEnabled:true, effectsEnabled:true, musicEnabled:true, masterVolume:.9, voiceVolume:.95, effectsVolume:.7, musicVolume:.18, childVoiceId:'', adultVoiceId:'' },
   sessions: [],
   stars: {},
@@ -527,7 +567,10 @@ const gameLabels = {
 };
 const skillFor = {
   letters:'phonologie',first_sound:'phonologie',same_start:'phonologie',rhymes:'phonologie',listen_words:'phonologie',writing:'écriture',candies:'mathématiques',clock:'heure',memory:'mémoire',emotions:'émotions',find:'observation',music:'musique',faith:'foi',
-  attention_find:'attention visuelle',vanished:'mémoire visuelle',visual_detective:'recherche visuelle',sound_secret:'attention auditive',listen_end:'mémoire de consigne',flash_cards:'mémoire de travail',pompon_order:'mémoire séquentielle',super_stop:'inhibition',wait_signal:'attente et inhibition',order_steps:'organisation',movement:'régulation',daily_detective:'déduction contextuelle'
+  attention_find:'attention visuelle',vanished:'mémoire visuelle',visual_detective:'recherche visuelle',sound_secret:'attention auditive',listen_end:'mémoire de consigne',flash_cards:'mémoire de travail',pompon_order:'mémoire séquentielle',super_stop:'inhibition',wait_signal:'attente et inhibition',order_steps:'organisation',movement:'régulation',daily_detective:'déduction contextuelle',
+  ps_couleurs:'couleurs',ps_formes:'formes',ps_compte:'nombres',ps_repas:'animaux',ps_grandeur:'grandeurs',
+  ms_compte:'nombres',ms_formes:'formes',ms_plus_moins:'nombres',ms_syllabes:'phonologie',ms_intrus:'logique',
+  gs_calcule:'calcul',gs_lettres:'lettres',gs_syllabes:'phonologie',gs_suite:'logique',gs_intrus:'logique'
 };
 const cognitiveTypes=new Set(['attention_find','vanished','visual_detective','sound_secret','listen_end','flash_cards','pompon_order','super_stop','wait_signal','order_steps','emotions','movement','daily_detective']);
 function masteryFor(type){const raw=state.mastery?.[type]||{};return {level:Math.max(1,Math.min(20,raw.level||1)),successes:Math.max(0,Math.min(1,raw.successes||0)),champion:!!raw.champion};}
@@ -713,29 +756,41 @@ function render(){
   else if(screen==='musicworld') renderMusicWorld();
   else if(screen==='faithworld') renderFaithWorld();
   else if(screen==='academy') renderAcademy();
+  else if(screen==='section') renderSectionWorld();
   else if(screen==='parent') renderParent();
   else if(screen==='game') renderGame();
 }
 
 function renderSetup(){
-  app.innerHTML=`<div class="modal"><div class="modal-card">${mascot()}<div class="v5-kicker">Pompon Aventure V5</div><h2>Bienvenue dans l’aventure !</h2><p>Créons le profil de l’enfant. Pompon restera son guide dans toute l’application.</p><div class="form-grid"><label class="field">Prénom ou petit nom<input id="setupName" maxlength="20" autocomplete="off" placeholder="Prénom ou pseudo"></label><label class="field">Âge<select id="setupAge">${[4,5,6,7,8].map(a=>`<option ${a===5?'selected':''}>${a}</option>`).join('')}</select></label></div><h3 style="margin-bottom:6px">Choisis ton personnage</h3><p style="margin-top:0;color:var(--muted)">Ce personnage représente l’enfant. Pompon reste la mascotte-guide.</p><div class="character-picker"><button class="character-choice selected" data-character="girl"><span class="face">👧</span>Fille</button><button class="character-choice" data-character="boy"><span class="face">👦</span>Garçon</button><button class="character-choice" data-character="girl-medium"><span class="face">👧🏽</span>Fille — teint mat</button><button class="character-choice" data-character="boy-medium"><span class="face">👦🏽</span>Garçon — teint mat</button></div><div class="toolbar"><button class="primary" id="setupGo">Commencer avec Pompon</button></div></div></div>`;
-  let selected='girl';document.querySelectorAll('[data-character]').forEach(b=>b.onclick=()=>{selected=b.dataset.character;document.querySelectorAll('[data-character]').forEach(x=>x.classList.toggle('selected',x===b));});
-  document.querySelector('#setupGo').onclick=()=>{const n=document.querySelector('#setupName').value.trim(); if(!n)return; state.profile.name=n;state.profile.age=+document.querySelector('#setupAge').value;state.profile.character=selected;persist();render();};
+  app.innerHTML=`<div class="modal"><div class="modal-card">${mascot()}<div class="v5-kicker">Pompon Aventure V5</div><h2>Bienvenue dans l’aventure !</h2><p>Créons le profil de l’enfant. Pompon restera son guide dans toute l’application.</p><div class="form-grid"><label class="field">Prénom ou petit nom<input id="setupName" maxlength="20" autocomplete="off" placeholder="Prénom ou pseudo"></label></div><h3 style="margin-bottom:2px">Choisis ta classe</h3><p style="margin-top:0;color:var(--muted)">L’application te proposera des jeux adaptés à ta section.</p><div class="section-picker" role="group" aria-label="Niveau de classe">${Object.values(SECTIONS).map(s=>`<button type="button" class="section-choice${s.id==='ms'?' selected':''}" data-section-choice="${s.id}" aria-pressed="${s.id==='ms'}"><span class="face" aria-hidden="true">${s.emoji}</span><b>${s.pick}</b><small>${s.range}</small></button>`).join('')}</div><h3 style="margin-bottom:6px">Choisis ton personnage</h3><p style="margin-top:0;color:var(--muted)">Ce personnage représente l’enfant. Pompon reste la mascotte-guide.</p><div class="character-picker"><button class="character-choice selected" data-character="girl"><span class="face">👧</span>Fille</button><button class="character-choice" data-character="boy"><span class="face">👦</span>Garçon</button><button class="character-choice" data-character="girl-medium"><span class="face">👧🏽</span>Fille — teint mat</button><button class="character-choice" data-character="boy-medium"><span class="face">👦🏽</span>Garçon — teint mat</button></div><div class="toolbar"><button class="primary" id="setupGo">Commencer avec Pompon</button></div></div></div>`;
+  let selected='girl',selectedSection='ms';
+  document.querySelectorAll('[data-character]').forEach(b=>b.onclick=()=>{selected=b.dataset.character;document.querySelectorAll('[data-character]').forEach(x=>x.classList.toggle('selected',x===b));});
+  document.querySelectorAll('[data-section-choice]').forEach(b=>b.onclick=()=>{selectedSection=b.dataset.sectionChoice;document.querySelectorAll('[data-section-choice]').forEach(x=>{const on=x===b;x.classList.toggle('selected',on);x.setAttribute('aria-pressed',String(on));});});
+  document.querySelector('#setupGo').onclick=()=>{const n=document.querySelector('#setupName').value.trim(); if(!n)return; state.profile.name=n;state.profile.section=selectedSection;state.profile.age=SECTIONS[selectedSection].age;state.profile.character=selected;persist();render();};
 }
 
 function renderHome(){
-  const totalStars=Object.values(state.stars).reduce((a,b)=>a+b,0);const characterFaces={girl:'👧',boy:'👦','girl-medium':'👧🏽','boy-medium':'👦🏽'};const char=characterFaces[state.profile.character]||'👧';
-  shell(`<section class="hero">${mascot()}<div><div class="v5-kicker">Un monde pour grandir avec Pompon</div><h1>Bonjour ${esc(state.profile.name)} ! ${char}</h1><p>Pompon t’accompagne pour apprendre, observer, bouger, écouter et découvrir.</p><div class="speech"><button class="icon-btn" id="repeatWelcome">🔊</button><span>${state.settings.focus?'On avance tranquillement, une étape à la fois.':'On choisit une petite aventure ensemble ?'}</span></div><p style="margin-top:12px">⭐ ${totalStars} étoiles • 🏷️ ${state.stickers.length} trésors</p></div></section>
+  const totalStars=Object.values(state.stars).reduce((a,b)=>a+b,0);const sec=SECTIONS[profileSection()];const characterFaces={girl:'👧',boy:'👦','girl-medium':'👧🏽','boy-medium':'👦🏽'};const char=characterFaces[state.profile.character]||'👧';
+  shell(`<section class="hero">${mascot()}<div><div class="v5-kicker">Un monde pour grandir avec Pompon</div><h1>Bonjour ${esc(state.profile.name)} ! ${char}</h1><p>Pompon t’accompagne pour apprendre, observer, bouger, écouter et découvrir.</p><p style="margin-top:10px"><span class="section-pill">${sec.emoji} Ma classe : ${sec.label}</span></p><div class="speech"><button class="icon-btn" id="repeatWelcome">🔊</button><span>${state.settings.focus?'On avance tranquillement, une étape à la fois.':'On choisit une petite aventure ensemble ?'}</span></div><p style="margin-top:12px">⭐ ${totalStars} étoiles • 🏷️ ${state.stickers.length} trésors</p></div></section>
   <section class="mission-banner"><div><div class="v5-kicker">Recommandé aujourd’hui</div><h2>Ma mission avec Pompon</h2><p>Une séance courte qui mélange apprentissage, attention, mouvement et réflexion.</p></div><button class="primary" id="dailyMission">Commencer</button></section>
   <div class="prototype-note">Maquette fonctionnelle V5 : les emojis et la mascotte CSS sont temporaires. Les illustrations finales et les voix studio seront intégrées comme ressources premium.</div>
-  <section class="worlds v5"><button class="world-card yellow" data-world="cahier"><span class="emoji">📖</span><h2>Le Cahier magnifique</h2><p>Lire, écrire, compter et découvrir l’heure.</p></button><button class="world-card attention" data-world="clairiere"><span class="emoji">🌿</span><h2>La Clairière de l’Attention</h2><p>13 jeux pour observer, écouter, mémoriser, s’organiser et raisonner.</p></button><button class="world-card music-world" data-world="musicworld"><span class="emoji">🎵</span><h2>L’Atelier de Musique</h2><p>Notes, écoute, rythme et exploration musicale.</p></button><button class="world-card academy-world" data-world="academy"><span class="emoji">🧭</span><h2>L’Académie des Explorateurs</h2><p>Parcours transversal et missions progressives avec Pompon.</p></button>${state.settings.faith?`<button class="world-card faith-world" data-world="faithworld"><span class="emoji">✨</span><h2>Le Chemin de Foi</h2><p>Histoires de Jésus, compréhension et échanges avec un adulte.</p></button>`:''}</section>`);
+  <section class="worlds v5"><button class="world-card school-world" data-world="section"><span class="emoji">🎯</span><h2>Mes défis de classe</h2><p>${sec.emoji} ${sec.label} : des jeux pensés pour ta section.</p></button><button class="world-card yellow" data-world="cahier"><span class="emoji">📖</span><h2>Le Cahier magnifique</h2><p>Lire, écrire, compter et découvrir l’heure.</p></button><button class="world-card attention" data-world="clairiere"><span class="emoji">🌿</span><h2>La Clairière de l’Attention</h2><p>13 jeux pour observer, écouter, mémoriser, s’organiser et raisonner.</p></button><button class="world-card music-world" data-world="musicworld"><span class="emoji">🎵</span><h2>L’Atelier de Musique</h2><p>Notes, écoute, rythme et exploration musicale.</p></button><button class="world-card academy-world" data-world="academy"><span class="emoji">🧭</span><h2>L’Académie des Explorateurs</h2><p>Parcours transversal et missions progressives avec Pompon.</p></button>${state.settings.faith?`<button class="world-card faith-world" data-world="faithworld"><span class="emoji">✨</span><h2>Le Chemin de Foi</h2><p>Histoires de Jésus, compréhension et échanges avec un adulte.</p></button>`:''}</section>`);
   document.querySelector('#repeatWelcome').onclick=()=>{ensureAudio();speak('Bonjour ! Je suis Pompon. On part à l’aventure ensemble ?','child')};
   document.querySelector('#dailyMission').onclick=()=>{ensureAudio();fx('tap');go('mission')};
-  document.querySelectorAll('[data-world]').forEach(b=>b.onclick=()=>{ensureAudio();fx('tap');go(b.dataset.world)});
+  document.querySelectorAll('[data-world]').forEach(b=>b.onclick=()=>{ensureAudio();fx('tap');if(b.dataset.world==='section')sectionView='';go(b.dataset.world)});
 }
 
 function activityButton(id, emoji, title, desc, enabled=true){return `<button class="activity" data-game="${id}" ${enabled?'':'disabled'}><span>${emoji}</span><strong>${title}</strong><small>${desc}</small>${enabled?'':`<small class="status">Prévu dans la prochaine passe V5</small>`}</button>`}
 function hookActivities(){document.querySelectorAll('[data-game]').forEach(b=>b.onclick=()=>{ensureAudio();fx('tap');startGame(b.dataset.game)});}
+let sectionView='';
+function renderSectionWorld(){
+  const mine=profileSection();const active=SECTIONS[sectionView]?sectionView:mine;sectionView=active;const sec=SECTIONS[active];
+  const games=Object.keys(SECTION_GAMES).filter(id=>SECTION_GAMES[id].section===active);
+  shell(`<section class="panel section-hero"><div class="v5-kicker">Des jeux pour chaque classe de maternelle</div><h2>🎯 Mes défis de classe</h2><p>Choisis ta section et découvre des exercices sous forme de jeu. Tu peux aussi explorer les autres sections librement.</p><div class="section-tabs" role="group" aria-label="Choisir une section">${Object.values(SECTIONS).map(s=>`<button type="button" class="section-tab${s.id===active?' active':''}" data-section-tab="${s.id}" aria-pressed="${s.id===active}">${s.emoji} ${s.label}<span class="mine">${s.id===mine?'Ma classe':s.range}</span></button>`).join('')}</div></section>
+  <section class="panel"><div class="v5-kicker">${sec.emoji} ${sec.label} • ${sec.range}</div><h2>${sec.tagline}</h2><p>${sec.desc}</p><div class="grid">${games.map(id=>{const g=SECTION_GAMES[id];const stars=state.stars[id]||0;return `<button class="activity section-activity" data-game="${id}"><span>${g.emoji}</span><strong>${g.title}</strong><small>${g.desc}</small><small class="section-stars">${stars?'⭐'.repeat(stars)+'☆'.repeat(3-stars)+' Meilleur score':'À découvrir'}</small></button>`}).join('')}</div><div class="learning-tip">🌿 Ici, pas de chrono ni de pression : chaque jeu s’adapte à la section choisie. Les activités déjà présentes dans les autres univers restent disponibles.</div></section>`);
+  document.querySelectorAll('[data-section-tab]').forEach(b=>b.onclick=()=>{ensureAudio();fx('tap');sectionView=b.dataset.sectionTab;render();});
+  hookActivities();
+}
 function renderMission(){
   shell(`<section class="panel"><div class="v5-kicker">Mission courte • environ 5–8 minutes</div><h2>🌟 Ma mission avec Pompon</h2><p>Quatre activités différentes pour garder un bon rythme.</p><div class="academy"><button class="step" data-mission-game="letters"><span class="step-num">1</span><span><b>Sons & syllabes</b><small style="display:block;color:var(--muted)">Langage</small></span><span>📖</span></button><button class="step" data-mission-game="attention_find"><span class="step-num">2</span><span><b>Trouve-moi</b><small style="display:block;color:var(--muted)">Attention visuelle</small></span><span>👀</span></button><button class="step" data-mission-game="movement"><span class="step-num">3</span><span><b>Pause mouvement</b><small style="display:block;color:var(--muted)">Bouger puis revenir au calme</small></span><span>🌿</span></button><button class="step" data-mission-game="daily_detective"><span class="step-num">4</span><span><b>Détective du quotidien</b><small style="display:block;color:var(--muted)">Observer et déduire</small></span><span>🔍</span></button></div><p class="world-note">Dans la version finale, Pompon enchaînera automatiquement les étapes et adaptera la difficulté au profil de progression.</p></section>`);document.querySelectorAll('[data-mission-game]').forEach(b=>b.onclick=()=>startGame(b.dataset.missionGame));
 }
@@ -758,7 +813,7 @@ function renderAcademy(){
 }
 
 function startGame(type, step=null){
-  const level=cognitiveTypes.has(type)?masteryFor(type).level:1; const rounds = state.settings.focus ? 3 : (cognitiveTypes.has(type)?Math.min(5,3+Math.floor(level/7)):4);
+  const level=cognitiveTypes.has(type)?masteryFor(type).level:1; const sg=SECTION_GAMES[type]; const rounds = state.settings.focus ? 3 : (sg ? sg.rounds : (cognitiveTypes.has(type)?Math.min(5,3+Math.floor(level/7)):4));
   game={type,step,round:0,rounds,correct:0,attempts:0,hints:0,assistedCorrect:0,maxHelpLevel:0,data:null,locked:false,level}; gameStartedAt=Date.now(); screen='game';
   if(state.settings.maxSessionMinutes>0){const ms=state.settings.maxSessionMinutes*60*1000;sessionTimer=setTimeout(()=>{showModal('Petite pause 🌿','Le temps choisi par ton parent est terminé. On pourra reprendre plus tard.',()=>go('home'));},ms)}
   renderGame();
@@ -766,7 +821,7 @@ function startGame(type, step=null){
 function dots(){return `<div class="progress-dots">${Array.from({length:game.rounds},(_,i)=>`<i class="dot ${i<game.round?'done':''}"></i>`).join('')}</div>`}
 function gameFrame(body,prompt=''){
   shell(`<section class="panel"><div class="game-head"><button class="secondary" id="backFromGame">← Retour</button>${dots()}<button class="icon-btn" id="repeatPrompt">🔊</button></div>${levelRibbon(game.type)}${prompt?`<div class="prompt">${prompt}</div>`:''}${body}<div class="feedback" id="feedback"></div></section>`);
-  document.querySelector('#backFromGame').onclick=()=>go(game.step?'academy':cognitiveTypes.has(game.type)||game.type==='memory'||game.type==='find'||game.type==='breathe'?'clairiere':game.type==='music'?'musicworld':game.type==='faith'?'faithworld':['letters','first_sound','same_start','rhymes','listen_words'].includes(game.type)?'cahier_sons':'cahier');
+  document.querySelector('#backFromGame').onclick=()=>go(game.step?'academy':gameWorld(game.type));
   const role=game.type==='faith'||game.type==='breathe'?'adult':'child';document.querySelector('#repeatPrompt').onclick=()=>{ensureAudio();speak(strip(prompt),role)}; if(prompt){const active=game,round=game.round;setTimeout(()=>{if(game===active&&game.round===round&&!game.locked)speak(strip(prompt),role);},150);}
 }
 function strip(s){const d=document.createElement('div');d.innerHTML=s;return d.textContent;}
@@ -828,7 +883,9 @@ function guidedFeedback({ok,el,target,match=null,mode='word'}){
 }
 function feedback(text){const f=document.querySelector('#feedback');if(f)f.textContent=text;}
 
+function gameWorld(type){return SECTION_GAMES[type]?'section':type==='music'?'musicworld':type==='faith'?'faithworld':['letters','first_sound','same_start','rhymes','listen_words'].includes(type)?'cahier_sons':(cognitiveTypes.has(type)||type==='memory'||type==='find'||type==='breathe')?'clairiere':'cahier';}
 function renderGame(){
+  if(SECTION_GAMES[game.type]) return renderSectionGame();
   if(game.type==='letters') return gameLetters(); if(game.type==='first_sound') return gameFirstSound(); if(game.type==='same_start') return gameSameStart(); if(game.type==='rhymes') return gameRhymes(); if(game.type==='listen_words') return gameListenWords(); if(game.type==='candies') return gameCandies(); if(game.type==='clock') return gameClock();
   if(game.type==='memory') return gameMemory(); if(game.type==='emotions') return gameEmotions(); if(game.type==='find') return gameFind();
   if(game.type==='music') return gameMusic(); if(game.type==='faith') return gameFaith(); if(game.type==='breathe') return gameBreathe(); if(game.type==='writing') return gameWriting();
@@ -974,6 +1031,264 @@ function gameWriting(){
 }
 function setupTrace(){const c=document.querySelector('#traceCanvas');const box=c.getBoundingClientRect();c.width=box.width*devicePixelRatio;c.height=box.height*devicePixelRatio;const ctx=c.getContext('2d');ctx.scale(devicePixelRatio,devicePixelRatio);ctx.lineWidth=14;ctx.lineCap='round';ctx.lineJoin='round';ctx.strokeStyle='#37b9bd';let down=false,last=null,dist=0;const p=e=>{const r=c.getBoundingClientRect();return{x:e.clientX-r.left,y:e.clientY-r.top}};c.onpointerdown=e=>{down=true;last=p(e);c.setPointerCapture(e.pointerId)};c.onpointermove=e=>{if(!down)return;const q=p(e);ctx.beginPath();ctx.moveTo(last.x,last.y);ctx.lineTo(q.x,q.y);ctx.stroke();dist+=Math.hypot(q.x-last.x,q.y-last.y);last=q};c.onpointerup=()=>{down=false;game.data.points=dist};document.querySelector('#clearTrace').onclick=()=>{ctx.clearRect(0,0,box.width,box.height);dist=0;game.data.points=0};document.querySelector('#validateTrace').onclick=e=>{if(game.locked)return;game.attempts++;if(game.data.points>110){game.correct++;game.locked=true;e.currentTarget.disabled=true;feedback('Bravo pour ton tracé !');fx('success');speak('Bravo pour ton tracé !','child');const active=game;setTimeout(()=>{if(game===active)nextRound();},700)}else{feedback('Trace encore un peu la lettre.');fx('retry');speak('Trace encore un peu la lettre.','child')}}}
 
+/* ——— Défis de classe : exercices par section (Petite, Moyenne, Grande section) ——— */
+const SECTIONS={
+  ps:{id:'ps',label:'Petite section',pick:'Petite section',abbr:'PS',emoji:'🐣',range:'3–4 ans',age:4,tagline:'J’apprends en jouant',desc:'Couleurs, formes, premiers nombres, animaux et grandeurs : des jeux courts et très visuels.'},
+  ms:{id:'ms',label:'Moyenne section',pick:'Moyenne section',abbr:'MS',emoji:'🐥',range:'4–5 ans',age:5,tagline:'Je reconnais et je compare',desc:'Compter jusqu’à 6, comparer des quantités, écouter les syllabes et trouver l’intrus.'},
+  gs:{id:'gs',label:'Grande section',pick:'Grande section',abbr:'GS',emoji:'🦉',range:'5–6 ans',age:6,tagline:'Je lis, je compte et je raisonne',desc:'Additions jusqu’à 10, lettres, syllabes, suites logiques et intrus.'}
+};
+function profileSection(){const id=state.profile.section;if(SECTIONS[id])return id;const age=Number(state.profile.age)||5;return age<=4?'ps':age>=6?'gs':'ms';}
+const SECTION_GAMES={
+  ps_couleurs:{section:'ps',engine:'pick',emoji:'🎨',title:'Les couleurs',desc:'Retrouver la couleur nommée parmi trois pastilles.',rounds:5},
+  ps_formes:{section:'ps',engine:'pick',emoji:'🔵',title:'Les formes',desc:'Reconnaître le cercle, le carré et le triangle.',rounds:5},
+  ps_compte:{section:'ps',engine:'count',emoji:'🔢',title:'Je compte jusqu’à 3',desc:'Compter de petits groupes d’objets de 1 à 3.',rounds:5,max:3},
+  ps_repas:{section:'ps',engine:'pick',emoji:'🐰',title:'Le repas des animaux',desc:'Trouver ce que mange chaque animal.',rounds:5},
+  ps_grandeur:{section:'ps',engine:'compare',emoji:'🐘',title:'Petit ou grand ?',desc:'Comparer deux tailles et montrer le plus grand ou le plus petit.',rounds:5},
+  ms_compte:{section:'ms',engine:'count',emoji:'🔢',title:'Je compte jusqu’à 6',desc:'Compter des collections de 1 à 6 objets.',rounds:5,max:6},
+  ms_formes:{section:'ms',engine:'pick',emoji:'🔷',title:'Les formes autour de moi',desc:'Retrouver un objet qui a la forme demandée.',rounds:5},
+  ms_plus_moins:{section:'ms',engine:'compare',emoji:'⚖️',title:'Plus ou moins',desc:'Comparer trois groupes et montrer celui qui en a le plus ou le moins.',rounds:5},
+  ms_syllabes:{section:'ms',engine:'pick',emoji:'👏',title:'Je compte les syllabes',desc:'Écouter un mot et compter ses syllabes (1 à 3).',rounds:5},
+  ms_intrus:{section:'ms',engine:'pick',emoji:'🧩',title:'Trouve l’intrus',desc:'Repérer l’objet qui ne va pas avec les autres.',rounds:5},
+  gs_calcule:{section:'gs',engine:'pick',emoji:'➕',title:'Petites additions',desc:'Additionner deux groupes d’objets jusqu’à 10.',rounds:5},
+  gs_lettres:{section:'gs',engine:'pick',emoji:'🔤',title:'Majuscules et minuscules',desc:'Associer une lettre majuscule à sa minuscule.',rounds:5},
+  gs_syllabes:{section:'gs',engine:'pick',emoji:'👏',title:'Les syllabes',desc:'Compter les syllabes de mots plus longs (2 à 4).',rounds:5},
+  gs_suite:{section:'gs',engine:'pick',emoji:'🔁',title:'Continue la suite',desc:'Trouver ce qui vient après dans une suite de nombres ou d’images.',rounds:5},
+  gs_intrus:{section:'gs',engine:'pick',emoji:'🕵️',title:'Trouve l’intrus',desc:'Raisonner pour écarter l’objet qui n’appartient pas au groupe.',rounds:5}
+};
+const SECTION_COLORS=[
+  {id:'rouge',label:'rouge',hex:'#e74c3c'},
+  {id:'bleu',label:'bleu',hex:'#3b82f6'},
+  {id:'jaune',label:'jaune',hex:'#f5c84b'},
+  {id:'vert',label:'vert',hex:'#22a06b'},
+  {id:'orange',label:'orange',hex:'#f08a24'},
+  {id:'violet',label:'violet',hex:'#8b5cf6'}
+];
+const SECTION_SHAPES=[
+  {id:'cercle',label:'le cercle',css:'border-radius:50%'},
+  {id:'carre',label:'le carré',css:'border-radius:10px'},
+  {id:'triangle',label:'le triangle',css:'clip-path:polygon(50% 4%,96% 96%,4% 96%)'}
+];
+const SECTION_SHAPE_COLORS=['#37b9bd','#ff7c73','#f5c84b','#b9a5ee','#8bd49b','#f08a24'];
+const SECTION_MEALS=[
+  {animal:'le lapin',ae:'🐰',food:'la carotte',fe:'🥕'},
+  {animal:'le singe',ae:'🐵',food:'la banane',fe:'🍌'},
+  {animal:'la souris',ae:'🐭',food:'le fromage',fe:'🧀'},
+  {animal:'l’ours',ae:'🐻',food:'le miel',fe:'🍯'},
+  {animal:'l’écureuil',ae:'🐿️',food:'la noisette',fe:'🌰'},
+  {animal:'le chien',ae:'🐶',food:'l’os',fe:'🦴'}
+];
+const MS_SHAPES=[
+  {id:'cercle',label:'un cercle',css:'border-radius:50%',objects:[['⚽','le ballon'],['🍪','le biscuit'],['🪙','la pièce']]},
+  {id:'carre',label:'un carré',css:'border-radius:10px',objects:[['🎁','le cadeau'],['🪟','la fenêtre'],['📦','le carton']]},
+  {id:'triangle',label:'un triangle',css:'clip-path:polygon(50% 4%,96% 96%,4% 96%)',objects:[['🍕','la part de pizza'],['⛵','le bateau'],['🎄','le sapin']]},
+  {id:'rectangle',label:'un rectangle',css:'border-radius:8px;width:102px;height:70px',objects:[['📕','le livre'],['🚪','la porte'],['📱','le téléphone']]}
+];
+const SECTION_COUNT_ITEMS=[
+  {e:'🍎',label:'pommes',one:'une pomme'},
+  {e:'⭐',label:'étoiles',one:'une étoile'},
+  {e:'🐤',label:'poussins',one:'un poussin'},
+  {e:'🍓',label:'fraises',one:'une fraise'},
+  {e:'🎈',label:'ballons',one:'un ballon'},
+  {e:'🚗',label:'voitures',one:'une voiture'},
+  {e:'🐟',label:'poissons',one:'un poisson'},
+  {e:'🌼',label:'fleurs',one:'une fleur'}
+];
+const MS_SYLLABLES=[
+  {word:'chat',syll:['chat'],e:'🐱'},{word:'lune',syll:['lune'],e:'🌙'},{word:'pomme',syll:['pomme'],e:'🍎'},
+  {word:'lapin',syll:['la','pin'],e:'🐰'},{word:'soleil',syll:['so','leil'],e:'☀️'},{word:'poisson',syll:['pois','son'],e:'🐟'},
+  {word:'gâteau',syll:['gâ','teau'],e:'🎂'},{word:'banane',syll:['ba','nane'],e:'🍌'},{word:'tomate',syll:['to','mate'],e:'🍅'},{word:'souris',syll:['sou','ris'],e:'🐭'},
+  {word:'éléphant',syll:['é','lé','phant'],e:'🐘'},{word:'chocolat',syll:['cho','co','lat'],e:'🍫'},{word:'papillon',syll:['pa','pil','lon'],e:'🦋'},
+  {word:'parapluie',syll:['pa','ra','pluie'],e:'☂️'},{word:'dinosaure',syll:['di','no','saure'],e:'🦕'}
+];
+const GS_SYLLABLES=[
+  {word:'lapin',syll:['la','pin'],e:'🐰'},{word:'soleil',syll:['so','leil'],e:'☀️'},{word:'banane',syll:['ba','nane'],e:'🍌'},
+  {word:'gâteau',syll:['gâ','teau'],e:'🎂'},{word:'souris',syll:['sou','ris'],e:'🐭'},
+  {word:'éléphant',syll:['é','lé','phant'],e:'🐘'},{word:'chocolat',syll:['cho','co','lat'],e:'🍫'},{word:'papillon',syll:['pa','pil','lon'],e:'🦋'},
+  {word:'parapluie',syll:['pa','ra','pluie'],e:'☂️'},{word:'dinosaure',syll:['di','no','saure'],e:'🦕'},{word:'téléphone',syll:['té','lé','phone'],e:'📞'},
+  {word:'coccinelle',syll:['co','ci','nelle'],e:'🐞'},{word:'marguerite',syll:['mar','gue','rite'],e:'🌼'},
+  {word:'ordinateur',syll:['or','di','na','teur'],e:'💻'},{word:'anniversaire',syll:['an','ni','ver','saire'],e:'🎂'},
+  {word:'hippopotame',syll:['hi','po','po','tame'],e:'🦛'},{word:'télévision',syll:['té','lé','vi','sion'],e:'📺'}
+];
+const MS_INTRUS=[
+  {same:[['🍎','la pomme'],['🍐','la poire'],['🍌','la banane']],intrus:['🚗','la voiture'],why:'La voiture n’est pas un fruit.'},
+  {same:[['🐶','le chien'],['🐱','le chat'],['🐰','le lapin']],intrus:['🍓','la fraise'],why:'La fraise n’est pas un animal.'},
+  {same:[['🚗','la voiture'],['🚌','le bus'],['🚲','le vélo']],intrus:['🍎','la pomme'],why:'La pomme n’est pas un véhicule.'},
+  {same:[['👕','le tee-shirt'],['👖','le pantalon'],['🧦','les chaussettes']],intrus:['🍌','la banane'],why:'La banane n’est pas un vêtement.'},
+  {same:[['🛏️','le lit'],['🪑','la chaise'],['🚪','la porte']],intrus:['🐟','le poisson'],why:'Le poisson n’est pas un meuble.'},
+  {same:[['🧸','le nounours'],['🪀','le yoyo'],['⚽','le ballon']],intrus:['🥕','la carotte'],why:'La carotte n’est pas un jouet.'}
+];
+const GS_INTRUS=[
+  {same:[['🥕','la carotte'],['🥦','le brocoli'],['🥒','le concombre']],intrus:['🍎','la pomme'],why:'La pomme est un fruit, pas un légume.'},
+  {same:[['🐄','la vache'],['🐑','le mouton'],['🐔','la poule']],intrus:['🦁','le lion'],why:'Le lion vit dans la savane, pas à la ferme.'},
+  {same:[['🎸','la guitare'],['🥁','le tambour'],['🎺','la trompette']],intrus:['🍽️','l’assiette'],why:'L’assiette n’est pas un instrument de musique.'},
+  {same:[['🐟','le poisson'],['🐬','le dauphin'],['🦈','le requin']],intrus:['🦅','l’aigle'],why:'L’aigle est un oiseau, pas un animal marin.'},
+  {same:[['🔴','le rond rouge'],['🟡','le rond jaune'],['🔵','le rond bleu']],intrus:['🟩','le carré vert'],why:'Le carré vert n’est pas rond comme les autres.'},
+  {same:[['🐘','l’éléphant'],['🦒','la girafe'],['🐒','le singe']],intrus:['🌳','l’arbre'],why:'L’arbre est une plante, pas un animal.'},
+  {same:[['🍎','la pomme'],['🍐','la poire'],['🍌','la banane']],intrus:['🥕','la carotte'],why:'La carotte est un légume, pas un fruit.'}
+];
+const SECTION_LETTERS=[['A','a'],['B','b'],['C','c'],['D','d'],['E','e'],['F','f'],['G','g'],['H','h'],['I','i'],['L','l'],['M','m'],['N','n'],['O','o'],['P','p'],['R','r'],['S','s'],['T','t'],['U','u'],['V','v']];
+const SECTION_SIZES=[['🐘','l’éléphant'],['🐻','l’ours'],['🦒','la girafe'],['🚗','la voiture'],['🎈','le ballon'],['⭐','l’étoile'],['🐟','le poisson'],['🌳','l’arbre']];
+const SECTION_PATTERN_EXTRAS=['🌟','🐟','🎈','🍓','🚀','🐢','🌈','🍭'];
+
+function pickOne(list){return list[Math.floor(Math.random()*list.length)];}
+function choiceSet(correct,wrongs){const all=shuffle([correct,...wrongs]);return {choices:all,correct:all.indexOf(correct)};}
+function syllableRound(words,range){
+  const w=pickOne(words);const n=w.syll.length;
+  const wrongs=shuffle(range.filter(x=>x!==n)).slice(0,2);const all=shuffle([n,...wrongs]);
+  const numWord=['zéro','une','deux','trois','quatre'][n]||String(n);
+  return {prompt:`Combien de syllabes dans le mot « ${w.word} » ?`,visual:`<div class="scene-card"><div class="scene-visual">${w.e}</div><div class="scene-caption">${w.word}</div></div>`,choices:all.map(x=>({html:`<span class="big">${x}</span>`,aria:`${x} syllabe${x>1?'s':''}`})),correct:all.indexOf(n),success:`Oui ! ${w.syll.join('-')} : ${n} syllabe${n>1?'s':''}.`,successSay:`Oui. ${w.syll.join(', ')}. ${numWord} syllabe${n>1?'s':''}.`,hint:`Frappe doucement dans tes mains en disant « ${w.word} ».`,help2:`On découpe le mot : ${w.syll.join('-')}.`,help2Say:`On découpe le mot : ${w.syll.join(', ')}.`,delay:1900};
+}
+function intrusRound(list,prompt){
+  const r=pickOne(list);
+  const set=choiceSet({html:`<span class="big">${r.intrus[0]}</span>`,aria:r.intrus[1]},r.same.map(s=>({html:`<span class="big">${s[0]}</span>`,aria:s[1]})));
+  return {prompt,help:'Trois objets vont ensemble. Lequel n’est pas comme les autres ?',choices:set.choices,correct:set.correct,success:`Oui ! ${r.why}`,hint:'Regarde bien chaque objet : trois vont ensemble.',help2:'Pompon entoure l’objet qui ne va pas avec les autres.',delay:2000};
+}
+const SECTION_ROUNDS={
+  ps_couleurs(){
+    const target=pickOne(SECTION_COLORS);const wrongs=shuffle(SECTION_COLORS.filter(c=>c.id!==target.id)).slice(0,2);
+    const mk=c=>({html:`<span class="color-swatch" style="background:${c.hex}" aria-hidden="true"></span>`,aria:`Couleur ${c.label}`});
+    const set=choiceSet(mk(target),wrongs.map(mk));
+    return {prompt:`Trouve la couleur ${target.label}.`,choices:set.choices,correct:set.correct,success:`Oui, c’est bien la couleur ${target.label} !`,hint:`Cherche la couleur ${target.label}.`,help2:`Pompon entoure la couleur ${target.label}.`,delay:1400};
+  },
+  ps_formes(){
+    const target=pickOne(SECTION_SHAPES);const colors=shuffle(SECTION_SHAPE_COLORS);
+    const mk=(s,i)=>({html:`<span class="shape" style="background:${colors[i]};${s.css}" aria-hidden="true"></span>`,aria:s.label});
+    const wrongs=shuffle(SECTION_SHAPES.filter(s=>s.id!==target.id)).slice(0,2);
+    const set=choiceSet(mk(target,0),wrongs.map((s,i)=>mk(s,i+1)));
+    return {prompt:`Trouve ${target.label}.`,choices:set.choices,correct:set.correct,success:`Oui, c’est bien ${target.label} !`,hint:`Cherche ${target.label}.`,help2:`Pompon entoure ${target.label}.`,delay:1400};
+  },
+  ps_repas(){
+    const target=pickOne(SECTION_MEALS);const wrongs=shuffle(SECTION_MEALS.filter(m=>m.animal!==target.animal)).slice(0,2);
+    const mk=m=>({html:`<span class="big">${m.fe}</span>`,aria:m.food});
+    const set=choiceSet(mk(target),wrongs.map(mk));
+    return {prompt:`Que mange ${target.animal} ?`,visual:`<div class="scene-card"><div class="scene-visual">${target.ae}</div><div class="scene-caption">${target.animal}</div></div>`,choices:set.choices,correct:set.correct,success:`Oui, ${target.animal} mange ${target.food}.`,hint:`Cherche ce que ${target.animal} aime manger.`,help2:`Pompon entoure le repas de ${target.animal}.`,delay:1600};
+  },
+  ms_formes(){
+    const target=pickOne(MS_SHAPES);const targetObj=pickOne(target.objects);
+    const others=shuffle(MS_SHAPES.filter(s=>s.id!==target.id));
+    const wrongs=[pickOne(others[0].objects),pickOne(others[1].objects)];
+    const mk=o=>({html:`<span class="big">${o[0]}</span>`,aria:o[1]});
+    const set=choiceSet(mk(targetObj),wrongs.map(mk));
+    return {prompt:`Quel objet a la forme d’${target.label} ?`,visual:`<div class="shape-target" aria-hidden="true"><span class="shape" style="background:#37b9bd;${target.css}"></span></div>`,choices:set.choices,correct:set.correct,success:`Oui, ${targetObj[1]} a la forme d’${target.label} !`,hint:`Cherche un objet qui ressemble à ${target.label}.`,help2:`Pompon entoure ${targetObj[1]}.`,delay:1600};
+  },
+  ms_syllabes(){return syllableRound(MS_SYLLABLES,[1,2,3]);},
+  gs_syllabes(){return syllableRound(GS_SYLLABLES,[1,2,3,4]);},
+  ms_intrus(){return intrusRound(MS_INTRUS,'Trouve l’intrus : l’objet qui n’est pas comme les autres.');},
+  gs_intrus(){return intrusRound(GS_INTRUS,'Trouve l’intrus : l’objet qui n’appartient pas au même groupe.');},
+  gs_calcule(){
+    const item=pickOne(SECTION_COUNT_ITEMS);
+    const a=1+Math.floor(Math.random()*5);const b=1+Math.floor(Math.random()*Math.min(5,10-a));const sum=a+b;
+    const near=[sum-1,sum+1,sum-2,sum+2].filter(n=>n>=1&&n<=10&&n!==sum);
+    const wrongs=shuffle(near).slice(0,2);
+    while(wrongs.length<2){const k=1+Math.floor(Math.random()*10);if(k!==sum&&!wrongs.includes(k))wrongs.push(k);}
+    const nums=shuffle([sum,...wrongs]);
+    const rep=n=>Array.from({length:n},()=>`<span class="calc-item">${item.e}</span>`).join('');
+    return {prompt:`Combien y a-t-il de ${item.label} en tout ?`,visual:`<div class="calc-scene"><div class="calc-group" aria-label="${a} ${item.label}">${rep(a)}</div><span class="calc-op" aria-hidden="true">+</span><div class="calc-group" aria-label="${b} ${item.label}">${rep(b)}</div><span class="calc-op" aria-hidden="true">= ?</span></div>`,choices:nums.map(n=>({html:`<span class="big">${n}</span>`,aria:`Le nombre ${n}`})),correct:nums.indexOf(sum),success:`Oui ! ${a} + ${b} = ${sum}.`,hint:'Compte d’abord le premier groupe, puis ajoute le deuxième.',help2:`Pompon entoure la réponse : ${a} + ${b} = ${sum}.`,delay:1800};
+  },
+  gs_lettres(){
+    const pair=pickOne(SECTION_LETTERS);const up=pair[0],low=pair[1];const upToLow=Math.random()<0.5;
+    const wrongs=shuffle(SECTION_LETTERS.filter(p=>p[0]!==up)).slice(0,2);
+    const mk=p=>{const l=upToLow?p[1]:p[0];return {html:`<span class="big letter-choice">${l}</span>`,aria:`La lettre ${l}`};};
+    const set=choiceSet(mk(pair),wrongs.map(mk));
+    return {prompt:upToLow?`Trouve la lettre minuscule qui correspond à « ${up} ».`:`Trouve la lettre majuscule qui correspond à « ${low} ».`,visual:`<div class="letter-card" aria-hidden="true">${upToLow?up:low}</div>`,choices:set.choices,correct:set.correct,success:upToLow?`Oui ! ${up} s’écrit ${low} en minuscule.`:`Oui ! ${low} s’écrit ${up} en majuscule.`,hint:'Regarde bien la forme de la lettre.',help2:'Pompon entoure la bonne lettre.',delay:1700};
+  },
+  gs_suite(){
+    if(Math.random()<0.5){
+      const kind=pickOne(['+1','-1','+2']);let seq=[],ans;
+      if(kind==='+1'){const s=1+Math.floor(Math.random()*6);seq=[s,s+1,s+2,s+3];ans=s+4;}
+      else if(kind==='-1'){const s=5+Math.floor(Math.random()*6);seq=[s,s-1,s-2,s-3];ans=s-4;}
+      else {const s=1+Math.floor(Math.random()*2);seq=[s,s+2,s+4,s+6];ans=s+8;}
+      const near=[ans-1,ans+1,ans-2,ans+2].filter(n=>n>=1&&n<=10&&n!==ans);
+      const wrongs=shuffle(near).slice(0,2);
+      while(wrongs.length<2){const k=1+Math.floor(Math.random()*10);if(k!==ans&&!wrongs.includes(k))wrongs.push(k);}
+      const nums=shuffle([ans,...wrongs]);
+      return {prompt:'Quel nombre continue la suite ?',visual:`<div class="sequence section-sequence">${seq.map(n=>`<div class="tile">${n}</div>`).join('')}<div class="tile">?</div></div>`,choices:nums.map(n=>({html:`<span class="big">${n}</span>`,aria:`Le nombre ${n}`})),correct:nums.indexOf(ans),success:`Oui ! La suite continue avec ${ans}.`,hint:'Regarde si les nombres avancent ou reculent.',help2:`Pompon entoure le nombre qui continue la suite : ${ans}.`,delay:1700};
+    }
+    const triple=Math.random()<0.4;
+    const patterns=triple?[['🔴','🟡','🔵'],['⭐','🌙','☀️'],['🍎','🍌','🍇'],['🐶','🐱','🐰']]:[['🔴','🔵'],['🟡','🟢'],['⭐','🌙'],['🍎','🍌'],['🚗','🚲'],['🌸','🍀']];
+    const p=pickOne(patterns);const len=triple?7:5;const seq=[];for(let i=0;i<len;i++)seq.push(p[i%p.length]);
+    const ans=p[len%p.length];const extra=pickOne(SECTION_PATTERN_EXTRAS.filter(x=>!p.includes(x)));
+    const pool=triple?p.slice():p.concat([extra]);const wrongs=shuffle(pool.filter(x=>x!==ans)).slice(0,2);
+    const opts=shuffle([ans,...wrongs]);
+    return {prompt:'Continue la suite : quelle image vient après ?',visual:`<div class="sequence section-sequence">${seq.map(x=>`<div class="tile">${x}</div>`).join('')}<div class="tile">?</div></div>`,choices:opts.map(x=>({html:`<span class="big">${x}</span>`})),correct:opts.indexOf(ans),success:'Oui, c’est la bonne image !',hint:'Observe comment les images se répètent.',help2:'Pompon entoure l’image qui continue la suite.',delay:1700};
+  }
+};
+function sectionCountRound(type){
+  const max=SECTION_GAMES[type].max;const n=1+Math.floor(Math.random()*max);const item=pickOne(SECTION_COUNT_ITEMS);
+  let choices=[n];
+  while(choices.length<3){const k=1+Math.floor(Math.random()*max);if(!choices.includes(k))choices.push(k);}
+  choices=shuffle(choices);
+  return {n,item,choices,correct:choices.indexOf(n)};
+}
+function sectionCompareRound(type){
+  if(type==='ps_grandeur'){
+    const item=pickOne(SECTION_SIZES);const askBig=Math.random()<0.65;const bigFirst=Math.random()<0.5;
+    const big={html:`<span class="compare-size" style="font-size:clamp(58px,12vw,96px)">${item[0]}</span>`,label:'grand'};
+    const small={html:`<span class="compare-size" style="font-size:clamp(26px,5.5vw,42px)">${item[0]}</span>`,label:'petit'};
+    const options=bigFirst?[big,small]:[small,big];
+    const correct=askBig?(bigFirst?0:1):(bigFirst?1:0);
+    return {prompt:askBig?'Touche le plus grand.':'Touche le plus petit.',options,correct,success:askBig?'Oui, c’est le plus grand !':'Oui, c’est le plus petit !',hint:'Regarde bien la taille des deux images.',help2:askBig?'Pompon entoure le plus grand.':'Pompon entoure le plus petit.',delay:1500};
+  }
+  const item=pickOne(SECTION_COUNT_ITEMS);const wantMore=Math.random()<0.6;
+  const counts=shuffle([2,3,4,5,6]).slice(0,3);
+  const best=wantMore?Math.max(...counts):Math.min(...counts);const correct=counts.indexOf(best);
+  const options=counts.map(n=>({html:`<div class="compare-group">${Array.from({length:n},()=>`<span class="compare-item">${item.e}</span>`).join('')}</div>`,n}));
+  return {prompt:wantMore?`Quel groupe a le plus de ${item.label} ?`:`Quel groupe a le moins de ${item.label} ?`,options,correct,success:wantMore?`Oui, c’est le groupe qui en a le plus : ${best} ${item.label}.`:`Oui, c’est le groupe qui en a le moins : ${best} ${item.label}.`,hint:'Compte les objets de chaque groupe avant de choisir.',help2:wantMore?'Pompon entoure le groupe qui en a le plus.':'Pompon entoure le groupe qui en a le moins.',delay:1800};
+}
+function renderSectionGame(){const engine=SECTION_GAMES[game.type].engine;if(engine==='count')return gameSectionCount();if(engine==='compare')return gameSectionCompare();return gameSectionPick();}
+function gameSectionPick(){
+  if(!game.data)game.data=SECTION_ROUNDS[game.type]();
+  const d=game.data;
+  gameFrame(`${d.visual||''}<div class="choices section-choices">${d.choices.map((c,i)=>`<button type="button" class="choice section-choice-btn" data-pick="${i}"${c.aria?` aria-label="${esc(c.aria)}"`:''}>${c.html}</button>`).join('')}</div>${d.help?`<div class="help-card">${d.help}</div>`:''}`,d.prompt);
+  document.querySelectorAll('[data-pick]').forEach(b=>b.onclick=()=>sectionPickAnswer(+b.dataset.pick,b));
+}
+function gameSectionCount(){
+  if(!game.data)game.data=sectionCountRound(game.type);
+  const d=game.data;
+  gameFrame(`<div class="count-grid" role="img" aria-label="Objets à compter">${Array.from({length:d.n},()=>`<span class="count-item" aria-hidden="true">${d.item.e}</span>`).join('')}</div><div class="choices section-choices">${d.choices.map(n=>`<button type="button" class="choice section-choice-btn" data-count="${n}" aria-label="Le nombre ${n}"><span class="big">${n}</span></button>`).join('')}</div>`,`Combien y a-t-il de ${d.item.label} ?`);
+  document.querySelectorAll('[data-count]').forEach(b=>b.onclick=()=>sectionCountAnswer(+b.dataset.count,b));
+}
+function gameSectionCompare(){
+  if(!game.data)game.data=sectionCompareRound(game.type);
+  const d=game.data;
+  gameFrame(`<div class="compare-grid${d.options.length===2?' two':''}">${d.options.map((o,i)=>`<button type="button" class="compare-option" data-compare="${i}">${o.html}</button>`).join('')}</div>${d.help?`<div class="help-card">${d.help}</div>`:''}`,d.prompt);
+  document.querySelectorAll('[data-compare]').forEach(b=>b.onclick=()=>sectionCompareAnswer(+b.dataset.compare,b));
+}
+function sectionPickAnswer(i,el){
+  if(game.locked)return;const d=game.data;game.attempts++;
+  if(i===d.correct){
+    game.correct++;game.locked=true;el.classList.remove('dim','retry');el.classList.add('correct');fx('success');
+    feedback(d.success);speak(d.successSay||d.success,'child');setTimeout(nextRound,d.delay||1500);
+  }else{
+    d.tries=(d.tries||0)+1;el.classList.add('dim','retry');fx('retry');
+    if(d.tries<2){feedback(d.hint);speak(d.hintSay||d.hint,'child');}
+    else{const good=document.querySelector(`[data-pick="${d.correct}"]`);if(good)good.classList.add('hint');feedback(d.help2||d.hint);speak(d.help2Say||d.help2||d.hint,'child');}
+  }
+}
+function sectionCountAnswer(n,el){
+  if(game.locked)return;const d=game.data;game.attempts++;
+  if(n===d.n){
+    game.correct++;game.locked=true;el.classList.remove('dim','retry');el.classList.add('correct');fx('success');
+    const txt=d.n===1?`Oui, il y a ${d.item.one}.`:`Oui, il y a ${d.n} ${d.item.label}.`;
+    feedback(txt);speak(txt,'child');setTimeout(nextRound,1600);
+  }else{
+    d.tries=(d.tries||0)+1;el.classList.add('dim','retry');fx('retry');
+    if(d.tries<2){const t='Compte doucement, un objet après l’autre.';feedback(t);speak(t,'child');}
+    else{const good=document.querySelector(`[data-count="${d.n}"]`);if(good)good.classList.add('hint');const t=`Pompon entoure le bon nombre : ${d.n}.`;feedback(t);speak('Pompon entoure le bon nombre. Compte encore une fois.','child');}
+  }
+}
+function sectionCompareAnswer(i,el){
+  if(game.locked)return;const d=game.data;game.attempts++;
+  if(i===d.correct){
+    game.correct++;game.locked=true;el.classList.remove('dim','retry');el.classList.add('correct');fx('success');
+    feedback(d.success);speak(d.successSay||d.success,'child');setTimeout(nextRound,d.delay||1600);
+  }else{
+    d.tries=(d.tries||0)+1;el.classList.add('dim','retry');fx('retry');
+    if(d.tries<2){feedback(d.hint);speak(d.hint,'child');}
+    else{const good=document.querySelector(`[data-compare="${d.correct}"]`);if(good)good.classList.add('hint');feedback(d.help2||d.hint);speak(d.help2||d.hint,'child');}
+  }
+}
+
 function finishGame(noStars=false){
   clearInterval(sessionTimer); sessionTimer=null;
   const seconds=Math.max(1,Math.round((Date.now()-gameStartedAt)/1000));const stars=noStars||game.type==='faith'?0:starsForSession(game.correct,game.attempts,game.hints);const skill=skillFor[game.type]||game.type;
@@ -984,7 +1299,7 @@ function finishGame(noStars=false){
   else if(stars){state.stars[game.type]=Math.max(stars,state.stars[game.type]||0);}
   const total=Object.values(state.stars).reduce((a,b)=>a+b,0);const thresholds=[5,12,24,40,60];thresholds.forEach((t,i)=>{const id='sticker-'+i;if(total>=t&&!state.stickers.includes(id))state.stickers.push(id)});const saved=persist();
   const starLine=game.type==='faith'||noStars?'Activité terminée 🌿':'⭐'.repeat(stars)+'☆'.repeat(3-stars);if(game.type==='faith'||noStars)fx('calm');else if(stars>=2)fx('star');else fx('success');
-  const m=cognitiveTypes.has(game.type)?masteryFor(game.type):null;const masteryLine=m?`<br><br><b>${cognitiveSuccess?'Niveau validé':'On consolide encore'}</b> • Niveau ${m.level}/20 • ${m.champion?'Mode Champion':m.successes?'⭐☆':'☆☆'}`:'';showModal('Bravo ! 🎉',`${starLine}<br><br>${game.correct} réussite${game.correct>1?'s':''} sur ${game.attempts} essai${game.attempts>1?'s':''}.<br>Durée : ${formatDuration(seconds)}.${masteryLine}<br><small>${saved?'Séance enregistrée.':'Séance non enregistrée sur cet appareil.'}</small>`,()=>go(game.step?'academy':cognitiveTypes.has(game.type)||game.type==='memory'||game.type==='find'?'clairiere':game.type==='music'?'musicworld':game.type==='faith'?'faithworld':['letters','first_sound','same_start','rhymes','listen_words'].includes(game.type)?'cahier_sons':'cahier'));
+  const m=cognitiveTypes.has(game.type)?masteryFor(game.type):null;const masteryLine=m?`<br><br><b>${cognitiveSuccess?'Niveau validé':'On consolide encore'}</b> • Niveau ${m.level}/20 • ${m.champion?'Mode Champion':m.successes?'⭐☆':'☆☆'}`:'';showModal('Bravo ! 🎉',`${starLine}<br><br>${game.correct} réussite${game.correct>1?'s':''} sur ${game.attempts} essai${game.attempts>1?'s':''}.<br>Durée : ${formatDuration(seconds)}.${masteryLine}<br><small>${saved?'Séance enregistrée.':'Séance non enregistrée sur cet appareil.'}</small>`,()=>go(game.step?'academy':gameWorld(game.type)));
 }
 function showModal(title,html,onClose){const m=document.createElement('div');m.className='modal';m.innerHTML=`<div class="modal-card">${mascot()}<h2>${title}</h2><div style="text-align:center;font-weight:800;line-height:1.55">${html}</div><div class="toolbar"><button class="primary">Continuer</button></div></div>`;document.body.appendChild(m);m.querySelector('button').onclick=()=>{m.remove();onClose?.()}}
 
@@ -1034,7 +1349,7 @@ function openParentGate(){
 function renderParent(){
   const totalSeconds=state.sessions.reduce((n,s)=>n+(s.durationSeconds||0),0);const today=new Date().toISOString().slice(0,10);const todaySessions=state.sessions.filter(s=>s.date.slice(0,10)===today);const skills=[...new Set(state.sessions.map(s=>s.skill))];
   shell(`<section class="panel"><h2>👨‍👩‍👧 Espace parent</h2><div class="stats"><div class="stat"><span>Sessions</span><b>${state.sessions.length}</b></div><div class="stat"><span>Aujourd’hui</span><b>${todaySessions.length}</b></div><div class="stat"><span>Temps total</span><b>${formatDuration(totalSeconds)}</b></div><div class="stat"><span>Étoiles</span><b>${Object.values(state.stars).reduce((a,b)=>a+b,0)}</b></div></div></section>
-  <section class="panel"><h3>Profil & réglages</h3><div class="form-grid"><label class="field">Prénom<input id="pName" value="${esc(state.profile.name)}" maxlength="20"></label><label class="field">Personnage<select id="pCharacter"><option value="girl" ${state.profile.character==='girl'?'selected':''}>Fille</option><option value="boy" ${state.profile.character==='boy'?'selected':''}>Garçon</option><option value="girl-medium" ${state.profile.character==='girl-medium'?'selected':''}>Fille — teint mat</option><option value="boy-medium" ${state.profile.character==='boy-medium'?'selected':''}>Garçon — teint mat</option></select></label><label class="field">Âge<select id="pAge">${[4,5,6,7,8].map(a=>`<option ${a===state.profile.age?'selected':''}>${a}</option>`).join('')}</select></label><label class="field">Durée max. d’une session<select id="pTime">${[3,5,10,0].map(n=>`<option value="${n}" ${n===state.settings.maxSessionMinutes?'selected':''}>${n?`${n} minutes`:'Libre'}</option>`).join('')}</select></label><label class="field">Nouveau PIN parental<input id="pPin" type="password" inputmode="numeric" autocomplete="new-password" maxlength="6" placeholder="4 à 6 chiffres (facultatif)"><small>Conseillé pour protéger l’espace parent. Vide : ne rien changer.</small></label></div><label class="switch"><span><b>Mode concentration</b><br><small>Moins d’animations, séquences plus courtes.</small></span><input id="pFocus" type="checkbox" ${state.settings.focus?'checked':''}></label><label class="switch"><span><b>Voix et consignes</b><br><small>Pompon : profil enfantin • Narrateur : adulte doux.</small></span><input id="pVoice" type="checkbox" ${state.settings.voiceEnabled?'checked':''}></label><label class="switch"><span><b>Effets sonores</b></span><input id="pEffects" type="checkbox" ${state.settings.effectsEnabled?'checked':''}></label><label class="switch"><span><b>Musique douce</b><br><small>Coupée automatiquement en mode concentration.</small></span><input id="pMusic" type="checkbox" ${state.settings.musicEnabled?'checked':''}></label><div class="audio-grid"><label class="field">Volume général<input id="pMasterVolume" type="range" min="0" max="1" step=".05" value="${state.settings.masterVolume}"></label><label class="field">Voix<input id="pVoiceVolume" type="range" min="0" max="1" step=".05" value="${state.settings.voiceVolume}"></label><label class="field">Effets<input id="pEffectsVolume" type="range" min="0" max="1" step=".05" value="${state.settings.effectsVolume}"></label><label class="field">Musique<input id="pMusicVolume" type="range" min="0" max=".5" step=".02" value="${state.settings.musicVolume}"></label></div><div class="voice-picker" id="voicePicker"></div><div class="panel" style="margin-top:14px;background:#f7fbff"><h4 style="margin-top:0">🔊 Diagnostic audio Android</h4><p id="audioDiagnosticText" class="audio-help">Diagnostic en attente…</p><div class="toolbar"><button class="secondary" id="testEffectAudio">♪ Tester les effets</button><button class="secondary" id="resumeAudio">↻ Réinitialiser l’audio</button></div><p class="audio-help">Sur Android, seules les voix françaises locales sont proposées. Le moteur peut signaler une lecture terminée sans confirmer qu’elle était audible. Les effets se testent séparément.</p></div><label class="switch"><span><b>Univers chrétien</b><br><small>Histoires facultatives, sans score religieux.</small></span><input id="pFaith" type="checkbox" ${state.settings.faith?'checked':''}></label><div class="toolbar"><button class="primary" id="saveParent">Enregistrer</button></div><p id="parentSaveStatus" role="status"></p></section>
+  <section class="panel"><h3>Profil & réglages</h3><div class="form-grid"><label class="field">Prénom<input id="pName" value="${esc(state.profile.name)}" maxlength="20"></label><label class="field">Personnage<select id="pCharacter"><option value="girl" ${state.profile.character==='girl'?'selected':''}>Fille</option><option value="boy" ${state.profile.character==='boy'?'selected':''}>Garçon</option><option value="girl-medium" ${state.profile.character==='girl-medium'?'selected':''}>Fille — teint mat</option><option value="boy-medium" ${state.profile.character==='boy-medium'?'selected':''}>Garçon — teint mat</option></select></label><label class="field">Classe<select id="pSection">${Object.values(SECTIONS).map(s=>`<option value="${s.id}" ${s.id===profileSection()?'selected':''}>${s.emoji} ${s.label} (${s.range})</option>`).join('')}</select></label><label class="field">Durée max. d’une session<select id="pTime">${[3,5,10,0].map(n=>`<option value="${n}" ${n===state.settings.maxSessionMinutes?'selected':''}>${n?`${n} minutes`:'Libre'}</option>`).join('')}</select></label><label class="field">Nouveau PIN parental<input id="pPin" type="password" inputmode="numeric" autocomplete="new-password" maxlength="6" placeholder="4 à 6 chiffres (facultatif)"><small>Conseillé pour protéger l’espace parent. Vide : ne rien changer.</small></label></div><label class="switch"><span><b>Mode concentration</b><br><small>Moins d’animations, séquences plus courtes.</small></span><input id="pFocus" type="checkbox" ${state.settings.focus?'checked':''}></label><label class="switch"><span><b>Voix et consignes</b><br><small>Pompon : profil enfantin • Narrateur : adulte doux.</small></span><input id="pVoice" type="checkbox" ${state.settings.voiceEnabled?'checked':''}></label><label class="switch"><span><b>Effets sonores</b></span><input id="pEffects" type="checkbox" ${state.settings.effectsEnabled?'checked':''}></label><label class="switch"><span><b>Musique douce</b><br><small>Coupée automatiquement en mode concentration.</small></span><input id="pMusic" type="checkbox" ${state.settings.musicEnabled?'checked':''}></label><div class="audio-grid"><label class="field">Volume général<input id="pMasterVolume" type="range" min="0" max="1" step=".05" value="${state.settings.masterVolume}"></label><label class="field">Voix<input id="pVoiceVolume" type="range" min="0" max="1" step=".05" value="${state.settings.voiceVolume}"></label><label class="field">Effets<input id="pEffectsVolume" type="range" min="0" max="1" step=".05" value="${state.settings.effectsVolume}"></label><label class="field">Musique<input id="pMusicVolume" type="range" min="0" max=".5" step=".02" value="${state.settings.musicVolume}"></label></div><div class="voice-picker" id="voicePicker"></div><div class="panel" style="margin-top:14px;background:#f7fbff"><h4 style="margin-top:0">🔊 Diagnostic audio Android</h4><p id="audioDiagnosticText" class="audio-help">Diagnostic en attente…</p><div class="toolbar"><button class="secondary" id="testEffectAudio">♪ Tester les effets</button><button class="secondary" id="resumeAudio">↻ Réinitialiser l’audio</button></div><p class="audio-help">Sur Android, seules les voix françaises locales sont proposées. Le moteur peut signaler une lecture terminée sans confirmer qu’elle était audible. Les effets se testent séparément.</p></div><label class="switch"><span><b>Univers chrétien</b><br><small>Histoires facultatives, sans score religieux.</small></span><input id="pFaith" type="checkbox" ${state.settings.faith?'checked':''}></label><div class="toolbar"><button class="primary" id="saveParent">Enregistrer</button></div><p id="parentSaveStatus" role="status"></p></section>
   <section class="panel"><h3>Progression par compétence</h3><div class="skills">${skills.length?skills.map(sk=>{const x=aggregateSkill(state.sessions,sk);return `<div class="skill-row"><span><b>${sk}</b><small style="display:block;color:var(--muted)">${x.correct}/${x.attempts} réponses</small></span><strong>${x.mastery}</strong></div>`}).join(''):'<p>Aucune session enregistrée pour le moment.</p>'}</div></section>
   <section class="panel"><h3>Progression Attention & fonctions exécutives</h3><div class="skills">${[...cognitiveTypes].map(t=>{const m=masteryFor(t);return `<div class="skill-row"><span><b>${gameLabels[t]}</b><small style="display:block;color:var(--muted)">Deux réussites valident chaque niveau</small></span><strong>Niv. ${m.level}/20 ${m.champion?'🏆':m.successes?'⭐☆':'☆☆'}</strong></div>`}).join('')}</div><p class="world-note">Ce tableau décrit uniquement la progression dans les activités de l’application. Il ne constitue pas un diagnostic.</p></section><section class="panel"><h3>Données locales</h3><p>Les résultats restent sur cet appareil dans cette version.</p><div class="toolbar"><button class="danger" id="resetAll">Réinitialiser toutes les données</button></div></section>`);
   const vp=document.querySelector('#voicePicker');if(vp){const opts=voiceOptions;vp.innerHTML=`<div class="form-grid"><label class="field">Voix de Pompon<select id="pChildVoice">${opts(state.settings.childVoiceId)}</select></label><label class="field">Voix du narrateur<select id="pAdultVoice">${opts(state.settings.adultVoiceId)}</select></label></div><div class="toolbar"><button class="secondary" id="testChildVoice">▶ Tester Pompon</button><button class="secondary" id="testAdultVoice">▶ Tester le narrateur</button></div><p class="audio-help">Si une seule voix française est installée, les profils restent différenciés par le débit et la hauteur.</p>`;document.querySelector('#testChildVoice').onclick=()=>{ensureAudio();const old=state.settings.childVoiceId;state.settings.childVoiceId=document.querySelector('#pChildVoice').value;speak('Coucou ! Je suis Pompon. On apprend ensemble ?','child');state.settings.childVoiceId=old};document.querySelector('#testAdultVoice').onclick=()=>{ensureAudio();const old=state.settings.adultVoiceId;state.settings.adultVoiceId=document.querySelector('#pAdultVoice').value;speak('Bienvenue. Je vais raconter cette histoire doucement, à ton rythme.','adult');state.settings.adultVoiceId=old};}
@@ -1050,10 +1365,12 @@ function renderParent(){
     button.disabled=true;
     const byId=id=>document.getElementById(id);
     try{
+      const chosenSection=byId('pSection').value;
       const changedProfile={...state.profile,
         name:byId('pName').value.trim()||state.profile.name,
         character:byId('pCharacter').value,
-        age:Number(byId('pAge').value)};
+        section:SECTIONS[chosenSection]?chosenSection:profileSection(),
+        age:SECTIONS[chosenSection]?SECTIONS[chosenSection].age:state.profile.age};
       const changedSettings={...state.settings,
         maxSessionMinutes:Number(byId('pTime').value),focus:byId('pFocus').checked,
         voiceEnabled:byId('pVoice').checked,effectsEnabled:byId('pEffects').checked,musicEnabled:byId('pMusic').checked,

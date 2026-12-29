@@ -12,5 +12,11 @@ Initialisation du 27 décembre 2026 à partir des archives identifiées dans la 
 ## Reprise
 Consulter PROJECT_STATE.md, NEXT_STEPS.md, REPRODUCTION.md et RAPPORT_POMPON_TABLETTE.md. Les rapports du 10 et 20 décembre décrivent leurs versions respectives ; ne pas leur attribuer une qualification native non réalisée. Les dépendances de compilation doivent être restaurées selon REPRODUCTION.md. Le script historique assemble.py produit la référence sans tablette ; l'adaptation tablette est une étape distincte.
 
+## Mise à jour du 29 décembre 2026
+
+- **HTML courant (défis de classe PS/MS/GS)** : SHA-256 c1fa7e9f5251dfdac3cccefa67bdf9c61339e8f88cf5cd8299d18d4f67f52e01, identique dans app/www/index.html, docs/index.html (publié) et app/android/app/src/main/assets/public/index.html. Il fait évoluer la référence tablette 96b78c47…, sans réécrire les manifestes d'import (SHA256.txt, IMPORT_MANIFEST.sha256) qui gardent les empreintes du 27 décembre.
+- **Site publié** : https://draconm01.github.io/pompon-aventure/ (GitHub Pages, branche main, dossier /docs, sans GitHub Actions).
+- **Aucune nouvelle APK** : l'artefact conservé reste celui du 10 décembre (référence HTML 608c7c25…). Voir PROJECT_STATE.md, section « Évolution du 29 décembre 2026 ».
+
 ## Gouvernance
 Pas de GitHub Actions, pas de ChatGPT Work, pas de publication Google Play, pas de clé privée, pas d'utilisation de données d'enfants réelles. Toute nouvelle compilation, installation sur appareil ou promotion produit relève d'un mandat distinct. Les sources et preuves sont préservées à l'identique.

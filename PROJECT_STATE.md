@@ -6,3 +6,13 @@ Le dépôt est initialisé à partir de la dernière archive de sources identifi
 - Enregistrement Git uniquement : vérification des octets, aucune nouvelle compilation ni recette. Le ZIP Alpha 1.4 et les preuves du lot tablette restent disponibles sous archives/. Aucune donnée réelle ni clé privée identifiée par l'inventaire et la recherche ciblée de secrets ; aucun changement de règles du jeu.
 
 Rapports d'origine : Pompon_Alpha1_5_1_Rapport_correctifs.md, RAPPORT_POMPON_TABLETTE.md, Pompon_Alpha1_5_1_Fiche_essai_Android.md. Le rapport tablette mentionne l'absence de dépôt à la date du 20 décembre ; l'initialisation du 27 décembre supersède uniquement cette situation de stockage.
+
+## Évolution du 29 décembre 2026 — Défis de classe et publication GitHub Pages
+
+- Application : l'écran d'ouverture propose trois classes (Petite, Moyenne, Grande section) à la place du champ Âge. Le profil enregistre `section` (migration des anciens profils : âge 4 → PS, 5 → MS, 6 et plus → GS) ; la classe est modifiable dans l'espace parent et s'affiche sur l'accueil.
+- Nouvel univers « Mes défis de classe » : 15 exercices sous forme de jeu (5 par section, 5 manches chacun, sans chrono), avec onglets PS/MS/GS et meilleur score. Les univers existants (Cahier, Clairière, Musique, Académie, Chemin de Foi) restent disponibles sans changement de contenu.
+- HTML autonome courant : 157 915 octets, SHA-256 c1fa7e9f5251dfdac3cccefa67bdf9c61339e8f88cf5cd8299d18d4f67f52e01, identique dans app/www/index.html, docs/index.html et app/android/app/src/main/assets/public/index.html. CSP : hash du script principal mis à jour (`sha256-cGhaXotP7Mfc0jmQDjoGLn0irSPgo9xr/mZ6UGhlot8=`), le hash du script de démarrage est inchangé.
+- Publication : GitHub Pages activé par l'utilisateur, branche main, dossier /docs, sans workflow GitHub Actions — https://draconm01.github.io/pompon-aventure/
+- Contrôles du 29 décembre : 27/27 contrôles Chrome headless hors ligne (ouverture avec 3 classes, 15 jeux joués en entier avec sessions/étoiles enregistrées, espace parent, migration d'un ancien profil sans classe, non-régression des univers existants, matrice de 6 tailles sans débordement horizontal, aucune exception JS/CSP ni requête réseau) et analyse syntaxique ES2020 (acorn) du script principal.
+- Non exécuté sur cette évolution : appareil Android ou tablette physique, WebView/APK, audio audible, TalkBack, texte 200 % et rotation native. Aucune nouvelle APK n'a été compilée ; l'artefact conservé reste celui du 10 décembre (référence HTML 608c7c25…).
+- Les manifestes SHA256.txt et IMPORT_MANIFEST.sha256 décrivent l'import du 27 décembre et conservent les empreintes 96b78c47… des deux copies HTML de l'époque ; ils n'ont pas été réécrits.
