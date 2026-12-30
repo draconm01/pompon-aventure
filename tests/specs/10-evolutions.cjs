@@ -24,6 +24,7 @@ const STUB_SPEECH = `(() => {
     const entry = { text: u.text, voice: u.voice && u.voice.name, uri: u.voice && u.voice.voiceURI, pitch: u.pitch, rate: u.rate, onerror: u.onerror };
     window.__voiceSpy.said.push(entry.text);
     window.__voiceSpy.last = entry;
+    if (u.onstart) u.onstart();
   };
   return true;
 })()`;
@@ -301,6 +302,106 @@ module.exports = {
       assert.equal(await app.eval('window.__voiceSpy.said[0]'), target.label, 'Jeu du premier son : le nom de l’image choisie est dit');
       await app.reload();
       await app.waitFor("!!document.querySelector('.worlds.v5')");
+    });
+
+    await t('Voix du navigateur : voix réseau générique évitée, repli local rapide si la voix en ligne ne démarre pas', async () => {
+      await app.goHome();
+      const withoutNatural = SOURCE_VOICES.filter(v => v.voiceURI !== 'denise');
+      await app.eval(`window.__voiceList = ${JSON.stringify(withoutNatural)}; ${STUB_SPEECH}; true`);
+      await setOnline(app, true);
+      await app.click('#repeatWelcome');
+      assert.equal((await app.eval('window.__voiceSpy.last')).voice, 'Microsoft Julie - French (France)', 'Sans voix naturelle en ligne, la voix locale passe avant « Google français »');
+
+      await app.eval(`(() => {
+        window.__slow = { cancelled: 0 };
+        const originalSpeak = speechSynthesis.speak;
+        const originalCancel = speechSynthesis.cancel;
+        speechSynthesis.speak = u => {
+          window.__voiceSpy.said.push(u.text);
+          window.__voiceSpy.last = { text: u.text, voice: u.voice && u.voice.name, uri: u.voice && u.voice.voiceURI, pitch: u.pitch, rate: u.rate };
+          if (u.voice && u.voice.localService === true && u.onstart) u.onstart();
+        };
+        speechSynthesis.cancel = () => { window.__slow.cancelled++; window.__voiceSpy.cancel++; };
+        window.__restoreSlow = () => { speechSynthesis.speak = originalSpeak; speechSynthesis.cancel = originalCancel; };
+      })(); true`);
+      await app.eval(`window.__voiceSpy.said = []; window.__voiceSpy.last = null; window.__voiceList = ${JSON.stringify(SOURCE_VOICES)}; __pompon.state.settings.childVoiceId = ''; true`);
+      await app.eval("document.querySelector('#repeatWelcome').click(); true");
+      assert.equal((await app.eval('window.__voiceSpy.last')).voice, 'Microsoft Denise Online (Natural) - French (France)', 'La voix naturelle en ligne est tentée d’abord');
+      await app.waitFor("window.__voiceSpy.last && window.__voiceSpy.last.uri === 'julie'");
+      assert.ok(await app.eval('window.__slow.cancelled') >= 1, 'La voix en ligne trop lente est annulée');
+      const said = await app.eval('window.__voiceSpy.said.slice()');
+      assert.equal(said.length, 2, 'Une seule nouvelle tentative locale après la voix en ligne');
+      assert.match(said[0], /Bonjour/);
+      assert.match(said[1], /Bonjour/);
+      await app.eval('window.__restoreSlow && window.__restoreSlow(); window.__restoreSlow = null; true');
+      await app.reload();
+      await app.waitFor("!!document.querySelector('.worlds.v5')");
+    });
+
+    await t('Mauvaise réponse : son d’erreur et image en surbrillance rouge', async () => {
+      const fakeAudio = `(() => {
+        window.__fxSpy = { tones: [] };
+        window.__fxReady = false;
+        function Param() { this.value = 0; }
+        Param.prototype.setValueAtTime = function () {};
+        Param.prototype.exponentialRampToValueAtTime = function () {};
+        function Gain() { this.gain = new Param(); }
+        Gain.prototype.connect = function (n) { return n; };
+        function Osc() { this.frequency = new Param(); this.type = 'sine'; }
+        Osc.prototype.connect = function (n) { return n; };
+        Osc.prototype.start = function () { window.__fxSpy.tones.push({ freq: this.frequency.value, type: this.type }); };
+        Osc.prototype.stop = function () {};
+        window.AudioContext = function () {
+          this.currentTime = 0; this.destination = {};
+          Object.defineProperty(this, 'state', { get: () => window.__fxReady ? 'running' : 'suspended' });
+          this.createOscillator = () => new Osc();
+          this.createGain = () => new Gain();
+          this.resume = () => Promise.resolve();
+          this.close = () => Promise.resolve();
+        };
+        window.webkitAudioContext = window.AudioContext;
+      })();`;
+      const scriptId = await app.addScript(fakeAudio);
+      try {
+        await app.reload();
+        await app.waitFor("!!document.querySelector('.worlds.v5')");
+        await app.eval(`window.__voiceList = ${JSON.stringify(SOURCE_VOICES)}; ${STUB_SPEECH}; window.__fxReady = true; __pompon.state.settings.effectsEnabled = true; __pompon.state.settings.musicEnabled = false; __pompon.state.settings.masterVolume = 0.9; __pompon.state.settings.effectsVolume = 0.7; true`);
+
+        await app.eval('__pompon.startGame("letters"); true');
+        await app.waitFor("__pompon.screen === 'game' && __pompon.game && __pompon.game.type === 'letters' && !!__pompon.game.data");
+        await app.waitFor('window.__voiceSpy.said.length > 0');
+        await app.eval('window.__voiceSpy.said = []; window.__fxSpy.tones = []; true');
+
+        await app.click('[data-id="vélo"]');
+        assert.equal(await app.eval('window.__voiceSpy.said[0]'), 'vélo', 'Le nom de la mauvaise image est dit');
+        await sleep(220);
+        const wrong = JSON.parse(await app.eval(`(() => {
+          const b = document.querySelector('[data-id="vélo"]');
+          const cs = getComputedStyle(b);
+          return JSON.stringify({ cls: b.className, dim: b.classList.contains('dim'), border: cs.borderTopColor, bg: cs.backgroundImage });
+        })()`));
+        assert.match(wrong.cls, /\bwrong\b/, 'La mauvaise image porte la classe wrong');
+        assert.equal(wrong.dim, false, 'La mauvaise image n’est plus atténuée');
+        assert.equal(wrong.border, 'rgb(229, 72, 77)', 'Bordure rouge');
+        assert.match(wrong.bg, /255, 245, 244|255, 224, 222/, 'Fond rouge clair');
+        const tones = await app.eval('window.__fxSpy.tones.slice()');
+        assert.deepEqual(tones, [{ freq: 233, type: 'sawtooth' }, { freq: 185, type: 'sawtooth' }], 'Deux notes d’erreur, une seule fois');
+        assert.equal(await app.eval('__pompon.audioDiagnostics.lastEffectStatus'), 'OK');
+
+        await app.eval('window.__fxSpy.tones = []; __pompon.startGame("visual_detective"); true');
+        await app.waitFor("__pompon.screen === 'game' && __pompon.game && __pompon.game.type === 'visual_detective' && !!__pompon.game.data");
+        await app.waitFor('window.__voiceSpy.said.length > 0');
+        const wrongIdx = await app.eval('(() => { const d = __pompon.game.data; return d.items.findIndex(x => x !== d.target); })()');
+        assert.ok(wrongIdx >= 0, 'Une mauvaise image est disponible');
+        await app.eval('window.__voiceSpy.said = []; window.__fxSpy.tones = []; true');
+        await app.click(`[data-detect="${wrongIdx}"]`);
+        assert.equal(await app.eval(`document.querySelector('[data-detect="${wrongIdx}"]').classList.contains('wrong')`), true, 'Mauvaise image du jeu Détective en rouge');
+        assert.equal((await app.eval('window.__fxSpy.tones.slice()')).length, 2, 'Son d’erreur joué aussi pour answer()');
+      } finally {
+        await app.removeScript(scriptId);
+        await app.reload();
+        await app.waitFor("!!document.querySelector('.worlds.v5')");
+      }
     });
 
     await t('Nettoyage : aucune globale de test parasite et fin de spec propre', async () => {
