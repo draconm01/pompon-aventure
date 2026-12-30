@@ -257,17 +257,21 @@ module.exports = {
       await app.eval(`window.__voiceList = ${JSON.stringify(SOURCE_VOICES)}; ${STUB_SPEECH}; true`);
       await app.eval('__pompon.startGame("letters"); true');
       await app.waitFor("__pompon.screen === 'game' && __pompon.game && __pompon.game.type === 'letters' && !!__pompon.game.data");
-      assert.equal(await app.eval('__pompon.game.data.syllable'), 'ba', 'Syllabe de la première manche');
-      assert.equal(await app.eval("document.querySelector('.target-word').textContent"), 'ba', 'Écriture de la syllabe inchangée à l’écran');
+      const info = JSON.parse(await app.eval('JSON.stringify({ syl: __pompon.game.data.syllable, multi: __pompon.game.data.correctIds.size > 1, say: (__pompon.data.SPOKEN_SYLLABLES[__pompon.game.data.syllable] || __pompon.game.data.syllable) })'));
+      assert.ok(info.syl && info.syl.length >= 2, 'Syllabe de la première manche');
+      assert.equal(await app.eval("document.querySelector('.target-word').textContent"), info.syl, 'Écriture de la syllabe inchangée à l’écran');
 
       await app.waitFor('window.__voiceSpy.said.length > 0');
       const autoPrompt = await app.eval('window.__voiceSpy.said[0]');
-      assert.equal(autoPrompt, 'Écoute : « bah ». Trouve toutes les images dont le mot commence par « bah ».', 'Consigne : la syllabe est prononcée comme un son, pas épelée');
-      assert.equal(/[Bb]\s*[-–]\s*[Aa]/.test(autoPrompt), false, 'Aucun épelage « B-A » dans la consigne');
+      const expected = info.multi
+        ? `Écoute : « ${info.say} ». Trouve toutes les images dont le mot commence par « ${info.say} ».`
+        : `Écoute : « ${info.say} ». Touche l’image dont le mot commence par « ${info.say} ».`;
+      assert.equal(autoPrompt, expected, 'Consigne : la syllabe est prononcée comme un son, pas épelée');
+      assert.equal(/(?:^|\s)[Bb]\s*[-–]\s*[Aa](?:\s|$)/.test(autoPrompt), false, 'Aucun épelage « B-A » dans la consigne');
 
       await app.eval('window.__voiceSpy.said = []; true');
       await app.click('#hearSyllable');
-      assert.deepEqual(await app.eval('window.__voiceSpy.said'), ['bah… bah.'], 'Bouton Réécouter : syllabe prononcée, jamais épelée');
+      assert.deepEqual(await app.eval('window.__voiceSpy.said'), [`${info.say}… ${info.say}.`], 'Bouton Réécouter : syllabe prononcée, jamais épelée');
       await app.reload();
       await app.waitFor("!!document.querySelector('.worlds.v5')");
     });
@@ -280,16 +284,23 @@ module.exports = {
       await app.waitFor('window.__voiceSpy.said.length > 0');
       await app.eval('window.__voiceSpy.said = []; true');
 
-      await app.click('[data-id="banane"]');
-      assert.deepEqual(await app.eval('window.__voiceSpy.said'), ['banane'], 'Banane choisie : le vocal dit « banane »');
-      await app.waitFor("!!document.querySelector('[data-id=\"banane\"]') && document.querySelector('[data-id=\"banane\"]').disabled");
-      await sleep(260);
-      assert.deepEqual(await app.eval('window.__voiceSpy.said'), ['banane'], 'La consigne n’est pas répétée après le choix d’une image');
+      const round = JSON.parse(await app.eval('JSON.stringify({ choices: __pompon.game.data.choices.map(c => ({ id: c.id, label: c.label })), correct: [...__pompon.game.data.correctIds] })'));
+      const correctChoice = round.choices.find(c => round.correct.includes(c.id));
+      const wrongChoice = round.choices.find(c => !round.correct.includes(c.id));
+      assert.ok(correctChoice && wrongChoice, 'Un choix correct et un choix incorrect sont proposés');
 
-      await app.click('[data-id="vélo"]');
-      assert.deepEqual(await app.eval('window.__voiceSpy.said'), ['banane', 'vélo'], 'Mauvaise image : le vocal dit aussi son nom');
-      await sleep(180);
-      assert.deepEqual(await app.eval('window.__voiceSpy.said'), ['banane', 'vélo'], 'Aucun énoncé relu après une mauvaise image');
+      await app.click(`[data-id="${wrongChoice.id}"]`);
+      assert.deepEqual(await app.eval('window.__voiceSpy.said'), [wrongChoice.label], 'Mauvaise image : le vocal dit son nom');
+      await sleep(220);
+      assert.deepEqual(await app.eval('window.__voiceSpy.said'), [wrongChoice.label], 'Aucun énoncé relu après une mauvaise image');
+
+      await app.click(`[data-id="${correctChoice.id}"]`);
+      await app.waitFor('window.__voiceSpy.said.length >= 2');
+      assert.deepEqual((await app.eval('window.__voiceSpy.said')).slice(0, 2), [wrongChoice.label, correctChoice.label], 'Bonne image : le vocal dit son nom');
+      if (round.correct.length > 1) {
+        await sleep(260);
+        assert.deepEqual(await app.eval('window.__voiceSpy.said'), [wrongChoice.label, correctChoice.label], 'La consigne n’est pas répétée après le choix d’une image');
+      }
 
       await app.eval('window.__voiceSpy.said = []; true');
       await app.eval('__pompon.startGame("first_sound"); true');
@@ -337,11 +348,17 @@ module.exports = {
         await app.waitFor('window.__voiceSpy.said.length > 0');
         await app.eval('window.__voiceSpy.said = []; window.__fxSpy.tones = []; true');
 
-        await app.click('[data-id="vélo"]');
-        assert.equal(await app.eval('window.__voiceSpy.said[0]'), 'vélo', 'Le nom de la mauvaise image est dit');
+        const wrongInfo = JSON.parse(await app.eval(`(() => {
+          const d = __pompon.game.data;
+          const id = d.choices.map(c => c.id).find(x => !d.correctIds.has(x));
+          return JSON.stringify({ id, label: d.choices.find(c => c.id === id).label });
+        })()`));
+        assert.ok(wrongInfo.id, 'Une mauvaise image est disponible');
+        await app.click(`[data-id="${wrongInfo.id}"]`);
+        assert.equal(await app.eval('window.__voiceSpy.said[0]'), wrongInfo.label, 'Le nom de la mauvaise image est dit');
         await sleep(220);
         const wrong = JSON.parse(await app.eval(`(() => {
-          const b = document.querySelector('[data-id="vélo"]');
+          const b = document.querySelector('[data-id="' + ${JSON.stringify(wrongInfo.id)} + '"]');
           const cs = getComputedStyle(b);
           return JSON.stringify({ cls: b.className, dim: b.classList.contains('dim'), border: cs.borderTopColor, bg: cs.backgroundImage });
         })()`));
@@ -376,7 +393,9 @@ module.exports = {
       const byId = new Map(data.words.map(w => [w.id, w]));
       assert.equal(byId.size, data.words.length, 'Identifiants de mots uniques');
       assert.ok(data.words.length >= 120, 'Vocabulaire enrichi (' + data.words.length + ' mots)');
-      assert.ok(data.rounds.length >= 50, 'Manches de syllabes enrichies (' + data.rounds.length + ')');
+      assert.ok(data.rounds.length >= 85, 'Manches de syllabes enrichies (' + data.rounds.length + ')');
+      const syllables = new Set(data.rounds.map(r => r.syllable));
+      assert.ok(syllables.size >= 80, 'Syllabes distinctes couvertes (' + syllables.size + ')');
       for (const round of data.rounds) {
         assert.equal(new Set(round.choices).size, 3, '3 choix distincts pour « ' + round.syllable + ' »');
         for (const id of round.choices) assert.ok(byId.has(id), 'Mot inconnu ' + id + ' dans la manche « ' + round.syllable + ' »');
@@ -392,6 +411,16 @@ module.exports = {
         assert.ok(e.literal && e.literal.icon && e.literal.label && e.other && e.other.icon && e.other.label, 'Options de ' + e.say);
         assert.notEqual(e.meaning, e.literal.label, 'Sens figuré distinct du sens propre : ' + e.say);
       }
+
+      await app.eval('__pompon.startGame("letters"); true');
+      await app.waitFor("__pompon.screen === 'game' && __pompon.game && __pompon.game.type === 'letters' && !!__pompon.game.data");
+      const deck = JSON.parse(await app.eval('JSON.stringify({ order: __pompon.game.syllableDeck.map(r => r.syllable), current: __pompon.game.data.syllable })'));
+      assert.ok(deck.order.length >= 80, 'Paquet de syllabes (' + deck.order.length + ')');
+      assert.equal(new Set(deck.order).size, deck.order.length, 'Une seule manche par syllabe dans le paquet');
+      assert.equal(deck.current, deck.order[0], 'La première manche suit le paquet mélangé');
+      assert.notEqual(deck.order.join('|'), [...syllables].join('|'), 'Le paquet n’est pas dans l’ordre alphabétique du lexique');
+      await app.reload();
+      await app.waitFor("!!document.querySelector('.worlds.v5')");
 
       await app.goSection();
       await app.selectSectionTab('gs');

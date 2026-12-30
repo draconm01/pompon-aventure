@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="fr"><head><meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-y0pA2pLqZLTX1PBH051y0D+vv0LO4nJWOsDIblTZE0Q=' 'sha256-dXT1vNQzaWdgSLVbxyneBoaXYKX26cQTxUP1fInZ+Ro='; style-src 'unsafe-inline'; connect-src 'none'; base-uri 'none'; form-action 'none'; object-src 'none'"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#37b9bd"><title>Pompon Aventure V5 — Alpha 1.5.1 TEST</title><meta name="description" content="Pompon Aventure V5 : jeux éducatifs hors ligne pour la maternelle (petite, moyenne et grande section)."><style>:root{
+<html lang="fr"><head><meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-y0pA2pLqZLTX1PBH051y0D+vv0LO4nJWOsDIblTZE0Q=' 'sha256-l989y0zOOgfpquIBc/GyVvHDFYTMVtudUPDRwc+j2KE='; style-src 'unsafe-inline'; connect-src 'none'; base-uri 'none'; form-action 'none'; object-src 'none'"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#37b9bd"><title>Pompon Aventure V5 — Alpha 1.5.1 TEST</title><meta name="description" content="Pompon Aventure V5 : jeux éducatifs hors ligne pour la maternelle (petite, moyenne et grande section)."><style>:root{
   --ink:#263451;--muted:#65738f;--paper:#fffdf8;--cream:#fff3cb;--sky:#dff4ff;
   --turq:#37b9bd;--coral:#ff7c73;--honey:#f5c84b;--lilac:#b9a5ee;--green:#8bd49b;
   --edge:#e4c55e;--shadow:0 10px 28px rgba(38,52,81,.13);--radius:24px;
@@ -588,6 +588,25 @@ const syllableRounds = [
   { syllable:'tam', correct:['tambour'], choices:['tambour','pomme','vélo'] }
 ];
 
+// Complète les manches pour toutes les syllabes présentes dans le lexique (une manche par syllabe non déjà couverte).
+(function(){
+  const groups=new Map();
+  wordBank.forEach(w=>{const k=w.syllable;if(!k)return;if(!groups.has(k))groups.set(k,[]);groups.get(k).push(w);});
+  const covered=new Set(syllableRounds.map(r=>r.syllable));
+  const low=t=>String(t).toLocaleLowerCase('fr');
+  groups.forEach((words,syl)=>{
+    if(covered.has(syl))return;
+    if(words.every(w=>low(w.label)===low(syl)))return;
+    const correct=words.slice(0,2);
+    const chosen=new Set(correct.map(w=>w.id));
+    const sylLow=low(syl);
+    const pool=wordBank.filter(w=>!chosen.has(w.id)&&w.syllable!==syl&&!low(w.label).startsWith(sylLow));
+    const need=3-correct.length;
+    if(pool.length<need)return;
+    const distractors=shuffle(pool).slice(0,need);
+    syllableRounds.push({syllable:syl,correct:correct.map(w=>w.id),choices:shuffle([...correct,...distractors]).map(w=>w.id)});
+  });
+})();
 function wordById(id){ return wordBank.find(x=>x.id===id); }
 function explainWord(word){
   if(!word) return;
@@ -1076,7 +1095,9 @@ const SPOKEN_SYLLABLES={
   no:'nos', pa:'pas', po:'peau', poi:'pois', ra:'rat', ro:'rot', so:'seau', té:'thé', to:'tôt',
   tro:'trop', vi:'vie',
   bis:'bisse', bri:'brie', cho:'chaud', croi:'croix', é:'et', lu:'lue', mé:'mes', pi:'pie',
-  pla:'plat', rè:'raie', sa:'ça', tam:'temps', va:'vas'
+  pla:'plat', rè:'raie', sa:'ça', tam:'temps', va:'vas',
+  ar:'art', bo:'beau', bro:'broc', cham:'champ', dau:'dos', es:'esse', gi:'gît', gom:'gomme',
+  lam:'lame', man:'ment', o:'eau', pas:'passe', ri:'riz', tor:'tort', tou:'tout', voi:'voix'
 };
 function pronounceForSpeech(text){
   return String(text).replace(/[A-Za-zÀ-ÖØ-öø-ÿ]+/g,word=>SPOKEN_SYLLABLES[word]||SPOKEN_SYLLABLES[word.toLowerCase()]||word);
@@ -1449,7 +1470,11 @@ function renderGame(){
 }
 function gameLetters(quietPrompt=false){
   if(!game.data){
-    const round=syllableRounds[game.round % syllableRounds.length];
+    if(!Array.isArray(game.syllableDeck)||!game.syllableDeck.length){
+      const seen=new Set();
+      game.syllableDeck=shuffle(syllableRounds).filter(r=>!seen.has(r.syllable)&&seen.add(r.syllable));
+    }
+    const round=game.syllableDeck[game.round % game.syllableDeck.length];
     game.data={
       choices:shuffle(round.choices.map(wordById).filter(Boolean)),
       syllable:round.syllable,

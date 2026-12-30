@@ -15,6 +15,7 @@
 - [ ] Sur Android Chrome, à l'arrivée sur un jeu (ex. Sons & syllabes), la consigne vocale démarre rapidement, sans les ~7 s d'attente constatées avant le préchauffage vocal ; les lectures suivantes et « Réécouter » restent normales.
 - [ ] Les activités restent utilisables sans aucun son (activités visuelles, retour par écrit).
 - [ ] Défi GS « Sens propre, sens figuré » : l’expression est lue à voix haute, les 3 options sont lisibles (emoji + texte) sur téléphone et tablette, le bon sens (figuré) est validé, le sens propre littéral est refusé avec le son d’erreur et l’explication est lue à la réussite.
+- [ ] Jeu de syllabes (Sons & syllabes) : plusieurs parties de suite ne commencent plus toujours par « ba » ; les 4 manches d’une partie portent sur 4 syllabes différentes et les syllabes sont bien prononcées (pas d’épellation).
 
 ## 2. Lecteur d'écran (TalkBack / VoiceOver) et clavier
 
