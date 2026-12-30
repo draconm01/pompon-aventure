@@ -12,7 +12,7 @@ module.exports = {
   title: 'Responsive : 6 tailles d’écran, grille, cibles tactiles',
   browser: true,
   async run(t, ctx, app) {
-    await t('Matrice 6 tailles × (ouverture, accueil, défis, 15 jeux) : aucun débordement horizontal', async () => {
+    await t('Matrice 6 tailles × (ouverture, accueil, défis, 16 jeux) : aucun débordement horizontal', async () => {
       for (const [width, height] of VIEWPORTS) {
         await app.setViewport(width, height);
         await app.freshSetup();
@@ -37,7 +37,7 @@ module.exports = {
           await sleep(50);
           await app.assertNoOverflow('défis ' + section + ' ' + width + 'x' + height);
           const ids = await app.eval("[...document.querySelectorAll('.section-activity')].map(b => b.dataset.game)");
-          assert.equal(ids.length, 5);
+          assert.equal(ids.length, section === 'gs' ? 6 : 5);
           for (const id of ids) {
             await app.openGame(id);
             await app.assertNoOverflow('jeu ' + id + ' ' + width + 'x' + height);

@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="fr"><head><meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-y0pA2pLqZLTX1PBH051y0D+vv0LO4nJWOsDIblTZE0Q=' 'sha256-PZy3JFeZWtFBXVCd8lfUTuEW1IHpp9alUwZ7s+xrGE8='; style-src 'unsafe-inline'; connect-src 'none'; base-uri 'none'; form-action 'none'; object-src 'none'"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#37b9bd"><title>Pompon Aventure V5 — Alpha 1.5.1 TEST</title><meta name="description" content="Pompon Aventure V5 : jeux éducatifs hors ligne pour la maternelle (petite, moyenne et grande section)."><style>:root{
+<html lang="fr"><head><meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-y0pA2pLqZLTX1PBH051y0D+vv0LO4nJWOsDIblTZE0Q=' 'sha256-dXT1vNQzaWdgSLVbxyneBoaXYKX26cQTxUP1fInZ+Ro='; style-src 'unsafe-inline'; connect-src 'none'; base-uri 'none'; form-action 'none'; object-src 'none'"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#37b9bd"><title>Pompon Aventure V5 — Alpha 1.5.1 TEST</title><meta name="description" content="Pompon Aventure V5 : jeux éducatifs hors ligne pour la maternelle (petite, moyenne et grande section)."><style>:root{
   --ink:#263451;--muted:#65738f;--paper:#fffdf8;--cream:#fff3cb;--sky:#dff4ff;
   --turq:#37b9bd;--coral:#ff7c73;--honey:#f5c84b;--lilac:#b9a5ee;--green:#8bd49b;
   --edge:#e4c55e;--shadow:0 10px 28px rgba(38,52,81,.13);--radius:24px;
@@ -315,6 +315,7 @@ body{
 .choice.wrong .choice-instruction{color:#b4232a}
 .find-item.wrong{background:#ffe0de;box-shadow:0 0 0 5px rgba(229,72,77,.42),0 8px 18px rgba(229,72,77,.28);opacity:1}
 #resultModalTitle{text-align:center}
+.sense-scene .target-word{font-size:clamp(22px,5.5vw,38px);line-height:1.25}
 @media(prefers-reduced-motion:reduce){.world-card:hover,.choice:hover,.compare-option:hover,.primary:hover,.secondary:hover,.danger:hover,.activity:hover,.icon-btn:hover,.section-tab:hover,.section-choice:hover,.character-choice:hover,.learning-step:hover,.step:hover,.chapter-card:hover{transform:none}}
 </style></head><body><noscript><p class="boot-notice">Pompon Aventure a besoin de JavaScript pour fonctionner. Active JavaScript dans ton navigateur puis recharge la page.</p></noscript><div id="localStorageNotice" class="storage-notice" role="status" hidden></div><div id="app"><p class="boot-notice">Chargement de Pompon…</p></div><script>(function () {
   var loaded = false;
@@ -479,7 +480,56 @@ const vocabularyExtras = [
   ['microscope','microscope','🔬','m','mi','op','decouverte','discovery','Un appareil qui permet de voir de toutes petites choses.'],
   ['thermometre','thermomètre','🌡️','t','ther','ètr','decouverte','discovery','Un objet qui mesure la température.'],
   ['escargot','escargot','🐌','é','es','o','decouverte','core','Un petit animal qui porte une coquille.'],
-  ['coccinelle','coccinelle','🐞','k','co','èl','decouverte','core','Un petit insecte souvent rouge avec des points noirs.']
+  ['coccinelle','coccinelle','🐞','k','co','èl','decouverte','core','Un petit insecte souvent rouge avec des points noirs.'],
+  ['souris','souris','🐁','s','sou','i','animaux','core','Un petit rongeur avec une longue queue.'],
+  ['poule','poule','🐔','p','pou','oul','animaux','core','Un oiseau de la ferme qui pond des œufs.'],
+  ['poussin','poussin','🐤','p','pou','in','animaux','core','Un petit oiseau qui vient de naître.'],
+  ['lion','lion','🦁','l','li','on','animaux','core','Un grand félin avec une crinière.'],
+  ['loup','loup','🐺','l','lou','ou','animaux','core','Un animal sauvage qui ressemble à un grand chien.'],
+  ['renard','renard','🦊','r','re','ar','animaux','core','Un animal rusé au pelage roux et à la queue touffue.'],
+  ['vache','vache','🐄','v','va','ach','animaux','core','Un animal de la ferme qui donne du lait.'],
+  ['cheval','cheval','🐴','ch','che','al','animaux','core','Un grand animal sur lequel on peut monter.'],
+  ['cochon','cochon','🐷','k','co','on','animaux','core','Un animal rose de la ferme.'],
+  ['dauphin','dauphin','🐬','d','dau','in','animaux','discovery','Un animal marin très intelligent.'],
+  ['éléphant','éléphant','🐘','é','é','an','animaux','core','Le plus grand animal terrestre, avec une trompe.'],
+  ['abeille','abeille','🐝','a','a','èy','animaux','core','Un insecte qui fabrique du miel.'],
+  ['papillon','papillon','🦋','p','pa','on','animaux','core','Un insecte qui a de grandes ailes colorées.'],
+  ['chocolat','chocolat','🍫','ch','cho','a','aliments','core','Un aliment sucré fabriqué avec du cacao.'],
+  ['bonbon','bonbon','🍬','b','bon','on','aliments','core','Une petite friandise sucrée.'],
+  ['melon','melon','🍈','m','mé','on','aliments','core','Un fruit rond et sucré, souvent jaune ou vert.'],
+  ['salade','salade','🥗','s','sa','ad','aliments','core','Un mélange de légumes crus, souvent verts.'],
+  ['pastèque','pastèque','🍉','p','pas','èk','aliments','core','Un grand fruit rouge et sucré, avec beaucoup de pépins.'],
+  ['courgette','courgette','🥒','k','cour','èt','aliments','discovery','Un légume vert allongé.'],
+  ['croissant','croissant','🥐','k','croi','an','aliments','core','Une petite viennoiserie dorée et croustillante.'],
+  ['biscuit','biscuit','🍪','b','bis','i','aliments','core','Un petit gâteau sec et croustillant.'],
+  ['ananas','ananas','🍍','a','a','a','aliments','core','Un fruit exotique à la peau rugueuse.'],
+  ['champignon','champignon','🍄','ch','cham','on','aliments','discovery','Un petit végétal qui pousse dans les bois ou sur les pizzas.'],
+  ['soupe','soupe','🍲','s','sou','oup','aliments','core','Un plat chaud à base de légumes ou de bouillon.'],
+  ['téléphone','téléphone','📱','t','té','on','maison','core','Un appareil qui permet de téléphoner et d’envoyer des messages.'],
+  ['radio','radio','📻','r','ra','o','maison','core','Un appareil qui fait entendre de la musique et des informations.'],
+  ['bougie','bougie','🕯️','b','bou','i','maison','core','Un objet qui éclaire grâce à une flamme.'],
+  ['couteau','couteau','🔪','k','cou','o','maison','core','Un ustensile qui sert à couper.'],
+  ['fourchette','fourchette','🍴','f','four','èt','maison','core','Un ustensile avec des dents pour manger.'],
+  ['horloge','horloge','⏰','o','or','oj','maison','core','Un objet qui indique l’heure.'],
+  ['valise','valise','🧳','v','va','iz','maison','core','Un bagage que l’on emporte en voyage.'],
+  ['ciseaux','ciseaux','✂️','s','ci','o','ecole','core','Un outil avec deux lames qui sert à couper.'],
+  ['règle','règle','📏','r','rè','ègl','ecole','core','Un outil qui sert à mesurer et à tracer des lignes.'],
+  ['brique','brique','🧱','b','bri','ik','jeux','core','Un petit bloc qui sert à construire.'],
+  ['piano','piano','🎹','p','pi','o','jeux','core','Un instrument de musique avec des touches noires et blanches.'],
+  ['tambour','tambour','🥁','t','tam','our','jeux','discovery','Un instrument de musique sur lequel on tape.'],
+  ['métro','métro','🚇','m','mé','o','transports','core','Un train qui roule sous la terre, dans les villes.'],
+  ['taxi','taxi','🚕','t','ta','i','transports','core','Une voiture que l’on prend pour se faire transporter.'],
+  ['étoile','étoile','⭐','é','é','el','nature','core','Un astre qui brille dans le ciel la nuit.'],
+  ['montagne','montagne','⛰️','m','mon','aɲ','nature','core','Un très grand relief de la Terre, souvent avec de la neige au sommet.'],
+  ['rocher','rocher','🪨','r','ro','é','nature','core','Un gros morceau de pierre.'],
+  ['orage','orage','⛈️','o','o','aj','nature','core','Un moment où il y a du tonnerre et des éclairs.'],
+  ['sapin','sapin','🎄','s','sa','in','nature','core','Un arbre qui garde ses aiguilles en hiver.'],
+  ['écharpe','écharpe','🧣','é','é','arp','vetements','core','Un vêtement chaud que l’on met autour du cou.'],
+  ['lunettes','lunettes','👓','l','lu','èt','vetements','core','Deux verres que l’on porte devant les yeux pour mieux voir.'],
+  ['pantalon','pantalon','👖','p','pan','on','vetements','core','Un vêtement qui couvre les jambes.'],
+  ['bouche','bouche','👄','b','bou','ouch','corps','core','La partie du visage qui sert à parler et à manger.'],
+  ['planète','planète','🪐','p','pla','èt','decouverte','core','Un très grand astre qui tourne autour du Soleil.'],
+  ['ordinateur','ordinateur','💻','o','or','eur','decouverte','core','Une machine qui sert à écrire, calculer, regarder des images ou jouer.']
 ].map(([id,label,emoji,onset,syllable,rhyme,category,familiarity,definition])=>({id,label,emoji,onset,syllable,rhyme,category,familiarity,definition}));
 wordBank.forEach(w=>{if(w.category==null)w.category='base';if(w.familiarity==null)w.familiarity='core';if(w.definition==null)w.definition=`Le mot ${w.label}.`;});
 wordBank.push(...vocabularyExtras);
@@ -500,13 +550,42 @@ const syllableRounds = [
   { syllable:'to', correct:['tomate'], choices:['tomate','banane','vélo'] },
   { syllable:'li', correct:['livre'], choices:['livre','moto','carotte'] },
   { syllable:'mi', correct:['miroir','microscope'], choices:['miroir','microscope','bateau'] },
-  { syllable:'pa', correct:['parapluie','panda'], choices:['parapluie','panda','moto'] },
+  { syllable:'pa', correct:['papillon','parapluie'], choices:['papillon','parapluie','moto'] },
   { syllable:'fo', correct:['foret'], choices:['foret','banane','vélo'] },
   { syllable:'co', correct:['coquillage','coccinelle'], choices:['coquillage','coccinelle','moto'] },
   { syllable:'tro', correct:['trottinette'], choices:['trottinette','pomme','lapin'] },
   { syllable:'ju', correct:['jumelles'], choices:['jumelles','mouton','ballon'] },
   { syllable:'bou', correct:['boussole'], choices:['boussole','carotte','vélo'] },
-  { syllable:'mai', correct:['maison'], choices:['maison','fusée','chat'] }
+  { syllable:'mai', correct:['maison'], choices:['maison','fusée','chat'] },
+  { syllable:'é', correct:['éléphant','étoile'], choices:['éléphant','étoile','pomme'] },
+  { syllable:'a', correct:['abeille','ananas'], choices:['abeille','ananas','moto'] },
+  { syllable:'or', correct:['horloge','ordinateur'], choices:['horloge','ordinateur','banane'] },
+  { syllable:'bou', correct:['bouche','bougie'], choices:['bouche','bougie','vélo'] },
+  { syllable:'li', correct:['lion','livre'], choices:['lion','livre','ballon'] },
+  { syllable:'co', correct:['cochon','coquillage'], choices:['cochon','coquillage','lapin'] },
+  { syllable:'ra', correct:['radio','rat'], choices:['radio','rat','fusée'] },
+  { syllable:'ro', correct:['robot','rocher'], choices:['robot','rocher','pomme'] },
+  { syllable:'pou', correct:['poule','poussin'], choices:['poule','poussin','ballon'] },
+  { syllable:'sou', correct:['soupe','souris'], choices:['soupe','souris','moto'] },
+  { syllable:'cho', correct:['chocolat'], choices:['chocolat','banane','vélo'] },
+  { syllable:'mé', correct:['melon','métro'], choices:['melon','métro','carotte'] },
+  { syllable:'sa', correct:['salade','sapin'], choices:['salade','sapin','moto'] },
+  { syllable:'ta', correct:['table','taxi'], choices:['table','taxi','vélo'] },
+  { syllable:'croi', correct:['croissant'], choices:['croissant','banane','vélo'] },
+  { syllable:'bis', correct:['biscuit'], choices:['biscuit','chat','pomme'] },
+  { syllable:'ci', correct:['ciseaux','citron'], choices:['ciseaux','citron','moto'] },
+  { syllable:'va', correct:['vache','valise'], choices:['vache','valise','moto'] },
+  { syllable:'che', correct:['cheval'], choices:['cheval','pomme','ballon'] },
+  { syllable:'té', correct:['téléphone'], choices:['téléphone','banane','lapin'] },
+  { syllable:'lu', correct:['lunettes','lune'], choices:['lunettes','lune','moto'] },
+  { syllable:'pla', correct:['planète'], choices:['planète','chat','vélo'] },
+  { syllable:'mon', correct:['montagne'], choices:['montagne','pomme','moto'] },
+  { syllable:'four', correct:['fourchette'], choices:['fourchette','banane','ballon'] },
+  { syllable:'cou', correct:['couteau'], choices:['couteau','pomme','moto'] },
+  { syllable:'rè', correct:['règle'], choices:['règle','banane','vélo'] },
+  { syllable:'bri', correct:['brique'], choices:['brique','chat','lapin'] },
+  { syllable:'pi', correct:['piano'], choices:['piano','carotte','mouton'] },
+  { syllable:'tam', correct:['tambour'], choices:['tambour','pomme','vélo'] }
 ];
 
 function wordById(id){ return wordBank.find(x=>x.id===id); }
@@ -830,7 +909,7 @@ const skillFor = {
   attention_find:'attention visuelle',vanished:'mémoire visuelle',visual_detective:'recherche visuelle',sound_secret:'attention auditive',listen_end:'mémoire de consigne',flash_cards:'mémoire de travail',pompon_order:'mémoire séquentielle',super_stop:'inhibition',wait_signal:'attente et inhibition',order_steps:'organisation',movement:'régulation',daily_detective:'déduction contextuelle',
   ps_couleurs:'couleurs',ps_formes:'formes',ps_compte:'nombres',ps_repas:'animaux',ps_grandeur:'grandeurs',
   ms_compte:'nombres',ms_formes:'formes',ms_plus_moins:'nombres',ms_syllabes:'phonologie',ms_intrus:'logique',
-  gs_calcule:'calcul',gs_lettres:'lettres',gs_syllabes:'phonologie',gs_suite:'logique',gs_intrus:'logique'
+  gs_calcule:'calcul',gs_lettres:'lettres',gs_syllabes:'phonologie',gs_suite:'logique',gs_intrus:'logique',gs_expressions:'langage'
 };
 const cognitiveTypes=new Set(['attention_find','vanished','visual_detective','sound_secret','listen_end','flash_cards','pompon_order','super_stop','wait_signal','order_steps','emotions','movement','daily_detective']);
 function masteryFor(type){const raw=state.mastery?.[type]||{};return {level:Math.max(1,Math.min(20,raw.level||1)),successes:Math.max(0,Math.min(1,raw.successes||0)),champion:!!raw.champion};}
@@ -995,7 +1074,9 @@ const SPOKEN_SYLLABLES={
   ba:'bah', bou:'boue', ca:'cas', cha:'chat', chau:'chaud', ci:'si', co:'caux', di:'dit',
   fo:'faux', fu:'fut', hi:'i', ju:'jus', lé:'les', li:'lit', mi:'mie', mo:'mot', na:"n'a",
   no:'nos', pa:'pas', po:'peau', poi:'pois', ra:'rat', ro:'rot', so:'seau', té:'thé', to:'tôt',
-  tro:'trop', vi:'vie'
+  tro:'trop', vi:'vie',
+  bis:'bisse', bri:'brie', cho:'chaud', croi:'croix', é:'et', lu:'lue', mé:'mes', pi:'pie',
+  pla:'plat', rè:'raie', sa:'ça', tam:'temps', va:'vas'
 };
 function pronounceForSpeech(text){
   return String(text).replace(/[A-Za-zÀ-ÖØ-öø-ÿ]+/g,word=>SPOKEN_SYLLABLES[word]||SPOKEN_SYLLABLES[word.toLowerCase()]||word);
@@ -1522,7 +1603,8 @@ const SECTION_GAMES={
   gs_lettres:{section:'gs',engine:'pick',emoji:'🔤',title:'Majuscules et minuscules',desc:'Associer une lettre majuscule à sa minuscule.',rounds:5},
   gs_syllabes:{section:'gs',engine:'pick',emoji:'👏',title:'Les syllabes',desc:'Compter les syllabes de mots plus longs (2 à 4).',rounds:5},
   gs_suite:{section:'gs',engine:'pick',emoji:'🔁',title:'Continue la suite',desc:'Trouver ce qui vient après dans une suite de nombres ou d’images.',rounds:5},
-  gs_intrus:{section:'gs',engine:'pick',emoji:'🕵️',title:'Trouve l’intrus',desc:'Raisonner pour écarter l’objet qui n’appartient pas au groupe.',rounds:5}
+  gs_intrus:{section:'gs',engine:'pick',emoji:'🕵️',title:'Trouve l’intrus',desc:'Raisonner pour écarter l’objet qui n’appartient pas au groupe.',rounds:5},
+  gs_expressions:{section:'gs',engine:'pick',emoji:'🎭',title:'Sens propre, sens figuré',desc:'Écouter une expression et choisir l’image qui montre son vrai sens, pas le sens propre.',rounds:5}
 };
 const SECTION_COLORS=[
   {id:'rouge',label:'rouge',hex:'#e74c3c'},
@@ -1612,6 +1694,42 @@ function intrusRound(list,prompt){
   const set=choiceSet({html:`<span class="big">${r.intrus[0]}</span>`,aria:r.intrus[1]},r.same.map(s=>({html:`<span class="big">${s[0]}</span>`,aria:s[1]})));
   return {prompt,help:'Trois objets vont ensemble. Lequel n’est pas comme les autres ?',choices:set.choices,correct:set.correct,success:`Oui ! ${r.why}`,hint:'Regarde bien chaque objet : trois vont ensemble.',help2:'Pompon entoure l’objet qui ne va pas avec les autres.',delay:2000};
 }
+const SENSE_EXPRESSIONS = [
+  {say:'Donner sa langue au chat',meaning:'Abandonner, dire « je ne sais pas ».',icon:'🤷',literal:{icon:'🐱👅',label:'Donner sa langue au chat'},other:{icon:'🗣️',label:'Parler très fort'},hint:'On ne donne pas vraiment sa langue au chat ! Que fais-tu quand tu ne trouves plus la réponse ?'},
+  {say:'Casser les oreilles',meaning:'Parler très fort, faire trop de bruit.',icon:'🔊',literal:{icon:'👂💥',label:'Casser ses oreilles en morceaux'},other:{icon:'🤫',label:'Chuchoter tout doucement'},hint:'On ne casse pas vraiment ses oreilles ! Pense à un bruit très, très fort.'},
+  {say:'Motus et bouche cousue',meaning:'Garder le secret, ne rien dire.',icon:'🤐',literal:{icon:'🧵👄',label:'Coudre sa bouche avec du fil'},other:{icon:'📢',label:'Tout raconter à tout le monde'},hint:'Personne ne coud vraiment sa bouche ! On dit ça pour garder un secret.'},
+  {say:'Faire le cochon',meaning:'Se salir ou manger salement.',icon:'🐷',literal:{icon:'🎭🐷',label:'Se déguiser en cochon'},other:{icon:'🧼',label:'Se laver très soigneusement'},hint:'Ce n’est pas un déguisement ! On dit ça quand on se salit ou qu’on mange salement.'},
+  {say:'Avoir un chat dans la gorge',meaning:'Avoir la voix enrouée, du mal à parler.',icon:'😷',literal:{icon:'🐱🧒',label:'Avoir un chat dans la gorge'},other:{icon:'🐶',label:'Avoir un chien dans le nez'},hint:'Il n’y a pas de vrai chat dans la gorge ! On dit ça quand la voix ne sort pas bien.'},
+  {say:'Mettre les pieds dans le plat',meaning:'Parler d’une chose gênante sans s’en rendre compte.',icon:'😬',literal:{icon:'🦶🍽️',label:'Poser ses pieds dans un plat'},other:{icon:'😋',label:'Manger tout le plat'},hint:'On ne pose pas vraiment ses pieds dans le plat ! C’est dire quelque chose de gênant sans faire exprès.'},
+  {say:'Se creuser la tête',meaning:'Réfléchir très fort.',icon:'🤔',literal:{icon:'🧠⛏️',label:'Creuser sa tête avec une pelle'},other:{icon:'😴',label:'Dormir sur ses deux oreilles'},hint:'On ne creuse pas sa tête ! On dit ça quand on cherche très fort dans sa tête.'},
+  {say:'Prendre ses jambes à son cou',meaning:'S’enfuir en courant très vite.',icon:'🏃',literal:{icon:'🦵🦵',label:'Mettre ses jambes autour de son cou'},other:{icon:'🐢',label:'Marcher très lentement'},hint:'On ne met pas ses jambes autour de son cou ! C’est partir en courant très vite.'},
+  {say:'Donner un coup de main',meaning:'Aider quelqu’un.',icon:'🤝',literal:{icon:'✋💥',label:'Donner un coup sur la main'},other:{icon:'👏',label:'Applaudir très fort'},hint:'On ne frappe pas la main ! Un coup de main, c’est aider quelqu’un.'},
+  {say:'Avoir le cœur sur la main',meaning:'Être très gentil, prêt à aider.',icon:'❤️',literal:{icon:'❤️✋',label:'Un cœur posé sur la main'},other:{icon:'😠',label:'Être très en colère'},hint:'Ton cœur n’est pas vraiment sur ta main ! On dit ça d’une personne très gentille.'},
+  {say:'Avoir les yeux plus gros que le ventre',meaning:'Se servir trop à manger et ne pas tout finir.',icon:'🍽️',literal:{icon:'👀',label:'Des yeux plus gros qu’un ventre'},other:{icon:'🥕',label:'Aimer seulement les légumes'},hint:'Ce ne sont pas les yeux qui deviennent plus gros ! C’est quand on se sert trop et qu’on ne finit pas.'},
+  {say:'Avoir une peur bleue',meaning:'Avoir très très peur.',icon:'😨',literal:{icon:'🔵😱',label:'Devenir tout bleu de peur'},other:{icon:'😡',label:'Être très en colère'},hint:'On ne devient pas tout bleu ! Une peur bleue, c’est une très grande peur.'},
+  {say:'Crier sur les toits',meaning:'Annoncer quelque chose à tout le monde.',icon:'📢',literal:{icon:'🗣️🏠',label:'Crier vers les toits des maisons'},other:{icon:'🤫',label:'Garder un secret'},hint:'On ne crie pas vraiment sur les toits ! C’est raconter une nouvelle à tout le monde.'},
+  {say:'Avoir la tête dans les nuages',meaning:'Rêver, penser ailleurs.',icon:'💭',literal:{icon:'🧒☁️',label:'Une tête dans les nuages'},other:{icon:'🎯',label:'Être très attentif'},hint:'Ta tête ne part pas dans le ciel ! On dit ça quand on rêve ou qu’on pense à autre chose.'},
+  {say:'Il pleut des cordes',meaning:'Il pleut très fort.',icon:'🌧️',literal:{icon:'🪢',label:'Des cordes qui tombent du ciel'},other:{icon:'☀️',label:'Il fait très beau'},hint:'Ce ne sont pas de vraies cordes ! On dit ça quand la pluie tombe très fort.'},
+  {say:'Avoir du pain sur la planche',meaning:'Avoir beaucoup de travail à faire.',icon:'📚',literal:{icon:'🥖🪵',label:'Du pain posé sur une planche'},other:{icon:'😋',label:'Avoir très faim'},hint:'Ce n’est pas du vrai pain ! On dit ça quand on a beaucoup de travail.'},
+  {say:'Poser un lapin',meaning:'Ne pas venir à un rendez-vous.',icon:'🙅',literal:{icon:'🐰',label:'Poser un lapin par terre'},other:{icon:'🎁',label:'Offrir un cadeau'},hint:'On ne pose pas vraiment de lapin ! C’est ne pas venir quand on avait dit qu’on viendrait.'},
+  {say:'Faire un froid de canard',meaning:'Il fait très froid.',icon:'🥶',literal:{icon:'🦆❄️',label:'Un canard tout froid'},other:{icon:'🌞',label:'Il fait très chaud'},hint:'On ne parle pas d’un canard ! C’est dire qu’il fait très froid.'}
+];
+function senseOption(icon,label){return {html:`<span class="big" aria-hidden="true">${icon}</span><span>${esc(label)}</span>`,aria:label};}
+function senseRound(){
+  if(!Array.isArray(game.senseDeck)||!game.senseDeck.length)game.senseDeck=shuffle(SENSE_EXPRESSIONS).slice(0,5);
+  const e=game.senseDeck[Math.min(game.round,game.senseDeck.length-1)];
+  const set=choiceSet(senseOption(e.icon,e.meaning),[senseOption(e.literal.icon,e.literal.label),senseOption(e.other.icon,e.other.label)]);
+  return {
+    prompt:`Que veut dire «\u00a0${e.say}\u00a0» ? Choisis la bonne image.`,
+    visual:`<div class="word-scene sense-scene"><div class="target-word">«\u00a0${esc(e.say)}\u00a0»</div><span class="sound-chip">Expression à découvrir</span></div>`,
+    choices:set.choices,correct:set.correct,
+    success:`Oui ! «\u00a0${e.say}\u00a0» veut dire : ${e.meaning}`,
+    hint:e.hint,
+    help2:`Pompon entoure le vrai sens de «\u00a0${e.say}\u00a0».`,
+    help:'Sens propre : la chose telle qu’elle est. Sens figuré : l’idée cachée derrière l’expression.',
+    delay:2200
+  };
+}
 const SECTION_ROUNDS={
   ps_couleurs(){
     const target=pickOne(SECTION_COLORS);const wrongs=shuffle(SECTION_COLORS.filter(c=>c.id!==target.id)).slice(0,2);
@@ -1644,6 +1762,7 @@ const SECTION_ROUNDS={
   gs_syllabes(){return syllableRound(GS_SYLLABLES,[1,2,3,4]);},
   ms_intrus(){return intrusRound(MS_INTRUS,'Trouve l’intrus : l’objet qui n’est pas comme les autres.');},
   gs_intrus(){return intrusRound(GS_INTRUS,'Trouve l’intrus : l’objet qui n’appartient pas au même groupe.');},
+  gs_expressions(){return senseRound();},
   gs_calcule(){
     const item=pickOne(SECTION_COUNT_ITEMS);
     const a=1+Math.floor(Math.random()*5);const b=1+Math.floor(Math.random()*Math.min(5,10-a));const sum=a+b;
@@ -1901,7 +2020,7 @@ if (window.__POMPON_TEST__ === true) {
     get sectionView() { return sectionView; },
     get audioDiagnostics() { return audioDiagnostics; },
     startGame, go, profileSection, emojiLabel, sanitizeState,
-    data: { SECTION_GAMES, SECTIONS, academySteps, skillFor, cognitiveTypes, SECTION_ROUNDS, SECTION_COLORS, SECTION_SHAPES, SECTION_MEALS, MS_SHAPES, SECTION_LETTERS, SECTION_SIZES },
+    data: { SECTION_GAMES, SECTIONS, academySteps, skillFor, cognitiveTypes, SECTION_ROUNDS, SECTION_COLORS, SECTION_SHAPES, SECTION_MEALS, MS_SHAPES, SECTION_LETTERS, SECTION_SIZES, wordBank, syllableRounds, SPOKEN_SYLLABLES, SENSE_EXPRESSIONS },
     play: { shuffle, candyRound, starsForSession, masteryLabel, aggregateSkill, formatDuration, sectionCountRound, sectionCompareRound }
   });
 }

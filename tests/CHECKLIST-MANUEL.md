@@ -14,6 +14,7 @@
 - [ ] Sur une mauvaise réponse (choix d'image, Détective, défi de classe, défi de sections…), un son d'erreur distinct est entendu et l'image touchée devient rouge (bordure et fond) au lieu d'être grisée ; la marque rouge disparaît au bon choix ou à l'essai suivant.
 - [ ] Sur Android Chrome, à l'arrivée sur un jeu (ex. Sons & syllabes), la consigne vocale démarre rapidement, sans les ~7 s d'attente constatées avant le préchauffage vocal ; les lectures suivantes et « Réécouter » restent normales.
 - [ ] Les activités restent utilisables sans aucun son (activités visuelles, retour par écrit).
+- [ ] Défi GS « Sens propre, sens figuré » : l’expression est lue à voix haute, les 3 options sont lisibles (emoji + texte) sur téléphone et tablette, le bon sens (figuré) est validé, le sens propre littéral est refusé avec le son d’erreur et l’explication est lue à la réussite.
 
 ## 2. Lecteur d'écran (TalkBack / VoiceOver) et clavier
 

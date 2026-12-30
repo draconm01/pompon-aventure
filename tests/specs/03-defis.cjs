@@ -1,22 +1,22 @@
 'use strict';
-// 03 — Mes défis de classe : onglets PS/MS/GS, 15 jeux joués en entier, scores et sortie propre.
+// 03 — Mes défis de classe : onglets PS/MS/GS, 16 jeux joués en entier, scores et sortie propre.
 
 const assert = require('node:assert/strict');
 const { sleep } = require('../lib/app.cjs');
 
 module.exports = {
   id: '03',
-  title: 'Défis de classe : onglets, 15 jeux, sessions, étoiles',
+  title: 'Défis de classe : onglets, 16 jeux, sessions, étoiles',
   browser: true,
   async run(t, ctx, app) {
     const played = [];
     const expectedBySection = {
       ps: ['ps_couleurs', 'ps_formes', 'ps_compte', 'ps_repas', 'ps_grandeur'],
       ms: ['ms_compte', 'ms_formes', 'ms_plus_moins', 'ms_syllabes', 'ms_intrus'],
-      gs: ['gs_calcule', 'gs_lettres', 'gs_syllabes', 'gs_suite', 'gs_intrus']
+      gs: ['gs_calcule', 'gs_lettres', 'gs_syllabes', 'gs_suite', 'gs_intrus', 'gs_expressions']
     };
 
-    await t('Onglets PS/MS/GS : 5 jeux par section, onglet actif synchronisé (aria-pressed)', async () => {
+    await t('Onglets PS/MS/GS : 5 jeux en PS/MS, 6 en GS, onglet actif synchronisé (aria-pressed)', async () => {
       await app.freshSetup();
       await app.createProfile('Lou', 'gs');
       await app.goSection();
@@ -25,7 +25,7 @@ module.exports = {
         await app.selectSectionTab(section);
         const ids = await app.eval("[...document.querySelectorAll('.section-activity')].map(b => b.dataset.game)");
         assert.deepEqual(ids, expectedBySection[section], 'Jeux de la section ' + section);
-        assert.equal(ids.length, 5);
+        assert.equal(ids.length, section === 'gs' ? 6 : 5);
         const tabs = await app.eval("[...document.querySelectorAll('[data-section-tab]')].map(b => b.dataset.sectionTab + ':' + b.getAttribute('aria-pressed'))");
         assert.deepEqual(tabs, ['ps', 'ms', 'gs'].map(s => s + ':' + (s === section)));
         const active = await app.eval("document.querySelector('.section-tab.active').dataset.sectionTab");
@@ -34,7 +34,7 @@ module.exports = {
       }
     });
 
-    await t('15 jeux joués en entier (5 manches), sessions et étoiles enregistrées', async () => {
+    await t('16 jeux joués en entier (5 manches), sessions et étoiles enregistrées', async () => {
       for (const section of ['ps', 'ms', 'gs']) {
         await app.goSection();
         await app.selectSectionTab(section);
@@ -45,21 +45,21 @@ module.exports = {
           assert.equal(await app.eval('__pompon.sectionView'), section, 'Retour sur la même section après ' + id);
         }
       }
-      assert.equal(played.length, 15);
-      assert.equal(await app.eval('__pompon.state.sessions.length'), 15);
-      assert.equal(await app.eval('Object.keys(__pompon.state.stars).length'), 15);
+      assert.equal(played.length, 16);
+      assert.equal(await app.eval('__pompon.state.sessions.length'), 16);
+      assert.equal(await app.eval('Object.keys(__pompon.state.stars).length'), 16);
       const stored = await app.store();
-      assert.equal(stored.sessions.length, 15, 'Sessions persistées dans localStorage');
+      assert.equal(stored.sessions.length, 16, 'Sessions persistées dans localStorage');
       for (const result of played) {
         const storedStars = stored.stars[result.id];
         assert.equal(storedStars, result.stars, 'Étoiles persistées pour ' + result.id);
       }
     });
 
-    await t('Compétences des défis enregistrées (9 compétences distinctes)', async () => {
+    await t('Compétences des défis enregistrées (10 compétences distinctes, dont langage)', async () => {
       const skills = await app.eval("JSON.stringify([...new Set(__pompon.state.sessions.map(s => s.skill))].sort())");
       const list = JSON.parse(skills);
-      for (const expected of ['couleurs', 'formes', 'nombres', 'animaux', 'grandeurs', 'phonologie', 'logique', 'calcul', 'lettres']) {
+      for (const expected of ['couleurs', 'formes', 'nombres', 'animaux', 'grandeurs', 'phonologie', 'logique', 'calcul', 'lettres', 'langage']) {
         assert.ok(list.includes(expected), 'Compétence manquante : ' + expected + ' (' + list.join(', ') + ')');
       }
     });
@@ -103,7 +103,7 @@ module.exports = {
       await app.selectSectionTab('ps');
       const result = await app.playSectionGame('ps_formes', { doubleClickLast: true });
       assert.equal(result.stars, 3);
-      assert.equal(await app.eval('__pompon.state.sessions.length'), 16);
+      assert.equal(await app.eval('__pompon.state.sessions.length'), 17);
     });
   }
 };

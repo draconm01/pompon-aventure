@@ -369,6 +369,42 @@ module.exports = {
       }
     });
 
+    await t('Lexique enrichi : manches de syllabes cohérentes et jeu « Sens propre, sens figuré » joué en entier', async () => {
+      await app.reload();
+      await app.waitFor("!!document.querySelector('.worlds.v5')");
+      const data = JSON.parse(await app.eval('JSON.stringify({ rounds: __pompon.data.syllableRounds, words: __pompon.data.wordBank, expanded: __pompon.data.SENSE_EXPRESSIONS })'));
+      const byId = new Map(data.words.map(w => [w.id, w]));
+      assert.equal(byId.size, data.words.length, 'Identifiants de mots uniques');
+      assert.ok(data.words.length >= 120, 'Vocabulaire enrichi (' + data.words.length + ' mots)');
+      assert.ok(data.rounds.length >= 50, 'Manches de syllabes enrichies (' + data.rounds.length + ')');
+      for (const round of data.rounds) {
+        assert.equal(new Set(round.choices).size, 3, '3 choix distincts pour « ' + round.syllable + ' »');
+        for (const id of round.choices) assert.ok(byId.has(id), 'Mot inconnu ' + id + ' dans la manche « ' + round.syllable + ' »');
+        assert.ok(round.correct.length >= 1, 'Au moins une bonne réponse pour « ' + round.syllable + ' »');
+        for (const id of round.correct) assert.ok(round.choices.includes(id), 'Bonne réponse absente des choix : ' + id);
+        const expected = round.choices.filter(id => byId.get(id).syllable === round.syllable).sort();
+        assert.deepEqual(round.correct.slice().sort(), expected, 'Bonnes réponses = mots de la syllabe « ' + round.syllable + ' »');
+      }
+      assert.ok(data.expanded.length >= 16, 'Banque d’expressions suffisante (' + data.expanded.length + ')');
+      assert.equal(new Set(data.expanded.map(e => e.say)).size, data.expanded.length, 'Expressions uniques');
+      for (const e of data.expanded) {
+        for (const key of ['say', 'meaning', 'icon', 'hint']) assert.ok(typeof e[key] === 'string' && e[key].length > 1, 'Champ ' + key + ' de ' + e.say);
+        assert.ok(e.literal && e.literal.icon && e.literal.label && e.other && e.other.icon && e.other.label, 'Options de ' + e.say);
+        assert.notEqual(e.meaning, e.literal.label, 'Sens figuré distinct du sens propre : ' + e.say);
+      }
+
+      await app.goSection();
+      await app.selectSectionTab('gs');
+      const before = await app.eval('__pompon.state.sessions.length');
+      const result = await app.playSectionGame('gs_expressions');
+      assert.equal(result.stars, 3, 'Jeu d’expressions terminé avec 3 étoiles');
+      const session = JSON.parse(await app.eval('JSON.stringify(__pompon.state.sessions[__pompon.state.sessions.length - 1])'));
+      assert.equal(session.game, 'gs_expressions');
+      assert.equal(session.skill, 'langage');
+      assert.equal(session.correct, 5, '5 expressions réussies');
+      assert.equal(await app.eval('__pompon.state.sessions.length'), before + 1);
+    });
+
     await t('Nettoyage : aucune globale de test parasite et fin de spec propre', async () => {
       const stored = await app.store();
       assert.equal(stored.profile.name, 'Lou');
