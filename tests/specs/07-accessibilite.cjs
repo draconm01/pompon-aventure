@@ -91,6 +91,7 @@ module.exports = {
       assert.equal(await app.eval("document.querySelector('.modal[data-app-modal] .modal-card').getAttribute('role')"), 'dialog');
       assert.equal(await app.eval("document.querySelector('.modal[data-app-modal] .modal-card').getAttribute('aria-modal')"), 'true');
       assert.match(await app.eval("document.getElementById(document.querySelector('.modal[data-app-modal] .modal-card').getAttribute('aria-labelledby')).textContent"), /Bravo/);
+      assert.equal(await app.eval("getComputedStyle(document.getElementById('resultModalTitle')).textAlign"), 'center', 'Titre « Bravo » centré dans la modale de résultat');
       assert.equal((await app.activeElement()).text, 'Continuer');
       assert.deepEqual(await app.unnamedButtons(), [], 'Modale de résultat');
       await app.pressEscape();
