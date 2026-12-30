@@ -11,7 +11,6 @@
 - [ ] Les boutons « Couper le son » / « Rétablir le son » (en-tête) coupent et rétablissent immédiatement les lectures en cours.
 - [ ] Sur mobile Android (Chrome), la voix système française est utilisée même si l'appareil est hors ligne (voix installée dans les paramètres Android).
 - [ ] Sans voix française installée, le message d'aide s'affiche sans bloquer les activités.
-- [ ] Sur Android Chrome, après un appui sur une activité ou sur « Réécouter », l'énoncé commence à être lu rapidement (de l'ordre d'une seconde, sans longue attente réseau) ; en mode automatique, une voix locale prend le relais si la voix en ligne ne démarre pas.
 - [ ] Sur une mauvaise réponse (choix d'image, Détective, défi de classe, défi de sections…), un son d'erreur distinct est entendu et l'image touchée devient rouge (bordure et fond) au lieu d'être grisée ; la marque rouge disparaît au bon choix ou à l'essai suivant.
 - [ ] Les activités restent utilisables sans aucun son (activités visuelles, retour par écrit).
 

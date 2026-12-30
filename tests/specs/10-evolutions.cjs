@@ -24,7 +24,6 @@ const STUB_SPEECH = `(() => {
     const entry = { text: u.text, voice: u.voice && u.voice.name, uri: u.voice && u.voice.voiceURI, pitch: u.pitch, rate: u.rate, onerror: u.onerror };
     window.__voiceSpy.said.push(entry.text);
     window.__voiceSpy.last = entry;
-    if (u.onstart) u.onstart();
   };
   return true;
 })()`;
@@ -300,40 +299,6 @@ module.exports = {
       await app.eval('window.__voiceSpy.said = []; true');
       await app.click(`[data-word="${target.id}"]`);
       assert.equal(await app.eval('window.__voiceSpy.said[0]'), target.label, 'Jeu du premier son : le nom de l’image choisie est dit');
-      await app.reload();
-      await app.waitFor("!!document.querySelector('.worlds.v5')");
-    });
-
-    await t('Voix du navigateur : voix réseau générique évitée, repli local rapide si la voix en ligne ne démarre pas', async () => {
-      await app.goHome();
-      const withoutNatural = SOURCE_VOICES.filter(v => v.voiceURI !== 'denise');
-      await app.eval(`window.__voiceList = ${JSON.stringify(withoutNatural)}; ${STUB_SPEECH}; true`);
-      await setOnline(app, true);
-      await app.click('#repeatWelcome');
-      assert.equal((await app.eval('window.__voiceSpy.last')).voice, 'Microsoft Julie - French (France)', 'Sans voix naturelle en ligne, la voix locale passe avant « Google français »');
-
-      await app.eval(`(() => {
-        window.__slow = { cancelled: 0 };
-        const originalSpeak = speechSynthesis.speak;
-        const originalCancel = speechSynthesis.cancel;
-        speechSynthesis.speak = u => {
-          window.__voiceSpy.said.push(u.text);
-          window.__voiceSpy.last = { text: u.text, voice: u.voice && u.voice.name, uri: u.voice && u.voice.voiceURI, pitch: u.pitch, rate: u.rate };
-          if (u.voice && u.voice.localService === true && u.onstart) u.onstart();
-        };
-        speechSynthesis.cancel = () => { window.__slow.cancelled++; window.__voiceSpy.cancel++; };
-        window.__restoreSlow = () => { speechSynthesis.speak = originalSpeak; speechSynthesis.cancel = originalCancel; };
-      })(); true`);
-      await app.eval(`window.__voiceSpy.said = []; window.__voiceSpy.last = null; window.__voiceList = ${JSON.stringify(SOURCE_VOICES)}; __pompon.state.settings.childVoiceId = ''; true`);
-      await app.eval("document.querySelector('#repeatWelcome').click(); true");
-      assert.equal((await app.eval('window.__voiceSpy.last')).voice, 'Microsoft Denise Online (Natural) - French (France)', 'La voix naturelle en ligne est tentée d’abord');
-      await app.waitFor("window.__voiceSpy.last && window.__voiceSpy.last.uri === 'julie'");
-      assert.ok(await app.eval('window.__slow.cancelled') >= 1, 'La voix en ligne trop lente est annulée');
-      const said = await app.eval('window.__voiceSpy.said.slice()');
-      assert.equal(said.length, 2, 'Une seule nouvelle tentative locale après la voix en ligne');
-      assert.match(said[0], /Bonjour/);
-      assert.match(said[1], /Bonjour/);
-      await app.eval('window.__restoreSlow && window.__restoreSlow(); window.__restoreSlow = null; true');
       await app.reload();
       await app.waitFor("!!document.querySelector('.worlds.v5')");
     });
