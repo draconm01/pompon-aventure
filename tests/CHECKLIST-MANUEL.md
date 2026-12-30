@@ -12,6 +12,7 @@
 - [ ] Sur mobile Android (Chrome), la voix système française est utilisée même si l'appareil est hors ligne (voix installée dans les paramètres Android).
 - [ ] Sans voix française installée, le message d'aide s'affiche sans bloquer les activités.
 - [ ] Sur une mauvaise réponse (choix d'image, Détective, défi de classe, défi de sections…), un son d'erreur distinct est entendu et l'image touchée devient rouge (bordure et fond) au lieu d'être grisée ; la marque rouge disparaît au bon choix ou à l'essai suivant.
+- [ ] Sur Android Chrome, à l'arrivée sur un jeu (ex. Sons & syllabes), la consigne vocale démarre rapidement, sans les ~7 s d'attente constatées avant le préchauffage vocal ; les lectures suivantes et « Réécouter » restent normales.
 - [ ] Les activités restent utilisables sans aucun son (activités visuelles, retour par écrit).
 
 ## 2. Lecteur d'écran (TalkBack / VoiceOver) et clavier
