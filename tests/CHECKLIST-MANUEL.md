@@ -22,6 +22,10 @@
 - [ ] Le focus clavier est visible (contour bleu) sur tous les boutons, champs et onglets.
 - [ ] La navigation clavier seule permet de créer un profil, ouvrir un jeu, répondre et revenir.
 - [ ] L'espace parent est accessible au lecteur d'écran (champs étiquetés, code PIN masqué).
+- [ ] Réglage « Annoncer les boutons » coché (par défaut) : au clavier ou au lecteur d'écran, le nom du bouton sélectionné est lu ; « Réécouter », le portail parent et l'espace parent ne sont pas annoncés.
+- [ ] Réglage « Annoncer les boutons » décoché dans l'espace parent : plus aucune annonce de bouton.
+- [ ] Voix automatique : voix féminine française la plus naturelle disponible (en ligne si possible) ; en mode avion, repli sur une voix locale française sans blocage.
+- [ ] Bouton plein écran en haut à droite : nom accessible et état `aria-pressed` ; en cas de refus du plein écran natif, repli immersif (titre et pied de page masqués).
 
 ## 3. Tablette et téléphone réels
 
@@ -32,6 +36,7 @@
 - [ ] Mouvement réduit activé (Android ou navigateur) : les animations sont atténuées.
 - [ ] Durée de vérrouillage d'une session (3, 5 ou 10 min) : la pause « Petite pause » s'affiche et « Continuer » ramène à l'accueil.
 - [ ] Progression conservée après fermeture complète du navigateur puis réouverture.
+- [ ] Actualiser la page en plein exercice (avec voix et musique actives) : le rechargement est rapide, sans lecture vocale fantôme ni minuteur résiduel ; l'application revient à l'accueil.
 
 ## 4. Contenus et parcours enfant
 

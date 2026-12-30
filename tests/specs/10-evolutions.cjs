@@ -1,0 +1,258 @@
+'use strict';
+// 10 — Évolutions : sortie de page propre, voix naturelle avec repli local, annonce des boutons, plein écran.
+
+const assert = require('node:assert/strict');
+const { STORE_KEY, sleep } = require('../lib/app.cjs');
+
+const SOURCE_VOICES = [
+  { name: 'Microsoft Paul - French (France)', lang: 'fr-FR', voiceURI: 'paul', localService: true },
+  { name: 'Microsoft Julie - French (France)', lang: 'fr-FR', voiceURI: 'julie', localService: true },
+  { name: 'Microsoft Hortense - French (France)', lang: 'fr-FR', voiceURI: 'hortense', localService: true },
+  { name: 'Google français', lang: 'fr-FR', voiceURI: 'google', localService: false },
+  { name: 'Microsoft Denise Online (Natural) - French (France)', lang: 'fr-FR', voiceURI: 'denise', localService: false }
+];
+
+const STUB_SPEECH = `(() => {
+  window.__voiceSpy = { said: [], last: null, cancel: 0 };
+  window.SpeechSynthesisUtterance = function (text) {
+    this.text = text; this.lang = ''; this.voice = null; this.rate = 1; this.pitch = 1; this.volume = 1;
+    this.onstart = null; this.onend = null; this.onerror = null;
+  };
+  speechSynthesis.getVoices = () => window.__voiceList || [];
+  speechSynthesis.cancel = () => { window.__voiceSpy.cancel++; };
+  speechSynthesis.speak = u => {
+    const entry = { text: u.text, voice: u.voice && u.voice.name, uri: u.voice && u.voice.voiceURI, pitch: u.pitch, rate: u.rate, onerror: u.onerror };
+    window.__voiceSpy.said.push(entry.text);
+    window.__voiceSpy.last = entry;
+  };
+  return true;
+})()`;
+
+function setOnline(app, value) {
+  return app.eval(`Object.defineProperty(navigator, 'onLine', { configurable: true, get: () => ${value ? 'true' : 'false'} }); true`);
+}
+
+module.exports = {
+  id: '10',
+  title: 'Évolutions : sortie de page, voix naturelle, annonce des boutons, plein écran',
+  browser: true,
+  async run(t, ctx, app) {
+    await t('Sortie de page : la lecture vocale est coupée et les minuteries de jeu sont annulées (rechargement immédiat)', async () => {
+      await app.freshSetup();
+      await app.createProfile('Lou', 'gs');
+      await app.eval(`(() => {
+        window.__cancelCalls = 0; window.__origCancel = speechSynthesis.cancel;
+        speechSynthesis.cancel = function () { window.__cancelCalls++; };
+        window.__savedTimeout = window.setTimeout;
+        window.setTimeout = (fn, ms, ...rest) => (ms >= 100 && ms < 5000) ? window.__nativeSetTimeout(fn, 450, ...rest) : window.__savedTimeout(fn, ms, ...rest);
+      })(); true`);
+      try {
+        await app.goSection();
+        await app.selectSectionTab('gs');
+        await app.openGame('gs_calcule');
+        const correct = await app.eval('__pompon.game.data.correct');
+        await app.click('[data-pick="' + correct + '"]');
+        assert.equal(await app.eval('__pompon.game.locked'), true);
+        assert.notEqual(await app.eval('__pompon.audioDiagnostics.contextState'), 'non initialisé', 'AudioContext créé pendant l’exercice');
+        const before = await app.eval('window.__cancelCalls');
+        await app.eval("window.dispatchEvent(new PageTransitionEvent('pagehide', { persisted: false })); true");
+        assert.ok(await app.eval('window.__cancelCalls') > before, 'speechSynthesis.cancel() appelé sur pagehide');
+        assert.equal(await app.eval('__pompon.audioDiagnostics.contextState'), 'non initialisé', 'AudioContext libéré sur pagehide');
+        await sleep(650);
+        assert.equal(await app.eval('__pompon.game.round'), 0, 'La manche suivante programmée ne se déclenche plus après pagehide');
+        assert.equal(await app.eval("!!document.querySelector('.modal')"), false);
+        const afterHide = await app.eval('window.__cancelCalls');
+        await app.eval("window.dispatchEvent(new Event('beforeunload')); true");
+        assert.ok(await app.eval('window.__cancelCalls') > afterHide, 'speechSynthesis.cancel() appelé aussi sur beforeunload');
+      } finally {
+        await app.eval('speechSynthesis.cancel = window.__origCancel; true');
+        await app.reload();
+        await app.waitFor("!!document.querySelector('.worlds.v5')");
+      }
+    });
+
+    await t('Voix automatique : la plus naturelle en ligne, repli sur une voix locale hors ligne, hauteur adoucie', async () => {
+      await app.goHome();
+      await app.eval(`window.__voiceList = ${JSON.stringify(SOURCE_VOICES)}; ${STUB_SPEECH}; true`);
+      await setOnline(app, true);
+      try {
+        await app.click('#repeatWelcome');
+        const online = await app.eval('window.__voiceSpy.last');
+        assert.equal(online.voice, 'Microsoft Denise Online (Natural) - French (France)', 'Voix naturelle prioritaire en ligne');
+        assert.equal(online.pitch, 1.06, 'Hauteur adoucie pour la voix de Pompon');
+        assert.equal(online.rate, 0.96);
+        assert.match(online.text, /Bonjour/);
+
+        await setOnline(app, false);
+        await app.click('#repeatWelcome');
+        const offline = await app.eval('window.__voiceSpy.last');
+        assert.equal(offline.voice, 'Microsoft Julie - French (France)', 'Hors ligne : meilleure voix locale féminine');
+        assert.equal(offline.uri, 'julie');
+
+        await setOnline(app, true);
+        await app.eval("__pompon.state.settings.childVoiceId = 'google'; true");
+        await app.click('#repeatWelcome');
+        assert.equal((await app.eval('window.__voiceSpy.last')).voice, 'Google français', 'Choix explicite du parent respecté en ligne');
+
+        await setOnline(app, false);
+        await app.click('#repeatWelcome');
+        assert.equal((await app.eval('window.__voiceSpy.last')).voice, 'Microsoft Julie - French (France)', 'Choix en ligne indisponible hors ligne : repli local');
+
+        await setOnline(app, true);
+        await app.eval("__pompon.state.settings.childVoiceId = ''; window.__voiceSpy.last = null; true");
+        // Repli local après échec de la voix en ligne
+        await app.eval(`(() => {
+          const originalSpeak = speechSynthesis.speak;
+          speechSynthesis.speak = u => {
+            window.__voiceSpy.said.push(u.text);
+            window.__voiceSpy.last = { text: u.text, voice: u.voice && u.voice.name, uri: u.voice && u.voice.voiceURI, pitch: u.pitch, rate: u.rate };
+            if (u.voice && u.voice.localService !== true) { if (u.onerror) u.onerror({ error: 'synthesis-failed' }); }
+          };
+          window.__restoreSpeak = () => { speechSynthesis.speak = originalSpeak; };
+        })(); true`);
+        await app.click('#repeatWelcome');
+        const fallback = await app.eval('window.__voiceSpy.last');
+        assert.equal(fallback.voice, 'Microsoft Julie - French (France)', 'Échec de la voix en ligne : nouvelle tentative avec la voix locale');
+        await app.eval('window.__restoreSpeak(); window.__restoreSpeak = null; true');
+      } finally {
+        await app.reload();
+        await app.waitFor("!!document.querySelector('.worlds.v5')");
+      }
+    });
+
+    await t('Espace parent : voix françaises en ligne et hors ligne listées, réglage « Annoncer les boutons » coché par défaut', async () => {
+      await app.eval(`window.__voiceList = ${JSON.stringify(SOURCE_VOICES)}; ${STUB_SPEECH}; true`);
+      await app.openParentSpace();
+      const options = await app.eval("[...document.querySelectorAll('#pChildVoice option')].map(o => o.value + '|' + o.textContent)");
+      assert.match(options[0], /^\|Automatique/, 'Option automatique en premier');
+      assert.ok(options.some(o => o.startsWith('denise|') && /en ligne/.test(o)), 'Voix naturelle en ligne proposée');
+      assert.ok(options.some(o => o.startsWith('google|') && /en ligne/.test(o)), 'Voix Google proposée');
+      assert.ok(options.some(o => o.startsWith('julie|') && /hors ligne/.test(o)), 'Voix locale marquée hors ligne');
+      assert.equal(options.length, 6);
+      assert.equal(await app.eval("document.querySelector('#pAnnounce').checked"), true);
+      assert.match(await app.text("label.switch:has(#pAnnounce)"), /Annoncer les boutons/);
+      await app.reload();
+      await app.waitFor("!!document.querySelector('.worlds.v5')");
+    });
+
+    await t('Annonce vocale : le focus clavier lit le nom du bouton, sauf Réécouter, espace parent, et après un appui tactile', async () => {
+      await app.eval(`window.__voiceList = ${JSON.stringify(SOURCE_VOICES.filter(v => v.localService))}; ${STUB_SPEECH}; true`);
+      await app.goHome();
+      await app.eval('window.__voiceSpy.said = []; document.querySelector("#dailyMission").focus(); true');
+      assert.deepEqual(await app.eval('window.__voiceSpy.said'), ['Commencer'], 'Bouton de l’accueil annoncé');
+      await app.eval('window.__voiceSpy.said = []; document.querySelector("[data-world=cahier]").focus(); true');
+      assert.match((await app.eval('window.__voiceSpy.said[0]')) || '', /Le Cahier magnifique/, 'Carte d’univers annoncée');
+
+      await app.eval('window.__voiceSpy.said = []; document.dispatchEvent(new Event("pointerdown", { bubbles: true })); document.querySelector("#audioBtn").focus(); true');
+      assert.deepEqual(await app.eval('window.__voiceSpy.said'), [], 'Pas d’annonce juste après un appui tactile');
+      await sleep(750);
+      await app.eval('document.querySelector("#dailyMission").focus(); true');
+      assert.deepEqual(await app.eval('window.__voiceSpy.said'), ['Commencer'], 'L’annonce revient après le délai tactile');
+
+      // Exclusions : Réécouter et Accueil/Espace parent
+      await app.eval('window.__voiceSpy.said = []; document.querySelector("#parentBtn").focus(); true');
+      assert.deepEqual(await app.eval('window.__voiceSpy.said'), [], 'Bouton Espace parent non annoncé');
+
+      await app.goSection();
+      await app.selectSectionTab('gs');
+      await app.openGame('gs_calcule');
+      await sleep(80);
+      await app.eval('window.__voiceSpy.said = []; document.querySelector("#repeatPrompt").focus(); true');
+      assert.deepEqual(await app.eval('window.__voiceSpy.said'), [], 'Bouton Réécouter non annoncé');
+      await app.eval('window.__voiceSpy.said = []; document.querySelector("#backFromGame").focus(); true');
+      assert.deepEqual(await app.eval('window.__voiceSpy.said'), ['← Retour'], 'Bouton Retour annoncé');
+      await app.backFromGame('section');
+
+      // Portail parent exclu
+      await app.goHome();
+      await app.click('#parentBtn');
+      await app.waitFor("!!document.querySelector('#gateInput')");
+      await app.eval('window.__voiceSpy.said = []; document.querySelector("#gateCancel").focus(); document.querySelector("#gateGo").focus(); true');
+      assert.deepEqual(await app.eval('window.__voiceSpy.said'), [], 'Boutons du portail parent non annoncés');
+      await app.pressEscape();
+      await app.waitFor("!document.querySelector('#gateInput')");
+
+      // Espace parent exclu
+      await app.openParentSpace();
+      await app.eval('window.__voiceSpy.said = []; document.querySelector("#saveParent").focus(); document.querySelector("#testChildVoice").focus(); document.querySelector("#resetAll").focus(); true');
+      assert.deepEqual(await app.eval('window.__voiceSpy.said'), [], 'Boutons de l’espace parent non annoncés');
+    });
+
+    await t('Réglage « Annoncer les boutons » décoché : plus d’annonce, réglage enregistré', async () => {
+      await app.eval('window.__voiceSpy.said = []; true');
+      await app.click('#pAnnounce');
+      assert.equal(await app.eval("document.querySelector('#pAnnounce').checked"), false);
+      await app.click('#saveParent');
+      await app.waitFor("!!document.querySelector('.modal[data-app-modal]') && /Réglages enregistrés/.test(document.querySelector('.modal').innerText)", { timeout: 15000 });
+      await app.click('.modal button');
+      await app.waitFor("!document.querySelector('.modal') && __pompon.screen === 'parent'");
+      assert.equal((await app.store()).settings.announceButtons, false, 'Réglage persisté');
+      await app.goHome();
+      await app.eval('window.__voiceSpy.said = []; document.querySelector("#dailyMission").focus(); true');
+      assert.deepEqual(await app.eval('window.__voiceSpy.said'), [], 'Aucune annonce quand le réglage est désactivé');
+      const stored = await app.store();
+      stored.settings.announceButtons = true;
+      await app.setStore(stored);
+      await app.eval("__pompon.state.settings.announceButtons = true; true");
+    });
+
+    await t('Plein écran : bouton nommé, bascule immersive de repli et aria-pressed synchronisé', async () => {
+      await app.goHome();
+      assert.equal(await app.eval("document.querySelector('#fullscreenBtn').getAttribute('aria-label')"), 'Passer en plein écran');
+      assert.equal(await app.eval("document.querySelector('#fullscreenBtn').getAttribute('aria-pressed')"), 'false');
+      assert.equal(await app.eval("document.querySelector('#fullscreenBtn').textContent.trim()"), '⛶');
+
+      // API indisponible : repli sur le mode immersif
+      await app.eval("Object.defineProperty(document.documentElement, 'requestFullscreen', { configurable: true, value: undefined }); Object.defineProperty(document.documentElement, 'webkitRequestFullscreen', { configurable: true, value: undefined }); true");
+      await app.click('#fullscreenBtn');
+      assert.equal(await app.eval("document.querySelector('#app').classList.contains('immersive')"), true, 'Mode immersif activé');
+      assert.equal(await app.eval("document.querySelector('#fullscreenBtn').getAttribute('aria-label')"), 'Quitter le plein écran');
+      assert.equal(await app.eval("document.querySelector('#fullscreenBtn').getAttribute('aria-pressed')"), 'true');
+      assert.equal(await app.eval("getComputedStyle(document.querySelector('.footer-note')).display"), 'none', 'Pied de page masqué en immersion');
+      assert.equal(await app.eval("getComputedStyle(document.querySelector('.brand')).display"), 'none', 'Titre masqué en immersion');
+
+      // Le mode immersif survit à un changement d’écran
+      await app.eval("__pompon.go('mission'); true");
+      await app.waitFor("__pompon.screen === 'mission'");
+      assert.equal(await app.eval("document.querySelector('#app').classList.contains('immersive')"), true);
+      assert.equal(await app.eval("document.querySelector('#fullscreenBtn').getAttribute('aria-pressed')"), 'true');
+
+      await app.click('#fullscreenBtn');
+      assert.equal(await app.eval("document.querySelector('#app').classList.contains('immersive')"), false);
+      assert.equal(await app.eval("document.querySelector('#fullscreenBtn').getAttribute('aria-label')"), 'Passer en plein écran');
+      assert.equal(await app.eval("document.querySelector('#fullscreenBtn').getAttribute('aria-pressed')"), 'false');
+      assert.notEqual(await app.eval("getComputedStyle(document.querySelector('.footer-note')).display"), 'none', 'Pied de page visible hors immersion');
+
+      // API disponible : plein écran natif simulé
+      await app.reload();
+      await app.waitFor("!!document.querySelector('.worlds.v5')");
+      await app.eval(`(() => {
+        window.__fs = { requested: 0, exited: 0, fake: false };
+        document.documentElement.requestFullscreen = function () { window.__fs.requested++; window.__fs.fake = true; return Promise.resolve(); };
+        document.exitFullscreen = function () { window.__fs.exited++; window.__fs.fake = false; return Promise.resolve(); };
+        Object.defineProperty(document, 'fullscreenElement', { configurable: true, get: () => window.__fs.fake ? document.documentElement : null });
+      })(); true`);
+      await app.click('#fullscreenBtn');
+      await sleep(30);
+      await app.eval("document.dispatchEvent(new Event('fullscreenchange')); true");
+      assert.equal(await app.eval('window.__fs.requested'), 1);
+      assert.equal(await app.eval("document.querySelector('#fullscreenBtn').getAttribute('aria-pressed')"), 'true');
+      assert.equal(await app.eval("document.querySelector('#fullscreenBtn').getAttribute('aria-label')"), 'Quitter le plein écran');
+      assert.equal(await app.eval("document.querySelector('#app').classList.contains('immersive')"), false, 'Pas de mode immersif quand le plein écran natif fonctionne');
+      await app.click('#fullscreenBtn');
+      await sleep(30);
+      await app.eval("document.dispatchEvent(new Event('fullscreenchange')); true");
+      assert.equal(await app.eval('window.__fs.exited'), 1);
+      assert.equal(await app.eval("document.querySelector('#fullscreenBtn').getAttribute('aria-pressed')"), 'false');
+      assert.equal(await app.eval("document.querySelector('#fullscreenBtn').getAttribute('aria-label')"), 'Passer en plein écran');
+      await app.reload();
+      await app.waitFor("!!document.querySelector('.worlds.v5')");
+    });
+
+    await t('Nettoyage : aucune globale de test parasite et fin de spec propre', async () => {
+      const stored = await app.store();
+      assert.equal(stored.profile.name, 'Lou');
+      assert.equal(await app.eval('window.__xss === undefined'), true);
+    });
+  }
+};

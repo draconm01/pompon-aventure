@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="fr"><head><meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-y0pA2pLqZLTX1PBH051y0D+vv0LO4nJWOsDIblTZE0Q=' 'sha256-9/hACEep3lHvhWn3HsqiZdvpw1w1+fNhAyQhDtBUqgQ='; style-src 'unsafe-inline'; connect-src 'none'; base-uri 'none'; form-action 'none'; object-src 'none'"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#37b9bd"><title>Pompon Aventure V5 — Alpha 1.5.1 TEST</title><meta name="description" content="Pompon Aventure V5 : jeux éducatifs hors ligne pour la maternelle (petite, moyenne et grande section)."><style>:root{
+<html lang="fr"><head><meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-y0pA2pLqZLTX1PBH051y0D+vv0LO4nJWOsDIblTZE0Q=' 'sha256-uzM/HN4SEjlGo3vEhTkfLsXAk4GD1Xpx/ejs3QC8wKU='; style-src 'unsafe-inline'; connect-src 'none'; base-uri 'none'; form-action 'none'; object-src 'none'"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#37b9bd"><title>Pompon Aventure V5 — Alpha 1.5.1 TEST</title><meta name="description" content="Pompon Aventure V5 : jeux éducatifs hors ligne pour la maternelle (petite, moyenne et grande section)."><style>:root{
   --ink:#263451;--muted:#65738f;--paper:#fffdf8;--cream:#fff3cb;--sky:#dff4ff;
   --turq:#37b9bd;--coral:#ff7c73;--honey:#f5c84b;--lilac:#b9a5ee;--green:#8bd49b;
   --edge:#e4c55e;--shadow:0 10px 28px rgba(38,52,81,.13);--radius:24px;
@@ -30,6 +30,8 @@ button,input,select{font:inherit}.hidden{display:none!important}.app-shell{max-w
 @media(max-width:700px){.hero{grid-template-columns:100px 1fr}.mascot{transform:scale(.76);transform-origin:left center;width:105px}.worlds{grid-template-columns:1fr}.world-card{min-height:auto}.find-scene{grid-template-columns:repeat(4,1fr)}.clock-number{transform:translate(-50%,-50%) rotate(var(--a)) translateY(-94px) rotate(calc(-1*var(--a)))} }
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{animation-duration:.001ms!important;animation-iteration-count:1!important;transition-duration:.001ms!important;transition-delay:0ms!important;scroll-behavior:auto!important}}
 .focus .decorative{display:none!important}.focus .world-card:hover{transform:none}
+.immersive .footer-note,.immersive .brand{display:none}.immersive .topbar{justify-content:flex-end}:fullscreen .footer-note{display:none}
+@media(max-width:420px){.top-actions{gap:5px}.icon-btn{width:44px;height:44px;font-size:20px}.brand{font-size:16px;gap:6px;min-width:0;overflow-wrap:anywhere;line-height:1.1}.brand-mark{width:32px;height:32px;border-radius:10px;font-size:16px}}
 .top-actions{display:flex;gap:8px;align-items:center}.audio-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:14px;margin:14px 0}.audio-grid input[type="range"]{width:100%;accent-color:var(--turq)}.voice-picker{margin:14px 0;padding:14px;border-radius:18px;background:#f7fafb;border:2px solid #e5eef0}.audio-help{font-size:13px;color:var(--muted);line-height:1.45}.voice-picker select{width:100%;padding:12px;border-radius:14px;border:2px solid #d6ddea;background:#fff}
 
 .v5-kicker{font-size:13px;font-weight:900;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
@@ -428,7 +430,7 @@ const KEY = 'pompon-aventure-v4-demo';
 
 const defaults = {
   profile: { name:'', age:5, section:'', character:'girl' },
-  settings: { focus:false, maxSessionMinutes:5, faith:true, parentPin:'', parentPinHash:null, voiceEnabled:true, effectsEnabled:true, musicEnabled:true, masterVolume:.9, voiceVolume:.95, effectsVolume:.7, musicVolume:.18, childVoiceId:'', adultVoiceId:'' },
+  settings: { focus:false, maxSessionMinutes:5, faith:true, parentPin:'', parentPinHash:null, voiceEnabled:true, effectsEnabled:true, musicEnabled:true, announceButtons:true, masterVolume:.9, voiceVolume:.95, effectsVolume:.7, musicVolume:.18, childVoiceId:'', adultVoiceId:'' },
   sessions: [],
   stars: {},
   academyUnlocked: 1,
@@ -477,6 +479,7 @@ function sanitizeSettings(raw){
     parentPin: typeof s.parentPin==='string' && /^\d{4,6}$/.test(s.parentPin)?s.parentPin:'',
     parentPinHash: pinHash,
     voiceEnabled: bool(s.voiceEnabled,d.voiceEnabled),
+    announceButtons: bool(s.announceButtons,d.announceButtons),
     effectsEnabled: bool(s.effectsEnabled,d.effectsEnabled),
     musicEnabled: bool(s.musicEnabled,d.musicEnabled),
     masterVolume: clampNumber(s.masterVolume,0,1,d.masterVolume),
@@ -779,15 +782,46 @@ function updateNativeVoiceList(retry=0){
     if(androidVoiceState==='initializing' && retry<7) setTimeout(()=>updateNativeVoiceList(retry+1),400);
   }).catch(()=>{androidVoiceState='engine-unavailable';refreshAudioDiagnostics();});
 }
+function frenchVoices(){
+  try{return ('speechSynthesis' in window?speechSynthesis.getVoices():[]).filter(v=>/^fr(?:-|_|$)/i.test(v.lang||''));}
+  catch{return [];}
+}
+const MALE_VOICE_PATTERN=/\b(paul|thomas|henri|guy|yannick|nicolas|daniel|r[ée]my|claude|jean|michel|alain|bernard|pierre|male|homme)\b/i;
+const FEMALE_VOICE_PATTERN=/\b(am[ée]lie|aur[ée]lie|julie|hortense|denise|c[ée]line|l[ée]a|chantal|sophie|mich[eè]le|florence|virginie|audrey|marie|anne|claire|[ée]lise|aria|vivienne|[ée]lo[ïi]se|amanda|jenny|sabr[ie]na|google)\b/i;
+function voiceKey(v){return v?(v.voiceURI||v.name||''):'';}
+function voiceScore(v){
+  const name=String(v&&v.name||'');let score=0;
+  if(/natural|neural|premium/i.test(name))score+=60;
+  if(/google/i.test(name))score+=45;
+  if(/online/i.test(name))score+=15;
+  if(FEMALE_VOICE_PATTERN.test(name))score+=35;
+  if(MALE_VOICE_PATTERN.test(name))score-=60;
+  if(v&&v.localService===true)score+=8;
+  if(/espeak|compact/i.test(name))score-=40;
+  return score;
+}
+function sortVoices(list){return list.map((v,index)=>({v,index})).sort((a,b)=>voiceScore(b.v)-voiceScore(a.v)||a.index-b.index).map(x=>x.v);}
 function frVoices(){
-  if(nativeVoicePlugin())return nativeVoices;
-  try { return ('speechSynthesis' in window?speechSynthesis.getVoices():[]).filter(v=>(v.lang||'').toLowerCase().startsWith('fr') && v.localService===true); }
-  catch { return []; }
+  if(nativeVoicePlugin())return sortVoices(nativeVoices.slice());
+  return sortVoices(frenchVoices());
+}
+function voicesWhenOffline(list){
+  if(typeof navigator!=='undefined'&&navigator.onLine===false){
+    const local=list.filter(v=>v&&v.localService===true);
+    if(local.length)return local;
+  }
+  return list;
+}
+function pickAutomaticVoice(list,other){
+  const others=list.filter(v=>voiceKey(v)!==other);
+  const pool=others.length?others:list;
+  const feminine=pool.filter(v=>!MALE_VOICE_PATTERN.test(String(v&&v.name||'')));
+  return (feminine.length?feminine:pool)[0]||null;
 }
 function voiceOptions(selected){
-  return '<option value="">Automatique</option>'+frVoices().map(v=>{
-    const id=v.voiceURI||v.name;
-    return '<option value="'+esc(id)+'" '+(id===selected?'selected':'')+'>'+esc(v.name)+' • hors ligne</option>';
+  return '<option value="">Automatique (voix la plus naturelle)</option>'+frVoices().map(v=>{
+    const id=voiceKey(v);
+    return '<option value="'+esc(id)+'" '+(id===selected?'selected':'')+'>'+esc(v.name)+' • '+(v.localService===true?'hors ligne':'en ligne')+'</option>';
   }).join('');
 }
 function stopVoice(){
@@ -806,7 +840,7 @@ function refreshAudioDiagnostics(){
     ['Source de la voix',android?'Synthèse Android native':'Synthèse du navigateur'],
     ['Moteur Android',status || (android?'Prêt':'Sans objet')],
     ['AudioContext (effets)',audioDiagnostics.contextState],
-    ['Voix françaises hors ligne',String(frVoices().length)],
+    ['Voix françaises',(()=>{const list=frVoices();const local=list.filter(v=>v.localService===true).length;return list.length+' ('+local+' hors ligne)';})()],
     ['Dernier test voix',audioDiagnostics.lastVoiceStatus+(audioDiagnostics.lastVoiceName?' ('+audioDiagnostics.lastVoiceName+')':'')],
     ['Dernier test effets',audioDiagnostics.lastEffectStatus]
   ];
@@ -842,26 +876,42 @@ function speak(text,role='child'){
     return false;
   }
   try{
-    const voices=frVoices();
-    const voice=voices.find(v=>(v.voiceURI||v.name)===wanted)||voices.find(v=>(v.voiceURI||v.name)!==other)||voices[0];
+    const all=frVoices();
+    const offline=typeof navigator!=='undefined'&&navigator.onLine===false;
+    const wantedVoice=wanted?all.find(v=>voiceKey(v)===wanted)||null:null;
+    const explicit=wantedVoice&&(!offline||wantedVoice.localService===true)?wantedVoice:null;
+    const pool=offline?voicesWhenOffline(all):all;
+    const voice=explicit||pickAutomaticVoice(pool,other);
     if(!voice){
-      audioDiagnostics.lastVoiceStatus='Aucune voix française hors ligne du navigateur';
+      audioDiagnostics.lastVoiceStatus='Aucune voix française disponible dans le navigateur';
       refreshAudioDiagnostics();
       return false;
     }
-    speechSynthesis.cancel();
-    const u=new SpeechSynthesisUtterance(text);
-    u.lang=voice.lang||'fr-FR';
-    u.voice=voice;
-    u.rate=role==='adult'?.86:.94;
-    u.pitch=role==='adult'?.96:1.28;
-    u.volume=volume;
-    audioDiagnostics.lastVoiceName=voice.name;
-    audioDiagnostics.lastVoiceStatus='Lecture demandée au navigateur';
-    u.onstart=()=>{if(serial===voiceRequestSerial){audioDiagnostics.lastVoiceStatus='Lecture en cours';refreshAudioDiagnostics();}};
-    u.onend=()=>{if(serial===voiceRequestSerial){audioDiagnostics.lastVoiceStatus='Lecture terminée (moteur)';refreshAudioDiagnostics();}};
-    u.onerror=e=>{if(serial===voiceRequestSerial){audioDiagnostics.lastVoiceStatus='Échec de la synthèse du navigateur';audioDiagnostics.lastVoiceError=e?.error||'';refreshAudioDiagnostics();}};
-    speechSynthesis.speak(u);
+    const launch=(chosen,allowFallback)=>{
+      speechSynthesis.cancel();
+      const u=new SpeechSynthesisUtterance(text);
+      u.lang=chosen.lang||'fr-FR';
+      u.voice=chosen;
+      u.rate=role==='adult'?.86:.96;
+      u.pitch=role==='adult'?.94:1.06;
+      u.volume=volume;
+      audioDiagnostics.lastVoiceName=chosen.name;
+      audioDiagnostics.lastVoiceStatus='Lecture demandée au navigateur';
+      u.onstart=()=>{if(serial===voiceRequestSerial){audioDiagnostics.lastVoiceStatus='Lecture en cours';refreshAudioDiagnostics();}};
+      u.onend=()=>{if(serial===voiceRequestSerial){audioDiagnostics.lastVoiceStatus='Lecture terminée (moteur)';refreshAudioDiagnostics();}};
+      u.onerror=e=>{
+        if(serial!==voiceRequestSerial)return;
+        if(allowFallback&&chosen.localService!==true){
+          const local=pool.find(v=>v.localService===true&&!MALE_VOICE_PATTERN.test(String(v.name||'')))||pool.find(v=>v.localService===true);
+          if(local&&voiceKey(local)!==voiceKey(chosen)){launch(local,false);return;}
+        }
+        audioDiagnostics.lastVoiceStatus='Échec de la synthèse du navigateur';
+        audioDiagnostics.lastVoiceError=e?.error||'';
+        refreshAudioDiagnostics();
+      };
+      speechSynthesis.speak(u);
+    };
+    launch(voice,!explicit);
     refreshAudioDiagnostics();
     return true;
   }catch{
@@ -883,23 +933,106 @@ function installAudioUnlock(){
   });
   window.addEventListener('pageshow',unlock);
 }
-function ensureAudio(){try{if(!audioCtx){const C=window.AudioContext||window.webkitAudioContext;if(C){audioCtx=new C();audioLog('context-created',audioCtx.state)}}if(audioCtx?.state==='suspended'){audioCtx.resume().then(()=>{audioLog('context-resumed',audioCtx.state);refreshAudioDiagnostics();syncMusic()}).catch(e=>{audioDiagnostics.lastError=String(e?.message||e);audioLog('context-resume-error',audioDiagnostics.lastError);refreshAudioDiagnostics()})}else syncMusic();refreshAudioDiagnostics()}catch(e){audioDiagnostics.lastError=String(e?.message||e);audioLog('context-error',audioDiagnostics.lastError);refreshAudioDiagnostics()}return audioCtx}
+function ensureAudio(){try{if(!audioCtx||audioCtx.state==='closed'){const C=window.AudioContext||window.webkitAudioContext;if(C){audioCtx=new C();audioLog('context-created',audioCtx.state)}}if(audioCtx?.state==='suspended'){audioCtx.resume().then(()=>{audioLog('context-resumed',audioCtx.state);refreshAudioDiagnostics();syncMusic()}).catch(e=>{audioDiagnostics.lastError=String(e?.message||e);audioLog('context-resume-error',audioDiagnostics.lastError);refreshAudioDiagnostics()})}else syncMusic();refreshAudioDiagnostics()}catch(e){audioDiagnostics.lastError=String(e?.message||e);audioLog('context-error',audioDiagnostics.lastError);refreshAudioDiagnostics()}return audioCtx}
 function playTone(freq,d=.2,vol=.1,type='sine',delay=0){const c=ensureAudio();if(!c||c.state!=='running'){audioDiagnostics.lastEffectStatus='AudioContext indisponible';refreshAudioDiagnostics();return false}try{const o=c.createOscillator(),g=c.createGain(),t=c.currentTime+delay;o.frequency.value=freq;o.type=type;g.gain.setValueAtTime(Math.max(.0001,vol),t);g.gain.exponentialRampToValueAtTime(.0001,t+d);o.connect(g).connect(c.destination);o.start(t);o.stop(t+d+.03);audioDiagnostics.lastEffectStatus='OK';audioDiagnostics.lastError='';refreshAudioDiagnostics();return true}catch(e){audioDiagnostics.lastEffectStatus='Échec';audioDiagnostics.lastError=String(e?.message||e);audioLog('effect-error',audioDiagnostics.lastError);refreshAudioDiagnostics();return false}}
 function fx(name='tap'){if(!state.settings.effectsEnabled){audioDiagnostics.lastEffectStatus='Effets désactivés';refreshAudioDiagnostics();return false}const v=(state.settings.masterVolume??.9)*(state.settings.effectsVolume??.7)*.15;const seq={tap:[[520,.08,0]],success:[[523,.18,0],[659,.18,.12],[784,.26,.24]],retry:[[392,.16,0],[349,.22,.13]],pair:[[659,.12,0],[880,.22,.11]],star:[[523,.15,0],[659,.15,.1],[784,.15,.2],[1047,.34,.3]],calm:[[392,.5,0],[330,.7,.38]]}[name]||[[520,.08,0]];let ok=true;seq.forEach(([f,d,x])=>{ok=playTone(f,d,Math.max(.01,v),name==='retry'?'triangle':'sine',x)&&ok});return ok}
 function syncMusic(){if(document.visibilityState==='hidden'||!state.settings.musicEnabled||state.settings.focus||!(state.settings.masterVolume>0)){if(musicTimer)clearInterval(musicTimer);musicTimer=null;return}if(!audioCtx||audioCtx.state!=='running'||musicTimer)return;const notes=[261.63,329.63,392,329.63,293.66,349.23,440,349.23];const play=()=>{if(!state.settings.musicEnabled||state.settings.focus)return syncMusic();const v=state.settings.masterVolume*state.settings.musicVolume*.065;playTone(notes[musicStep++%notes.length],1.8,Math.max(.002,v))};play();musicTimer=setInterval(play,2200)}
 installAudioUnlock();
+function suspendPageAudio(){
+  stopVoice();
+  if(musicTimer){clearInterval(musicTimer);musicTimer=null;}
+  const ctx=audioCtx;
+  audioCtx=null;
+  if(ctx&&ctx.state!=='closed'){
+    try{
+      const pending=typeof ctx.close==='function'?ctx.close():(typeof ctx.suspend==='function'?ctx.suspend():null);
+      if(pending&&typeof pending.catch==='function')pending.catch(()=>{});
+    }catch{}
+  }
+  refreshAudioDiagnostics();
+}
+function handlePageHide(event){
+  suspendPageAudio();
+  if(event&&event.persisted)return;
+  clearTimeout(sessionTimer);sessionTimer=null;clearGameTimers();gameRunId++;
+}
+window.addEventListener('pagehide',handlePageHide);
+window.addEventListener('beforeunload',suspendPageAudio);
+
+let lastPointerAt=0;
+['pointerdown','mousedown','touchstart'].forEach(ev=>document.addEventListener(ev,()=>{lastPointerAt=Date.now();},{capture:true,passive:true}));
+const NO_ANNOUNCE_BUTTON_IDS=new Set(['repeatPrompt','repeatWelcome','parentBtn']);
+function buttonSpeechLabel(el){
+  if(!el||typeof el.getAttribute!=='function')return '';
+  return String(el.getAttribute('aria-label')||el.innerText||el.textContent||'').replace(/\s+/g,' ').trim().slice(0,120);
+}
+function shouldAnnounceButton(el){
+  if(!state.settings.announceButtons||!state.settings.voiceEnabled)return false;
+  if(!el||el.tagName!=='BUTTON'||el.disabled||el.getAttribute('aria-hidden')==='true')return false;
+  if(el.closest('[hidden]'))return false;
+  if(NO_ANNOUNCE_BUTTON_IDS.has(el.id))return false;
+  if(screen==='parent')return false;
+  if(el.closest('[data-parent-gate]'))return false;
+  return true;
+}
+document.addEventListener('focusin',event=>{
+  const el=event.target;
+  if(!shouldAnnounceButton(el))return;
+  if(Date.now()-lastPointerAt<700)return;
+  const label=buttonSpeechLabel(el);
+  if(label)speak(label,'child');
+});
+
+let immersiveMode=false;
+function nativeFullscreenElement(){return document.fullscreenElement||document.webkitFullscreenElement||null;}
+function syncFullscreenButton(){
+  const isFull=!!nativeFullscreenElement();
+  if(isFull)immersiveMode=false;
+  app.classList.toggle('immersive',immersiveMode&&!isFull);
+  const btn=document.querySelector('#fullscreenBtn');
+  if(btn){
+    const active=isFull||immersiveMode;
+    btn.setAttribute('aria-label',active?'Quitter le plein écran':'Passer en plein écran');
+    btn.setAttribute('aria-pressed',String(active));
+    btn.textContent=active?'🗗':'⛶';
+  }
+}
+function toggleFullscreen(){
+  if(nativeFullscreenElement()){
+    try{const exit=document.exitFullscreen||document.webkitExitFullscreen;const pending=exit&&exit.call(document);if(pending&&typeof pending.catch==='function')pending.catch(()=>{});}catch{}
+    return;
+  }
+  if(immersiveMode){immersiveMode=false;syncFullscreenButton();return;}
+  const root=document.documentElement;
+  const request=root.requestFullscreen||root.webkitRequestFullscreen;
+  if(request){
+    try{
+      const result=request.call(root);
+      if(result&&typeof result.then==='function'){
+        result.then(()=>syncFullscreenButton()).catch(()=>{immersiveMode=true;syncFullscreenButton();});
+      }
+      syncFullscreenButton();
+      return;
+    }catch{}
+  }
+  immersiveMode=true;
+  syncFullscreenButton();
+}
+['fullscreenchange','webkitfullscreenchange'].forEach(ev=>document.addEventListener(ev,()=>syncFullscreenButton()));
 if('speechSynthesis' in window){try{speechSynthesis.onvoiceschanged=()=>{audioLog('voices-changed',frVoices().length);refreshAudioDiagnostics()}}catch{}}
 
 function mascot(){return `<div class="mascot" role="img" aria-label="Pompon le lapin"><div class="ear left"></div><div class="ear right"></div><div class="rabbit-head"><i class="eye left"></i><i class="eye right"></i><i class="cheek left"></i><i class="cheek right"></i><i class="nose"></i><i class="smile"></i></div><div class="bow">🎀</div><div class="pencil">✏️</div></div>`}
 function shell(content){
-  app.className=state.settings.focus?'focus':'';
+  app.classList.toggle('focus',!!state.settings.focus);
   const soundOn=state.settings.masterVolume>0;
   const audioIcon=soundOn?'🔊':'🔇';
   const audioLabel=soundOn?'Couper le son':'Rétablir le son';
-  app.innerHTML=`<main class="app-shell"><header class="topbar"><button type="button" class="icon-btn" id="homeBtn" aria-label="Accueil">🏠</button><div class="brand"><span class="brand-mark" aria-hidden="true">P</span> Pompon Aventure V5</div><div class="top-actions"><button type="button" class="icon-btn" id="audioBtn" aria-label="${audioLabel}">${audioIcon}</button><button type="button" class="icon-btn" id="parentBtn" aria-label="Espace parent">⚙️</button></div></header>${content}<div class="footer-note">Sans publicité • Données locales • Pensée pour fonctionner hors connexion • V5 Alpha 1.5.1 TEST</div></main>`;
+  app.innerHTML=`<main class="app-shell"><header class="topbar"><button type="button" class="icon-btn" id="homeBtn" aria-label="Accueil">🏠</button><div class="brand"><span class="brand-mark" aria-hidden="true">P</span> Pompon Aventure V5</div><div class="top-actions"><button type="button" class="icon-btn" id="fullscreenBtn" aria-label="Passer en plein écran" aria-pressed="false">⛶</button><button type="button" class="icon-btn" id="audioBtn" aria-label="${audioLabel}">${audioIcon}</button><button type="button" class="icon-btn" id="parentBtn" aria-label="Espace parent">⚙️</button></div></header>${content}<div class="footer-note">Sans publicité • Données locales • Pensée pour fonctionner hors connexion • V5 Alpha 1.5.1 TEST</div></main>`;
   addListener(document.querySelector('#homeBtn'), 'click', ()=>{ensureAudio();fx('tap');go('home')});
   addListener(document.querySelector('#parentBtn'), 'click', ()=>{ensureAudio();fx('tap');openParentGate()});
   addListener(document.querySelector('#audioBtn'), 'click', ()=>{ensureAudio();state.settings.masterVolume=state.settings.masterVolume>0?0:.9;persist();syncMusic();render()});
+  addListener(document.querySelector('#fullscreenBtn'), 'click', ()=>{ensureAudio();fx('tap');toggleFullscreen();});
+  syncFullscreenButton();
 }
 function go(next){stopVoice();clearTimeout(sessionTimer);sessionTimer=null;clearGameTimers();gameRunId++;queryAll('.modal[data-app-modal]').forEach(m=>{const release=m.__release;if(typeof release==='function')release();m.remove()});screen=next;game=null;render();}
 
@@ -1489,6 +1622,7 @@ function openParentGate(){
   stopVoice();
   const m=document.createElement('div');
   m.className='modal';
+  m.dataset.parentGate='1';
   const hasPin=!!(state.settings.parentPinHash||state.settings.parentPin);
   const a=12+Math.floor(Math.random()*8),b=12+Math.floor(Math.random()*8);
   m.innerHTML='<div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="gateTitle"><h2 id="gateTitle">🔐 Espace parent</h2><p>'+
@@ -1531,7 +1665,7 @@ function openParentGate(){
 function renderParent(){
   const totalSeconds=state.sessions.reduce((n,s)=>n+(s.durationSeconds||0),0);const today=new Date().toISOString().slice(0,10);const todaySessions=state.sessions.filter(s=>s.date.slice(0,10)===today);const skills=[...new Set(state.sessions.map(s=>s.skill))];
   shell(`<section class="panel"><h2>👨‍👩‍👧 Espace parent</h2><div class="stats"><div class="stat"><span>Sessions</span><b>${state.sessions.length}</b></div><div class="stat"><span>Aujourd’hui</span><b>${todaySessions.length}</b></div><div class="stat"><span>Temps total</span><b>${formatDuration(totalSeconds)}</b></div><div class="stat"><span>Étoiles</span><b>${Object.values(state.stars).reduce((a,b)=>a+b,0)}</b></div></div></section>
-  <section class="panel"><h3>Profil & réglages</h3><div class="form-grid"><label class="field">Prénom<input id="pName" value="${esc(state.profile.name)}" maxlength="20"></label><label class="field">Personnage<select id="pCharacter"><option value="girl" ${state.profile.character==='girl'?'selected':''}>Fille</option><option value="boy" ${state.profile.character==='boy'?'selected':''}>Garçon</option><option value="girl-medium" ${state.profile.character==='girl-medium'?'selected':''}>Fille — teint mat</option><option value="boy-medium" ${state.profile.character==='boy-medium'?'selected':''}>Garçon — teint mat</option></select></label><label class="field">Classe<select id="pSection">${Object.values(SECTIONS).map(s=>`<option value="${s.id}" ${s.id===profileSection()?'selected':''}>${s.emoji} ${s.label} (${s.range})</option>`).join('')}</select></label><label class="field">Durée max. d’une session<select id="pTime">${[3,5,10,0].map(n=>`<option value="${n}" ${n===state.settings.maxSessionMinutes?'selected':''}>${n?`${n} minutes`:'Libre'}</option>`).join('')}</select></label><label class="field">Nouveau PIN parental<input id="pPin" type="password" inputmode="numeric" autocomplete="new-password" maxlength="6" placeholder="4 à 6 chiffres (facultatif)"><small>Conseillé pour protéger l’espace parent. Vide : ne rien changer.</small></label></div><label class="switch"><span><b>Mode concentration</b><br><small>Moins d’animations, séquences plus courtes.</small></span><input id="pFocus" type="checkbox" ${state.settings.focus?'checked':''}></label><label class="switch"><span><b>Voix et consignes</b><br><small>Pompon : profil enfantin • Narrateur : adulte doux.</small></span><input id="pVoice" type="checkbox" ${state.settings.voiceEnabled?'checked':''}></label><label class="switch"><span><b>Effets sonores</b></span><input id="pEffects" type="checkbox" ${state.settings.effectsEnabled?'checked':''}></label><label class="switch"><span><b>Musique douce</b><br><small>Coupée automatiquement en mode concentration.</small></span><input id="pMusic" type="checkbox" ${state.settings.musicEnabled?'checked':''}></label><div class="audio-grid"><label class="field">Volume général<input id="pMasterVolume" type="range" min="0" max="1" step=".05" value="${state.settings.masterVolume}"></label><label class="field">Voix<input id="pVoiceVolume" type="range" min="0" max="1" step=".05" value="${state.settings.voiceVolume}"></label><label class="field">Effets<input id="pEffectsVolume" type="range" min="0" max="1" step=".05" value="${state.settings.effectsVolume}"></label><label class="field">Musique<input id="pMusicVolume" type="range" min="0" max=".5" step=".02" value="${state.settings.musicVolume}"></label></div><div class="voice-picker" id="voicePicker"></div><div class="panel" style="margin-top:14px;background:#f7fbff"><h4 style="margin-top:0">🔊 Diagnostic audio Android</h4><p id="audioDiagnosticText" class="audio-help" role="status" aria-live="polite">Diagnostic en attente…</p><div class="toolbar"><button type="button" class="secondary" id="testEffectAudio">♪ Tester les effets</button><button type="button" class="secondary" id="resumeAudio">↻ Réinitialiser l’audio</button></div><p class="audio-help">Sur Android, seules les voix françaises locales sont proposées. Le moteur peut signaler une lecture terminée sans confirmer qu’elle était audible. Les effets se testent séparément.</p></div><label class="switch"><span><b>Univers chrétien</b><br><small>Histoires facultatives, sans score religieux.</small></span><input id="pFaith" type="checkbox" ${state.settings.faith?'checked':''}></label><div class="toolbar"><button type="button" class="primary" id="saveParent">Enregistrer</button></div><p id="parentSaveStatus" role="status"></p></section>
+  <section class="panel"><h3>Profil & réglages</h3><div class="form-grid"><label class="field">Prénom<input id="pName" value="${esc(state.profile.name)}" maxlength="20"></label><label class="field">Personnage<select id="pCharacter"><option value="girl" ${state.profile.character==='girl'?'selected':''}>Fille</option><option value="boy" ${state.profile.character==='boy'?'selected':''}>Garçon</option><option value="girl-medium" ${state.profile.character==='girl-medium'?'selected':''}>Fille — teint mat</option><option value="boy-medium" ${state.profile.character==='boy-medium'?'selected':''}>Garçon — teint mat</option></select></label><label class="field">Classe<select id="pSection">${Object.values(SECTIONS).map(s=>`<option value="${s.id}" ${s.id===profileSection()?'selected':''}>${s.emoji} ${s.label} (${s.range})</option>`).join('')}</select></label><label class="field">Durée max. d’une session<select id="pTime">${[3,5,10,0].map(n=>`<option value="${n}" ${n===state.settings.maxSessionMinutes?'selected':''}>${n?`${n} minutes`:'Libre'}</option>`).join('')}</select></label><label class="field">Nouveau PIN parental<input id="pPin" type="password" inputmode="numeric" autocomplete="new-password" maxlength="6" placeholder="4 à 6 chiffres (facultatif)"><small>Conseillé pour protéger l’espace parent. Vide : ne rien changer.</small></label></div><label class="switch"><span><b>Mode concentration</b><br><small>Moins d’animations, séquences plus courtes.</small></span><input id="pFocus" type="checkbox" ${state.settings.focus?'checked':''}></label><label class="switch"><span><b>Voix et consignes</b><br><small>Pompon : profil enfantin • Narrateur : adulte doux.</small></span><input id="pVoice" type="checkbox" ${state.settings.voiceEnabled?'checked':''}></label><label class="switch"><span><b>Annoncer les boutons</b><br><small>Lit le nom du bouton sélectionné au clavier (sauf Réécouter et espace parent).</small></span><input id="pAnnounce" type="checkbox" ${state.settings.announceButtons?'checked':''}></label><label class="switch"><span><b>Effets sonores</b></span><input id="pEffects" type="checkbox" ${state.settings.effectsEnabled?'checked':''}></label><label class="switch"><span><b>Musique douce</b><br><small>Coupée automatiquement en mode concentration.</small></span><input id="pMusic" type="checkbox" ${state.settings.musicEnabled?'checked':''}></label><div class="audio-grid"><label class="field">Volume général<input id="pMasterVolume" type="range" min="0" max="1" step=".05" value="${state.settings.masterVolume}"></label><label class="field">Voix<input id="pVoiceVolume" type="range" min="0" max="1" step=".05" value="${state.settings.voiceVolume}"></label><label class="field">Effets<input id="pEffectsVolume" type="range" min="0" max="1" step=".05" value="${state.settings.effectsVolume}"></label><label class="field">Musique<input id="pMusicVolume" type="range" min="0" max=".5" step=".02" value="${state.settings.musicVolume}"></label></div><div class="voice-picker" id="voicePicker"></div><div class="panel" style="margin-top:14px;background:#f7fbff"><h4 style="margin-top:0">🔊 Diagnostic audio Android</h4><p id="audioDiagnosticText" class="audio-help" role="status" aria-live="polite">Diagnostic en attente…</p><div class="toolbar"><button type="button" class="secondary" id="testEffectAudio">♪ Tester les effets</button><button type="button" class="secondary" id="resumeAudio">↻ Réinitialiser l’audio</button></div><p class="audio-help">Dans le navigateur, Pompon choisit la voix française la plus naturelle (en ligne si disponible) puis se rabat sur une voix hors ligne. Sur Android, seules les voix françaises locales sont proposées. Le moteur peut signaler une lecture terminée sans confirmer qu’elle était audible. Les effets se testent séparément.</p></div><label class="switch"><span><b>Univers chrétien</b><br><small>Histoires facultatives, sans score religieux.</small></span><input id="pFaith" type="checkbox" ${state.settings.faith?'checked':''}></label><div class="toolbar"><button type="button" class="primary" id="saveParent">Enregistrer</button></div><p id="parentSaveStatus" role="status"></p></section>
   <section class="panel"><h3>Progression par compétence</h3><div class="skills">${skills.length?skills.map(sk=>{const x=aggregateSkill(state.sessions,sk);return `<div class="skill-row"><span><b>${esc(sk)}</b><small style="display:block;color:var(--muted)">${x.correct}/${x.attempts} réponses</small></span><strong>${x.mastery}</strong></div>`}).join(''):'<p>Aucune session enregistrée pour le moment.</p>'}</div></section>
   <section class="panel"><h3>Progression Attention & fonctions exécutives</h3><div class="skills">${[...cognitiveTypes].map(t=>{const m=masteryFor(t);return `<div class="skill-row"><span><b>${gameLabels[t]}</b><small style="display:block;color:var(--muted)">Deux réussites valident chaque niveau</small></span><strong>Niv. ${m.level}/20 ${m.champion?'🏆':m.successes?'⭐☆':'☆☆'}</strong></div>`}).join('')}</div><p class="world-note">Ce tableau décrit uniquement la progression dans les activités de l’application. Il ne constitue pas un diagnostic.</p></section><section class="panel"><h3>Données locales</h3><p>Les résultats restent sur cet appareil dans cette version.</p><div class="toolbar"><button type="button" class="danger" id="resetAll">Réinitialiser toutes les données</button></div></section>`);
   const vp=document.querySelector('#voicePicker');if(vp){const opts=voiceOptions;vp.innerHTML=`<div class="form-grid"><label class="field">Voix de Pompon<select id="pChildVoice">${opts(state.settings.childVoiceId)}</select></label><label class="field">Voix du narrateur<select id="pAdultVoice">${opts(state.settings.adultVoiceId)}</select></label></div><div class="toolbar"><button type="button" class="secondary" id="testChildVoice">▶ Tester Pompon</button><button type="button" class="secondary" id="testAdultVoice">▶ Tester le narrateur</button></div><p class="audio-help">Si une seule voix française est installée, les profils restent différenciés par le débit et la hauteur.</p>`;addListener(document.querySelector('#testChildVoice'), 'click', ()=>{ensureAudio();const old=state.settings.childVoiceId;state.settings.childVoiceId=document.querySelector('#pChildVoice').value;speak('Coucou ! Je suis Pompon. On apprend ensemble ?','child');state.settings.childVoiceId=old});addListener(document.querySelector('#testAdultVoice'), 'click', ()=>{ensureAudio();const old=state.settings.adultVoiceId;state.settings.adultVoiceId=document.querySelector('#pAdultVoice').value;speak('Bienvenue. Je vais raconter cette histoire doucement, à ton rythme.','adult');state.settings.adultVoiceId=old});}
@@ -1557,7 +1691,7 @@ function renderParent(){
         age:SECTIONS[chosenSection]?SECTIONS[chosenSection].age:state.profile.age});
       const changedSettings=sanitizeSettings({...state.settings,
         maxSessionMinutes:Number(byId('pTime').value),focus:byId('pFocus').checked,
-        voiceEnabled:byId('pVoice').checked,effectsEnabled:byId('pEffects').checked,musicEnabled:byId('pMusic').checked,
+        voiceEnabled:byId('pVoice').checked,announceButtons:byId('pAnnounce').checked,effectsEnabled:byId('pEffects').checked,musicEnabled:byId('pMusic').checked,
         masterVolume:Number(byId('pMasterVolume').value),voiceVolume:Number(byId('pVoiceVolume').value),
         effectsVolume:Number(byId('pEffectsVolume').value),musicVolume:Number(byId('pMusicVolume').value),
         childVoiceId:byId('pChildVoice').value,adultVoiceId:byId('pAdultVoice').value,faith:byId('pFaith').checked,
