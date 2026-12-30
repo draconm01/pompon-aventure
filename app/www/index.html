@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="fr"><head><meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-y0pA2pLqZLTX1PBH051y0D+vv0LO4nJWOsDIblTZE0Q=' 'sha256-cGhaXotP7Mfc0jmQDjoGLn0irSPgo9xr/mZ6UGhlot8='; style-src 'unsafe-inline'; connect-src 'none'; base-uri 'none'; form-action 'none'; object-src 'none'"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#37b9bd"><title>Pompon Aventure V5 — Alpha 1.5.1 TEST</title><style>:root{
+<html lang="fr"><head><meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-y0pA2pLqZLTX1PBH051y0D+vv0LO4nJWOsDIblTZE0Q=' 'sha256-9/hACEep3lHvhWn3HsqiZdvpw1w1+fNhAyQhDtBUqgQ='; style-src 'unsafe-inline'; connect-src 'none'; base-uri 'none'; form-action 'none'; object-src 'none'"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#37b9bd"><title>Pompon Aventure V5 — Alpha 1.5.1 TEST</title><meta name="description" content="Pompon Aventure V5 : jeux éducatifs hors ligne pour la maternelle (petite, moyenne et grande section)."><style>:root{
   --ink:#263451;--muted:#65738f;--paper:#fffdf8;--cream:#fff3cb;--sky:#dff4ff;
   --turq:#37b9bd;--coral:#ff7c73;--honey:#f5c84b;--lilac:#b9a5ee;--green:#8bd49b;
   --edge:#e4c55e;--shadow:0 10px 28px rgba(38,52,81,.13);--radius:24px;
@@ -28,7 +28,7 @@ button,input,select{font:inherit}.hidden{display:none!important}.app-shell{max-w
 .form-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px}.field{display:flex;flex-direction:column;gap:6px;font-weight:800}.field input,.field select{padding:12px;border-radius:14px;border:2px solid #d6ddea;background:#fff}.switch{display:flex;align-items:center;justify-content:space-between;padding:12px 0;gap:12px}.switch input{width:24px;height:24px}.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(145px,1fr));gap:10px}.stat{background:#f7f9fc;border-radius:18px;padding:14px}.stat b{font-size:24px;display:block}.skills{display:grid;gap:8px}.skill-row{display:grid;grid-template-columns:1fr auto;gap:8px;background:#fafafa;border-radius:14px;padding:10px 12px}.academy{display:grid;gap:9px}.step{display:grid;grid-template-columns:46px 1fr auto;gap:10px;align-items:center;border:0;background:#fff;border-radius:17px;padding:11px;text-align:left;box-shadow:0 4px 12px rgba(38,52,81,.06)}.step.locked{opacity:.45}.step-num{width:40px;height:40px;border-radius:50%;background:var(--honey);display:grid;place-items:center;font-weight:900}.stars{letter-spacing:2px}
 .modal{position:fixed;inset:0;background:rgba(27,36,57,.55);display:flex;align-items:flex-start;justify-content:center;padding:18px;z-index:20;overflow-y:auto;-webkit-overflow-scrolling:touch}.modal-card{background:#fff;border-radius:28px;padding:22px;max-width:520px;width:100%;margin:auto 0;box-shadow:0 22px 60px rgba(0,0,0,.25)}.modal-card h2{margin-top:0}.footer-note{text-align:center;color:var(--muted);font-size:13px;margin:28px 0}
 @media(max-width:700px){.hero{grid-template-columns:100px 1fr}.mascot{transform:scale(.76);transform-origin:left center;width:105px}.worlds{grid-template-columns:1fr}.world-card{min-height:auto}.find-scene{grid-template-columns:repeat(4,1fr)}.clock-number{transform:translate(-50%,-50%) rotate(var(--a)) translateY(-94px) rotate(calc(-1*var(--a)))} }
-@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation-duration:.001ms!important;animation-iteration-count:1!important;scroll-behavior:auto!important}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation-duration:.001ms!important;animation-iteration-count:1!important;transition-duration:.001ms!important;transition-delay:0ms!important;scroll-behavior:auto!important}}
 .focus .decorative{display:none!important}.focus .world-card:hover{transform:none}
 .top-actions{display:flex;gap:8px;align-items:center}.audio-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:14px;margin:14px 0}.audio-grid input[type="range"]{width:100%;accent-color:var(--turq)}.voice-picker{margin:14px 0;padding:14px;border-radius:18px;background:#f7fafb;border:2px solid #e5eef0}.audio-help{font-size:13px;color:var(--muted);line-height:1.45}.voice-picker select{width:100%;padding:12px;border-radius:14px;border:2px solid #d6ddea;background:#fff}
 
@@ -170,7 +170,10 @@ button,input,select{font:inherit}.hidden{display:none!important}.app-shell{max-w
 .calc-op{font-size:34px;font-weight:900;color:var(--muted)}
 .section-sequence{max-width:760px}
 @media(max-width:420px){.compare-grid{gap:8px}.compare-option{padding:12px 6px;min-height:120px}.compare-item{font-size:24px}.section-tab{padding:8px 12px;font-size:15px}.section-choice{min-height:100px;padding:10px 4px}}
-</style></head><body><div id="localStorageNotice" class="storage-notice" role="status" hidden></div><div id="app"><p class="boot-notice">Chargement de Pompon…</p></div><script>(function () {
+button{cursor:pointer}button:disabled{cursor:not-allowed}
+:focus-visible{outline:3px solid #1f5fbf;outline-offset:3px}
+.word-help{min-height:44px}
+</style></head><body><noscript><p class="boot-notice">Pompon Aventure a besoin de JavaScript pour fonctionner. Active JavaScript dans ton navigateur puis recharge la page.</p></noscript><div id="localStorageNotice" class="storage-notice" role="status" hidden></div><div id="app"><p class="boot-notice">Chargement de Pompon…</p></div><script>(function () {
   var loaded = false;
   window.pomponBootReady = function () { loaded = true; };
   window.addEventListener('DOMContentLoaded', function () {
@@ -189,7 +192,9 @@ button,input,select{font:inherit}.hidden{display:none!important}.app-shell{max-w
     section.appendChild(body);
     app.appendChild(section);
   });
-})();</script><script>function shuffle(values, random = Math.random) {
+})();</script><script>(function () {
+'use strict';
+function shuffle(values, random = Math.random) {
   const out = [...values];
   for (let i = out.length - 1; i > 0; i--) {
     const j = Math.floor(random() * (i + 1));
@@ -413,6 +418,12 @@ const academySteps = Array.from({length:30}, (_, index) => {
   return { step, cycle, game, title: titles[game] };
 });
 
+const SECTIONS={
+  ps:{id:'ps',label:'Petite section',pick:'Petite section',abbr:'PS',emoji:'🐣',range:'3–4 ans',age:4,tagline:'J’apprends en jouant',desc:'Couleurs, formes, premiers nombres, animaux et grandeurs : des jeux courts et très visuels.'},
+  ms:{id:'ms',label:'Moyenne section',pick:'Moyenne section',abbr:'MS',emoji:'🐥',range:'4–5 ans',age:5,tagline:'Je reconnais et je compare',desc:'Compter jusqu’à 6, comparer des quantités, écouter les syllabes et trouver l’intrus.'},
+  gs:{id:'gs',label:'Grande section',pick:'Grande section',abbr:'GS',emoji:'🦉',range:'5–6 ans',age:6,tagline:'Je lis, je compte et je raisonne',desc:'Additions jusqu’à 10, lettres, syllabes, suites logiques et intrus.'}
+};
+
 const KEY = 'pompon-aventure-v4-demo';
 
 const defaults = {
@@ -435,6 +446,98 @@ function defaultsCopy() {
   // Defaults contain only JSON data, not functions, Dates, Maps or circular links.
   return typeof window.structuredClone==='function' ? window.structuredClone(defaults) : JSON.parse(JSON.stringify(defaults));
 }
+const CHARACTER_IDS = ['girl','boy','girl-medium','boy-medium'];
+const SESSION_MINUTE_OPTIONS = [3,5,10,0];
+const MAX_STORED_SESSIONS = 2000;
+function isRecord(value){ return !!value && typeof value==='object' && !Array.isArray(value); }
+function finiteNumber(value, fallback){ const n=Number(value); return Number.isFinite(n)?n:fallback; }
+function clampNumber(value, min, max, fallback){ return Math.min(max, Math.max(min, finiteNumber(value, fallback))); }
+function sanitizeProfile(raw){
+  const p=isRecord(raw)?raw:{};
+  const age=Number(p.age);
+  return {
+    name: typeof p.name==='string'?p.name.slice(0,20):defaults.profile.name,
+    age: Number.isFinite(age)?Math.min(8,Math.max(3,Math.round(age))):defaults.profile.age,
+    section: typeof p.section==='string' && SECTIONS[p.section]?p.section:'',
+    character: CHARACTER_IDS.includes(p.character)?p.character:defaults.profile.character
+  };
+}
+function sanitizeSettings(raw){
+  const s=isRecord(raw)?raw:{};
+  const d=defaults.settings;
+  const bool=(value,fallback)=>typeof value==='boolean'?value:fallback;
+  const record=s.parentPinHash;
+  const pinHash=isRecord(record) && record.version===1 && typeof record.salt==='string' && /^[0-9a-f]{32}$/.test(record.salt) && typeof record.digest==='string' && /^[0-9a-f]{64}$/.test(record.digest)
+    ? {version:1,salt:record.salt,digest:record.digest} : null;
+  const minutes=Number(s.maxSessionMinutes);
+  return {
+    focus: bool(s.focus,d.focus),
+    maxSessionMinutes: SESSION_MINUTE_OPTIONS.includes(minutes)?minutes:d.maxSessionMinutes,
+    faith: bool(s.faith,d.faith),
+    parentPin: typeof s.parentPin==='string' && /^\d{4,6}$/.test(s.parentPin)?s.parentPin:'',
+    parentPinHash: pinHash,
+    voiceEnabled: bool(s.voiceEnabled,d.voiceEnabled),
+    effectsEnabled: bool(s.effectsEnabled,d.effectsEnabled),
+    musicEnabled: bool(s.musicEnabled,d.musicEnabled),
+    masterVolume: clampNumber(s.masterVolume,0,1,d.masterVolume),
+    voiceVolume: clampNumber(s.voiceVolume,0,1,d.voiceVolume),
+    effectsVolume: clampNumber(s.effectsVolume,0,1,d.effectsVolume),
+    musicVolume: clampNumber(s.musicVolume,0,0.5,d.musicVolume),
+    childVoiceId: typeof s.childVoiceId==='string'?s.childVoiceId.slice(0,200):'',
+    adultVoiceId: typeof s.adultVoiceId==='string'?s.adultVoiceId.slice(0,200):''
+  };
+}
+function sanitizeSession(raw,index){
+  if(!isRecord(raw) || typeof raw.date!=='string' || typeof raw.skill!=='string') return null;
+  const step=Number.isInteger(raw.step) && raw.step>=1 && raw.step<=30?raw.step:null;
+  return {
+    id: typeof raw.id==='string' && raw.id?raw.id.slice(0,80):'session-'+index,
+    date: raw.date.slice(0,40),
+    game: typeof raw.game==='string'?raw.game.slice(0,60):'',
+    skill: raw.skill.slice(0,60),
+    correct: Math.max(0,Math.round(finiteNumber(raw.correct,0))),
+    attempts: Math.max(0,Math.round(finiteNumber(raw.attempts,0))),
+    hints: Math.max(0,Math.round(finiteNumber(raw.hints,0))),
+    assistedCorrect: Math.max(0,Math.round(finiteNumber(raw.assistedCorrect,0))),
+    maxHelpLevel: Math.max(0,Math.round(finiteNumber(raw.maxHelpLevel,0))),
+    durationSeconds: Math.max(0,Math.round(finiteNumber(raw.durationSeconds,0))),
+    stars: Math.min(3,Math.max(0,Math.round(finiteNumber(raw.stars,0)))),
+    step
+  };
+}
+function sanitizeStars(raw){
+  const out={};
+  if(!isRecord(raw)) return out;
+  Object.entries(raw).forEach(([key,value])=>{
+    if(/^[a-z0-9_-]{1,40}$/i.test(key) && Number.isFinite(Number(value))) out[key]=Math.min(3,Math.max(0,Math.round(Number(value))));
+  });
+  return out;
+}
+function sanitizeMastery(raw){
+  const out={};
+  if(!isRecord(raw)) return out;
+  Object.entries(raw).forEach(([key,value])=>{
+    if(!/^[a-z0-9_-]{1,40}$/i.test(key) || !isRecord(value)) return;
+    out[key]={level:Math.min(20,Math.max(1,Math.round(finiteNumber(value.level,1)))),successes:Math.min(1,Math.max(0,Math.round(finiteNumber(value.successes,0)))),champion:value.champion===true};
+  });
+  return out;
+}
+function sanitizeState(parsed){
+  const fresh=defaultsCopy();
+  if(!isRecord(parsed)) return fresh;
+  const sessions=Array.isArray(parsed.sessions)?parsed.sessions.map(sanitizeSession).filter(Boolean).slice(-MAX_STORED_SESSIONS):[];
+  const stickers=Array.isArray(parsed.stickers)?[...new Set(parsed.stickers.filter(x=>typeof x==='string').map(x=>x.slice(0,40)))].slice(0,100):[];
+  const unlocked=Math.round(finiteNumber(parsed.academyUnlocked,1));
+  return {
+    profile: sanitizeProfile(parsed.profile),
+    settings: sanitizeSettings(parsed.settings),
+    sessions,
+    stars: sanitizeStars(parsed.stars),
+    academyUnlocked: Math.min(30,Math.max(1,unlocked)),
+    stickers,
+    mastery: sanitizeMastery(parsed.mastery)
+  };
+}
 function loadState() {
   let raw;
   const fresh=defaultsCopy();
@@ -448,15 +551,7 @@ function loadState() {
   try {
     const parsed=JSON.parse(raw);
     if(!parsed || typeof parsed!=='object' || Array.isArray(parsed)) throw new Error('Profil invalide');
-    return {
-      ...fresh,...parsed,
-      profile:{...defaults.profile,...parsed.profile},
-      mastery:{...defaults.mastery,...(parsed.mastery||{})},
-      settings:{...defaults.settings,...parsed.settings},
-      stars:parsed.stars && typeof parsed.stars==='object' && !Array.isArray(parsed.stars)?parsed.stars:{},
-      stickers:Array.isArray(parsed.stickers)?parsed.stickers:[],
-      sessions:Array.isArray(parsed.sessions)?parsed.sessions.filter(s=>s && typeof s.date==='string' && typeof s.skill==='string'):[]
-    };
+    return sanitizeState(parsed);
   } catch {
     storageFault='Les données locales sont illisibles. Elles sont conservées sans être remplacées ; la nouvelle progression n’est pas enregistrée.';
     storageReadBlocked=true;
@@ -557,6 +652,27 @@ let screen = 'home';
 let game = null;
 let gameStartedAt = 0;
 let sessionTimer = null;
+let gameRunId = 0;
+const gameTimers = new Set();
+function addListener(target, type, handler, options) {
+  if (target) target.addEventListener(type, handler, options);
+  return target;
+}
+function query(selector, root = document) { return root.querySelector(selector); }
+function queryAll(selector, root = document) { return Array.from(root.querySelectorAll(selector)); }
+function gameDelay(callback, ms) {
+  const run = gameRunId;
+  const id = setTimeout(() => {
+    gameTimers.delete(id);
+    if (run === gameRunId) callback();
+  }, ms);
+  gameTimers.add(id);
+  return id;
+}
+function clearGameTimers() {
+  gameTimers.forEach(id => clearTimeout(id));
+  gameTimers.clear();
+}
 
 const gameLabels = {
   letters:'Sons & syllabes', first_sound:'Le premier son', same_start:'Même départ', rhymes:'Les rimes', listen_words:'Écoute et trouve', writing:'Écriture', candies:'Nombres', clock:'Lire l’heure',
@@ -580,6 +696,44 @@ function levelRibbon(type){if(!cognitiveTypes.has(type))return '';const m=master
 
 function persist(){ return saveState(state); }
 function esc(s=''){return String(s).replace(/[&<>'"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;","'":"&#39;",'"':'&quot;'}[c]));}
+const EMOJI_NAMES = {
+  '🍎':'pomme','🍐':'poire','🍌':'banane','🍇':'raisin','🍓':'fraise','🥕':'carotte','🌼':'fleur','🌸':'fleur de cerisier','🌻':'tournesol','🍀':'trèfle',
+  '🦋':'papillon','🐞':'coccinelle','🐝':'abeille','🐟':'poisson','🐬':'dauphin','🦈':'requin','🐘':'éléphant','🦒':'girafe','🐒':'singe','🐄':'vache','🐑':'mouton','🐔':'poule','🦁':'lion',
+  '🚗':'voiture','🚌':'bus','🚲':'vélo','🚂':'train','⛵':'bateau','🚀':'fusée','🧸':'nounours','⚽':'ballon','🎈':'ballon de fête','📘':'livre','📕':'livre rouge',
+  '☂️':'parapluie','🧦':'chaussettes','🧢':'casquette','🥄':'cuillère','🪥':'brosse à dents','🐟 ':'poisson','🌳':'arbre','🏠':'maison',
+  '🐰':'lapin','⭐':'étoile','🌟':'étoile brillante','🎵':'note de musique','🐶':'chien','🐱':'chat','☁️':'nuage','🐦':'oiseau','🌞':'soleil','🪁':'cerf-volant','🐢':'tortue','🌈':'arc-en-ciel','🍭':'sucette',
+  '🔴':'rond rouge','🟡':'rond jaune','🔵':'rond bleu','🟢':'rond vert','🌙':'lune','☀️':'soleil','🧼':'savon','👐':'mains','💧':'goutte d’eau','👟':'chaussure','🚪':'porte','🥣':'bol','😋':'visage gourmand'
+};
+function emojiLabel(emoji) {
+  const key = String(emoji || '').replace(/\uFE0F/g, '');
+  return EMOJI_NAMES[key] || EMOJI_NAMES[String(emoji)] || 'image';
+}
+const FOCUSABLE_SELECTOR = 'a[href], button:not([disabled]), input:not([disabled]), select:not([disabled]), textarea:not([disabled]), [tabindex]:not([tabindex="-1"])';
+function activateDialog(dialog, options = {}) {
+  const previous = document.activeElement;
+  const focusables = () => queryAll(FOCUSABLE_SELECTOR, dialog).filter(el => !el.hidden && el.offsetParent !== null);
+  const initial = options.initialFocus || focusables()[0] || dialog;
+  if (initial && typeof initial.focus === 'function') initial.focus();
+  const onKeyDown = event => {
+    if (event.key === 'Escape') {
+      event.preventDefault();
+      if (typeof options.onEscape === 'function') options.onEscape();
+      return;
+    }
+    if (event.key !== 'Tab') return;
+    const items = focusables();
+    if (!items.length) { event.preventDefault(); return; }
+    const first = items[0];
+    const last = items[items.length - 1];
+    if (event.shiftKey && document.activeElement === first) { event.preventDefault(); last.focus(); }
+    else if (!event.shiftKey && document.activeElement === last) { event.preventDefault(); first.focus(); }
+  };
+  document.addEventListener('keydown', onKeyDown, true);
+  return function release() {
+    document.removeEventListener('keydown', onKeyDown, true);
+    if (previous && previous.isConnected && typeof previous.focus === 'function') previous.focus();
+  };
+}
 let audioCtx=null,musicTimer=null,musicStep=0,audioUnlockInstalled=false;
 const audioDiagnostics={lastVoiceStatus:'Non testé',lastEffectStatus:'Non testé',lastError:'',lastVoiceError:'',lastVoiceName:'',contextState:'non initialisé'};
 function audioLog(event,detail=''){try{console.info('[PomponAudio]',event,detail)}catch{}}
@@ -736,15 +890,18 @@ function syncMusic(){if(document.visibilityState==='hidden'||!state.settings.mus
 installAudioUnlock();
 if('speechSynthesis' in window){try{speechSynthesis.onvoiceschanged=()=>{audioLog('voices-changed',frVoices().length);refreshAudioDiagnostics()}}catch{}}
 
-function mascot(){return `<div class="mascot" aria-label="Pompon le lapin"><div class="ear left"></div><div class="ear right"></div><div class="rabbit-head"><i class="eye left"></i><i class="eye right"></i><i class="cheek left"></i><i class="cheek right"></i><i class="nose"></i><i class="smile"></i></div><div class="bow">🎀</div><div class="pencil">✏️</div></div>`}
+function mascot(){return `<div class="mascot" role="img" aria-label="Pompon le lapin"><div class="ear left"></div><div class="ear right"></div><div class="rabbit-head"><i class="eye left"></i><i class="eye right"></i><i class="cheek left"></i><i class="cheek right"></i><i class="nose"></i><i class="smile"></i></div><div class="bow">🎀</div><div class="pencil">✏️</div></div>`}
 function shell(content){
   app.className=state.settings.focus?'focus':'';
-  const audioIcon=state.settings.masterVolume>0?'🔊':'🔇';app.innerHTML=`<main class="app-shell"><header class="topbar"><button class="icon-btn" id="homeBtn" aria-label="Accueil">🏠</button><div class="brand"><span class="brand-mark">P</span> Pompon Aventure V5</div><div class="top-actions"><button class="icon-btn" id="audioBtn">${audioIcon}</button><button class="icon-btn" id="parentBtn" aria-label="Espace parent">⚙️</button></div></header>${content}<div class="footer-note">Sans publicité • Données locales • Pensée pour fonctionner hors connexion • V5 Alpha 1.5.1 TEST</div></main>`;
-  document.querySelector('#homeBtn').onclick=()=>{ensureAudio();fx('tap');go('home')};
-  document.querySelector('#parentBtn').onclick=()=>{ensureAudio();fx('tap');openParentGate()};
-  document.querySelector('#audioBtn').onclick=()=>{ensureAudio();state.settings.masterVolume=state.settings.masterVolume>0?0:.9;persist();syncMusic();render()};
+  const soundOn=state.settings.masterVolume>0;
+  const audioIcon=soundOn?'🔊':'🔇';
+  const audioLabel=soundOn?'Couper le son':'Rétablir le son';
+  app.innerHTML=`<main class="app-shell"><header class="topbar"><button type="button" class="icon-btn" id="homeBtn" aria-label="Accueil">🏠</button><div class="brand"><span class="brand-mark" aria-hidden="true">P</span> Pompon Aventure V5</div><div class="top-actions"><button type="button" class="icon-btn" id="audioBtn" aria-label="${audioLabel}">${audioIcon}</button><button type="button" class="icon-btn" id="parentBtn" aria-label="Espace parent">⚙️</button></div></header>${content}<div class="footer-note">Sans publicité • Données locales • Pensée pour fonctionner hors connexion • V5 Alpha 1.5.1 TEST</div></main>`;
+  addListener(document.querySelector('#homeBtn'), 'click', ()=>{ensureAudio();fx('tap');go('home')});
+  addListener(document.querySelector('#parentBtn'), 'click', ()=>{ensureAudio();fx('tap');openParentGate()});
+  addListener(document.querySelector('#audioBtn'), 'click', ()=>{ensureAudio();state.settings.masterVolume=state.settings.masterVolume>0?0:.9;persist();syncMusic();render()});
 }
-function go(next){stopVoice();clearInterval(sessionTimer); sessionTimer=null; screen=next; game=null; render();}
+function go(next){stopVoice();clearTimeout(sessionTimer);sessionTimer=null;clearGameTimers();gameRunId++;queryAll('.modal[data-app-modal]').forEach(m=>{const release=m.__release;if(typeof release==='function')release();m.remove()});screen=next;game=null;render();}
 
 function render(){
   if(!state.profile.name){renderSetup();return;}
@@ -761,38 +918,43 @@ function render(){
   else if(screen==='game') renderGame();
 }
 
+let setupRelease=null;
+function releaseSetupDialog(){if(typeof setupRelease==='function'){const release=setupRelease;setupRelease=null;release();}}
 function renderSetup(){
-  app.innerHTML=`<div class="modal"><div class="modal-card">${mascot()}<div class="v5-kicker">Pompon Aventure V5</div><h2>Bienvenue dans l’aventure !</h2><p>Créons le profil de l’enfant. Pompon restera son guide dans toute l’application.</p><div class="form-grid"><label class="field">Prénom ou petit nom<input id="setupName" maxlength="20" autocomplete="off" placeholder="Prénom ou pseudo"></label></div><h3 style="margin-bottom:2px">Choisis ta classe</h3><p style="margin-top:0;color:var(--muted)">L’application te proposera des jeux adaptés à ta section.</p><div class="section-picker" role="group" aria-label="Niveau de classe">${Object.values(SECTIONS).map(s=>`<button type="button" class="section-choice${s.id==='ms'?' selected':''}" data-section-choice="${s.id}" aria-pressed="${s.id==='ms'}"><span class="face" aria-hidden="true">${s.emoji}</span><b>${s.pick}</b><small>${s.range}</small></button>`).join('')}</div><h3 style="margin-bottom:6px">Choisis ton personnage</h3><p style="margin-top:0;color:var(--muted)">Ce personnage représente l’enfant. Pompon reste la mascotte-guide.</p><div class="character-picker"><button class="character-choice selected" data-character="girl"><span class="face">👧</span>Fille</button><button class="character-choice" data-character="boy"><span class="face">👦</span>Garçon</button><button class="character-choice" data-character="girl-medium"><span class="face">👧🏽</span>Fille — teint mat</button><button class="character-choice" data-character="boy-medium"><span class="face">👦🏽</span>Garçon — teint mat</button></div><div class="toolbar"><button class="primary" id="setupGo">Commencer avec Pompon</button></div></div></div>`;
+  releaseSetupDialog();
+  app.innerHTML=`<main class="modal"><div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="setupTitle">${mascot()}<div class="v5-kicker">Pompon Aventure V5</div><h2 id="setupTitle">Bienvenue dans l’aventure !</h2><p>Créons le profil de l’enfant. Pompon restera son guide dans toute l’application.</p><div class="form-grid"><label class="field">Prénom ou petit nom<input id="setupName" maxlength="20" autocomplete="off" placeholder="Prénom ou pseudo"></label></div><h3 style="margin-bottom:2px">Choisis ta classe</h3><p style="margin-top:0;color:var(--muted)">L’application te proposera des jeux adaptés à ta section.</p><div class="section-picker" role="group" aria-label="Niveau de classe">${Object.values(SECTIONS).map(s=>`<button type="button" class="section-choice${s.id==='ms'?' selected':''}" data-section-choice="${s.id}" aria-pressed="${s.id==='ms'}"><span class="face" aria-hidden="true">${s.emoji}</span><b>${s.pick}</b><small>${s.range}</small></button>`).join('')}</div><h3 style="margin-bottom:6px">Choisis ton personnage</h3><p style="margin-top:0;color:var(--muted)">Ce personnage représente l’enfant. Pompon reste la mascotte-guide.</p><div class="character-picker" role="group" aria-label="Choisir un personnage"><button type="button" class="character-choice selected" data-character="girl" aria-pressed="true"><span class="face" aria-hidden="true">👧</span>Fille</button><button type="button" class="character-choice" data-character="boy" aria-pressed="false"><span class="face" aria-hidden="true">👦</span>Garçon</button><button type="button" class="character-choice" data-character="girl-medium" aria-pressed="false"><span class="face" aria-hidden="true">👧🏽</span>Fille — teint mat</button><button type="button" class="character-choice" data-character="boy-medium" aria-pressed="false"><span class="face" aria-hidden="true">👦🏽</span>Garçon — teint mat</button></div><div class="toolbar"><button type="button" class="primary" id="setupGo">Commencer avec Pompon</button></div></div></main>`;
   let selected='girl',selectedSection='ms';
-  document.querySelectorAll('[data-character]').forEach(b=>b.onclick=()=>{selected=b.dataset.character;document.querySelectorAll('[data-character]').forEach(x=>x.classList.toggle('selected',x===b));});
-  document.querySelectorAll('[data-section-choice]').forEach(b=>b.onclick=()=>{selectedSection=b.dataset.sectionChoice;document.querySelectorAll('[data-section-choice]').forEach(x=>{const on=x===b;x.classList.toggle('selected',on);x.setAttribute('aria-pressed',String(on));});});
-  document.querySelector('#setupGo').onclick=()=>{const n=document.querySelector('#setupName').value.trim(); if(!n)return; state.profile.name=n;state.profile.section=selectedSection;state.profile.age=SECTIONS[selectedSection].age;state.profile.character=selected;persist();render();};
+  queryAll('[data-character]').forEach(b=>addListener(b, 'click', ()=>{selected=b.dataset.character;queryAll('[data-character]').forEach(x=>{const on=x===b;x.classList.toggle('selected',on);x.setAttribute('aria-pressed',String(on));});}));
+  queryAll('[data-section-choice]').forEach(b=>addListener(b, 'click', ()=>{selectedSection=b.dataset.sectionChoice;queryAll('[data-section-choice]').forEach(x=>{const on=x===b;x.classList.toggle('selected',on);x.setAttribute('aria-pressed',String(on));});}));
+  addListener(document.querySelector('#setupName'), 'keydown', e=>{if(e.key==='Enter'){e.preventDefault();document.querySelector('#setupGo').click();}});
+  addListener(document.querySelector('#setupGo'), 'click', ()=>{const n=document.querySelector('#setupName').value.trim(); if(!n){document.querySelector('#setupName').focus();return;} state.profile.name=n;state.profile.section=selectedSection;state.profile.age=SECTIONS[selectedSection].age;state.profile.character=selected;persist();releaseSetupDialog();render();});
+  setupRelease=activateDialog(document.querySelector('.modal-card'),{initialFocus:document.querySelector('#setupName')});
 }
 
 function renderHome(){
   const totalStars=Object.values(state.stars).reduce((a,b)=>a+b,0);const sec=SECTIONS[profileSection()];const characterFaces={girl:'👧',boy:'👦','girl-medium':'👧🏽','boy-medium':'👦🏽'};const char=characterFaces[state.profile.character]||'👧';
-  shell(`<section class="hero">${mascot()}<div><div class="v5-kicker">Un monde pour grandir avec Pompon</div><h1>Bonjour ${esc(state.profile.name)} ! ${char}</h1><p>Pompon t’accompagne pour apprendre, observer, bouger, écouter et découvrir.</p><p style="margin-top:10px"><span class="section-pill">${sec.emoji} Ma classe : ${sec.label}</span></p><div class="speech"><button class="icon-btn" id="repeatWelcome">🔊</button><span>${state.settings.focus?'On avance tranquillement, une étape à la fois.':'On choisit une petite aventure ensemble ?'}</span></div><p style="margin-top:12px">⭐ ${totalStars} étoiles • 🏷️ ${state.stickers.length} trésors</p></div></section>
-  <section class="mission-banner"><div><div class="v5-kicker">Recommandé aujourd’hui</div><h2>Ma mission avec Pompon</h2><p>Une séance courte qui mélange apprentissage, attention, mouvement et réflexion.</p></div><button class="primary" id="dailyMission">Commencer</button></section>
+  shell(`<section class="hero">${mascot()}<div><div class="v5-kicker">Un monde pour grandir avec Pompon</div><h1>Bonjour ${esc(state.profile.name)} ! ${char}</h1><p>Pompon t’accompagne pour apprendre, observer, bouger, écouter et découvrir.</p><p style="margin-top:10px"><span class="section-pill">${sec.emoji} Ma classe : ${sec.label}</span></p><div class="speech"><button type="button" class="icon-btn" id="repeatWelcome" aria-label="Réécouter le message de bienvenue">🔊</button><span>${state.settings.focus?'On avance tranquillement, une étape à la fois.':'On choisit une petite aventure ensemble ?'}</span></div><p style="margin-top:12px">⭐ ${totalStars} étoiles • 🏷️ ${state.stickers.length} trésors</p></div></section>
+  <section class="mission-banner"><div><div class="v5-kicker">Recommandé aujourd’hui</div><h2>Ma mission avec Pompon</h2><p>Une séance courte qui mélange apprentissage, attention, mouvement et réflexion.</p></div><button type="button" class="primary" id="dailyMission">Commencer</button></section>
   <div class="prototype-note">Maquette fonctionnelle V5 : les emojis et la mascotte CSS sont temporaires. Les illustrations finales et les voix studio seront intégrées comme ressources premium.</div>
-  <section class="worlds v5"><button class="world-card school-world" data-world="section"><span class="emoji">🎯</span><h2>Mes défis de classe</h2><p>${sec.emoji} ${sec.label} : des jeux pensés pour ta section.</p></button><button class="world-card yellow" data-world="cahier"><span class="emoji">📖</span><h2>Le Cahier magnifique</h2><p>Lire, écrire, compter et découvrir l’heure.</p></button><button class="world-card attention" data-world="clairiere"><span class="emoji">🌿</span><h2>La Clairière de l’Attention</h2><p>13 jeux pour observer, écouter, mémoriser, s’organiser et raisonner.</p></button><button class="world-card music-world" data-world="musicworld"><span class="emoji">🎵</span><h2>L’Atelier de Musique</h2><p>Notes, écoute, rythme et exploration musicale.</p></button><button class="world-card academy-world" data-world="academy"><span class="emoji">🧭</span><h2>L’Académie des Explorateurs</h2><p>Parcours transversal et missions progressives avec Pompon.</p></button>${state.settings.faith?`<button class="world-card faith-world" data-world="faithworld"><span class="emoji">✨</span><h2>Le Chemin de Foi</h2><p>Histoires de Jésus, compréhension et échanges avec un adulte.</p></button>`:''}</section>`);
-  document.querySelector('#repeatWelcome').onclick=()=>{ensureAudio();speak('Bonjour ! Je suis Pompon. On part à l’aventure ensemble ?','child')};
-  document.querySelector('#dailyMission').onclick=()=>{ensureAudio();fx('tap');go('mission')};
-  document.querySelectorAll('[data-world]').forEach(b=>b.onclick=()=>{ensureAudio();fx('tap');if(b.dataset.world==='section')sectionView='';go(b.dataset.world)});
+  <section class="worlds v5"><button type="button" class="world-card school-world" data-world="section"><span class="emoji">🎯</span><h2>Mes défis de classe</h2><p>${sec.emoji} ${sec.label} : des jeux pensés pour ta section.</p></button><button type="button" class="world-card yellow" data-world="cahier"><span class="emoji">📖</span><h2>Le Cahier magnifique</h2><p>Lire, écrire, compter et découvrir l’heure.</p></button><button type="button" class="world-card attention" data-world="clairiere"><span class="emoji">🌿</span><h2>La Clairière de l’Attention</h2><p>13 jeux pour observer, écouter, mémoriser, s’organiser et raisonner.</p></button><button type="button" class="world-card music-world" data-world="musicworld"><span class="emoji">🎵</span><h2>L’Atelier de Musique</h2><p>Notes, écoute, rythme et exploration musicale.</p></button><button type="button" class="world-card academy-world" data-world="academy"><span class="emoji">🧭</span><h2>L’Académie des Explorateurs</h2><p>Parcours transversal et missions progressives avec Pompon.</p></button>${state.settings.faith?`<button type="button" class="world-card faith-world" data-world="faithworld"><span class="emoji">✨</span><h2>Le Chemin de Foi</h2><p>Histoires de Jésus, compréhension et échanges avec un adulte.</p></button>`:''}</section>`);
+  addListener(document.querySelector('#repeatWelcome'), 'click', ()=>{ensureAudio();speak('Bonjour ! Je suis Pompon. On part à l’aventure ensemble ?','child')});
+  addListener(document.querySelector('#dailyMission'), 'click', ()=>{ensureAudio();fx('tap');go('mission')});
+  document.querySelectorAll('[data-world]').forEach(b=>addListener(b, 'click', ()=>{ensureAudio();fx('tap');if(b.dataset.world==='section')sectionView='';go(b.dataset.world)}));
 }
 
-function activityButton(id, emoji, title, desc, enabled=true){return `<button class="activity" data-game="${id}" ${enabled?'':'disabled'}><span>${emoji}</span><strong>${title}</strong><small>${desc}</small>${enabled?'':`<small class="status">Prévu dans la prochaine passe V5</small>`}</button>`}
-function hookActivities(){document.querySelectorAll('[data-game]').forEach(b=>b.onclick=()=>{ensureAudio();fx('tap');startGame(b.dataset.game)});}
+function activityButton(id, emoji, title, desc, enabled=true){return `<button type="button" class="activity" data-game="${id}" ${enabled?'':'disabled'}><span>${emoji}</span><strong>${title}</strong><small>${desc}</small>${enabled?'':`<small class="status">Prévu dans la prochaine passe V5</small>`}</button>`}
+function hookActivities(){document.querySelectorAll('[data-game]').forEach(b=>addListener(b, 'click', ()=>{ensureAudio();fx('tap');startGame(b.dataset.game)}));}
 let sectionView='';
 function renderSectionWorld(){
   const mine=profileSection();const active=SECTIONS[sectionView]?sectionView:mine;sectionView=active;const sec=SECTIONS[active];
   const games=Object.keys(SECTION_GAMES).filter(id=>SECTION_GAMES[id].section===active);
   shell(`<section class="panel section-hero"><div class="v5-kicker">Des jeux pour chaque classe de maternelle</div><h2>🎯 Mes défis de classe</h2><p>Choisis ta section et découvre des exercices sous forme de jeu. Tu peux aussi explorer les autres sections librement.</p><div class="section-tabs" role="group" aria-label="Choisir une section">${Object.values(SECTIONS).map(s=>`<button type="button" class="section-tab${s.id===active?' active':''}" data-section-tab="${s.id}" aria-pressed="${s.id===active}">${s.emoji} ${s.label}<span class="mine">${s.id===mine?'Ma classe':s.range}</span></button>`).join('')}</div></section>
-  <section class="panel"><div class="v5-kicker">${sec.emoji} ${sec.label} • ${sec.range}</div><h2>${sec.tagline}</h2><p>${sec.desc}</p><div class="grid">${games.map(id=>{const g=SECTION_GAMES[id];const stars=state.stars[id]||0;return `<button class="activity section-activity" data-game="${id}"><span>${g.emoji}</span><strong>${g.title}</strong><small>${g.desc}</small><small class="section-stars">${stars?'⭐'.repeat(stars)+'☆'.repeat(3-stars)+' Meilleur score':'À découvrir'}</small></button>`}).join('')}</div><div class="learning-tip">🌿 Ici, pas de chrono ni de pression : chaque jeu s’adapte à la section choisie. Les activités déjà présentes dans les autres univers restent disponibles.</div></section>`);
-  document.querySelectorAll('[data-section-tab]').forEach(b=>b.onclick=()=>{ensureAudio();fx('tap');sectionView=b.dataset.sectionTab;render();});
+  <section class="panel"><div class="v5-kicker">${sec.emoji} ${sec.label} • ${sec.range}</div><h2>${sec.tagline}</h2><p>${sec.desc}</p><div class="grid">${games.map(id=>{const g=SECTION_GAMES[id];const stars=state.stars[id]||0;return `<button type="button" class="activity section-activity" data-game="${id}"><span>${g.emoji}</span><strong>${g.title}</strong><small>${g.desc}</small><small class="section-stars">${stars?'⭐'.repeat(stars)+'☆'.repeat(3-stars)+' Meilleur score':'À découvrir'}</small></button>`}).join('')}</div><div class="learning-tip">🌿 Ici, pas de chrono ni de pression : chaque jeu s’adapte à la section choisie. Les activités déjà présentes dans les autres univers restent disponibles.</div></section>`);
+  document.querySelectorAll('[data-section-tab]').forEach(b=>addListener(b, 'click', ()=>{ensureAudio();fx('tap');sectionView=b.dataset.sectionTab;render();}));
   hookActivities();
 }
 function renderMission(){
-  shell(`<section class="panel"><div class="v5-kicker">Mission courte • environ 5–8 minutes</div><h2>🌟 Ma mission avec Pompon</h2><p>Quatre activités différentes pour garder un bon rythme.</p><div class="academy"><button class="step" data-mission-game="letters"><span class="step-num">1</span><span><b>Sons & syllabes</b><small style="display:block;color:var(--muted)">Langage</small></span><span>📖</span></button><button class="step" data-mission-game="attention_find"><span class="step-num">2</span><span><b>Trouve-moi</b><small style="display:block;color:var(--muted)">Attention visuelle</small></span><span>👀</span></button><button class="step" data-mission-game="movement"><span class="step-num">3</span><span><b>Pause mouvement</b><small style="display:block;color:var(--muted)">Bouger puis revenir au calme</small></span><span>🌿</span></button><button class="step" data-mission-game="daily_detective"><span class="step-num">4</span><span><b>Détective du quotidien</b><small style="display:block;color:var(--muted)">Observer et déduire</small></span><span>🔍</span></button></div><p class="world-note">Dans la version finale, Pompon enchaînera automatiquement les étapes et adaptera la difficulté au profil de progression.</p></section>`);document.querySelectorAll('[data-mission-game]').forEach(b=>b.onclick=()=>startGame(b.dataset.missionGame));
+  shell(`<section class="panel"><div class="v5-kicker">Mission courte • environ 5–8 minutes</div><h2>🌟 Ma mission avec Pompon</h2><p>Quatre activités différentes pour garder un bon rythme.</p><div class="academy"><button type="button" class="step" data-mission-game="letters"><span class="step-num">1</span><span><b>Sons & syllabes</b><small style="display:block;color:var(--muted)">Langage</small></span><span>📖</span></button><button type="button" class="step" data-mission-game="attention_find"><span class="step-num">2</span><span><b>Trouve-moi</b><small style="display:block;color:var(--muted)">Attention visuelle</small></span><span>👀</span></button><button type="button" class="step" data-mission-game="movement"><span class="step-num">3</span><span><b>Pause mouvement</b><small style="display:block;color:var(--muted)">Bouger puis revenir au calme</small></span><span>🌿</span></button><button type="button" class="step" data-mission-game="daily_detective"><span class="step-num">4</span><span><b>Détective du quotidien</b><small style="display:block;color:var(--muted)">Observer et déduire</small></span><span>🔍</span></button></div><p class="world-note">Dans la version finale, Pompon enchaînera automatiquement les étapes et adaptera la difficulté au profil de progression.</p></section>`);document.querySelectorAll('[data-mission-game]').forEach(b=>addListener(b, 'click', ()=>startGame(b.dataset.missionGame)));
 }
 function renderMusicWorld(){shell(`<section class="panel"><h2>🎵 L’Atelier de Musique</h2><p>Un espace calme pour explorer les sons et les notes.</p><div class="grid">${activityButton('music','🎹','Petit piano','Explorer les notes librement')}${activityButton('sound_secret','👂','Le Son Secret','Écouter attentivement et reconnaître un son')}</div></section>`);hookActivities();}
 function renderFaithWorld(){shell(`<section class="panel"><h2>✨ Le Chemin de Foi</h2><p>Un espace facultatif activé par le parent. Les activités spirituelles ne sont jamais notées.</p><div class="grid">${activityButton('faith','📜','Une histoire avec Jésus','Écouter puis répondre à une question simple')}</div></section>`);hookActivities();}
@@ -804,31 +966,34 @@ function renderCahier(){
 }
 function renderCahierSons(){
   shell(`<section class="chapter-hero">${mascot()}<div><div class="v5-kicker">Chapitre 1 • Le Cahier magnifique</div><h2>Les sons et les mots</h2><p>Pompon écoute les mots avec l’enfant : on commence très simplement, puis on apprend à entendre ce qui se ressemble.</p></div></section><section class="panel"><div class="learning-path"><button type="button" class="learning-step" data-game="letters"><span class="step-bubble">1</span><span><b>Les syllabes de Pompon</b><small>Trouver une image qui commence par la syllabe entendue.</small></span><span class="go-mark">›</span></button><button type="button" class="learning-step" data-game="first_sound"><span class="step-bubble">2</span><span><b>Quel est le premier son ?</b><small>Écouter un son puis choisir le bon mot.</small></span><span class="go-mark">›</span></button><button type="button" class="learning-step" data-game="same_start"><span class="step-bubble">3</span><span><b>Ils commencent pareil</b><small>Retrouver le mot qui démarre comme le modèle.</small></span><span class="go-mark">›</span></button><button type="button" class="learning-step" data-game="rhymes"><span class="step-bubble">4</span><span><b>Les rimes rigolotes</b><small>Repérer deux mots qui finissent avec un son proche.</small></span><span class="go-mark">›</span></button><button type="button" class="learning-step" data-game="listen_words"><span class="step-bubble">5</span><span><b>Écoute et trouve</b><small>Écouter toute la consigne avant de répondre.</small></span><span class="go-mark">›</span></button></div><div class="learning-tip">🌿 Ici, aucune course contre la montre. Pompon laisse le temps d’écouter, de regarder et d’essayer à nouveau.</div><div class="toolbar"><button type="button" class="secondary" id="backToCahier">← Revenir au Cahier magnifique</button></div></section>`);
-  document.querySelector('#backToCahier').onclick=()=>go('cahier');hookActivities();
+  addListener(document.querySelector('#backToCahier'), 'click', ()=>go('cahier'));hookActivities();
 }
 function renderClairiere(){shell(`<section class="panel"><div class="v5-kicker">13 familles de jeux • progression jusqu’au niveau 20</div><h2>🌿 La Clairière de l’Attention</h2><p>Pompon propose des défis courts, variés et sans pression. Deux réussites à un niveau débloquent le suivant.</p><div class="grid">${activityButton('attention_find','👀','Trouve-moi','Attention visuelle sélective')}${activityButton('vanished','🫥','Où est-il passé ?','Mémoire visuelle et changement')}${activityButton('visual_detective','🔎','Le Détective','Recherche visuelle et maintien du but')}${activityButton('sound_secret','👂','Le Son Secret','Attention auditive')}${activityButton('listen_end','🗣️','Écoute jusqu’au bout','Consignes et mémoire de travail')}${activityButton('flash_cards','🃏','Les Cartes Éclair','Mémoire visuelle de travail')}${activityButton('pompon_order','🧺','La commande de Pompon','Mémoire séquentielle')}${activityButton('super_stop','🚦','Feu Rouge / Feu Vert','Inhibition et contrôle de l’impulsion')}${activityButton('wait_signal','⏳','Attends le signal','Patience et inhibition')}${activityButton('order_steps','🧩','Remets dans l’ordre','Organisation et planification')}${activityButton('emotions','❤️','Comment se sent-il ?','Reconnaître les émotions')}${activityButton('movement','🌱','Pause mouvement','Bouger puis revenir au calme')}${activityButton('daily_detective','🏡','Détective du quotidien','Déduire à partir d’indices du quotidien')}</div></section>`);hookActivities();}
 function renderAcademy(){
-  shell(`<section class="panel"><h2>🧭 Académie des explorateurs</h2><p>Chaque mission réussie débloque la suivante. Les étoiles dépendent des réponses, pas du simple fait de terminer.</p><div class="academy">${academySteps.map(s=>{const locked=s.step>state.academyUnlocked;const stars=state.stars['step-'+s.step]||0;return `<button class="step ${locked?'locked':''}" data-step="${s.step}" ${locked?'disabled':''}><span class="step-num">${s.step}</span><span><b>${s.title}</b><small style="display:block;color:var(--muted)">${s.cycle}</small></span><span class="stars">${locked?'🔒':stars?'⭐'.repeat(stars):'○'}</span></button>`}).join('')}</div></section>`);
-  document.querySelectorAll('[data-step]').forEach(b=>b.onclick=()=>startGame(academySteps[+b.dataset.step-1].game,+b.dataset.step));hookActivities();
+  shell(`<section class="panel"><h2>🧭 Académie des explorateurs</h2><p>Chaque mission réussie débloque la suivante. Les étoiles dépendent des réponses, pas du simple fait de terminer.</p><div class="academy">${academySteps.map(s=>{const locked=s.step>state.academyUnlocked;const stars=state.stars['step-'+s.step]||0;return `<button type="button" class="step ${locked?'locked':''}" data-step="${s.step}" ${locked?'disabled':''}><span class="step-num">${s.step}</span><span><b>${s.title}</b><small style="display:block;color:var(--muted)">${s.cycle}</small></span><span class="stars">${locked?'🔒':stars?'⭐'.repeat(stars):'○'}</span></button>`}).join('')}</div></section>`);
+  document.querySelectorAll('[data-step]').forEach(b=>addListener(b, 'click', ()=>startGame(academySteps[+b.dataset.step-1].game,+b.dataset.step)));hookActivities();
 }
 
 function startGame(type, step=null){
+  clearGameTimers();gameRunId++;clearTimeout(sessionTimer);sessionTimer=null;
   const level=cognitiveTypes.has(type)?masteryFor(type).level:1; const sg=SECTION_GAMES[type]; const rounds = state.settings.focus ? 3 : (sg ? sg.rounds : (cognitiveTypes.has(type)?Math.min(5,3+Math.floor(level/7)):4));
-  game={type,step,round:0,rounds,correct:0,attempts:0,hints:0,assistedCorrect:0,maxHelpLevel:0,data:null,locked:false,level}; gameStartedAt=Date.now(); screen='game';
-  if(state.settings.maxSessionMinutes>0){const ms=state.settings.maxSessionMinutes*60*1000;sessionTimer=setTimeout(()=>{showModal('Petite pause 🌿','Le temps choisi par ton parent est terminé. On pourra reprendre plus tard.',()=>go('home'));},ms)}
+  game={type,step,round:0,rounds,correct:0,attempts:0,hints:0,assistedCorrect:0,maxHelpLevel:0,data:null,locked:false,finished:false,level}; gameStartedAt=Date.now(); screen='game';
+  if(state.settings.maxSessionMinutes>0){const ms=state.settings.maxSessionMinutes*60*1000;sessionTimer=setTimeout(()=>{sessionTimer=null;if(screen==='game'&&game)showModal('Petite pause 🌿','Le temps choisi par ton parent est terminé. On pourra reprendre plus tard.',()=>go('home'));},ms)}
   renderGame();
 }
-function dots(){return `<div class="progress-dots">${Array.from({length:game.rounds},(_,i)=>`<i class="dot ${i<game.round?'done':''}"></i>`).join('')}</div>`}
+function dots(){return `<div class="progress-dots" role="progressbar" aria-label="Progression de la partie" aria-valuemin="0" aria-valuemax="${game.rounds}" aria-valuenow="${game.round}">${Array.from({length:game.rounds},(_,i)=>`<i class="dot ${i<game.round?'done':''}" aria-hidden="true"></i>`).join('')}</div>`}
 function gameFrame(body,prompt=''){
-  shell(`<section class="panel"><div class="game-head"><button class="secondary" id="backFromGame">← Retour</button>${dots()}<button class="icon-btn" id="repeatPrompt">🔊</button></div>${levelRibbon(game.type)}${prompt?`<div class="prompt">${prompt}</div>`:''}${body}<div class="feedback" id="feedback"></div></section>`);
-  document.querySelector('#backFromGame').onclick=()=>go(game.step?'academy':gameWorld(game.type));
-  const role=game.type==='faith'||game.type==='breathe'?'adult':'child';document.querySelector('#repeatPrompt').onclick=()=>{ensureAudio();speak(strip(prompt),role)}; if(prompt){const active=game,round=game.round;setTimeout(()=>{if(game===active&&game.round===round&&!game.locked)speak(strip(prompt),role);},150);}
+  shell(`<section class="panel"><div class="game-head"><button type="button" class="secondary" id="backFromGame">← Retour</button>${dots()}<button type="button" class="icon-btn" id="repeatPrompt" aria-label="Réécouter la consigne">🔊</button></div>${levelRibbon(game.type)}${prompt?`<div class="prompt">${prompt}</div>`:''}${body}<div class="feedback" id="feedback" role="status" aria-live="polite"></div></section>`);
+  addListener(document.querySelector('#backFromGame'), 'click', ()=>go(game.step?'academy':gameWorld(game.type)));
+  const role=game.type==='faith'||game.type==='breathe'?'adult':'child';
+  addListener(document.querySelector('#repeatPrompt'), 'click', ()=>{ensureAudio();speak(strip(prompt),role)});
+  if(prompt){const active=game,round=game.round;gameDelay(()=>{if(game===active&&game.round===round&&!game.locked)speak(strip(prompt),role);},150);}
 }
 function strip(s){const d=document.createElement('div');d.innerHTML=s;return d.textContent;}
-function nextRound(){game.round++;game.data=null;game.locked=false;if(game.round>=game.rounds)return finishGame();renderGame();}
+function nextRound(){if(!game||screen!=='game'||game.finished)return;game.round++;game.data=null;game.locked=false;if(game.round>=game.rounds)return finishGame();renderGame();}
 function answer(ok, el, prompt=''){
   if(game.locked)return; game.attempts++;
-  if(ok){game.correct++;game.locked=true;el?.classList.add('correct');feedback('Bravo ! Tu as trouvé !');fx('success');speak('Bravo ! Tu as trouvé !','child');setTimeout(nextRound,850)}
+  if(ok){game.correct++;game.locked=true;el?.classList.add('correct');feedback('Bravo ! Tu as trouvé !');fx('success');speak('Bravo ! Tu as trouvé !','child');gameDelay(nextRound,850)}
   else {el?.classList.add('dim','retry');feedback('Presque. Regarde encore.');fx('retry');speak('Presque. Regarde encore.','child');}
 }
 function articulationCue(sound){
@@ -857,7 +1022,7 @@ function guidedFeedback({ok,el,target,match=null,mode='word'}){
     else if(mode==='same_start'&&target&&match){text=`Oui. ${target.label} et ${match.label} commencent par le même son.`;voice=`Oui. ${target.label}, ${match.label}. Écoute leur début.`;}
     else if(mode==='rhyme'&&target&&match){text=`Oui. ${target.label} et ${match.label} finissent avec un son proche.`;voice=`Oui. ${target.label}, ${match.label}. Écoute la fin des mots.`;}
     else if(mode==='listen'&&target){text=`Oui, c’est bien ${target.label}.`;voice=`Oui, c’est bien ${target.label}.`;}
-    feedback(text);speak(voice,'child');setTimeout(nextRound,1150);return;
+    feedback(text);speak(voice,'child');gameDelay(nextRound,1150);return;
   }
   d.helpLevel=Math.min(3,d.helpLevel+1);game.maxHelpLevel=Math.max(game.maxHelpLevel,d.helpLevel);game.hints++;
   clearChoiceHints();el?.classList.add('retry');fx('retry');
@@ -885,6 +1050,7 @@ function feedback(text){const f=document.querySelector('#feedback');if(f)f.textC
 
 function gameWorld(type){return SECTION_GAMES[type]?'section':type==='music'?'musicworld':type==='faith'?'faithworld':['letters','first_sound','same_start','rhymes','listen_words'].includes(type)?'cahier_sons':(cognitiveTypes.has(type)||type==='memory'||type==='find'||type==='breathe')?'clairiere':'cahier';}
 function renderGame(){
+  if(!game){screen='home';return renderHome();}
   if(SECTION_GAMES[game.type]) return renderSectionGame();
   if(game.type==='letters') return gameLetters(); if(game.type==='first_sound') return gameFirstSound(); if(game.type==='same_start') return gameSameStart(); if(game.type==='rhymes') return gameRhymes(); if(game.type==='listen_words') return gameListenWords(); if(game.type==='candies') return gameCandies(); if(game.type==='clock') return gameClock();
   if(game.type==='memory') return gameMemory(); if(game.type==='emotions') return gameEmotions(); if(game.type==='find') return gameFind();
@@ -905,109 +1071,109 @@ function gameLetters(){
   const prompt=d.correctIds.size>1
     ? `Écoute : « ${d.syllable} ». Trouve toutes les images dont le mot commence par « ${d.syllable} ».`
     : `Écoute : « ${d.syllable} ». Touche l’image dont le mot commence par « ${d.syllable} ».`;
-  gameFrame(`<div class="word-scene syllable-scene"><div class="target-word">${d.syllable}</div><span class="sound-chip">première syllabe</span><div class="toolbar"><button type="button" class="secondary" id="hearSyllable">🔊 Réécouter « ${d.syllable} »</button></div></div><div class="choices phonology-choices">${d.choices.map(c=>`<div class="vocab-choice-wrap"><button class="choice phonology-choice ${d.selected.has(c.id)?'correct':''}" data-id="${c.id}" aria-label="${c.label}" ${d.selected.has(c.id)?'disabled':''}><span class="big" aria-hidden="true">${c.emoji}</span><span class="choice-instruction">${d.selected.has(c.id)?'Trouvé !':'Choisir'}</span></button><button type="button" class="word-help" data-help-word="${c.id}">${c.familiarity==='discovery'?'🌱 Mot à découvrir':'❓ Je ne connais pas ce mot'}</button></div>`).join('')}</div><div class="help-card">${d.correctIds.size>1?'Il peut y avoir plusieurs bonnes réponses. Trouve-les toutes.':'Écoute le début du mot dans ta tête.'}<br><span class="adult-note">Un mot est nouveau ? Écoute son nom et demande à un adulte si tu veux en savoir plus.</span></div>`,prompt);
-  document.querySelector('#hearSyllable').onclick=()=>{ensureAudio();speak(`${d.syllable}… ${d.syllable}.`,'child')};
-  document.querySelectorAll('[data-help-word]').forEach(b=>b.onclick=(ev)=>{ev.stopPropagation();explainWord(wordById(b.dataset.helpWord));});
-  document.querySelectorAll('[data-id]').forEach(b=>b.onclick=()=>{
+  gameFrame(`<div class="word-scene syllable-scene"><div class="target-word">${d.syllable}</div><span class="sound-chip">première syllabe</span><div class="toolbar"><button type="button" class="secondary" id="hearSyllable">🔊 Réécouter « ${d.syllable} »</button></div></div><div class="choices phonology-choices">${d.choices.map(c=>`<div class="vocab-choice-wrap"><button type="button" class="choice phonology-choice ${d.selected.has(c.id)?'correct':''}" data-id="${c.id}" aria-label="${esc(c.label)}" ${d.selected.has(c.id)?'disabled':''}><span class="big" aria-hidden="true">${c.emoji}</span><span class="choice-instruction">${d.selected.has(c.id)?'Trouvé !':'Choisir'}</span></button><button type="button" class="word-help" data-help-word="${c.id}">${c.familiarity==='discovery'?'🌱 Mot à découvrir':'❓ Je ne connais pas ce mot'}</button></div>`).join('')}</div><div class="help-card">${d.correctIds.size>1?'Il peut y avoir plusieurs bonnes réponses. Trouve-les toutes.':'Écoute le début du mot dans ta tête.'}<br><span class="adult-note">Un mot est nouveau ? Écoute son nom et demande à un adulte si tu veux en savoir plus.</span></div>`,prompt);
+  addListener(document.querySelector('#hearSyllable'), 'click', ()=>{ensureAudio();speak(`${d.syllable}… ${d.syllable}.`,'child')});
+  document.querySelectorAll('[data-help-word]').forEach(b=>addListener(b, 'click', (ev)=>{ev.stopPropagation();explainWord(wordById(b.dataset.helpWord));}));
+  document.querySelectorAll('[data-id]').forEach(b=>addListener(b, 'click', ()=>{
     if(game.locked)return;
     const id=b.dataset.id,w=wordById(id);game.attempts++;
     if(d.correctIds.has(id)){
       if(!d.selected.has(id)){d.selected.add(id);game.correct++;}
       b.classList.add('correct');fx('success');speak(`Oui. ${w.label} commence par ${d.syllable}.`,'child');
       const allFound=[...d.correctIds].every(x=>d.selected.has(x));
-      if(allFound){game.locked=true;feedback(d.correctIds.size>1?'Bravo ! Tu as trouvé toutes les bonnes images.':'Bravo ! Tu as trouvé la bonne image.');setTimeout(nextRound,850);}
-      else{feedback(`Oui ! ${w.label} commence par « ${d.syllable} ». Il en reste encore.`);setTimeout(renderGame,420);}
+      if(allFound){game.locked=true;feedback(d.correctIds.size>1?'Bravo ! Tu as trouvé toutes les bonnes images.':'Bravo ! Tu as trouvé la bonne image.');gameDelay(nextRound,850);}
+      else{feedback(`Oui ! ${w.label} commence par « ${d.syllable} ». Il en reste encore.`);gameDelay(renderGame,420);}
     }else{
       b.classList.add('dim');fx('retry');
       const remaining=[...d.correctIds].map(wordById).find(x=>x&&!d.selected.has(x));
       guidedFeedback({ok:false,el:b,target:remaining||w,mode:'syllable'});
     }
-  });
+  }));
 }
 function gameFirstSound(){
   if(!game.data){const targets=shuffle(wordBank.filter(x=>x.onset.length===1));const target=targets[0];const wrongs=shuffle(wordBank.filter(x=>x.onset.length===1&&x.onset!==target.onset)).slice(0,2);game.data={target,choices:shuffle([target,...wrongs])};}
   const d=game.data;const shown=d.target.onset.length===1?d.target.onset.toUpperCase():d.target.onset.toUpperCase();const prompt=`Écoute le premier son : « ${shown} ». Quel mot commence par ce son ?`;
-  gameFrame(`<div class="word-scene"><div class="target-word">${shown}</div><span class="sound-chip">premier son</span></div><div class="choices">${d.choices.map(c=>`<button class="choice" data-word="${c.id}"><span class="big">${c.emoji}</span>${c.label}</button>`).join('')}</div>`,prompt);
-  document.querySelectorAll('[data-word]').forEach(b=>b.onclick=()=>guidedFeedback({ok:b.dataset.word===d.target.id,el:b,target:d.target,mode:'first_sound'}));
+  gameFrame(`<div class="word-scene"><div class="target-word">${shown}</div><span class="sound-chip">premier son</span></div><div class="choices">${d.choices.map(c=>`<button type="button" class="choice" data-word="${c.id}" aria-label="${esc(c.label)}"><span class="big" aria-hidden="true">${c.emoji}</span>${c.label}</button>`).join('')}</div>`,prompt);
+  document.querySelectorAll('[data-word]').forEach(b=>addListener(b, 'click', ()=>guidedFeedback({ok:b.dataset.word===d.target.id,el:b,target:d.target,mode:'first_sound'})));
 }
 function gameSameStart(){
   if(!game.data){const possible=wordBank.filter(x=>wordBank.some(y=>y.id!==x.id&&y.onset===x.onset));const target=shuffle(possible)[0];const match=shuffle(wordBank.filter(x=>x.id!==target.id&&x.onset===target.onset))[0];const wrongs=shuffle(wordBank.filter(x=>x.onset!==target.onset)).slice(0,2);game.data={target,match,choices:shuffle([match,...wrongs])};}
   const d=game.data;const prompt=`Quel mot commence comme « ${d.target.label} » ?`;
-  gameFrame(`<div class="word-scene"><div class="target-word">${d.target.emoji} ${d.target.label}</div><span class="sound-chip">écoute le début</span></div><div class="choices">${d.choices.map(c=>`<button class="choice" data-word="${c.id}"><span class="big">${c.emoji}</span>${c.label}</button>`).join('')}</div>`,prompt);
-  document.querySelectorAll('[data-word]').forEach(b=>b.onclick=()=>guidedFeedback({ok:b.dataset.word===d.match.id,el:b,target:d.target,match:d.match,mode:'same_start'}));
+  gameFrame(`<div class="word-scene"><div class="target-word">${d.target.emoji} ${d.target.label}</div><span class="sound-chip">écoute le début</span></div><div class="choices">${d.choices.map(c=>`<button type="button" class="choice" data-word="${c.id}" aria-label="${esc(c.label)}"><span class="big" aria-hidden="true">${c.emoji}</span>${c.label}</button>`).join('')}</div>`,prompt);
+  document.querySelectorAll('[data-word]').forEach(b=>addListener(b, 'click', ()=>guidedFeedback({ok:b.dataset.word===d.match.id,el:b,target:d.target,match:d.match,mode:'same_start'})));
 }
 function gameRhymes(){
   if(!game.data){const possible=wordBank.filter(x=>wordBank.some(y=>y.id!==x.id&&y.rhyme===x.rhyme));const target=shuffle(possible)[0];const match=shuffle(wordBank.filter(x=>x.id!==target.id&&x.rhyme===target.rhyme))[0];const wrongs=shuffle(wordBank.filter(x=>x.rhyme!==target.rhyme)).slice(0,2);game.data={target,match,choices:shuffle([match,...wrongs])};}
   const d=game.data;const prompt=`Quel mot rime le mieux avec « ${d.target.label} » ?`;
-  gameFrame(`<div class="word-scene"><div class="target-word">${d.target.emoji} ${d.target.label}</div><span class="sound-chip">écoute la fin du mot</span></div><div class="choices">${d.choices.map(c=>`<button class="choice" data-word="${c.id}"><span class="big">${c.emoji}</span>${c.label}</button>`).join('')}</div>`,prompt);
-  document.querySelectorAll('[data-word]').forEach(b=>b.onclick=()=>guidedFeedback({ok:b.dataset.word===d.match.id,el:b,target:d.target,match:d.match,mode:'rhyme'}));
+  gameFrame(`<div class="word-scene"><div class="target-word">${d.target.emoji} ${d.target.label}</div><span class="sound-chip">écoute la fin du mot</span></div><div class="choices">${d.choices.map(c=>`<button type="button" class="choice" data-word="${c.id}" aria-label="${esc(c.label)}"><span class="big" aria-hidden="true">${c.emoji}</span>${c.label}</button>`).join('')}</div>`,prompt);
+  document.querySelectorAll('[data-word]').forEach(b=>addListener(b, 'click', ()=>guidedFeedback({ok:b.dataset.word===d.match.id,el:b,target:d.target,match:d.match,mode:'rhyme'})));
 }
 function gameListenWords(){
   if(!game.data){const target=shuffle(wordBank)[0];const wrongs=shuffle(wordBank.filter(x=>x.id!==target.id)).slice(0,2);game.data={target,choices:shuffle([target,...wrongs])};}
   const d=game.data;const prompt=`Écoute bien : « ${d.target.label} ». Touche l’image de ${d.target.label}.`;
-  gameFrame(`<div class="word-scene"><div class="target-word">👂</div><span class="sound-chip">écoute tout le mot</span></div><div class="choices">${d.choices.map(c=>`<button class="choice" data-word="${c.id}"><span class="big">${c.emoji}</span>${c.label}</button>`).join('')}</div>`,prompt);
-  document.querySelectorAll('[data-word]').forEach(b=>b.onclick=()=>guidedFeedback({ok:b.dataset.word===d.target.id,el:b,target:d.target,mode:'listen'}));
+  gameFrame(`<div class="word-scene"><div class="target-word">👂</div><span class="sound-chip">écoute tout le mot</span></div><div class="choices">${d.choices.map(c=>`<button type="button" class="choice" data-word="${c.id}" aria-label="${esc(c.label)}"><span class="big" aria-hidden="true">${c.emoji}</span>${c.label}</button>`).join('')}</div>`,prompt);
+  document.querySelectorAll('[data-word]').forEach(b=>addListener(b, 'click', ()=>guidedFeedback({ok:b.dataset.word===d.target.id,el:b,target:d.target,mode:'listen'})));
 }
 function gameCandies(){
   if(!game.data){const target=game.step && game.step>16?10:5;game.data=candyRound(target);}
   const d=game.data;const prompt=`Pompon a ${d.current} bonbon${d.current>1?'s':''}. Combien en manque-t-il pour en avoir ${d.target} ?`;
-  gameFrame(`<div style="text-align:center;font-size:52px;margin:10px">${'🍬'.repeat(Math.min(d.current,10))}</div><div class="choices">${d.choices.map(n=>`<button class="choice" data-n="${n}"><span class="big">${n}</span></button>`).join('')}</div>`,prompt);
-  document.querySelectorAll('[data-n]').forEach(b=>b.onclick=()=>answer(+b.dataset.n===d.needed,b));
+  gameFrame(`<div style="text-align:center;font-size:52px;margin:10px" role="img" aria-label="${d.current} bonbon${d.current>1?'s':''}"><span aria-hidden="true">${'🍬'.repeat(Math.min(d.current,10))}</span></div><div class="choices">${d.choices.map(n=>`<button type="button" class="choice" data-n="${n}" aria-label="Le nombre ${n}"><span class="big">${n}</span></button>`).join('')}</div>`,prompt);
+  document.querySelectorAll('[data-n]').forEach(b=>addListener(b, 'click', ()=>answer(+b.dataset.n===d.needed,b)));
 }
-function clockMarkup(hour){return `<div class="clock">${[1,2,3,4,5,6,7,8,9,10,11,12].map(n=>`<span class="clock-number" style="--a:${n*30}deg">${n}</span>`).join('')}<i class="hand hour-hand" style="transform:translateX(-50%) rotate(${hour*30}deg)"></i><i class="hand minute-hand" style="transform:translateX(-50%) rotate(0deg)"></i><i class="clock-dot"></i></div>`}
+function clockMarkup(hour){return `<div class="clock" role="img" aria-label="Horloge indiquant ${hour} ${hour>1?'heures':'heure'}">${[1,2,3,4,5,6,7,8,9,10,11,12].map(n=>`<span class="clock-number" aria-hidden="true" style="--a:${n*30}deg">${n}</span>`).join('')}<i class="hand hour-hand" aria-hidden="true" style="transform:translateX(-50%) rotate(${hour*30}deg)"></i><i class="hand minute-hand" aria-hidden="true" style="transform:translateX(-50%) rotate(0deg)"></i><i class="clock-dot" aria-hidden="true"></i></div>`}
 function gameClock(){
   if(!game.data){const hour=1+Math.floor(Math.random()*12);let alt=((hour+shuffle([1,2,3])[0]-1)%12)+1;game.data={hour,choices:shuffle([hour,alt])};}
-  const d=game.data;const prompt='Quelle heure montre l’horloge ?';gameFrame(`${clockMarkup(d.hour)}<div class="choices">${d.choices.map(h=>`<button class="choice" data-hour="${h}">${h} h</button>`).join('')}</div>`,prompt);document.querySelectorAll('[data-hour]').forEach(b=>b.onclick=()=>answer(+b.dataset.hour===d.hour,b));
+  const d=game.data;const prompt='Quelle heure montre l’horloge ?';gameFrame(`${clockMarkup(d.hour)}<div class="choices">${d.choices.map(h=>`<button type="button" class="choice" data-hour="${h}">${h} h</button>`).join('')}</div>`,prompt);document.querySelectorAll('[data-hour]').forEach(b=>addListener(b, 'click', ()=>answer(+b.dataset.hour===d.hour,b)));
 }
 function gameEmotions(){
   if(!game.data){const target=shuffle(emotions)[0];const wrong=shuffle(emotions.filter(e=>e.id!==target.id))[0];game.data={target,choices:shuffle([target,wrong])};}
-  const d=game.data;const prompt='Quelle émotion montre ce visage ?';gameFrame(`<div style="text-align:center;font-size:92px">${d.target.emoji}</div><div class="choices">${d.choices.map(e=>`<button class="choice" data-em="${e.id}">${e.label}</button>`).join('')}</div>`,prompt);document.querySelectorAll('[data-em]').forEach(b=>b.onclick=()=>answer(b.dataset.em===d.target.id,b));
+  const d=game.data;const prompt='Quelle émotion montre ce visage ?';gameFrame(`<div style="text-align:center;font-size:92px" role="img" aria-label="Visage à observer"><span aria-hidden="true">${d.target.emoji}</span></div><div class="choices">${d.choices.map(e=>`<button type="button" class="choice" data-em="${e.id}">${e.label}</button>`).join('')}</div>`,prompt);document.querySelectorAll('[data-em]').forEach(b=>addListener(b, 'click', ()=>answer(b.dataset.em===d.target.id,b)));
 }
 function gameMemory(){
   if(!game.data){const icons=shuffle(['🍎','🚗','🐰','⭐','🎵','🌼']).slice(0,state.settings.focus?3:4);game.data={cards:shuffle([...icons,...icons]).map((v,i)=>({id:i,v,open:false,matched:false})),open:[],moves:0};}
-  const d=game.data;gameFrame(`<div class="memory">${d.cards.map(c=>`<button class="memory-card ${c.open?'open':''} ${c.matched?'matched':''}" data-card="${c.id}" ${c.matched?'disabled':''}>${c.open||c.matched?c.v:'?'}</button>`).join('')}</div>`,'Retrouve les deux images identiques.');
-  document.querySelectorAll('[data-card]').forEach(b=>b.onclick=()=>memoryFlip(+b.dataset.card));
+  const d=game.data;gameFrame(`<div class="memory">${d.cards.map(c=>`<button type="button" class="memory-card ${c.open?'open':''} ${c.matched?'matched':''}" data-card="${c.id}" aria-label="${c.open||c.matched?esc(emojiLabel(c.v)):'Carte '+(c.id+1)+' face cachée'}" ${c.matched?'disabled':''}>${c.open||c.matched?c.v:'?'}</button>`).join('')}</div>`,'Retrouve les deux images identiques.');
+  document.querySelectorAll('[data-card]').forEach(b=>addListener(b, 'click', ()=>memoryFlip(+b.dataset.card)));
 }
-function memoryFlip(id){const d=game.data;if(d.open.length>=2)return;const c=d.cards.find(x=>x.id===id);if(!c||c.open||c.matched)return;c.open=true;d.open.push(c);renderGame();if(d.open.length===2){d.moves++;game.attempts++;setTimeout(()=>{const [a,b]=d.open;if(a.v===b.v){a.matched=b.matched=true;game.correct++;fx('pair');speak('Bravo, une paire !','child')}a.open=b.open=false;d.open=[];if(d.cards.every(x=>x.matched)){game.rounds=1;game.round=1;finishGame();}else renderGame();},650)}}
+function memoryFlip(id){const d=game.data;if(d.open.length>=2)return;const c=d.cards.find(x=>x.id===id);if(!c||c.open||c.matched)return;c.open=true;d.open.push(c);renderGame();if(d.open.length===2){d.moves++;game.attempts++;gameDelay(()=>{if(!game||game.data!==d)return;const [a,b]=d.open;if(a.v===b.v){a.matched=b.matched=true;game.correct++;fx('pair');speak('Bravo, une paire !','child')}a.open=b.open=false;d.open=[];if(d.cards.every(x=>x.matched)){game.rounds=1;game.round=1;finishGame();}else renderGame();},650)}}
 function gameFind(){
   if(!game.data){const pool=['🍎','🌳','🚗','🐶','🌼','⚽','🦋','☁️','🏠','🚲','🐦','🍌','🌞','🐱','🪁','🥕','🌻','🚂','🧸','📘','🐝','🍐','⛵','🦆'];const items=shuffle(pool).slice(0,state.settings.focus?12:18);const target=items[Math.floor(Math.random()*items.length)];game.data={items,target};}
-  const d=game.data;const prompt=`Trouve ${d.target}.`;gameFrame(`<div class="find-scene">${d.items.map((x,i)=>`<button class="find-item" data-find="${i}">${x}</button>`).join('')}</div>`,prompt);document.querySelectorAll('[data-find]').forEach(b=>b.onclick=()=>answer(d.items[+b.dataset.find]===d.target,b));
+  const d=game.data;const prompt=`Trouve ${d.target}.`;gameFrame(`<div class="find-scene">${d.items.map((x,i)=>`<button type="button" class="find-item" data-find="${i}" aria-label="${esc(emojiLabel(x))}">${x}</button>`).join('')}</div>`,prompt);document.querySelectorAll('[data-find]').forEach(b=>addListener(b, 'click', ()=>answer(d.items[+b.dataset.find]===d.target,b)));
 }
 function cognitivePool(){return ['🍎','🍐','🍌','🥕','🌼','🦋','🚗','🧸','⚽','📘','☂️','🧦','🧢','🥄','🪥','🎈','🐟','🐞','🌳','🏠'];}
 function gameAttentionFind(){
   if(!game.data){const level=cognitiveLevel(),pool=cognitivePool(),target=shuffle(pool)[0],count=level<5?8:level<10?12:level<15?16:20;let items=shuffle(pool.filter(x=>x!==target)).slice(0,count-2);items.push(target,target);game.data={target,items:shuffle(items),found:new Set()};}
-  const d=game.data;gameFrame(`<div class="find-scene">${d.items.map((x,i)=>`<button class="find-item ${d.found.has(i)?'found':''}" data-af="${i}" ${d.found.has(i)?'disabled':''}>${x}</button>`).join('')}</div>`,`Trouve les deux ${d.target}.`);document.querySelectorAll('[data-af]').forEach(b=>b.onclick=()=>{const i=+b.dataset.af;game.attempts++;if(d.items[i]===d.target){d.found.add(i);game.correct++;fx('success');if(d.found.size===2){game.locked=true;feedback('Bravo ! Tu as bien observé.');setTimeout(nextRound,700)}else renderGame()}else{b.classList.add('dim');feedback('Regarde encore tranquillement.');fx('retry')}});
+  const d=game.data;gameFrame(`<div class="find-scene">${d.items.map((x,i)=>`<button type="button" class="find-item ${d.found.has(i)?'found':''}" data-af="${i}" aria-label="${esc(emojiLabel(x))}" ${d.found.has(i)?'disabled':''}>${x}</button>`).join('')}</div>`,`Trouve les deux ${d.target}.`);document.querySelectorAll('[data-af]').forEach(b=>addListener(b, 'click', ()=>{const i=+b.dataset.af;game.attempts++;if(d.items[i]===d.target){d.found.add(i);game.correct++;fx('success');if(d.found.size===2){game.locked=true;feedback('Bravo ! Tu as bien observé.');gameDelay(nextRound,700)}else renderGame()}else{b.classList.add('dim');feedback('Regarde encore tranquillement.');fx('retry')}}));
 }
 function gameVanished(){
-  if(!game.data){const n=cognitiveLevel()<7?3:cognitiveLevel()<14?4:5;const row=shuffle(cognitivePool()).slice(0,n);const missing=Math.floor(Math.random()*row.length);game.data={row,missing,phase:'show'};setTimeout(()=>{if(game?.type==='vanished'&&game.data){game.data.phase='ask';renderGame()}},Math.max(1100,2200-cognitiveLevel()*45));}
-  const d=game.data;if(d.phase==='show'){gameFrame(`<div class="sequence">${d.row.map(x=>`<div class="tile">${x}</div>`).join('')}</div>`,'Regarde bien les objets.');return}const choices=shuffle([d.row[d.missing],...shuffle(cognitivePool().filter(x=>!d.row.includes(x))).slice(0,2)]);gameFrame(`<div class="sequence">${d.row.map((x,i)=>`<div class="tile">${i===d.missing?'❔':x}</div>`).join('')}</div><div class="choices">${choices.map(x=>`<button class="choice" data-v="${x}"><span class="big">${x}</span></button>`).join('')}</div>`,'Quel objet a disparu ?');document.querySelectorAll('[data-v]').forEach(b=>b.onclick=()=>answer(b.dataset.v===d.row[d.missing],b));
+  if(!game.data){const n=cognitiveLevel()<7?3:cognitiveLevel()<14?4:5;const row=shuffle(cognitivePool()).slice(0,n);const missing=Math.floor(Math.random()*row.length);game.data={row,missing,phase:'show'};gameDelay(()=>{if(game?.type==='vanished'&&game.data){game.data.phase='ask';renderGame()}},Math.max(1100,2200-cognitiveLevel()*45));}
+  const d=game.data;if(d.phase==='show'){gameFrame(`<div class="sequence">${d.row.map(x=>`<div class="tile">${x}</div>`).join('')}</div>`,'Regarde bien les objets.');return}const choices=shuffle([d.row[d.missing],...shuffle(cognitivePool().filter(x=>!d.row.includes(x))).slice(0,2)]);gameFrame(`<div class="sequence">${d.row.map((x,i)=>`<div class="tile">${i===d.missing?'❔':x}</div>`).join('')}</div><div class="choices">${choices.map(x=>`<button type="button" class="choice" data-v="${x}" aria-label="${esc(emojiLabel(x))}"><span class="big" aria-hidden="true">${x}</span></button>`).join('')}</div>`,'Quel objet a disparu ?');document.querySelectorAll('[data-v]').forEach(b=>addListener(b, 'click', ()=>answer(b.dataset.v===d.row[d.missing],b)));
 }
 function gameVisualDetective(){
-  if(!game.data){const pool=cognitivePool(),target=shuffle(pool)[0],count=Math.min(24,10+cognitiveLevel());const items=shuffle([...shuffle(pool).slice(0,count-1),target]);game.data={target,items};}const d=game.data;gameFrame(`<div class="find-scene">${d.items.map((x,i)=>`<button class="find-item" data-detect="${i}">${x}</button>`).join('')}</div>`,`Détective : retrouve ${d.target}.`);document.querySelectorAll('[data-detect]').forEach(b=>b.onclick=()=>answer(d.items[+b.dataset.detect]===d.target,b));
+  if(!game.data){const pool=cognitivePool(),target=shuffle(pool)[0],count=Math.min(24,10+cognitiveLevel());const items=shuffle([...shuffle(pool).slice(0,count-1),target]);game.data={target,items};}const d=game.data;gameFrame(`<div class="find-scene">${d.items.map((x,i)=>`<button type="button" class="find-item" data-detect="${i}" aria-label="${esc(emojiLabel(x))}">${x}</button>`).join('')}</div>`,`Détective : retrouve ${d.target}.`);document.querySelectorAll('[data-detect]').forEach(b=>addListener(b, 'click', ()=>answer(d.items[+b.dataset.detect]===d.target,b)));
 }
 function gameSoundSecret(){
-  const sounds=[['chat','miaou','🐱'],['chien','ouaf ouaf','🐶'],['vache','meuh','🐮'],['canard','coin coin','🦆'],['mouton','bêê','🐑']];if(!game.data){const target=shuffle(sounds)[0];game.data={target,choices:shuffle([target,...shuffle(sounds.filter(x=>x[0]!==target[0])).slice(0,cognitiveLevel()<8?1:2)])};setTimeout(()=>speak(game.data.target[1],'adult'),220)}const d=game.data;gameFrame(`<div class="scene-card"><div class="scene-visual">🔊</div><button class="secondary" id="playSecret">Réécouter le son</button></div><div class="choices">${d.choices.map(x=>`<button class="choice" data-sound="${x[0]}"><span class="big">${x[2]}</span>${x[0]}</button>`).join('')}</div>`,'Quel animal entends-tu ?');document.querySelector('#playSecret').onclick=()=>speak(d.target[1],'adult');document.querySelectorAll('[data-sound]').forEach(b=>b.onclick=()=>answer(b.dataset.sound===d.target[0],b));
+  const sounds=[['chat','miaou','🐱'],['chien','ouaf ouaf','🐶'],['vache','meuh','🐮'],['canard','coin coin','🦆'],['mouton','bêê','🐑']];if(!game.data){const target=shuffle(sounds)[0];game.data={target,choices:shuffle([target,...shuffle(sounds.filter(x=>x[0]!==target[0])).slice(0,cognitiveLevel()<8?1:2)])};gameDelay(()=>{if(game&&game.data)speak(game.data.target[1],'adult')},220)}const d=game.data;gameFrame(`<div class="scene-card"><div class="scene-visual" aria-hidden="true">🔊</div><button type="button" class="secondary" id="playSecret">Réécouter le son</button></div><div class="choices">${d.choices.map(x=>`<button type="button" class="choice" data-sound="${x[0]}"><span class="big" aria-hidden="true">${x[2]}</span>${x[0]}</button>`).join('')}</div>`,'Quel animal entends-tu ?');addListener(document.querySelector('#playSecret'), 'click', ()=>speak(d.target[1],'adult'));document.querySelectorAll('[data-sound]').forEach(b=>addListener(b, 'click', ()=>answer(b.dataset.sound===d.target[0],b)));
 }
 function gameListenEnd(){
-  const tasks=[['Touche la pomme puis le ballon.',['🍎','⚽'],['🍎','⚽']],['Touche la fleur puis la voiture.',['🌼','🚗'],['🌼','🚗']],['Touche le livre puis la carotte.',['📘','🥕'],['📘','🥕']]];if(!game.data){const t=shuffle(tasks)[0];game.data={text:t[0],needed:t[2],choices:shuffle([...t[1],...shuffle(cognitivePool().filter(x=>!t[1].includes(x))).slice(0,cognitiveLevel()<10?1:2)]),chosen:[]};}const d=game.data;gameFrame(`<div class="choices">${d.choices.map(x=>`<button class="choice" data-le="${x}"><span class="big">${x}</span></button>`).join('')}</div>`,d.text);document.querySelectorAll('[data-le]').forEach(b=>b.onclick=()=>{if(game.locked)return;d.chosen.push(b.dataset.le);b.classList.add('correct');if(d.chosen.length===d.needed.length){game.attempts++;const ok=d.chosen.every((x,i)=>x===d.needed[i]);if(ok){game.correct++;game.locked=true;feedback('Bravo, tu as écouté jusqu’au bout !');fx('success');setTimeout(nextRound,800)}else{d.chosen=[];feedback('On réécoute la consigne.');fx('retry');setTimeout(renderGame,550)}}});
+  const tasks=[['Touche la pomme puis le ballon.',['🍎','⚽'],['🍎','⚽']],['Touche la fleur puis la voiture.',['🌼','🚗'],['🌼','🚗']],['Touche le livre puis la carotte.',['📘','🥕'],['📘','🥕']]];if(!game.data){const t=shuffle(tasks)[0];game.data={text:t[0],needed:t[2],choices:shuffle([...t[1],...shuffle(cognitivePool().filter(x=>!t[1].includes(x))).slice(0,cognitiveLevel()<10?1:2)]),chosen:[]};}const d=game.data;gameFrame(`<div class="choices">${d.choices.map(x=>`<button type="button" class="choice" data-le="${x}" aria-label="${esc(emojiLabel(x))}"><span class="big" aria-hidden="true">${x}</span></button>`).join('')}</div>`,d.text);document.querySelectorAll('[data-le]').forEach(b=>addListener(b, 'click', ()=>{if(game.locked)return;d.chosen.push(b.dataset.le);b.classList.add('correct');if(d.chosen.length===d.needed.length){game.attempts++;const ok=d.chosen.every((x,i)=>x===d.needed[i]);if(ok){game.correct++;game.locked=true;feedback('Bravo, tu as écouté jusqu’au bout !');fx('success');gameDelay(nextRound,800)}else{d.chosen=[];feedback('On réécoute la consigne.');fx('retry');gameDelay(renderGame,550)}}}));
 }
 function gameFlashCards(){
-  if(!game.data){const n=cognitiveLevel()<6?2:cognitiveLevel()<13?3:4;const seq=shuffle(cognitivePool()).slice(0,n);game.data={seq,phase:'show',choices:shuffle([...seq,...shuffle(cognitivePool().filter(x=>!seq.includes(x))).slice(0,2)]),selected:new Set()};setTimeout(()=>{if(game?.type==='flash_cards'&&game.data){game.data.phase='ask';renderGame()}},Math.max(1000,2100-cognitiveLevel()*40));}const d=game.data;if(d.phase==='show'){gameFrame(`<div class="sequence">${d.seq.map(x=>`<div class="tile">${x}</div>`).join('')}</div>`,'Mémorise les cartes.');return}gameFrame(`<div class="choices">${d.choices.map(x=>`<button class="choice" data-flash="${x}"><span class="big">${x}</span></button>`).join('')}</div>`,'Quels objets as-tu vus ?');document.querySelectorAll('[data-flash]').forEach(b=>b.onclick=()=>{if(d.selected.has(b.dataset.flash))return;d.selected.add(b.dataset.flash);game.attempts++;if(d.seq.includes(b.dataset.flash)){game.correct++;b.classList.add('correct');if([...d.selected].filter(x=>d.seq.includes(x)).length===d.seq.length){game.locked=true;feedback('Super mémoire !');setTimeout(nextRound,700)}}else{b.classList.add('dim');feedback('Celui-ci n’était pas dans les cartes.')}});
+  if(!game.data){const n=cognitiveLevel()<6?2:cognitiveLevel()<13?3:4;const seq=shuffle(cognitivePool()).slice(0,n);game.data={seq,phase:'show',choices:shuffle([...seq,...shuffle(cognitivePool().filter(x=>!seq.includes(x))).slice(0,2)]),selected:new Set()};gameDelay(()=>{if(game?.type==='flash_cards'&&game.data){game.data.phase='ask';renderGame()}},Math.max(1000,2100-cognitiveLevel()*40));}const d=game.data;if(d.phase==='show'){gameFrame(`<div class="sequence">${d.seq.map(x=>`<div class="tile">${x}</div>`).join('')}</div>`,'Mémorise les cartes.');return}gameFrame(`<div class="choices">${d.choices.map(x=>`<button type="button" class="choice" data-flash="${x}" aria-label="${esc(emojiLabel(x))}"><span class="big" aria-hidden="true">${x}</span></button>`).join('')}</div>`,'Quels objets as-tu vus ?');document.querySelectorAll('[data-flash]').forEach(b=>addListener(b, 'click', ()=>{if(d.selected.has(b.dataset.flash))return;d.selected.add(b.dataset.flash);game.attempts++;if(d.seq.includes(b.dataset.flash)){game.correct++;b.classList.add('correct');if([...d.selected].filter(x=>d.seq.includes(x)).length===d.seq.length){game.locked=true;feedback('Super mémoire !');gameDelay(nextRound,700)}}else{b.classList.add('dim');feedback('Celui-ci n’était pas dans les cartes.')}}));
 }
 function gamePomponOrder(){
-  if(!game.data){const n=cognitiveLevel()<7?2:cognitiveLevel()<14?3:4;const seq=shuffle(['🍎','🥕','📘','🧸','🌼','⚽']).slice(0,n);game.data={seq,chosen:[],choices:shuffle(seq)};}const d=game.data;gameFrame(`<div class="scene-card"><div class="scene-caption">Pompon demande :</div><div class="scene-visual">${d.seq.join('  ')}</div></div><div class="choices">${d.choices.map(x=>`<button class="choice" data-order="${x}"><span class="big">${x}</span></button>`).join('')}</div>`,'Touche les objets dans le même ordre.');document.querySelectorAll('[data-order]').forEach(b=>b.onclick=()=>{if(game.locked)return;const expected=d.seq[d.chosen.length];game.attempts++;if(b.dataset.order===expected){d.chosen.push(expected);b.classList.add('correct');game.correct++;if(d.chosen.length===d.seq.length){game.locked=true;feedback('Commande mémorisée !');setTimeout(nextRound,700)}}else{d.chosen=[];feedback('On recommence la commande doucement.');fx('retry')}});
+  if(!game.data){const n=cognitiveLevel()<7?2:cognitiveLevel()<14?3:4;const seq=shuffle(['🍎','🥕','📘','🧸','🌼','⚽']).slice(0,n);game.data={seq,chosen:[],choices:shuffle(seq)};}const d=game.data;gameFrame(`<div class="scene-card"><div class="scene-caption">Pompon demande :</div><div class="scene-visual">${d.seq.join('  ')}</div></div><div class="choices">${d.choices.map(x=>`<button type="button" class="choice" data-order="${x}" aria-label="${esc(emojiLabel(x))}"><span class="big" aria-hidden="true">${x}</span></button>`).join('')}</div>`,'Touche les objets dans le même ordre.');document.querySelectorAll('[data-order]').forEach(b=>addListener(b, 'click', ()=>{if(game.locked)return;const expected=d.seq[d.chosen.length];game.attempts++;if(b.dataset.order===expected){d.chosen.push(expected);b.classList.add('correct');game.correct++;if(d.chosen.length===d.seq.length){game.locked=true;feedback('Commande mémorisée !');gameDelay(nextRound,700)}}else{d.chosen=[];feedback('On recommence la commande doucement.');fx('retry')}}));
 }
 function gameSuperStop(){
-  if(!game.data){const reverse=cognitiveLevel()>=12&&Math.random()<.35;const signal=Math.random()<.55?'green':'red';game.data={reverse,signal};}const d=game.data;const goColor=d.reverse?'red':'green',should=d.signal===goColor;gameFrame(`<div class="traffic-light"><div class="lamp red ${d.signal==='red'?'on':''}"></div><div class="lamp green ${d.signal==='green'?'on':''}"></div></div><button class="stop-action" id="stopAction">${d.reverse?'Règle inversée : touche au ROUGE':'Touche seulement au VERT'}</button><div class="toolbar"><button class="secondary" id="waitChoice">Je n’appuie pas</button></div>`,d.reverse?'Attention : cette fois, rouge = GO !':'Regarde le feu avant d’agir.');document.querySelector('#stopAction').onclick=e=>{game.attempts++;answer(should,e.currentTarget)};document.querySelector('#waitChoice').onclick=e=>{game.attempts++;if(!should){game.correct++;game.locked=true;feedback('Bravo, tu as su attendre !');fx('success');setTimeout(nextRound,700)}else{feedback('Cette fois, il fallait agir.');fx('retry')}};
+  if(!game.data){const reverse=cognitiveLevel()>=12&&Math.random()<.35;const signal=Math.random()<.55?'green':'red';game.data={reverse,signal};}const d=game.data;const goColor=d.reverse?'red':'green',should=d.signal===goColor;gameFrame(`<div class="traffic-light" role="img" aria-label="Feu ${d.signal==='red'?'rouge':'vert'} allumé"><div class="lamp red ${d.signal==='red'?'on':''}" aria-hidden="true"></div><div class="lamp green ${d.signal==='green'?'on':''}" aria-hidden="true"></div></div><button type="button" class="stop-action" id="stopAction">${d.reverse?'Règle inversée : touche au ROUGE':'Touche seulement au VERT'}</button><div class="toolbar"><button type="button" class="secondary" id="waitChoice">Je n’appuie pas</button></div>`,d.reverse?'Attention : cette fois, rouge = GO !':'Regarde le feu avant d’agir.');addListener(document.querySelector('#stopAction'), 'click', e=>{game.attempts++;answer(should,e.currentTarget)});addListener(document.querySelector('#waitChoice'), 'click', e=>{game.attempts++;if(!should){game.correct++;game.locked=true;feedback('Bravo, tu as su attendre !');fx('success');gameDelay(nextRound,700)}else{feedback('Cette fois, il fallait agir.');fx('retry')}});
 }
 function gameWaitSignal(){
-  if(!game.data){game.data={ready:false,early:false};setTimeout(()=>{if(game?.type==='wait_signal'&&game.data&&!game.data.early){game.data.ready=true;renderGame()}},Math.max(900,2200-cognitiveLevel()*45));}const d=game.data;gameFrame(`<div class="wait-orb ${d.ready?'ready':''}">${d.ready?'GO !':'…'}</div><button class="stop-action" id="waitTap">${d.ready?'Touche maintenant':'Attends…'}</button>`,'Attends le signal GO avant de toucher.');document.querySelector('#waitTap').onclick=e=>{game.attempts++;if(d.ready){game.correct++;game.locked=true;feedback('Très bien, tu as attendu le signal !');fx('success');setTimeout(nextRound,700)}else{d.early=true;feedback('Presque. On attend encore le signal.');fx('retry');setTimeout(()=>{d.early=false;d.ready=true;renderGame()},900)}};
+  if(!game.data){game.data={ready:false,early:false};gameDelay(()=>{if(game?.type==='wait_signal'&&game.data&&!game.data.early){game.data.ready=true;renderGame()}},Math.max(900,2200-cognitiveLevel()*45));}const d=game.data;gameFrame(`<div class="wait-orb ${d.ready?'ready':''}">${d.ready?'GO !':'…'}</div><button type="button" class="stop-action" id="waitTap">${d.ready?'Touche maintenant':'Attends…'}</button>`,'Attends le signal GO avant de toucher.');addListener(document.querySelector('#waitTap'), 'click', e=>{game.attempts++;if(d.ready){game.correct++;game.locked=true;feedback('Très bien, tu as attendu le signal !');fx('success');gameDelay(nextRound,700)}else{d.early=true;feedback('Presque. On attend encore le signal.');fx('retry');gameDelay(()=>{d.early=false;d.ready=true;renderGame()},900)}});
 }
 function gameOrderSteps(){
-  const stories=[[['🧼','👐','💧'],['Savon','Frotter','Rincer']], [['🧦','👟','🚪'],['Chaussettes','Chaussures','Sortir']], [['🥣','🥄','😋'],['Préparer','Prendre la cuillère','Manger']]];if(!game.data){const item=shuffle(stories)[0];game.data={seq:item[0],labels:item[1],choices:shuffle(item[0]),chosen:[]};}const d=game.data;gameFrame(`<div class="sequence">${d.chosen.map(x=>`<div class="tile chosen">${x}</div>`).join('')}</div><div class="choices">${d.choices.filter(x=>!d.chosen.includes(x)).map(x=>`<button class="choice" data-stepchoice="${x}"><span class="big">${x}</span></button>`).join('')}</div>`,'Remets les actions dans le bon ordre.');document.querySelectorAll('[data-stepchoice]').forEach(b=>b.onclick=()=>{const expected=d.seq[d.chosen.length];game.attempts++;if(b.dataset.stepchoice===expected){d.chosen.push(expected);game.correct++;if(d.chosen.length===d.seq.length){game.locked=true;feedback('Bravo, tout est dans le bon ordre !');setTimeout(nextRound,700)}else renderGame()}else{feedback('Regarde ce qui doit arriver en premier.');fx('retry')}});
+  const routines=[[['🧼','👐','💧'],['Savon','Frotter','Rincer']], [['🧦','👟','🚪'],['Chaussettes','Chaussures','Sortir']], [['🥣','🥄','😋'],['Préparer','Prendre la cuillère','Manger']]];if(!game.data){const item=shuffle(routines)[0];game.data={seq:item[0],labels:item[1],choices:shuffle(item[0]),chosen:[]};}const d=game.data;gameFrame(`<div class="sequence">${d.chosen.map(x=>`<div class="tile chosen">${x}</div>`).join('')}</div><div class="choices">${d.choices.filter(x=>!d.chosen.includes(x)).map(x=>`<button type="button" class="choice" data-stepchoice="${x}" aria-label="${esc(d.labels[d.seq.indexOf(x)]||emojiLabel(x))}"><span class="big" aria-hidden="true">${x}</span></button>`).join('')}</div>`,'Remets les actions dans le bon ordre.');document.querySelectorAll('[data-stepchoice]').forEach(b=>addListener(b, 'click', ()=>{const expected=d.seq[d.chosen.length];game.attempts++;if(b.dataset.stepchoice===expected){d.chosen.push(expected);game.correct++;if(d.chosen.length===d.seq.length){game.locked=true;feedback('Bravo, tout est dans le bon ordre !');gameDelay(nextRound,700)}else renderGame()}else{feedback('Regarde ce qui doit arriver en premier.');fx('retry')}}));
 }
 function gameMovement(){
-  const moves=[['Lève les bras très haut.','🙌'],['Marche sur place doucement.','🚶'],['Fais trois grands étirements.','🌿'],['Souffle lentement comme sur une plume.','🪶']];if(!game.data)game.data={move:moves[game.round%moves.length]};const d=game.data;gameFrame(`<div class="scene-card"><div class="scene-visual">${d.move[1]}</div><div class="scene-caption">${d.move[0]}</div></div><div class="toolbar"><button class="primary" id="moveDone">J’ai terminé</button></div>`,'Une petite pause avec Pompon.');document.querySelector('#moveDone').onclick=()=>{game.correct++;game.attempts++;nextRound()};
+  const moves=[['Lève les bras très haut.','🙌'],['Marche sur place doucement.','🚶'],['Fais trois grands étirements.','🌿'],['Souffle lentement comme sur une plume.','🪶']];if(!game.data)game.data={move:moves[game.round%moves.length]};const d=game.data;gameFrame(`<div class="scene-card"><div class="scene-visual">${d.move[1]}</div><div class="scene-caption">${d.move[0]}</div></div><div class="toolbar"><button type="button" class="primary" id="moveDone">J’ai terminé</button></div>`,'Une petite pause avec Pompon.');addListener(document.querySelector('#moveDone'), 'click', ()=>{game.correct++;game.attempts++;nextRound()});
 }
 function gameDailyDetective(){
   const scenes=[
@@ -1016,27 +1182,22 @@ function gameDailyDetective(){
     {visual:'🎒  📒  🚌',q:'Où cet enfant va-t-il probablement ?',choices:['À l’école','À la piscine','Se coucher'],correct:'À l’école',why:'Le sac, le cahier et le bus sont des indices scolaires.'},
     {visual:'🩱  🏊  🧴',q:'Où va-t-on probablement ?',choices:['À la piscine','Au supermarché','Dans la chambre'],correct:'À la piscine',why:'Le maillot et la nage donnent plusieurs indices.'},
     {visual:'🎂  🎁  🕯️',q:'Que se passe-t-il probablement ?',choices:['Un anniversaire','Le petit-déjeuner','Une visite chez le médecin'],correct:'Un anniversaire',why:'Le gâteau, les cadeaux et les bougies vont souvent avec un anniversaire.'}
-  ];if(!game.data){const sc=shuffle(scenes)[0];game.data={sc,choices:shuffle(sc.choices)}}const d=game.data;gameFrame(`<div class="scene-card"><div class="scene-visual">${d.sc.visual}</div><div class="scene-caption">Observe tous les indices avant de répondre.</div></div><div class="choices">${d.choices.map(c=>`<button class="choice" data-context="${encodeURIComponent(c)}">${c}</button>`).join('')}</div>`,d.sc.q);document.querySelectorAll('[data-context]').forEach(b=>b.onclick=()=>{if(game.locked)return;game.attempts++;const c=decodeURIComponent(b.dataset.context);if(c===d.sc.correct){game.correct++;game.locked=true;b.classList.add('correct');feedback(`Oui, probablement. ${d.sc.why}`);fx('success');speak(`Oui, probablement. ${d.sc.why}`,'child');setTimeout(nextRound,1200)}else{b.classList.add('dim');feedback('C’est possible dans certains cas. Cherche la réponse qui utilise le plus d’indices.');fx('retry')}});
+  ];if(!game.data){const sc=shuffle(scenes)[0];game.data={sc,choices:shuffle(sc.choices)}}const d=game.data;gameFrame(`<div class="scene-card"><div class="scene-visual">${d.sc.visual}</div><div class="scene-caption">Observe tous les indices avant de répondre.</div></div><div class="choices">${d.choices.map(c=>`<button type="button" class="choice" data-context="${encodeURIComponent(c)}">${c}</button>`).join('')}</div>`,d.sc.q);document.querySelectorAll('[data-context]').forEach(b=>addListener(b, 'click', ()=>{if(game.locked)return;game.attempts++;const c=decodeURIComponent(b.dataset.context);if(c===d.sc.correct){game.correct++;game.locked=true;b.classList.add('correct');feedback(`Oui, probablement. ${d.sc.why}`);fx('success');speak(`Oui, probablement. ${d.sc.why}`,'child');gameDelay(nextRound,1200)}else{b.classList.add('dim');feedback('C’est possible dans certains cas. Cherche la réponse qui utilise le plus d’indices.');fx('retry')}}));
 }
 function gameMusic(){
-  game.rounds=1;gameFrame(`<p style="text-align:center;color:var(--muted);font-weight:800">Touche les touches. Cette activité est libre et ne donne pas de note.</p><div class="piano">${[['Do',261.63],['Ré',293.66],['Mi',329.63],['Fa',349.23],['Sol',392],['La',440],['Si',493.88]].map(([n,f])=>`<button class="key" data-freq="${f}">${n}</button>`).join('')}</div><div class="toolbar"><button class="primary" id="musicDone">J’ai fini</button></div>`,'Joue quelques notes et écoute leur hauteur.');document.querySelectorAll('[data-freq]').forEach(k=>k.onclick=()=>{ensureAudio();playTone(+k.dataset.freq,.75,Math.max(.01,state.settings.masterVolume*state.settings.effectsVolume*.18))});document.querySelector('#musicDone').onclick=()=>{game.correct=1;game.attempts=1;finishGame(true)};
+  game.rounds=1;gameFrame(`<p style="text-align:center;color:var(--muted);font-weight:800">Touche les touches. Cette activité est libre et ne donne pas de note.</p><div class="piano" role="group" aria-label="Touches du piano">${[['Do',261.63],['Ré',293.66],['Mi',329.63],['Fa',349.23],['Sol',392],['La',440],['Si',493.88]].map(([n,f])=>`<button type="button" class="key" data-freq="${f}">${n}</button>`).join('')}</div><div class="toolbar"><button type="button" class="primary" id="musicDone">J’ai fini</button></div>`,'Joue quelques notes et écoute leur hauteur.');document.querySelectorAll('[data-freq]').forEach(k=>addListener(k, 'click', ()=>{ensureAudio();playTone(+k.dataset.freq,.75,Math.max(.01,state.settings.masterVolume*state.settings.effectsVolume*.18))}));addListener(document.querySelector('#musicDone'), 'click', ()=>{game.correct=1;game.attempts=1;finishGame(true)});
 }
-function gameBreathe(){game.rounds=1;gameFrame(`<div class="breathe">Inspire…<br>Expire…</div><p style="text-align:center;font-weight:800">Regarde le cercle grandir doucement, puis devenir plus petit.</p><div class="toolbar"><button class="primary" id="breathDone">Terminer la pause</button></div>`,'Respirons doucement ensemble.');document.querySelector('#breathDone').onclick=()=>go('clairiere');}
+function gameBreathe(){game.rounds=1;gameFrame(`<div class="breathe">Inspire…<br>Expire…</div><p style="text-align:center;font-weight:800">Regarde le cercle grandir doucement, puis devenir plus petit.</p><div class="toolbar"><button type="button" class="primary" id="breathDone">Terminer la pause</button></div>`,'Respirons doucement ensemble.');addListener(document.querySelector('#breathDone'), 'click', ()=>go('clairiere'));}
 function gameFaith(){
   game.rounds=3;if(!game.data){const story=stories[game.round%stories.length];game.data={story,choices:shuffle(story.choices)};}
-  const {story,choices}=game.data;const prompt=`${story.title}. ${story.text}`;gameFrame(`<div class="panel" style="background:#fff9e8"><h3>${story.title}</h3><p style="font-size:18px;line-height:1.6">${story.text}</p></div><div class="prompt" style="font-size:21px">${story.question}</div><div class="choices">${choices.map(c=>`<button class="choice faith-choice" data-faith="${encodeURIComponent(c)}">${c}</button>`).join('')}</div>`,prompt);document.querySelectorAll('[data-faith]').forEach(b=>b.onclick=()=>answer(decodeURIComponent(b.dataset.faith)===story.correct,b));
+  const {story,choices}=game.data;const prompt=`${story.title}. ${story.text}`;gameFrame(`<div class="panel" style="background:#fff9e8"><h3>${story.title}</h3><p style="font-size:18px;line-height:1.6">${story.text}</p></div><div class="prompt" style="font-size:21px">${story.question}</div><div class="choices">${choices.map(c=>`<button type="button" class="choice faith-choice" data-faith="${encodeURIComponent(c)}">${c}</button>`).join('')}</div>`,prompt);document.querySelectorAll('[data-faith]').forEach(b=>addListener(b, 'click', ()=>answer(decodeURIComponent(b.dataset.faith)===story.correct,b)));
 }
 function gameWriting(){
-  const letters=['I','L','T','A'];if(!game.data)game.data={letter:letters[game.round%letters.length],points:0};const d=game.data;gameFrame(`<div class="trace-wrap"><div class="trace-model">${d.letter}</div><canvas class="trace-canvas" id="traceCanvas"></canvas></div><div class="toolbar"><button class="secondary" id="clearTrace">Effacer</button><button class="primary" id="validateTrace">J’ai tracé</button></div>` ,`Trace la lettre ${d.letter} avec ton doigt.`);setupTrace();
+  const letters=['I','L','T','A'];if(!game.data)game.data={letter:letters[game.round%letters.length],points:0};const d=game.data;gameFrame(`<div class="trace-wrap"><div class="trace-model">${d.letter}</div><canvas class="trace-canvas" id="traceCanvas" role="img" aria-label="Zone de tracé de la lettre ${d.letter}"></canvas></div><div class="toolbar"><button type="button" class="secondary" id="clearTrace">Effacer</button><button type="button" class="primary" id="validateTrace">J’ai tracé</button></div>` ,`Trace la lettre ${d.letter} avec ton doigt.`);setupTrace();
 }
-function setupTrace(){const c=document.querySelector('#traceCanvas');const box=c.getBoundingClientRect();c.width=box.width*devicePixelRatio;c.height=box.height*devicePixelRatio;const ctx=c.getContext('2d');ctx.scale(devicePixelRatio,devicePixelRatio);ctx.lineWidth=14;ctx.lineCap='round';ctx.lineJoin='round';ctx.strokeStyle='#37b9bd';let down=false,last=null,dist=0;const p=e=>{const r=c.getBoundingClientRect();return{x:e.clientX-r.left,y:e.clientY-r.top}};c.onpointerdown=e=>{down=true;last=p(e);c.setPointerCapture(e.pointerId)};c.onpointermove=e=>{if(!down)return;const q=p(e);ctx.beginPath();ctx.moveTo(last.x,last.y);ctx.lineTo(q.x,q.y);ctx.stroke();dist+=Math.hypot(q.x-last.x,q.y-last.y);last=q};c.onpointerup=()=>{down=false;game.data.points=dist};document.querySelector('#clearTrace').onclick=()=>{ctx.clearRect(0,0,box.width,box.height);dist=0;game.data.points=0};document.querySelector('#validateTrace').onclick=e=>{if(game.locked)return;game.attempts++;if(game.data.points>110){game.correct++;game.locked=true;e.currentTarget.disabled=true;feedback('Bravo pour ton tracé !');fx('success');speak('Bravo pour ton tracé !','child');const active=game;setTimeout(()=>{if(game===active)nextRound();},700)}else{feedback('Trace encore un peu la lettre.');fx('retry');speak('Trace encore un peu la lettre.','child')}}}
+function setupTrace(){const c=document.querySelector('#traceCanvas');const box=c.getBoundingClientRect();c.width=box.width*devicePixelRatio;c.height=box.height*devicePixelRatio;const ctx=c.getContext('2d');ctx.scale(devicePixelRatio,devicePixelRatio);ctx.lineWidth=14;ctx.lineCap='round';ctx.lineJoin='round';ctx.strokeStyle='#37b9bd';let down=false,last=null,dist=0;const p=e=>{const r=c.getBoundingClientRect();return{x:e.clientX-r.left,y:e.clientY-r.top}};addListener(c, 'pointerdown', e=>{down=true;last=p(e);c.setPointerCapture(e.pointerId)});addListener(c, 'pointermove', e=>{if(!down)return;const q=p(e);ctx.beginPath();ctx.moveTo(last.x,last.y);ctx.lineTo(q.x,q.y);ctx.stroke();dist+=Math.hypot(q.x-last.x,q.y-last.y);last=q});addListener(c, 'pointerup', ()=>{down=false;game.data.points=dist});addListener(document.querySelector('#clearTrace'), 'click', ()=>{ctx.clearRect(0,0,box.width,box.height);dist=0;game.data.points=0});addListener(document.querySelector('#validateTrace'), 'click', e=>{if(game.locked)return;game.attempts++;if(game.data.points>110){game.correct++;game.locked=true;e.currentTarget.disabled=true;feedback('Bravo pour ton tracé !');fx('success');speak('Bravo pour ton tracé !','child');gameDelay(nextRound,700)}else{feedback('Trace encore un peu la lettre.');fx('retry');speak('Trace encore un peu la lettre.','child')}})}
 
 /* ——— Défis de classe : exercices par section (Petite, Moyenne, Grande section) ——— */
-const SECTIONS={
-  ps:{id:'ps',label:'Petite section',pick:'Petite section',abbr:'PS',emoji:'🐣',range:'3–4 ans',age:4,tagline:'J’apprends en jouant',desc:'Couleurs, formes, premiers nombres, animaux et grandeurs : des jeux courts et très visuels.'},
-  ms:{id:'ms',label:'Moyenne section',pick:'Moyenne section',abbr:'MS',emoji:'🐥',range:'4–5 ans',age:5,tagline:'Je reconnais et je compare',desc:'Compter jusqu’à 6, comparer des quantités, écouter les syllabes et trouver l’intrus.'},
-  gs:{id:'gs',label:'Grande section',pick:'Grande section',abbr:'GS',emoji:'🦉',range:'5–6 ans',age:6,tagline:'Je lis, je compte et je raisonne',desc:'Additions jusqu’à 10, lettres, syllabes, suites logiques et intrus.'}
-};
 function profileSection(){const id=state.profile.section;if(SECTIONS[id])return id;const age=Number(state.profile.age)||5;return age<=4?'ps':age>=6?'gs':'ms';}
 const SECTION_GAMES={
   ps_couleurs:{section:'ps',engine:'pick',emoji:'🎨',title:'Les couleurs',desc:'Retrouver la couleur nommée parmi trois pastilles.',rounds:5},
@@ -1210,7 +1371,7 @@ const SECTION_ROUNDS={
     const ans=p[len%p.length];const extra=pickOne(SECTION_PATTERN_EXTRAS.filter(x=>!p.includes(x)));
     const pool=triple?p.slice():p.concat([extra]);const wrongs=shuffle(pool.filter(x=>x!==ans)).slice(0,2);
     const opts=shuffle([ans,...wrongs]);
-    return {prompt:'Continue la suite : quelle image vient après ?',visual:`<div class="sequence section-sequence">${seq.map(x=>`<div class="tile">${x}</div>`).join('')}<div class="tile">?</div></div>`,choices:opts.map(x=>({html:`<span class="big">${x}</span>`})),correct:opts.indexOf(ans),success:'Oui, c’est la bonne image !',hint:'Observe comment les images se répètent.',help2:'Pompon entoure l’image qui continue la suite.',delay:1700};
+    return {prompt:'Continue la suite : quelle image vient après ?',visual:`<div class="sequence section-sequence">${seq.map(x=>`<div class="tile">${x}</div>`).join('')}<div class="tile">?</div></div>`,choices:opts.map(x=>({html:`<span class="big">${x}</span>`,aria:emojiLabel(x)})),correct:opts.indexOf(ans),success:'Oui, c’est la bonne image !',hint:'Observe comment les images se répètent.',help2:'Pompon entoure l’image qui continue la suite.',delay:1700};
   }
 };
 function sectionCountRound(type){
@@ -1223,8 +1384,8 @@ function sectionCountRound(type){
 function sectionCompareRound(type){
   if(type==='ps_grandeur'){
     const item=pickOne(SECTION_SIZES);const askBig=Math.random()<0.65;const bigFirst=Math.random()<0.5;
-    const big={html:`<span class="compare-size" style="font-size:clamp(58px,12vw,96px)">${item[0]}</span>`,label:'grand'};
-    const small={html:`<span class="compare-size" style="font-size:clamp(26px,5.5vw,42px)">${item[0]}</span>`,label:'petit'};
+    const big={html:`<span class="compare-size" style="font-size:clamp(58px,12vw,96px)">${item[0]}</span>`,label:'grand',aria:'Image grande'};
+    const small={html:`<span class="compare-size" style="font-size:clamp(26px,5.5vw,42px)">${item[0]}</span>`,label:'petit',aria:'Image petite'};
     const options=bigFirst?[big,small]:[small,big];
     const correct=askBig?(bigFirst?0:1):(bigFirst?1:0);
     return {prompt:askBig?'Touche le plus grand.':'Touche le plus petit.',options,correct,success:askBig?'Oui, c’est le plus grand !':'Oui, c’est le plus petit !',hint:'Regarde bien la taille des deux images.',help2:askBig?'Pompon entoure le plus grand.':'Pompon entoure le plus petit.',delay:1500};
@@ -1232,7 +1393,7 @@ function sectionCompareRound(type){
   const item=pickOne(SECTION_COUNT_ITEMS);const wantMore=Math.random()<0.6;
   const counts=shuffle([2,3,4,5,6]).slice(0,3);
   const best=wantMore?Math.max(...counts):Math.min(...counts);const correct=counts.indexOf(best);
-  const options=counts.map(n=>({html:`<div class="compare-group">${Array.from({length:n},()=>`<span class="compare-item">${item.e}</span>`).join('')}</div>`,n}));
+  const options=counts.map(n=>({html:`<div class="compare-group">${Array.from({length:n},()=>`<span class="compare-item">${item.e}</span>`).join('')}</div>`,n,aria:`${n} ${item.label}`}));
   return {prompt:wantMore?`Quel groupe a le plus de ${item.label} ?`:`Quel groupe a le moins de ${item.label} ?`,options,correct,success:wantMore?`Oui, c’est le groupe qui en a le plus : ${best} ${item.label}.`:`Oui, c’est le groupe qui en a le moins : ${best} ${item.label}.`,hint:'Compte les objets de chaque groupe avant de choisir.',help2:wantMore?'Pompon entoure le groupe qui en a le plus.':'Pompon entoure le groupe qui en a le moins.',delay:1800};
 }
 function renderSectionGame(){const engine=SECTION_GAMES[game.type].engine;if(engine==='count')return gameSectionCount();if(engine==='compare')return gameSectionCompare();return gameSectionPick();}
@@ -1240,25 +1401,25 @@ function gameSectionPick(){
   if(!game.data)game.data=SECTION_ROUNDS[game.type]();
   const d=game.data;
   gameFrame(`${d.visual||''}<div class="choices section-choices">${d.choices.map((c,i)=>`<button type="button" class="choice section-choice-btn" data-pick="${i}"${c.aria?` aria-label="${esc(c.aria)}"`:''}>${c.html}</button>`).join('')}</div>${d.help?`<div class="help-card">${d.help}</div>`:''}`,d.prompt);
-  document.querySelectorAll('[data-pick]').forEach(b=>b.onclick=()=>sectionPickAnswer(+b.dataset.pick,b));
+  document.querySelectorAll('[data-pick]').forEach(b=>addListener(b, 'click', ()=>sectionPickAnswer(+b.dataset.pick,b)));
 }
 function gameSectionCount(){
   if(!game.data)game.data=sectionCountRound(game.type);
   const d=game.data;
   gameFrame(`<div class="count-grid" role="img" aria-label="Objets à compter">${Array.from({length:d.n},()=>`<span class="count-item" aria-hidden="true">${d.item.e}</span>`).join('')}</div><div class="choices section-choices">${d.choices.map(n=>`<button type="button" class="choice section-choice-btn" data-count="${n}" aria-label="Le nombre ${n}"><span class="big">${n}</span></button>`).join('')}</div>`,`Combien y a-t-il de ${d.item.label} ?`);
-  document.querySelectorAll('[data-count]').forEach(b=>b.onclick=()=>sectionCountAnswer(+b.dataset.count,b));
+  document.querySelectorAll('[data-count]').forEach(b=>addListener(b, 'click', ()=>sectionCountAnswer(+b.dataset.count,b)));
 }
 function gameSectionCompare(){
   if(!game.data)game.data=sectionCompareRound(game.type);
   const d=game.data;
-  gameFrame(`<div class="compare-grid${d.options.length===2?' two':''}">${d.options.map((o,i)=>`<button type="button" class="compare-option" data-compare="${i}">${o.html}</button>`).join('')}</div>${d.help?`<div class="help-card">${d.help}</div>`:''}`,d.prompt);
-  document.querySelectorAll('[data-compare]').forEach(b=>b.onclick=()=>sectionCompareAnswer(+b.dataset.compare,b));
+  gameFrame(`<div class="compare-grid${d.options.length===2?' two':''}">${d.options.map((o,i)=>`<button type="button" class="compare-option" data-compare="${i}"${o.aria?` aria-label="${esc(o.aria)}"`:''}>${o.html}</button>`).join('')}</div>${d.help?`<div class="help-card">${d.help}</div>`:''}`,d.prompt);
+  document.querySelectorAll('[data-compare]').forEach(b=>addListener(b, 'click', ()=>sectionCompareAnswer(+b.dataset.compare,b)));
 }
 function sectionPickAnswer(i,el){
   if(game.locked)return;const d=game.data;game.attempts++;
   if(i===d.correct){
     game.correct++;game.locked=true;el.classList.remove('dim','retry');el.classList.add('correct');fx('success');
-    feedback(d.success);speak(d.successSay||d.success,'child');setTimeout(nextRound,d.delay||1500);
+    feedback(d.success);speak(d.successSay||d.success,'child');gameDelay(nextRound,d.delay||1500);
   }else{
     d.tries=(d.tries||0)+1;el.classList.add('dim','retry');fx('retry');
     if(d.tries<2){feedback(d.hint);speak(d.hintSay||d.hint,'child');}
@@ -1270,7 +1431,7 @@ function sectionCountAnswer(n,el){
   if(n===d.n){
     game.correct++;game.locked=true;el.classList.remove('dim','retry');el.classList.add('correct');fx('success');
     const txt=d.n===1?`Oui, il y a ${d.item.one}.`:`Oui, il y a ${d.n} ${d.item.label}.`;
-    feedback(txt);speak(txt,'child');setTimeout(nextRound,1600);
+    feedback(txt);speak(txt,'child');gameDelay(nextRound,1600);
   }else{
     d.tries=(d.tries||0)+1;el.classList.add('dim','retry');fx('retry');
     if(d.tries<2){const t='Compte doucement, un objet après l’autre.';feedback(t);speak(t,'child');}
@@ -1281,7 +1442,7 @@ function sectionCompareAnswer(i,el){
   if(game.locked)return;const d=game.data;game.attempts++;
   if(i===d.correct){
     game.correct++;game.locked=true;el.classList.remove('dim','retry');el.classList.add('correct');fx('success');
-    feedback(d.success);speak(d.successSay||d.success,'child');setTimeout(nextRound,d.delay||1600);
+    feedback(d.success);speak(d.successSay||d.success,'child');gameDelay(nextRound,d.delay||1600);
   }else{
     d.tries=(d.tries||0)+1;el.classList.add('dim','retry');fx('retry');
     if(d.tries<2){feedback(d.hint);speak(d.hint,'child');}
@@ -1290,7 +1451,9 @@ function sectionCompareAnswer(i,el){
 }
 
 function finishGame(noStars=false){
-  clearInterval(sessionTimer); sessionTimer=null;
+  if(!game||game.finished)return;
+  game.finished=true;
+  clearTimeout(sessionTimer); sessionTimer=null;
   const seconds=Math.max(1,Math.round((Date.now()-gameStartedAt)/1000));const stars=noStars||game.type==='faith'?0:starsForSession(game.correct,game.attempts,game.hints);const skill=skillFor[game.type]||game.type;
   state.sessions.push({id:crypto.randomUUID?.()||String(Date.now()),date:new Date().toISOString(),game:game.type,skill,correct:game.correct,attempts:game.attempts,hints:game.hints,assistedCorrect:game.assistedCorrect||0,maxHelpLevel:game.maxHelpLevel||0,durationSeconds:seconds,stars,step:game.step});
   const successRate=game.attempts?game.correct/game.attempts:0;const cognitiveSuccess=cognitiveTypes.has(game.type)&&successRate>=0.8;
@@ -1301,7 +1464,25 @@ function finishGame(noStars=false){
   const starLine=game.type==='faith'||noStars?'Activité terminée 🌿':'⭐'.repeat(stars)+'☆'.repeat(3-stars);if(game.type==='faith'||noStars)fx('calm');else if(stars>=2)fx('star');else fx('success');
   const m=cognitiveTypes.has(game.type)?masteryFor(game.type):null;const masteryLine=m?`<br><br><b>${cognitiveSuccess?'Niveau validé':'On consolide encore'}</b> • Niveau ${m.level}/20 • ${m.champion?'Mode Champion':m.successes?'⭐☆':'☆☆'}`:'';showModal('Bravo ! 🎉',`${starLine}<br><br>${game.correct} réussite${game.correct>1?'s':''} sur ${game.attempts} essai${game.attempts>1?'s':''}.<br>Durée : ${formatDuration(seconds)}.${masteryLine}<br><small>${saved?'Séance enregistrée.':'Séance non enregistrée sur cet appareil.'}</small>`,()=>go(game.step?'academy':gameWorld(game.type)));
 }
-function showModal(title,html,onClose){const m=document.createElement('div');m.className='modal';m.innerHTML=`<div class="modal-card">${mascot()}<h2>${title}</h2><div style="text-align:center;font-weight:800;line-height:1.55">${html}</div><div class="toolbar"><button class="primary">Continuer</button></div></div>`;document.body.appendChild(m);m.querySelector('button').onclick=()=>{m.remove();onClose?.()}}
+function showModal(title, html, onClose) {
+  const modal = document.createElement('div');
+  modal.className = 'modal';
+  modal.dataset.appModal = 'result';
+  modal.innerHTML = `<div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="resultModalTitle">${mascot()}<h2 id="resultModalTitle">${esc(title)}</h2><div style="text-align:center;font-weight:800;line-height:1.55">${html}</div><div class="toolbar"><button type="button" class="primary">Continuer</button></div></div>`;
+  document.body.appendChild(modal);
+  const button = modal.querySelector('button');
+  let closed = false;
+  const close = () => {
+    if (closed) return;
+    closed = true;
+    release();
+    modal.remove();
+    if (typeof onClose === 'function') onClose();
+  };
+  const release = activateDialog(modal, { initialFocus: button, onEscape: close });
+  modal.__release = release;
+  addListener(button, 'click', close);
+}
 
 function openParentGate(){
   if(document.querySelector('#gateInput'))return;
@@ -1313,15 +1494,16 @@ function openParentGate(){
   m.innerHTML='<div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="gateTitle"><h2 id="gateTitle">🔐 Espace parent</h2><p>'+
     (hasPin?'Entrez votre code parental.':'Pour vérifier qu’un adulte est présent : combien font '+a+' × '+b+' ?')+
     '</p><label class="field">'+(hasPin?'Code':'Réponse')+'<input id="gateInput" inputmode="numeric" type="'+(hasPin?'password':'text')+'" autocomplete="off" maxlength="6"></label>'+
-    '<div class="toolbar"><button class="secondary" id="gateCancel">Annuler</button><button class="primary" id="gateGo">Continuer</button></div><div id="gateError" role="status" style="color:#9a362f;font-weight:800"></div></div>';
+    '<div class="toolbar"><button type="button" class="secondary" id="gateCancel">Annuler</button><button type="button" class="primary" id="gateGo">Continuer</button></div><div id="gateError" role="status" style="color:#9a362f;font-weight:800"></div></div>';
   document.body.appendChild(m);
   const input=m.querySelector('#gateInput'),send=m.querySelector('#gateGo'),error=m.querySelector('#gateError');
   const cooldown=()=>{const seconds=gateWait(); if(seconds)error.textContent='Trop d’essais. Réessaie dans '+seconds+' s.';return seconds;};
+  const cancel=()=>{release();m.remove();};
+  const release=activateDialog(m,{initialFocus:input,onEscape:cancel});
   cooldown();
-  input.focus();
-  m.querySelector('#gateCancel').onclick=()=>m.remove();
-  input.onkeydown=e=>{if(e.key==='Enter'){e.preventDefault();send.click();}else if(e.key==='Escape'){m.remove();}};
-  send.onclick=async()=>{
+  addListener(m.querySelector('#gateCancel'), 'click', cancel);
+  addListener(input, 'keydown', e=>{if(e.key==='Enter'){e.preventDefault();send.click();}});
+  addListener(send, 'click', async()=>{
     if(send.disabled||cooldown())return;
     const value=input.value.trim();
     send.disabled=true;
@@ -1337,26 +1519,26 @@ function openParentGate(){
         ok=/^\d{3}$/.test(value) && Number(value)===a*b;
       }
       if(!m.isConnected)return;
-      if(ok){saveGateAttempt();m.remove();go('parent');return;}
+      if(ok){saveGateAttempt();release();m.remove();go('parent');return;}
       saveGateAttempt(true);
       if(!cooldown())error.textContent=hasPin?gateMessage:'Réponse incorrecte.';
       input.value='';
       input.focus();
     }catch(e){if(m.isConnected)error.textContent=e.message||'La vérification du code a échoué.';}
     finally{send.disabled=false;}
-  };
+  });
 }
 function renderParent(){
   const totalSeconds=state.sessions.reduce((n,s)=>n+(s.durationSeconds||0),0);const today=new Date().toISOString().slice(0,10);const todaySessions=state.sessions.filter(s=>s.date.slice(0,10)===today);const skills=[...new Set(state.sessions.map(s=>s.skill))];
   shell(`<section class="panel"><h2>👨‍👩‍👧 Espace parent</h2><div class="stats"><div class="stat"><span>Sessions</span><b>${state.sessions.length}</b></div><div class="stat"><span>Aujourd’hui</span><b>${todaySessions.length}</b></div><div class="stat"><span>Temps total</span><b>${formatDuration(totalSeconds)}</b></div><div class="stat"><span>Étoiles</span><b>${Object.values(state.stars).reduce((a,b)=>a+b,0)}</b></div></div></section>
-  <section class="panel"><h3>Profil & réglages</h3><div class="form-grid"><label class="field">Prénom<input id="pName" value="${esc(state.profile.name)}" maxlength="20"></label><label class="field">Personnage<select id="pCharacter"><option value="girl" ${state.profile.character==='girl'?'selected':''}>Fille</option><option value="boy" ${state.profile.character==='boy'?'selected':''}>Garçon</option><option value="girl-medium" ${state.profile.character==='girl-medium'?'selected':''}>Fille — teint mat</option><option value="boy-medium" ${state.profile.character==='boy-medium'?'selected':''}>Garçon — teint mat</option></select></label><label class="field">Classe<select id="pSection">${Object.values(SECTIONS).map(s=>`<option value="${s.id}" ${s.id===profileSection()?'selected':''}>${s.emoji} ${s.label} (${s.range})</option>`).join('')}</select></label><label class="field">Durée max. d’une session<select id="pTime">${[3,5,10,0].map(n=>`<option value="${n}" ${n===state.settings.maxSessionMinutes?'selected':''}>${n?`${n} minutes`:'Libre'}</option>`).join('')}</select></label><label class="field">Nouveau PIN parental<input id="pPin" type="password" inputmode="numeric" autocomplete="new-password" maxlength="6" placeholder="4 à 6 chiffres (facultatif)"><small>Conseillé pour protéger l’espace parent. Vide : ne rien changer.</small></label></div><label class="switch"><span><b>Mode concentration</b><br><small>Moins d’animations, séquences plus courtes.</small></span><input id="pFocus" type="checkbox" ${state.settings.focus?'checked':''}></label><label class="switch"><span><b>Voix et consignes</b><br><small>Pompon : profil enfantin • Narrateur : adulte doux.</small></span><input id="pVoice" type="checkbox" ${state.settings.voiceEnabled?'checked':''}></label><label class="switch"><span><b>Effets sonores</b></span><input id="pEffects" type="checkbox" ${state.settings.effectsEnabled?'checked':''}></label><label class="switch"><span><b>Musique douce</b><br><small>Coupée automatiquement en mode concentration.</small></span><input id="pMusic" type="checkbox" ${state.settings.musicEnabled?'checked':''}></label><div class="audio-grid"><label class="field">Volume général<input id="pMasterVolume" type="range" min="0" max="1" step=".05" value="${state.settings.masterVolume}"></label><label class="field">Voix<input id="pVoiceVolume" type="range" min="0" max="1" step=".05" value="${state.settings.voiceVolume}"></label><label class="field">Effets<input id="pEffectsVolume" type="range" min="0" max="1" step=".05" value="${state.settings.effectsVolume}"></label><label class="field">Musique<input id="pMusicVolume" type="range" min="0" max=".5" step=".02" value="${state.settings.musicVolume}"></label></div><div class="voice-picker" id="voicePicker"></div><div class="panel" style="margin-top:14px;background:#f7fbff"><h4 style="margin-top:0">🔊 Diagnostic audio Android</h4><p id="audioDiagnosticText" class="audio-help">Diagnostic en attente…</p><div class="toolbar"><button class="secondary" id="testEffectAudio">♪ Tester les effets</button><button class="secondary" id="resumeAudio">↻ Réinitialiser l’audio</button></div><p class="audio-help">Sur Android, seules les voix françaises locales sont proposées. Le moteur peut signaler une lecture terminée sans confirmer qu’elle était audible. Les effets se testent séparément.</p></div><label class="switch"><span><b>Univers chrétien</b><br><small>Histoires facultatives, sans score religieux.</small></span><input id="pFaith" type="checkbox" ${state.settings.faith?'checked':''}></label><div class="toolbar"><button class="primary" id="saveParent">Enregistrer</button></div><p id="parentSaveStatus" role="status"></p></section>
-  <section class="panel"><h3>Progression par compétence</h3><div class="skills">${skills.length?skills.map(sk=>{const x=aggregateSkill(state.sessions,sk);return `<div class="skill-row"><span><b>${sk}</b><small style="display:block;color:var(--muted)">${x.correct}/${x.attempts} réponses</small></span><strong>${x.mastery}</strong></div>`}).join(''):'<p>Aucune session enregistrée pour le moment.</p>'}</div></section>
-  <section class="panel"><h3>Progression Attention & fonctions exécutives</h3><div class="skills">${[...cognitiveTypes].map(t=>{const m=masteryFor(t);return `<div class="skill-row"><span><b>${gameLabels[t]}</b><small style="display:block;color:var(--muted)">Deux réussites valident chaque niveau</small></span><strong>Niv. ${m.level}/20 ${m.champion?'🏆':m.successes?'⭐☆':'☆☆'}</strong></div>`}).join('')}</div><p class="world-note">Ce tableau décrit uniquement la progression dans les activités de l’application. Il ne constitue pas un diagnostic.</p></section><section class="panel"><h3>Données locales</h3><p>Les résultats restent sur cet appareil dans cette version.</p><div class="toolbar"><button class="danger" id="resetAll">Réinitialiser toutes les données</button></div></section>`);
-  const vp=document.querySelector('#voicePicker');if(vp){const opts=voiceOptions;vp.innerHTML=`<div class="form-grid"><label class="field">Voix de Pompon<select id="pChildVoice">${opts(state.settings.childVoiceId)}</select></label><label class="field">Voix du narrateur<select id="pAdultVoice">${opts(state.settings.adultVoiceId)}</select></label></div><div class="toolbar"><button class="secondary" id="testChildVoice">▶ Tester Pompon</button><button class="secondary" id="testAdultVoice">▶ Tester le narrateur</button></div><p class="audio-help">Si une seule voix française est installée, les profils restent différenciés par le débit et la hauteur.</p>`;document.querySelector('#testChildVoice').onclick=()=>{ensureAudio();const old=state.settings.childVoiceId;state.settings.childVoiceId=document.querySelector('#pChildVoice').value;speak('Coucou ! Je suis Pompon. On apprend ensemble ?','child');state.settings.childVoiceId=old};document.querySelector('#testAdultVoice').onclick=()=>{ensureAudio();const old=state.settings.adultVoiceId;state.settings.adultVoiceId=document.querySelector('#pAdultVoice').value;speak('Bienvenue. Je vais raconter cette histoire doucement, à ton rythme.','adult');state.settings.adultVoiceId=old};}
-  const testEffect=document.querySelector('#testEffectAudio');if(testEffect)testEffect.onclick=()=>{ensureAudio();fx('success');setTimeout(refreshAudioDiagnostics,350)};
-  const resumeAudio=document.querySelector('#resumeAudio');if(resumeAudio)resumeAudio.onclick=()=>{stopVoice();if(audioCtx && audioCtx.state!=='closed'){audioCtx.close().catch(()=>{});audioCtx=null}if(musicTimer)clearInterval(musicTimer);musicTimer=null;audioDiagnostics.lastError='';audioDiagnostics.lastVoiceError='';audioDiagnostics.lastVoiceName='';audioDiagnostics.lastVoiceStatus='Non testé';audioDiagnostics.lastEffectStatus='Non testé';ensureAudio();updateNativeVoiceList();setTimeout(refreshAudioDiagnostics,200)};
+  <section class="panel"><h3>Profil & réglages</h3><div class="form-grid"><label class="field">Prénom<input id="pName" value="${esc(state.profile.name)}" maxlength="20"></label><label class="field">Personnage<select id="pCharacter"><option value="girl" ${state.profile.character==='girl'?'selected':''}>Fille</option><option value="boy" ${state.profile.character==='boy'?'selected':''}>Garçon</option><option value="girl-medium" ${state.profile.character==='girl-medium'?'selected':''}>Fille — teint mat</option><option value="boy-medium" ${state.profile.character==='boy-medium'?'selected':''}>Garçon — teint mat</option></select></label><label class="field">Classe<select id="pSection">${Object.values(SECTIONS).map(s=>`<option value="${s.id}" ${s.id===profileSection()?'selected':''}>${s.emoji} ${s.label} (${s.range})</option>`).join('')}</select></label><label class="field">Durée max. d’une session<select id="pTime">${[3,5,10,0].map(n=>`<option value="${n}" ${n===state.settings.maxSessionMinutes?'selected':''}>${n?`${n} minutes`:'Libre'}</option>`).join('')}</select></label><label class="field">Nouveau PIN parental<input id="pPin" type="password" inputmode="numeric" autocomplete="new-password" maxlength="6" placeholder="4 à 6 chiffres (facultatif)"><small>Conseillé pour protéger l’espace parent. Vide : ne rien changer.</small></label></div><label class="switch"><span><b>Mode concentration</b><br><small>Moins d’animations, séquences plus courtes.</small></span><input id="pFocus" type="checkbox" ${state.settings.focus?'checked':''}></label><label class="switch"><span><b>Voix et consignes</b><br><small>Pompon : profil enfantin • Narrateur : adulte doux.</small></span><input id="pVoice" type="checkbox" ${state.settings.voiceEnabled?'checked':''}></label><label class="switch"><span><b>Effets sonores</b></span><input id="pEffects" type="checkbox" ${state.settings.effectsEnabled?'checked':''}></label><label class="switch"><span><b>Musique douce</b><br><small>Coupée automatiquement en mode concentration.</small></span><input id="pMusic" type="checkbox" ${state.settings.musicEnabled?'checked':''}></label><div class="audio-grid"><label class="field">Volume général<input id="pMasterVolume" type="range" min="0" max="1" step=".05" value="${state.settings.masterVolume}"></label><label class="field">Voix<input id="pVoiceVolume" type="range" min="0" max="1" step=".05" value="${state.settings.voiceVolume}"></label><label class="field">Effets<input id="pEffectsVolume" type="range" min="0" max="1" step=".05" value="${state.settings.effectsVolume}"></label><label class="field">Musique<input id="pMusicVolume" type="range" min="0" max=".5" step=".02" value="${state.settings.musicVolume}"></label></div><div class="voice-picker" id="voicePicker"></div><div class="panel" style="margin-top:14px;background:#f7fbff"><h4 style="margin-top:0">🔊 Diagnostic audio Android</h4><p id="audioDiagnosticText" class="audio-help" role="status" aria-live="polite">Diagnostic en attente…</p><div class="toolbar"><button type="button" class="secondary" id="testEffectAudio">♪ Tester les effets</button><button type="button" class="secondary" id="resumeAudio">↻ Réinitialiser l’audio</button></div><p class="audio-help">Sur Android, seules les voix françaises locales sont proposées. Le moteur peut signaler une lecture terminée sans confirmer qu’elle était audible. Les effets se testent séparément.</p></div><label class="switch"><span><b>Univers chrétien</b><br><small>Histoires facultatives, sans score religieux.</small></span><input id="pFaith" type="checkbox" ${state.settings.faith?'checked':''}></label><div class="toolbar"><button type="button" class="primary" id="saveParent">Enregistrer</button></div><p id="parentSaveStatus" role="status"></p></section>
+  <section class="panel"><h3>Progression par compétence</h3><div class="skills">${skills.length?skills.map(sk=>{const x=aggregateSkill(state.sessions,sk);return `<div class="skill-row"><span><b>${esc(sk)}</b><small style="display:block;color:var(--muted)">${x.correct}/${x.attempts} réponses</small></span><strong>${x.mastery}</strong></div>`}).join(''):'<p>Aucune session enregistrée pour le moment.</p>'}</div></section>
+  <section class="panel"><h3>Progression Attention & fonctions exécutives</h3><div class="skills">${[...cognitiveTypes].map(t=>{const m=masteryFor(t);return `<div class="skill-row"><span><b>${gameLabels[t]}</b><small style="display:block;color:var(--muted)">Deux réussites valident chaque niveau</small></span><strong>Niv. ${m.level}/20 ${m.champion?'🏆':m.successes?'⭐☆':'☆☆'}</strong></div>`}).join('')}</div><p class="world-note">Ce tableau décrit uniquement la progression dans les activités de l’application. Il ne constitue pas un diagnostic.</p></section><section class="panel"><h3>Données locales</h3><p>Les résultats restent sur cet appareil dans cette version.</p><div class="toolbar"><button type="button" class="danger" id="resetAll">Réinitialiser toutes les données</button></div></section>`);
+  const vp=document.querySelector('#voicePicker');if(vp){const opts=voiceOptions;vp.innerHTML=`<div class="form-grid"><label class="field">Voix de Pompon<select id="pChildVoice">${opts(state.settings.childVoiceId)}</select></label><label class="field">Voix du narrateur<select id="pAdultVoice">${opts(state.settings.adultVoiceId)}</select></label></div><div class="toolbar"><button type="button" class="secondary" id="testChildVoice">▶ Tester Pompon</button><button type="button" class="secondary" id="testAdultVoice">▶ Tester le narrateur</button></div><p class="audio-help">Si une seule voix française est installée, les profils restent différenciés par le débit et la hauteur.</p>`;addListener(document.querySelector('#testChildVoice'), 'click', ()=>{ensureAudio();const old=state.settings.childVoiceId;state.settings.childVoiceId=document.querySelector('#pChildVoice').value;speak('Coucou ! Je suis Pompon. On apprend ensemble ?','child');state.settings.childVoiceId=old});addListener(document.querySelector('#testAdultVoice'), 'click', ()=>{ensureAudio();const old=state.settings.adultVoiceId;state.settings.adultVoiceId=document.querySelector('#pAdultVoice').value;speak('Bienvenue. Je vais raconter cette histoire doucement, à ton rythme.','adult');state.settings.adultVoiceId=old});}
+  const testEffect=document.querySelector('#testEffectAudio');if(testEffect)addListener(testEffect, 'click', ()=>{ensureAudio();fx('success');setTimeout(refreshAudioDiagnostics,350)});
+  const resumeAudio=document.querySelector('#resumeAudio');if(resumeAudio)addListener(resumeAudio, 'click', ()=>{stopVoice();if(audioCtx && audioCtx.state!=='closed'){audioCtx.close().catch(()=>{});audioCtx=null}if(musicTimer)clearInterval(musicTimer);musicTimer=null;audioDiagnostics.lastError='';audioDiagnostics.lastVoiceError='';audioDiagnostics.lastVoiceName='';audioDiagnostics.lastVoiceStatus='Non testé';audioDiagnostics.lastEffectStatus='Non testé';ensureAudio();updateNativeVoiceList();setTimeout(refreshAudioDiagnostics,200)});
   refreshAudioDiagnostics();updateNativeVoiceList();
-  document.querySelector('#saveParent').onclick=async(e)=>{
+  addListener(document.querySelector('#saveParent'), 'click', async(e)=>{
     const button=e.currentTarget;
     if(button.disabled)return;
     const err=document.querySelector('#parentSaveStatus');
@@ -1366,19 +1548,20 @@ function renderParent(){
     const byId=id=>document.getElementById(id);
     try{
       const chosenSection=byId('pSection').value;
-      const changedProfile={...state.profile,
+      const pinHash=pin?await protectPin(pin):state.settings.parentPinHash;
+      if(screen!=='parent'||!button.isConnected)return;
+      const changedProfile=sanitizeProfile({...state.profile,
         name:byId('pName').value.trim()||state.profile.name,
         character:byId('pCharacter').value,
         section:SECTIONS[chosenSection]?chosenSection:profileSection(),
-        age:SECTIONS[chosenSection]?SECTIONS[chosenSection].age:state.profile.age};
-      const changedSettings={...state.settings,
+        age:SECTIONS[chosenSection]?SECTIONS[chosenSection].age:state.profile.age});
+      const changedSettings=sanitizeSettings({...state.settings,
         maxSessionMinutes:Number(byId('pTime').value),focus:byId('pFocus').checked,
         voiceEnabled:byId('pVoice').checked,effectsEnabled:byId('pEffects').checked,musicEnabled:byId('pMusic').checked,
         masterVolume:Number(byId('pMasterVolume').value),voiceVolume:Number(byId('pVoiceVolume').value),
         effectsVolume:Number(byId('pEffectsVolume').value),musicVolume:Number(byId('pMusicVolume').value),
-        childVoiceId:byId('pChildVoice').value,adultVoiceId:byId('pAdultVoice').value,faith:byId('pFaith').checked};
-      if(pin){changedSettings.parentPinHash=await protectPin(pin);changedSettings.parentPin='';}
-      if(screen!=='parent'||!button.isConnected)return;
+        childVoiceId:byId('pChildVoice').value,adultVoiceId:byId('pAdultVoice').value,faith:byId('pFaith').checked,
+        parentPinHash:pinHash,parentPin:pin?'':state.settings.parentPin});
       if(!saveState({...state,profile:changedProfile,settings:changedSettings})){
         err.textContent='Réglages non enregistrés. Aucun changement de code n’a été confirmé.';
         return;
@@ -1389,8 +1572,8 @@ function renderParent(){
       showModal('Réglages enregistrés','Les réglages ont été sauvegardés sur cet appareil.',()=>renderParent());
     }catch(e){if(err.isConnected)err.textContent=e.message||'Réglages non enregistrés.';}
     finally{button.disabled=false;}
-  };
-  document.querySelector('#resetAll').onclick=()=>{if(confirm('Supprimer le profil, la progression et l’historique ?')){const clean=resetState();if(clean){stopVoice();saveGateAttempt();state=clean;screen='home';render();}}};
+  });
+  addListener(document.querySelector('#resetAll'), 'click', ()=>{if(confirm('Supprimer le profil, la progression et l’historique ?')){const clean=resetState();if(clean){stopVoice();saveGateAttempt();state=clean;screen='home';render();}}});
 }
 
 render();
@@ -1400,4 +1583,17 @@ if(state.settings.parentPin && !state.settings.parentPinHash) migrateLegacyPin()
   storageFault='Le code parental existant n’a pas pu être sécurisé. Mets à jour Android System WebView ; les nouvelles données ne sont pas enregistrées.';
   showStorageNotice();
 });
+if (window.__POMPON_TEST__ === true) {
+  window.__pompon = Object.freeze({
+    get state() { return state; },
+    get game() { return game; },
+    get screen() { return screen; },
+    get sectionView() { return sectionView; },
+    get audioDiagnostics() { return audioDiagnostics; },
+    startGame, go, profileSection, emojiLabel, sanitizeState,
+    data: { SECTION_GAMES, SECTIONS, academySteps, skillFor, cognitiveTypes, SECTION_ROUNDS, SECTION_COLORS, SECTION_SHAPES, SECTION_MEALS, MS_SHAPES, SECTION_LETTERS, SECTION_SIZES },
+    play: { shuffle, candyRound, starsForSession, masteryLabel, aggregateSkill, formatDuration, sectionCountRound, sectionCompareRound }
+  });
+}
+})();
 </script></body></html>

@@ -18,5 +18,12 @@ Consulter PROJECT_STATE.md, NEXT_STEPS.md, REPRODUCTION.md et RAPPORT_POMPON_TAB
 - **Site publié** : https://draconm01.github.io/pompon-aventure/ (GitHub Pages, branche main, dossier /docs, sans GitHub Actions).
 - **Aucune nouvelle APK** : l'artefact conservé reste celui du 10 décembre (référence HTML 608c7c25…). Voir PROJECT_STATE.md, section « Évolution du 29 décembre 2026 ».
 
+## Mise à jour du 30 décembre 2026
+
+- **Bonnes pratiques** : refactor du HTML autonome (IIFE `'use strict'`, zéro gestionnaire inline, écouteurs `addEventListener`, état local assaini au chargement, minuteries annulées, échappement systématique, dialogues accessibles avec piège du focus et Échap, `aria-live`, `role="progressbar"`, focus visible, mouvement réduit). Le hook de test `window.__pompon` n'existe que si `window.__POMPON_TEST__ === true`.
+- **Batterie de tests** : dossier `tests/` sans dépendance npm (Node + Chrome headless via CDP). Lancer `node tests/run.cjs` (options `--url`, `--only`, `--headed`, `--real-timers`, `--no-report`). 9 specs, 60 contrôles ; voir `tests/README.md` et `tests/CHECKLIST-MANUEL.md`.
+- **HTML courant** : 172 379 octets, SHA-256 3f2b06ba0b9a9685cf8cf8973dbf389d20e16ca96e2674a6e62aa3a44981dc03, identique dans app/www/index.html, docs/index.html (publié) et app/android/app/src/main/assets/public/index.html. CSP mise à jour (hashes dans PROJECT_STATE.md).
+- **Contrôles** : 60/60 en local le 30 décembre (headless, hors ligne). Aucune APK compilée ; voir PROJECT_STATE.md, section « Évolution du 30 décembre 2026 ».
+
 ## Gouvernance
 Pas de GitHub Actions, pas de ChatGPT Work, pas de publication Google Play, pas de clé privée, pas d'utilisation de données d'enfants réelles. Toute nouvelle compilation, installation sur appareil ou promotion produit relève d'un mandat distinct. Les sources et preuves sont préservées à l'identique.
