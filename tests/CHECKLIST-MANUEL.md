@@ -26,6 +26,7 @@
 - [ ] Réglage « Annoncer les boutons » décoché dans l'espace parent : plus aucune annonce de bouton.
 - [ ] Voix automatique : voix féminine française la plus naturelle disponible (en ligne si possible) ; en mode avion, repli sur une voix locale française sans blocage.
 - [ ] Bouton plein écran en haut à droite : nom accessible et état `aria-pressed` ; en cas de refus du plein écran natif, repli immersif (titre et pied de page masqués).
+- [ ] Activité « Sons & syllabes » : la consigne et le bouton « Réécouter » prononcent la syllabe comme un son (« ba »), sans épeler « b-a » ; l'écrit affiché reste la syllabe en minuscules.
 
 ## 3. Tablette et téléphone réels
 

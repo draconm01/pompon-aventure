@@ -1,5 +1,5 @@
 'use strict';
-// 10 — Évolutions : sortie de page propre, voix naturelle avec repli local, annonce des boutons, plein écran.
+// 10 — Évolutions : sortie de page propre, voix naturelle avec repli local, annonce des boutons, plein écran, syllabes prononcées.
 
 const assert = require('node:assert/strict');
 const { STORE_KEY, sleep } = require('../lib/app.cjs');
@@ -51,11 +51,15 @@ module.exports = {
         await app.selectSectionTab('gs');
         await app.openGame('gs_calcule');
         const correct = await app.eval('__pompon.game.data.correct');
-        await app.click('[data-pick="' + correct + '"]');
-        assert.equal(await app.eval('__pompon.game.locked'), true);
-        assert.notEqual(await app.eval('__pompon.audioDiagnostics.contextState'), 'non initialisé', 'AudioContext créé pendant l’exercice');
         const before = await app.eval('window.__cancelCalls');
-        await app.eval("window.dispatchEvent(new PageTransitionEvent('pagehide', { persisted: false })); true");
+        const ctxBefore = await app.eval(`(() => {
+          document.querySelector('[data-pick="${correct}"]').click();
+          const etat = __pompon.audioDiagnostics.contextState;
+          window.dispatchEvent(new PageTransitionEvent('pagehide', { persisted: false }));
+          return etat;
+        })()`);
+        assert.equal(await app.eval('__pompon.game.locked'), true);
+        assert.notEqual(ctxBefore, 'non initialisé', 'AudioContext créé pendant l’exercice');
         assert.ok(await app.eval('window.__cancelCalls') > before, 'speechSynthesis.cancel() appelé sur pagehide');
         assert.equal(await app.eval('__pompon.audioDiagnostics.contextState'), 'non initialisé', 'AudioContext libéré sur pagehide');
         await sleep(650);
@@ -245,6 +249,25 @@ module.exports = {
       assert.equal(await app.eval('window.__fs.exited'), 1);
       assert.equal(await app.eval("document.querySelector('#fullscreenBtn').getAttribute('aria-pressed')"), 'false');
       assert.equal(await app.eval("document.querySelector('#fullscreenBtn').getAttribute('aria-label')"), 'Passer en plein écran');
+      await app.reload();
+      await app.waitFor("!!document.querySelector('.worlds.v5')");
+    });
+
+    await t('Syllabes : le vocal prononce le son de la syllabe au lieu de l’épeler en lettres', async () => {
+      await app.eval(`window.__voiceList = ${JSON.stringify(SOURCE_VOICES)}; ${STUB_SPEECH}; true`);
+      await app.eval('__pompon.startGame("letters"); true');
+      await app.waitFor("__pompon.screen === 'game' && __pompon.game && __pompon.game.type === 'letters' && !!__pompon.game.data");
+      assert.equal(await app.eval('__pompon.game.data.syllable'), 'ba', 'Syllabe de la première manche');
+      assert.equal(await app.eval("document.querySelector('.target-word').textContent"), 'ba', 'Écriture de la syllabe inchangée à l’écran');
+
+      await app.waitFor('window.__voiceSpy.said.length > 0');
+      const autoPrompt = await app.eval('window.__voiceSpy.said[0]');
+      assert.equal(autoPrompt, 'Écoute : « bah ». Trouve toutes les images dont le mot commence par « bah ».', 'Consigne : la syllabe est prononcée comme un son, pas épelée');
+      assert.equal(/[Bb]\s*[-–]\s*[Aa]/.test(autoPrompt), false, 'Aucun épelage « B-A » dans la consigne');
+
+      await app.eval('window.__voiceSpy.said = []; true');
+      await app.click('#hearSyllable');
+      assert.deepEqual(await app.eval('window.__voiceSpy.said'), ['bah… bah.'], 'Bouton Réécouter : syllabe prononcée, jamais épelée');
       await app.reload();
       await app.waitFor("!!document.querySelector('.worlds.v5')");
     });
