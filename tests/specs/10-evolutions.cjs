@@ -272,6 +272,37 @@ module.exports = {
       await app.waitFor("!!document.querySelector('.worlds.v5')");
     });
 
+    await t('Choix d’une image : le vocal dit le nom de l’image sans répéter la consigne', async () => {
+      await app.eval(`window.__voiceList = ${JSON.stringify(SOURCE_VOICES)}; ${STUB_SPEECH}; true`);
+      await app.eval('__pompon.startGame("letters"); true');
+      await app.waitFor("__pompon.screen === 'game' && __pompon.game && __pompon.game.type === 'letters' && !!__pompon.game.data");
+      assert.equal(await app.eval("document.querySelectorAll('[data-id]').length"), 3, 'Trois images proposées au premier défi');
+      await app.waitFor('window.__voiceSpy.said.length > 0');
+      await app.eval('window.__voiceSpy.said = []; true');
+
+      await app.click('[data-id="banane"]');
+      assert.deepEqual(await app.eval('window.__voiceSpy.said'), ['banane'], 'Banane choisie : le vocal dit « banane »');
+      await app.waitFor("!!document.querySelector('[data-id=\"banane\"]') && document.querySelector('[data-id=\"banane\"]').disabled");
+      await sleep(260);
+      assert.deepEqual(await app.eval('window.__voiceSpy.said'), ['banane'], 'La consigne n’est pas répétée après le choix d’une image');
+
+      await app.click('[data-id="vélo"]');
+      assert.deepEqual(await app.eval('window.__voiceSpy.said'), ['banane', 'vélo'], 'Mauvaise image : le vocal dit aussi son nom');
+      await sleep(180);
+      assert.deepEqual(await app.eval('window.__voiceSpy.said'), ['banane', 'vélo'], 'Aucun énoncé relu après une mauvaise image');
+
+      await app.eval('window.__voiceSpy.said = []; true');
+      await app.eval('__pompon.startGame("first_sound"); true');
+      await app.waitFor("__pompon.screen === 'game' && __pompon.game && __pompon.game.type === 'first_sound' && !!__pompon.game.data");
+      await app.waitFor('window.__voiceSpy.said.length > 0');
+      const target = JSON.parse(await app.eval('JSON.stringify({ id: __pompon.game.data.target.id, label: __pompon.game.data.target.label })'));
+      await app.eval('window.__voiceSpy.said = []; true');
+      await app.click(`[data-word="${target.id}"]`);
+      assert.equal(await app.eval('window.__voiceSpy.said[0]'), target.label, 'Jeu du premier son : le nom de l’image choisie est dit');
+      await app.reload();
+      await app.waitFor("!!document.querySelector('.worlds.v5')");
+    });
+
     await t('Nettoyage : aucune globale de test parasite et fin de spec propre', async () => {
       const stored = await app.store();
       assert.equal(stored.profile.name, 'Lou');

@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="fr"><head><meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-y0pA2pLqZLTX1PBH051y0D+vv0LO4nJWOsDIblTZE0Q=' 'sha256-mjTWeB7HwmDnmOwTrPgB7vTKwb41em54fyycbNmKl50='; style-src 'unsafe-inline'; connect-src 'none'; base-uri 'none'; form-action 'none'; object-src 'none'"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#37b9bd"><title>Pompon Aventure V5 — Alpha 1.5.1 TEST</title><meta name="description" content="Pompon Aventure V5 : jeux éducatifs hors ligne pour la maternelle (petite, moyenne et grande section)."><style>:root{
+<html lang="fr"><head><meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-y0pA2pLqZLTX1PBH051y0D+vv0LO4nJWOsDIblTZE0Q=' 'sha256-Qkyw81XPLrJ40AK/LbSGExvlNryF3OjtnwTa1x/WXvA='; style-src 'unsafe-inline'; connect-src 'none'; base-uri 'none'; form-action 'none'; object-src 'none'"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#37b9bd"><title>Pompon Aventure V5 — Alpha 1.5.1 TEST</title><meta name="description" content="Pompon Aventure V5 : jeux éducatifs hors ligne pour la maternelle (petite, moyenne et grande section)."><style>:root{
   --ink:#263451;--muted:#65738f;--paper:#fffdf8;--cream:#fff3cb;--sky:#dff4ff;
   --turq:#37b9bd;--coral:#ff7c73;--honey:#f5c84b;--lilac:#b9a5ee;--green:#8bd49b;
   --edge:#e4c55e;--shadow:0 10px 28px rgba(38,52,81,.13);--radius:24px;
@@ -480,28 +480,28 @@ wordBank.forEach(w=>{if(w.category==null)w.category='base';if(w.familiarity==nul
 wordBank.push(...vocabularyExtras);
 
 const syllableRounds = [
-  { syllable:'ba', correct:['banane','ballon'], choices:['banane','ballon','velo'] },
+  { syllable:'ba', correct:['banane','ballon'], choices:['banane','ballon','vélo'] },
   { syllable:'ba', correct:['baguette','balai'], choices:['baguette','balai','moto'] },
   { syllable:'ba', correct:['bateau','ballon'], choices:['bateau','ballon','chat'] },
-  { syllable:'mo', correct:['moto'], choices:['moto','fusee','carotte'] },
+  { syllable:'mo', correct:['moto'], choices:['moto','fusée','carotte'] },
   { syllable:'mou', correct:['mouton'], choices:['mouton','pomme','bateau'] },
-  { syllable:'la', correct:['lapin'], choices:['lapin','ballon','fusee'] },
-  { syllable:'ca', correct:['carotte','cahier'], choices:['carotte','cahier','velo'] },
+  { syllable:'la', correct:['lapin'], choices:['lapin','ballon','fusée'] },
+  { syllable:'ca', correct:['carotte','cahier'], choices:['carotte','cahier','vélo'] },
   { syllable:'ca', correct:['camion','canard'], choices:['camion','canard','moto'] },
   { syllable:'cha', correct:['chat','chapeau'], choices:['chat','chapeau','moto'] },
   { syllable:'chau', correct:['chaussette','chaussure'], choices:['chaussette','chaussure','ballon'] },
-  { syllable:'vé', correct:['velo'], choices:['velo','bateau','mouton'] },
-  { syllable:'fu', correct:['fusee'], choices:['fusee','lapin','pomme'] },
-  { syllable:'to', correct:['tomate'], choices:['tomate','banane','velo'] },
+  { syllable:'vé', correct:['vélo'], choices:['vélo','bateau','mouton'] },
+  { syllable:'fu', correct:['fusée'], choices:['fusée','lapin','pomme'] },
+  { syllable:'to', correct:['tomate'], choices:['tomate','banane','vélo'] },
   { syllable:'li', correct:['livre'], choices:['livre','moto','carotte'] },
   { syllable:'mi', correct:['miroir','microscope'], choices:['miroir','microscope','bateau'] },
   { syllable:'pa', correct:['parapluie','panda'], choices:['parapluie','panda','moto'] },
-  { syllable:'fo', correct:['foret'], choices:['foret','banane','velo'] },
+  { syllable:'fo', correct:['foret'], choices:['foret','banane','vélo'] },
   { syllable:'co', correct:['coquillage','coccinelle'], choices:['coquillage','coccinelle','moto'] },
   { syllable:'tro', correct:['trottinette'], choices:['trottinette','pomme','lapin'] },
   { syllable:'ju', correct:['jumelles'], choices:['jumelles','mouton','ballon'] },
-  { syllable:'bou', correct:['boussole'], choices:['boussole','carotte','velo'] },
-  { syllable:'mai', correct:['maison'], choices:['maison','fusee','chat'] }
+  { syllable:'bou', correct:['boussole'], choices:['boussole','carotte','vélo'] },
+  { syllable:'mai', correct:['maison'], choices:['maison','fusée','chat'] }
 ];
 
 function wordById(id){ return wordBank.find(x=>x.id===id); }
@@ -1263,12 +1263,12 @@ function startGame(type, step=null){
   renderGame();
 }
 function dots(){return `<div class="progress-dots" role="progressbar" aria-label="Progression de la partie" aria-valuemin="0" aria-valuemax="${game.rounds}" aria-valuenow="${game.round}">${Array.from({length:game.rounds},(_,i)=>`<i class="dot ${i<game.round?'done':''}" aria-hidden="true"></i>`).join('')}</div>`}
-function gameFrame(body,prompt=''){
+function gameFrame(body,prompt='',options={}){
   shell(`<section class="panel"><div class="game-head"><button type="button" class="secondary" id="backFromGame">← Retour</button>${dots()}<button type="button" class="icon-btn" id="repeatPrompt" aria-label="Réécouter la consigne">🔊</button></div>${levelRibbon(game.type)}${prompt?`<div class="prompt">${prompt}</div>`:''}${body}<div class="feedback" id="feedback" role="status" aria-live="polite"></div></section>`);
   addListener(document.querySelector('#backFromGame'), 'click', ()=>go(game.step?'academy':gameWorld(game.type)));
   const role=game.type==='faith'||game.type==='breathe'?'adult':'child';
   addListener(document.querySelector('#repeatPrompt'), 'click', ()=>{ensureAudio();speak(strip(prompt),role)});
-  if(prompt){const active=game,round=game.round;gameDelay(()=>{if(game===active&&game.round===round&&!game.locked)speak(strip(prompt),role);},150);}
+  if(prompt&&!options.silent){const active=game,round=game.round;gameDelay(()=>{if(game===active&&game.round===round&&!game.locked)speak(strip(prompt),role);},150);}
 }
 function strip(s){const d=document.createElement('div');d.innerHTML=s;return d.textContent;}
 function nextRound(){if(!game||screen!=='game'||game.finished)return;game.round++;game.data=null;game.locked=false;if(game.round>=game.rounds)return finishGame();renderGame();}
@@ -1291,9 +1291,10 @@ function articulationCue(sound){
   };return cues[sound]||'';
 }
 function clearChoiceHints(){document.querySelectorAll('.choice.hint,.choice.retry').forEach(x=>x.classList.remove('hint','retry'));}
-function guidedFeedback({ok,el,target,match=null,mode='word'}){
+function guidedFeedback({ok,el,target,match=null,mode='word',word=null}){
   if(game.locked)return; game.attempts++; const d=game.data||{};
   d.helpLevel=Math.max(0,Math.min(3,d.helpLevel||0));
+  const chosen=word||(el&&(el.dataset.word||el.dataset.id)?wordById(el.dataset.word||el.dataset.id):null)||match||target;
   if(ok){
     game.correct++;game.locked=true;if(d.helpLevel>0){game.assistedCorrect++;game.hints+=d.helpLevel;}game.maxHelpLevel=Math.max(game.maxHelpLevel,d.helpLevel);
     el?.classList.add('correct');fx('success');
@@ -1303,7 +1304,7 @@ function guidedFeedback({ok,el,target,match=null,mode='word'}){
     else if(mode==='same_start'&&target&&match){text=`Oui. ${target.label} et ${match.label} commencent par le même son.`;voice=`Oui. ${target.label}, ${match.label}. Écoute leur début.`;}
     else if(mode==='rhyme'&&target&&match){text=`Oui. ${target.label} et ${match.label} finissent avec un son proche.`;voice=`Oui. ${target.label}, ${match.label}. Écoute la fin des mots.`;}
     else if(mode==='listen'&&target){text=`Oui, c’est bien ${target.label}.`;voice=`Oui, c’est bien ${target.label}.`;}
-    feedback(text);speak(voice,'child');gameDelay(nextRound,1150);return;
+    feedback(text);speak(chosen?chosen.label:text,'child');gameDelay(nextRound,1150);return;
   }
   d.helpLevel=Math.min(3,d.helpLevel+1);game.maxHelpLevel=Math.max(game.maxHelpLevel,d.helpLevel);game.hints++;
   clearChoiceHints();el?.classList.add('retry');fx('retry');
@@ -1325,7 +1326,7 @@ function guidedFeedback({ok,el,target,match=null,mode='word'}){
     else if(mode==='syllable'){text=`Pompon découpe : « ${target.syllable}… ${target.label} ». Maintenant, choisis l’image.`;voice=`Écoute : ${target.syllable}… ${target.label}. Maintenant, choisis l’image.`;}
     else {text='Pompon te montre la stratégie. Écoute encore, puis choisis toi-même.';voice=text;}
   }
-  feedback(text);speak(voice,'child');
+  feedback(text);speak(chosen?chosen.label:voice,'child');
 }
 function feedback(text){const f=document.querySelector('#feedback');if(f)f.textContent=text;}
 
@@ -1338,7 +1339,7 @@ function renderGame(){
   if(game.type==='music') return gameMusic(); if(game.type==='faith') return gameFaith(); if(game.type==='breathe') return gameBreathe(); if(game.type==='writing') return gameWriting();
   if(game.type==='attention_find') return gameAttentionFind(); if(game.type==='vanished') return gameVanished(); if(game.type==='visual_detective') return gameVisualDetective(); if(game.type==='sound_secret') return gameSoundSecret(); if(game.type==='listen_end') return gameListenEnd(); if(game.type==='flash_cards') return gameFlashCards(); if(game.type==='pompon_order') return gamePomponOrder(); if(game.type==='super_stop') return gameSuperStop(); if(game.type==='wait_signal') return gameWaitSignal(); if(game.type==='order_steps') return gameOrderSteps(); if(game.type==='movement') return gameMovement(); if(game.type==='daily_detective') return gameDailyDetective();
 }
-function gameLetters(){
+function gameLetters(quietPrompt=false){
   if(!game.data){
     const round=syllableRounds[game.round % syllableRounds.length];
     game.data={
@@ -1352,7 +1353,7 @@ function gameLetters(){
   const prompt=d.correctIds.size>1
     ? `Écoute : « ${d.syllable} ». Trouve toutes les images dont le mot commence par « ${d.syllable} ».`
     : `Écoute : « ${d.syllable} ». Touche l’image dont le mot commence par « ${d.syllable} ».`;
-  gameFrame(`<div class="word-scene syllable-scene"><div class="target-word">${d.syllable}</div><span class="sound-chip">première syllabe</span><div class="toolbar"><button type="button" class="secondary" id="hearSyllable">🔊 Réécouter « ${d.syllable} »</button></div></div><div class="choices phonology-choices">${d.choices.map(c=>`<div class="vocab-choice-wrap"><button type="button" class="choice phonology-choice ${d.selected.has(c.id)?'correct':''}" data-id="${c.id}" aria-label="${esc(c.label)}" ${d.selected.has(c.id)?'disabled':''}><span class="big" aria-hidden="true">${c.emoji}</span><span class="choice-instruction">${d.selected.has(c.id)?'Trouvé !':'Choisir'}</span></button><button type="button" class="word-help" data-help-word="${c.id}">${c.familiarity==='discovery'?'🌱 Mot à découvrir':'❓ Je ne connais pas ce mot'}</button></div>`).join('')}</div><div class="help-card">${d.correctIds.size>1?'Il peut y avoir plusieurs bonnes réponses. Trouve-les toutes.':'Écoute le début du mot dans ta tête.'}<br><span class="adult-note">Un mot est nouveau ? Écoute son nom et demande à un adulte si tu veux en savoir plus.</span></div>`,prompt);
+  gameFrame(`<div class="word-scene syllable-scene"><div class="target-word">${d.syllable}</div><span class="sound-chip">première syllabe</span><div class="toolbar"><button type="button" class="secondary" id="hearSyllable">🔊 Réécouter « ${d.syllable} »</button></div></div><div class="choices phonology-choices">${d.choices.map(c=>`<div class="vocab-choice-wrap"><button type="button" class="choice phonology-choice ${d.selected.has(c.id)?'correct':''}" data-id="${c.id}" aria-label="${esc(c.label)}" ${d.selected.has(c.id)?'disabled':''}><span class="big" aria-hidden="true">${c.emoji}</span><span class="choice-instruction">${d.selected.has(c.id)?'Trouvé !':'Choisir'}</span></button><button type="button" class="word-help" data-help-word="${c.id}">${c.familiarity==='discovery'?'🌱 Mot à découvrir':'❓ Je ne connais pas ce mot'}</button></div>`).join('')}</div><div class="help-card">${d.correctIds.size>1?'Il peut y avoir plusieurs bonnes réponses. Trouve-les toutes.':'Écoute le début du mot dans ta tête.'}<br><span class="adult-note">Un mot est nouveau ? Écoute son nom et demande à un adulte si tu veux en savoir plus.</span></div>`,prompt,{silent:quietPrompt});
   addListener(document.querySelector('#hearSyllable'), 'click', ()=>{ensureAudio();speak(`${d.syllable}… ${d.syllable}.`,'child')});
   document.querySelectorAll('[data-help-word]').forEach(b=>addListener(b, 'click', (ev)=>{ev.stopPropagation();explainWord(wordById(b.dataset.helpWord));}));
   document.querySelectorAll('[data-id]').forEach(b=>addListener(b, 'click', ()=>{
@@ -1360,14 +1361,14 @@ function gameLetters(){
     const id=b.dataset.id,w=wordById(id);game.attempts++;
     if(d.correctIds.has(id)){
       if(!d.selected.has(id)){d.selected.add(id);game.correct++;}
-      b.classList.add('correct');fx('success');speak(`Oui. ${w.label} commence par ${d.syllable}.`,'child');
+      b.classList.add('correct');fx('success');speak(w.label,'child');
       const allFound=[...d.correctIds].every(x=>d.selected.has(x));
       if(allFound){game.locked=true;feedback(d.correctIds.size>1?'Bravo ! Tu as trouvé toutes les bonnes images.':'Bravo ! Tu as trouvé la bonne image.');gameDelay(nextRound,850);}
-      else{feedback(`Oui ! ${w.label} commence par « ${d.syllable} ». Il en reste encore.`);gameDelay(renderGame,420);}
+      else{feedback(`Oui ! ${w.label} commence par « ${d.syllable} ». Il en reste encore.`);gameDelay(()=>{if(game&&game.data===d)gameLetters(true);},420);}
     }else{
       b.classList.add('dim');fx('retry');
       const remaining=[...d.correctIds].map(wordById).find(x=>x&&!d.selected.has(x));
-      guidedFeedback({ok:false,el:b,target:remaining||w,mode:'syllable'});
+      guidedFeedback({ok:false,el:b,target:remaining||w,mode:'syllable',word:w});
     }
   }));
 }
