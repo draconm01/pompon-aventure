@@ -1,7 +1,9 @@
-# Conserver exactement les octets des archives et des sources attestées.
-* -text
+# Normalisation des fins de ligne pour les textes ; octets bruts pour les binaires.
+* text=auto eol=lf
 *.zip binary
 *.apk binary
 *.pdf binary
 *.png binary
 *.jar binary
+*.bat text eol=crlf
+*.sh text eol=lf

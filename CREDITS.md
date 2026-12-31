@@ -1,6 +1,6 @@
 # Crédits et cadre d'exploitation — Pompon Aventure
 
-Ce document accompagne la visée commerciale de l'application (même si elle reste aujourd'hui privée/familiale). Il doit être relu avant toute diffusion publique ou vente.
+Ce document accompagne la visée commerciale de l'application. Le dépôt GitHub est public et le reste ; voir `LICENSE` (tous droits réservés), `PRIVACY.md` et `SECURITY.md`. Il doit être relu avant toute diffusion publique ou vente.
 
 ## Contenus originaux
 - Code HTML/CSS/JavaScript, textes, consignes, dialogues, mascotte « Pompon » (lapin CSS et crayon SVG), banque de mots, manches de syllabes, expressions « sens propre / sens figuré » et « L'Atelier des mots » : contenus créés pour Pompon Aventure.
@@ -14,7 +14,7 @@ Ce document accompagne la visée commerciale de l'application (même si elle res
 
 ## Points à vérifier avant exploitation commerciale
 - **Marque** : vérifier la disponibilité de « Pompon Aventure » (et des noms d'activités) auprès de l'INPI / de l'EUIPO, puis déposer si nécessaire.
-- **Licence du code** : choisir une licence propriétaire ou libre adaptée et l'ajouter au dépôt.
+- **Licence du code** : `LICENSE` fixe « tous droits réservés » ; remplacer par une licence libre si ce choix évolue.
 - **Mentions légales / CGV / confidentialité** : éditeur, hébergeur, conditions de vente, absence de collecte de données (stockage local uniquement, pas de compte, pas de publicité, pas d'analytics).
 - **RGPD et enfants** : documenter le traitement 100 % local ; si un service en ligne est ajouté (comptes, sauvegarde cloud), prévoir le consentement parental et une analyse d'impact.
 - **Accessibilité** : conserver les efforts contraste, clavier, libellés `aria` et mouvement réduit ; envisager un audit RGAA/EN 301 549 si diffusion publique.
