@@ -2,7 +2,7 @@
 
 ## Recette du lot PA-AUD-01 à 05 (31 décembre)
 
-La batterie Chrome CDP compte désormais 13 specs et 86 contrôles (dont la spec 13 « Décloisonnement ») : `node tests/run.cjs --url docs/index.html`. Les contrôles 07 et 10 tiennent compte de la restauration et de l'information hors connexion, sans supprimer les vérifications de focus ni le contrôle des textes statiques. Les specs 11 et 12 vérifient le catalogue déterministe et les empreintes des trois banques audio.
+La batterie Chrome CDP compte désormais 13 specs et 86 contrôles (dont la spec 13 « Décloisonnement ») : `node tests/run.cjs --url docs/index.html`. Les contrôles 07 et 10 tiennent compte de la restauration et de l'information hors connexion, sans supprimer les vérifications de focus ni le contrôle des textes statiques. Les specs 11 et 12 vérifient le catalogue déterministe et les empreintes des trois banques audio. Le test autonome `node tests/writing-geometry.cjs` vérifie la géométrie des tracés d'écriture (47 cas + intégration du score).
 
 Les campagnes complémentaires utilisent Firefox via Playwright (dépendance de recette séparée, non embarquée) :
 - `node tests/pa-aud-storage-firefox.cjs` : 8 groupes de sauvegarde, chiffrement, restauration, concurrence et migration.

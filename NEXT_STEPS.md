@@ -6,7 +6,8 @@ Le dépôt est **public** et le reste. L'application courante est `app/www/index
 - Voix préenregistrées Piper/Siwis validées par le porteur du projet ; plus de synthèse dynamique dans l'application.
 - Qualification Web PA-AUD-01 à 05 : 81/81 contrôles Chrome historiques (104/104 avec les campagnes Firefox complémentaires).
 - Audit du dépôt public corrigé : `LICENSE`, `PRIVACY.md`, `SECURITY.md`, `CHANGELOG.md`, `ARCHIVES.md`.
-- **Décloisonnement par progression livré (31 décembre 2026)** : 8 niveaux de la PS au CM2, 4 domaines (Maths, Langage, Logique, Découverte), 37 activités (« Mon parcours »), 4 203 MP3 + 21 WAV. Règle appliquée : activités de la classe et des niveaux inférieurs ouvertes ; niveau supérieur d'un domaine ouvert quand toutes les activités du niveau précédent dans ce domaine ont au moins 1 étoile. 86/86 contrôles Chrome en local (13 specs, dont la spec 13 dédiée).
+- **Décloisonnement par progression livré (31 décembre 2026)** : 8 niveaux de la PS au CM2, 4 domaines (Maths, Langage, Logique, Découverte), 37 activités (« Mon parcours »), 4 203 MP3 + 21 WAV. Règle appliquée : activités de la classe et des niveaux inférieurs ouvertes ; niveau supérieur d'un domaine ouvert quand toutes les activités du niveau précédent dans ce domaine ont au moins 1 étoile. 86/86 contrôles Chrome en local (13 specs, dont la spec 13 dédiée) + 47 contrôles géométriques de l'écriture.
+- **Écriture corrigée (PA-ECR-01, commit `e616758`)** : validation géométrique des tracés I, L, T, A et test `tests/writing-geometry.cjs` (47 contrôles + intégration).
 
 ## Priorités en cours
 1. **Activités suivantes** (après le lot mémoire/attention/compréhension déjà livré) :
