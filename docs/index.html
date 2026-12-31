@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="fr"><head><meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-y0pA2pLqZLTX1PBH051y0D+vv0LO4nJWOsDIblTZE0Q=' 'sha256-JMBOPQnGB2/AH2IPbkZWJUjp84RpZfZclkZjcqMWCuY='; style-src 'unsafe-inline'; connect-src 'none'; base-uri 'none'; form-action 'none'; object-src 'none'"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#37b9bd"><title>Pompon Aventure V5 — Alpha 1.5.1 TEST</title><meta name="description" content="Pompon Aventure V5 : jeux éducatifs hors ligne pour la maternelle (petite, moyenne et grande section)."><style>:root{
+<html lang="fr"><head><meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-y0pA2pLqZLTX1PBH051y0D+vv0LO4nJWOsDIblTZE0Q=' 'sha256-bGsc4ChPJMWbdXirE62gi8D2hX5YnYzkp24y1RV1k7Y='; style-src 'unsafe-inline'; connect-src 'none'; base-uri 'none'; form-action 'none'; object-src 'none'"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#37b9bd"><title>Pompon Aventure V5 — Alpha 1.5.1 TEST</title><meta name="description" content="Pompon Aventure V5 : jeux éducatifs hors ligne pour la maternelle (petite, moyenne et grande section)."><style>:root{
   --ink:#263451;--muted:#65738f;--paper:#fffdf8;--cream:#fff3cb;--sky:#dff4ff;
   --turq:#37b9bd;--coral:#ff7c73;--honey:#f5c84b;--lilac:#b9a5ee;--green:#8bd49b;
   --edge:#e4c55e;--shadow:0 10px 28px rgba(38,52,81,.13);--radius:24px;
@@ -315,6 +315,8 @@ body{
 .choice.wrong .choice-instruction{color:#b4232a}
 .find-item.wrong{background:#ffe0de;box-shadow:0 0 0 5px rgba(229,72,77,.42),0 8px 18px rgba(229,72,77,.28);opacity:1}
 #resultModalTitle{text-align:center}
+.story-tiles .story-tile{min-height:96px;font-size:46px}
+.syllable-slot.story-slot{min-width:84px;font-size:38px}
 .sense-scene .target-word{font-size:clamp(22px,5.5vw,38px);line-height:1.25}
 .atelier-scene .target-word{font-size:clamp(34px,8vw,56px)}
 .graph-word{font-size:clamp(40px,10vw,68px);font-weight:900;letter-spacing:.04em;color:var(--ink);line-height:1.2;margin-top:6px;overflow-wrap:anywhere}
@@ -929,16 +931,17 @@ const gameLabels = {
   memory:'Memory', emotions:'Comment se sent-il ?', find:'Cherche & trouve', music:'Musique', faith:'Histoires de Jésus', breathe:'Respiration',
   attention_find:'Trouve-moi', vanished:'Où est-il passé ?', visual_detective:'Le Détective', sound_secret:'Le Son Secret',
   listen_end:'Écoute jusqu’au bout', flash_cards:'Les Cartes Éclair', pompon_order:'La commande de Pompon', super_stop:'Feu Rouge / Feu Vert',
-  wait_signal:'Attends le signal', order_steps:'Remets dans l’ordre', movement:'Pause mouvement', daily_detective:'Détective du quotidien'
+  wait_signal:'Attends le signal', order_steps:'Remets dans l’ordre', movement:'Pause mouvement', daily_detective:'Détective du quotidien',
+  cherche_compte:'Cherche et compte', liste_pompon:'La liste de Pompon', histoire_ordre:'Remets l’histoire dans l’ordre'
 };
 const skillFor = {
-  letters:'phonologie',first_sound:'phonologie',same_start:'phonologie',rhymes:'phonologie',listen_words:'phonologie',atelier_mots:'lecture',comprehension:'compréhension',categories:'vocabulaire',writing:'écriture',candies:'mathématiques',clock:'heure',memory:'mémoire',emotions:'émotions',find:'observation',music:'musique',faith:'foi',
+  letters:'phonologie',first_sound:'phonologie',same_start:'phonologie',rhymes:'phonologie',listen_words:'phonologie',atelier_mots:'lecture',comprehension:'compréhension',categories:'vocabulaire',histoire_ordre:'compréhension',cherche_compte:'attention visuelle',liste_pompon:'mémoire auditive',writing:'écriture',candies:'mathématiques',clock:'heure',memory:'mémoire',emotions:'émotions',find:'observation',music:'musique',faith:'foi',
   attention_find:'attention visuelle',vanished:'mémoire visuelle',visual_detective:'recherche visuelle',sound_secret:'attention auditive',listen_end:'mémoire de consigne',flash_cards:'mémoire de travail',pompon_order:'mémoire séquentielle',super_stop:'inhibition',wait_signal:'attente et inhibition',order_steps:'organisation',movement:'régulation',daily_detective:'déduction contextuelle',
   ps_couleurs:'couleurs',ps_formes:'formes',ps_compte:'nombres',ps_repas:'animaux',ps_grandeur:'grandeurs',
   ms_compte:'nombres',ms_formes:'formes',ms_plus_moins:'nombres',ms_syllabes:'phonologie',ms_intrus:'logique',
   gs_calcule:'calcul',gs_lettres:'lettres',gs_syllabes:'phonologie',gs_suite:'logique',gs_intrus:'logique',gs_expressions:'langage'
 };
-const cognitiveTypes=new Set(['attention_find','vanished','visual_detective','sound_secret','listen_end','flash_cards','pompon_order','super_stop','wait_signal','order_steps','emotions','movement','daily_detective']);
+const cognitiveTypes=new Set(['attention_find','vanished','visual_detective','sound_secret','listen_end','flash_cards','pompon_order','super_stop','wait_signal','order_steps','emotions','movement','daily_detective','cherche_compte','liste_pompon']);
 function masteryFor(type){const raw=state.mastery?.[type]||{};return {level:Math.max(1,Math.min(20,raw.level||1)),successes:Math.max(0,Math.min(1,raw.successes||0)),champion:!!raw.champion};}
 function recordMastery(type,success){if(!cognitiveTypes.has(type)||!success)return;const m=masteryFor(type);m.successes++;if(m.successes>=2){m.successes=0;if(m.level<20)m.level++;else m.champion=true;}state.mastery[type]=m;}
 function cognitiveLevel(){return cognitiveTypes.has(game?.type)?masteryFor(game.type).level:1;}
@@ -1381,10 +1384,10 @@ function renderCahier(){
   hookActivities();
 }
 function renderCahierSons(){
-  shell(`<section class="chapter-hero">${mascot()}<div><div class="v5-kicker">Chapitre 1 • Le Cahier magnifique</div><h2>Les sons et les mots</h2><p>Écoute, regarde et joue avec les sons.</p></div></section><section class="panel"><div class="learning-path"><button type="button" class="learning-step" data-game="letters"><span class="step-bubble">1</span><span><b>Les syllabes de Pompon</b><small>Trouver l’image de la syllabe.</small></span><span class="go-mark">›</span></button><button type="button" class="learning-step" data-game="first_sound"><span class="step-bubble">2</span><span><b>Quel est le premier son ?</b><small>Écouter le premier son.</small></span><span class="go-mark">›</span></button><button type="button" class="learning-step" data-game="same_start"><span class="step-bubble">3</span><span><b>Ils commencent pareil</b><small>Même début que le modèle.</small></span><span class="go-mark">›</span></button><button type="button" class="learning-step" data-game="rhymes"><span class="step-bubble">4</span><span><b>Les rimes rigolotes</b><small>Trouver deux mots qui riment.</small></span><span class="go-mark">›</span></button><button type="button" class="learning-step" data-game="listen_words"><span class="step-bubble">5</span><span><b>Écoute et trouve</b><small>Écouter et montrer l’image.</small></span><span class="go-mark">›</span></button><button type="button" class="learning-step" data-game="atelier_mots"><span class="step-bubble">6</span><span><b>L’Atelier des mots</b><small>Lire pas à pas : sons, lettres, syllabes.</small></span><span class="go-mark">›</span></button><button type="button" class="learning-step" data-game="comprehension"><span class="step-bubble">7</span><span><b>Écoute et comprends</b><small>Écouter une phrase et choisir l’image.</small></span><span class="go-mark">›</span></button><button type="button" class="learning-step" data-game="categories"><span class="step-bubble">8</span><span><b>Familles de mots</b><small>Classer les mots par familles.</small></span><span class="go-mark">›</span></button></div><div class="learning-tip">🌿 Prends ton temps : on peut réessayer.</div><div class="toolbar"><button type="button" class="secondary" id="backToCahier">← Retour au Cahier</button></div></section>`);
+  shell(`<section class="chapter-hero">${mascot()}<div><div class="v5-kicker">Chapitre 1 • Le Cahier magnifique</div><h2>Les sons et les mots</h2><p>Écoute, regarde et joue avec les sons.</p></div></section><section class="panel"><div class="learning-path"><button type="button" class="learning-step" data-game="letters"><span class="step-bubble">1</span><span><b>Les syllabes de Pompon</b><small>Trouver l’image de la syllabe.</small></span><span class="go-mark">›</span></button><button type="button" class="learning-step" data-game="first_sound"><span class="step-bubble">2</span><span><b>Quel est le premier son ?</b><small>Écouter le premier son.</small></span><span class="go-mark">›</span></button><button type="button" class="learning-step" data-game="same_start"><span class="step-bubble">3</span><span><b>Ils commencent pareil</b><small>Même début que le modèle.</small></span><span class="go-mark">›</span></button><button type="button" class="learning-step" data-game="rhymes"><span class="step-bubble">4</span><span><b>Les rimes rigolotes</b><small>Trouver deux mots qui riment.</small></span><span class="go-mark">›</span></button><button type="button" class="learning-step" data-game="listen_words"><span class="step-bubble">5</span><span><b>Écoute et trouve</b><small>Écouter et montrer l’image.</small></span><span class="go-mark">›</span></button><button type="button" class="learning-step" data-game="atelier_mots"><span class="step-bubble">6</span><span><b>L’Atelier des mots</b><small>Lire pas à pas : sons, lettres, syllabes.</small></span><span class="go-mark">›</span></button><button type="button" class="learning-step" data-game="comprehension"><span class="step-bubble">7</span><span><b>Écoute et comprends</b><small>Écouter une phrase et choisir l’image.</small></span><span class="go-mark">›</span></button><button type="button" class="learning-step" data-game="categories"><span class="step-bubble">8</span><span><b>Familles de mots</b><small>Classer les mots par familles.</small></span><span class="go-mark">›</span></button><button type="button" class="learning-step" data-game="histoire_ordre"><span class="step-bubble">9</span><span><b>Remets l’histoire dans l’ordre</b><small>Remettre les images d’une histoire dans l’ordre.</small></span><span class="go-mark">›</span></button></div><div class="learning-tip">🌿 Prends ton temps : on peut réessayer.</div><div class="toolbar"><button type="button" class="secondary" id="backToCahier">← Retour au Cahier</button></div></section>`);
   addListener(document.querySelector('#backToCahier'), 'click', ()=>go('cahier'));hookActivities();
 }
-function renderClairiere(){shell(`<section class="panel"><div class="v5-kicker">13 familles de jeux • progression jusqu’au niveau 20</div><h2>🌿 La Clairière de l’Attention</h2><p>Des défis courts pour observer, écouter et réfléchir.</p><div class="grid">${activityButton('attention_find','👀','Trouve-moi','Attention visuelle sélective')}${activityButton('vanished','🫥','Où est-il passé ?','Mémoire visuelle et changement')}${activityButton('visual_detective','🔎','Le Détective','Recherche visuelle et maintien du but')}${activityButton('sound_secret','👂','Le Son Secret','Attention auditive')}${activityButton('listen_end','🗣️','Écoute jusqu’au bout','Consignes et mémoire de travail')}${activityButton('flash_cards','🃏','Les Cartes Éclair','Mémoire visuelle de travail')}${activityButton('pompon_order','🧺','La commande de Pompon','Mémoire séquentielle')}${activityButton('super_stop','🚦','Feu Rouge / Feu Vert','Inhibition et contrôle de l’impulsion')}${activityButton('wait_signal','⏳','Attends le signal','Patience et inhibition')}${activityButton('order_steps','🧩','Remets dans l’ordre','Organisation et planification')}${activityButton('emotions','❤️','Comment se sent-il ?','Reconnaître les émotions')}${activityButton('movement','🌱','Pause mouvement','Bouger puis revenir au calme')}${activityButton('daily_detective','🏡','Détective du quotidien','Déduire à partir d’indices du quotidien')}</div></section>`);hookActivities();}
+function renderClairiere(){shell(`<section class="panel"><div class="v5-kicker">15 familles de jeux • progression jusqu’au niveau 20</div><h2>🌿 La Clairière de l’Attention</h2><p>Des défis courts pour observer, écouter et réfléchir.</p><div class="grid">${activityButton('attention_find','👀','Trouve-moi','Attention visuelle sélective')}${activityButton('vanished','🫥','Où est-il passé ?','Mémoire visuelle et changement')}${activityButton('visual_detective','🔎','Le Détective','Recherche visuelle et maintien du but')}${activityButton('sound_secret','👂','Le Son Secret','Attention auditive')}${activityButton('listen_end','🗣️','Écoute jusqu’au bout','Consignes et mémoire de travail')}${activityButton('flash_cards','🃏','Les Cartes Éclair','Mémoire visuelle de travail')}${activityButton('pompon_order','🧺','La commande de Pompon','Mémoire séquentielle')}${activityButton('super_stop','🚦','Feu Rouge / Feu Vert','Inhibition et contrôle de l’impulsion')}${activityButton('wait_signal','⏳','Attends le signal','Patience et inhibition')}${activityButton('order_steps','🧩','Remets dans l’ordre','Organisation et planification')}${activityButton('emotions','❤️','Comment se sent-il ?','Reconnaître les émotions')}${activityButton('movement','🌱','Pause mouvement','Bouger puis revenir au calme')}${activityButton('daily_detective','🏡','Détective du quotidien','Déduire à partir d’indices du quotidien')}${activityButton('cherche_compte','🧮','Cherche et compte','Compter une image cible parmi des intrus')}${activityButton('liste_pompon','🧠','La liste de Pompon','Mémoire auditive : retrouver les mots écoutés')}</div></section>`);hookActivities();}
 function renderAcademy(){
   shell(`<section class="panel"><h2>🧭 Académie des explorateurs</h2><p>Réussis une mission pour débloquer la suivante.</p><div class="academy">${academySteps.map(s=>{const locked=s.step>state.academyUnlocked;const stars=state.stars['step-'+s.step]||0;return `<button type="button" class="step ${locked?'locked':''}" data-step="${s.step}" ${locked?'disabled':''}><span class="step-num">${s.step}</span><span><b>${s.title}</b><small style="display:block;color:var(--muted)">${s.cycle}</small></span><span class="stars">${locked?'🔒':stars?'⭐'.repeat(stars):'○'}</span></button>`}).join('')}</div></section>`);
   document.querySelectorAll('[data-step]').forEach(b=>addListener(b, 'click', ()=>startGame(academySteps[+b.dataset.step-1].game,+b.dataset.step)));hookActivities();
@@ -1467,11 +1470,11 @@ function guidedFeedback({ok,el,target,match=null,mode='word',word=null}){
 }
 function feedback(text){const f=document.querySelector('#feedback');if(f)f.textContent=text;}
 
-function gameWorld(type){return SECTION_GAMES[type]?'section':type==='music'?'musicworld':type==='faith'?'faithworld':['letters','first_sound','same_start','rhymes','listen_words','atelier_mots','comprehension','categories'].includes(type)?'cahier_sons':(cognitiveTypes.has(type)||type==='memory'||type==='find'||type==='breathe')?'clairiere':'cahier';}
+function gameWorld(type){return SECTION_GAMES[type]?'section':type==='music'?'musicworld':type==='faith'?'faithworld':['letters','first_sound','same_start','rhymes','listen_words','atelier_mots','comprehension','categories','histoire_ordre'].includes(type)?'cahier_sons':(cognitiveTypes.has(type)||type==='memory'||type==='find'||type==='breathe')?'clairiere':'cahier';}
 function renderGame(){
   if(!game){screen='home';return renderHome();}
   if(SECTION_GAMES[game.type]) return renderSectionGame();
-  if(game.type==='letters') return gameLetters(); if(game.type==='first_sound') return gameFirstSound(); if(game.type==='same_start') return gameSameStart(); if(game.type==='rhymes') return gameRhymes(); if(game.type==='listen_words') return gameListenWords(); if(game.type==='atelier_mots') return gameAtelierMots(); if(game.type==='comprehension') return gameComprehension(); if(game.type==='categories') return gameCategories(); if(game.type==='candies') return gameCandies(); if(game.type==='clock') return gameClock();
+  if(game.type==='letters') return gameLetters(); if(game.type==='first_sound') return gameFirstSound(); if(game.type==='same_start') return gameSameStart(); if(game.type==='rhymes') return gameRhymes(); if(game.type==='listen_words') return gameListenWords(); if(game.type==='atelier_mots') return gameAtelierMots(); if(game.type==='comprehension') return gameComprehension(); if(game.type==='categories') return gameCategories(); if(game.type==='cherche_compte') return gameChercheCompte(); if(game.type==='liste_pompon') return gameListePompon(); if(game.type==='histoire_ordre') return gameHistoireOrdre(); if(game.type==='candies') return gameCandies(); if(game.type==='clock') return gameClock();
   if(game.type==='memory') return gameMemory(); if(game.type==='emotions') return gameEmotions(); if(game.type==='find') return gameFind();
   if(game.type==='music') return gameMusic(); if(game.type==='faith') return gameFaith(); if(game.type==='breathe') return gameBreathe(); if(game.type==='writing') return gameWriting();
   if(game.type==='attention_find') return gameAttentionFind(); if(game.type==='vanished') return gameVanished(); if(game.type==='visual_detective') return gameVisualDetective(); if(game.type==='sound_secret') return gameSoundSecret(); if(game.type==='listen_end') return gameListenEnd(); if(game.type==='flash_cards') return gameFlashCards(); if(game.type==='pompon_order') return gamePomponOrder(); if(game.type==='super_stop') return gameSuperStop(); if(game.type==='wait_signal') return gameWaitSignal(); if(game.type==='order_steps') return gameOrderSteps(); if(game.type==='movement') return gameMovement(); if(game.type==='daily_detective') return gameDailyDetective();
@@ -1901,7 +1904,11 @@ const COMPREHENSION_ROUNDS = [
   {text:'Un oiseau est posé sur la branche.',question:'Où est l’oiseau ?',answer:'sur la branche',choices:[{emoji:'🐦🌳',label:'sur la branche'},{emoji:'🐦🏠',label:'sur la maison'},{emoji:'🐦🚗',label:'sur la voiture'}],hint:'Écoute le mot « branche ».'},
   {text:'Dans le panier, il y a trois carottes.',question:'Combien y a-t-il de carottes ?',answer:'trois',choices:[{emoji:'🥕🥕🥕',label:'trois'},{emoji:'🥕🥕',label:'deux'},{emoji:'🥕🥕🥕🥕',label:'quatre'}],hint:'Écoute bien le nombre.'},
   {text:'Pompon met son manteau car il fait froid.',question:'Pourquoi Pompon met-il son manteau ?',answer:'parce qu’il fait froid',choices:[{emoji:'🥶',label:'parce qu’il fait froid'},{emoji:'🥵',label:'parce qu’il fait chaud'},{emoji:'🌧️',label:'parce qu’il pleut'}],hint:'Un manteau, c’est pour avoir chaud.'},
-  {text:'Léa arrose les fleurs avec un arrosoir.',question:'Que fait Léa ?',answer:'elle arrose les fleurs',choices:[{emoji:'🌼💧',label:'elle arrose les fleurs'},{emoji:'📖',label:'elle lit un livre'},{emoji:'🚲',label:'elle fait du vélo'}],hint:'Écoute le mot « arrosoir ».'}
+  {text:'Léa arrose les fleurs avec un arrosoir.',question:'Que fait Léa ?',answer:'elle arrose les fleurs',choices:[{emoji:'🌼💧',label:'elle arrose les fleurs'},{emoji:'📖',label:'elle lit un livre'},{emoji:'🚲',label:'elle fait du vélo'}],hint:'Écoute le mot « arrosoir ».'},
+  {text:'Pompon prend son parapluie car il pleut.',question:'Pourquoi prend-il son parapluie ?',answer:'parce qu’il pleut',choices:[{emoji:'🌧️',label:'parce qu’il pleut'},{emoji:'☀️',label:'parce qu’il fait beau'},{emoji:'❄️',label:'parce qu’il neige'}],hint:'Écoute pourquoi Pompon prend son parapluie.'},
+  {text:'Léa met ses lunettes de soleil car le soleil brille fort.',question:'Pourquoi met-elle ses lunettes ?',answer:'pour se protéger du soleil',choices:[{emoji:'🕶️',label:'pour se protéger du soleil'},{emoji:'🌧️',label:'pour se protéger de la pluie'},{emoji:'🧤',label:'pour avoir chaud aux mains'}],hint:'Regarde ce qui brille dans le ciel.'},
+  {text:'Mia ouvre le réfrigérateur et prend un yaourt.',question:'Que prend Mia ?',answer:'un yaourt',choices:[{emoji:'🥛',label:'un yaourt'},{emoji:'🍎',label:'une pomme'},{emoji:'🧀',label:'du fromage'}],hint:'Écoute bien ce qu’elle prend.'},
+  {text:'Tom n’a pas mangé ce matin. À l’école, il a très faim.',question:'Pourquoi Tom a-t-il faim ?',answer:'parce qu’il n’a pas mangé',choices:[{emoji:'🍽️',label:'parce qu’il n’a pas mangé'},{emoji:'😴',label:'parce qu’il a bien dormi'},{emoji:'⚽',label:'parce qu’il a joué au ballon'}],hint:'Écoute ce qui s’est passé le matin.'}
 ];
 const CATEGORY_LABELS = {
   animaux:{prompt:'Trouve un animal.',answer:'un animal'},
@@ -1946,6 +1953,117 @@ function gameCategories(){
   const d=game.data;
   gameFrame(`<div class="choices atelier-choices">${d.choices.map((c,i)=>`<button type="button" class="choice" data-atelier="${i}"${c.aria?` aria-label="${esc(c.aria)}"`:''}>${c.html}</button>`).join('')}</div>`,d.prompt);
   document.querySelectorAll('[data-atelier]').forEach(b=>addListener(b,'click',()=>atelierPickAnswer(+b.dataset.atelier,b)));
+}
+const COUNT_SCENES=[
+  {target:'🐞',label:'coccinelles',others:['🐝','🦋','🐜']},
+  {target:'🍎',label:'pommes',others:['🍐','🍌','🍊']},
+  {target:'⭐',label:'étoiles',others:['🌙','☁️','☀️']},
+  {target:'🚗',label:'voitures',others:['🚌','🚲','🚂']},
+  {target:'🌼',label:'fleurs',others:['🍀','🌿','🍁']},
+  {target:'🐟',label:'poissons',others:['🐙','🦀','🐚']}
+];
+function countRound(){
+  const n=Math.min(6,2+Math.min(4,game.round+Math.floor((cognitiveLevel()-1)/6)));
+  const scene=pickOne(COUNT_SCENES);
+  const total=Math.max(10,n+6);
+  const items=Array.from({length:n},()=>scene.target);
+  while(items.length<total)items.push(pickOne(scene.others));
+  const near=[n-1,n+1,n+2,n-2].filter(x=>x>=1&&x<=9&&x!==n);
+  const wrongs=shuffle(near).slice(0,2);
+  const opts=shuffle([n,...wrongs]);
+  return {items:shuffle(items),target:scene.target,label:scene.label,count:n,choices:opts,prompt:`Combien y a-t-il de ${scene.label} ?`,tries:0};
+}
+function gameChercheCompte(){
+  if(!game.data)game.data=countRound();
+  const d=game.data;
+  gameFrame(`<div class="count-grid find-scene" role="img" aria-label="Objets à compter">${d.items.map(x=>`<span class="count-item" aria-hidden="true">${x}</span>`).join('')}</div><div class="choices section-choices">${d.choices.map(n=>`<button type="button" class="choice section-choice-btn" data-compte="${n}" aria-label="Le nombre ${n}"><span class="big">${n}</span></button>`).join('')}</div>`,d.prompt);
+  document.querySelectorAll('[data-compte]').forEach(b=>addListener(b,'click',()=>{
+    if(game.locked||!game.data)return;game.attempts++;
+    const n=+b.dataset.compte;
+    if(n===d.count){
+      game.correct++;game.locked=true;clearWrongMarks();b.classList.remove('dim','retry');b.classList.add('correct');fx('success');
+      const txt=`Oui ! Il y a ${d.count} ${d.label}.`;feedback(txt);speak(txt,'child');gameDelay(nextRound,1500);
+    }else{
+      d.tries=(d.tries||0)+1;markWrong(b);fx('error');
+      if(d.tries<2){const t='Compte doucement, un objet après l’autre.';feedback(t);speak(t,'child');}
+      else{const good=document.querySelector('[data-compte="'+d.count+'"]');if(good){clearWrongMarks();good.classList.add('hint');}feedback(`Pompon entoure le nombre ${d.count}.`);speak('Pompon entoure le bon nombre. Compte encore une fois.','child');}
+    }
+  }));
+}
+const LISTE_POMPON_WORDS=[
+  {label:'chat',emoji:'🐱'},{label:'chien',emoji:'🐶'},{label:'pomme',emoji:'🍎'},{label:'banane',emoji:'🍌'},
+  {label:'vélo',emoji:'🚲'},{label:'ballon',emoji:'🎈'},{label:'lapin',emoji:'🐰'},{label:'fleur',emoji:'🌼'},
+  {label:'soleil',emoji:'☀️'},{label:'voiture',emoji:'🚗'},{label:'livre',emoji:'📘'},{label:'gâteau',emoji:'🎂'},
+  {label:'poisson',emoji:'🐟'},{label:'étoile',emoji:'⭐'},{label:'maison',emoji:'🏠'},{label:'chapeau',emoji:'👒'},
+  {label:'tomate',emoji:'🍅'},{label:'fraise',emoji:'🍓'},{label:'oiseau',emoji:'🐦'},{label:'poire',emoji:'🍐'},
+  {label:'main',emoji:'✋'},{label:'nez',emoji:'👃'},{label:'lune',emoji:'🌙'},{label:'nuage',emoji:'☁️'}
+];
+function listePomponRound(){
+  const nb=Math.min(4,2+Math.floor((cognitiveLevel()-1)/5)+(game.round>=2?1:0));
+  const picked=shuffle(LISTE_POMPON_WORDS).slice(0,6);
+  const targets=picked.slice(0,nb),distractors=picked.slice(nb);
+  const choices=shuffle([...targets.map(w=>({...w,target:true})),...distractors.map(w=>({...w,target:false}))]);
+  return {targets,choices,prompt:'Écoute bien les mots de Pompon, puis touche-les.',listText:`Écoute bien : ${targets.map(w=>w.label).join(', ')}.`,found:0,tries:0};
+}
+function gameListePompon(){
+  if(!game.data)game.data=listePomponRound();
+  const d=game.data;
+  gameFrame(`<div class="word-scene atelier-scene"><div class="scene-visual" aria-hidden="true">👂</div><button type="button" class="secondary" id="hearList">🔊 Réécouter la liste</button></div><div class="choices atelier-choices">${d.choices.map((c,i)=>`<button type="button" class="choice" data-liste="${i}"${c.target?' data-target="1"':''} aria-label="${esc(c.label)}"><span class="big" aria-hidden="true">${c.emoji}</span><span>${esc(c.label)}</span></button>`).join('')}</div>`,d.prompt,{silent:true});
+  gameDelay(()=>{if(game&&game.data===d&&!game.locked)speak(d.listText,'child');},150);
+  addListener(document.querySelector('#hearList'),'click',()=>speak(d.listText,'child'));
+  document.querySelectorAll('[data-liste]').forEach(b=>addListener(b,'click',()=>{
+    if(game.locked||!game.data||b.disabled)return;
+    const c=d.choices[+b.dataset.liste];game.attempts++;
+    if(c.target){
+      game.correct++;b.disabled=true;clearWrongMarks();document.querySelectorAll('.hint').forEach(x=>x.classList.remove('hint'));b.classList.add('correct');fx('pair');speak(c.label,'child');d.found++;
+      if(d.found===d.targets.length){
+        game.locked=true;const txt=`Oui ! C’était : ${d.targets.map(w=>w.label).join(', ')}.`;feedback(txt);speak(txt,'child');gameDelay(nextRound,1600);
+      }
+    }else{
+      d.tries=(d.tries||0)+1;markWrong(b);fx('error');const msg='Celui-ci n’était pas dans la liste.';feedback(msg);speak(msg,'child');
+      if(d.tries>=2){const next=[...document.querySelectorAll('[data-target="1"]')].find(x=>!x.disabled);if(next){clearWrongMarks();next.classList.add('hint');}}
+    }
+  }));
+}
+const STORY_ORDERS=[
+  {text:'Il pleut. Léa ouvre son parapluie. Elle arrive à l’école.',images:[{e:'🌧️',label:'Il pleut'},{e:'☂️',label:'Léa ouvre son parapluie'},{e:'🏫',label:'Léa arrive à l’école'}]},
+  {text:'Une graine est plantée dans la terre. Il pleut. Une fleur pousse.',images:[{e:'🌱',label:'Une graine est plantée'},{e:'🌧️',label:'Il pleut'},{e:'🌼',label:'Une fleur pousse'}]},
+  {text:'Un oiseau chante sur la branche. Un chat grimpe dans l’arbre. L’oiseau s’envole.',images:[{e:'🐦🌳',label:'Un oiseau chante sur la branche'},{e:'🐱🌳',label:'Un chat grimpe dans l’arbre'},{e:'🐦💨',label:'L’oiseau s’envole'}]},
+  {text:'Mia met son manteau. Elle ouvre la porte. Elle joue dans la neige.',images:[{e:'🧥',label:'Mia met son manteau'},{e:'🚪',label:'Elle ouvre la porte'},{e:'⛄',label:'Elle joue dans la neige'}]},
+  {text:'Papa coupe une pomme. Il la pose dans l’assiette. Léa la mange.',images:[{e:'🔪',label:'Papa coupe une pomme'},{e:'🍎',label:'Il la pose dans l’assiette'},{e:'😋',label:'Léa la mange'}]},
+  {text:'Le chien court après le ballon. Le ballon tombe dans l’eau. Le chien saute pour l’attraper.',images:[{e:'🐶',label:'Le chien court après le ballon'},{e:'⚽',label:'Le ballon tombe dans l’eau'},{e:'💦',label:'Le chien saute pour l’attraper'}]},
+  {text:'Léa arrose les fleurs. Le soleil brille. Les fleurs poussent.',images:[{e:'💧',label:'Léa arrose les fleurs'},{e:'☀️',label:'Le soleil brille'},{e:'🌷',label:'Les fleurs poussent'}]},
+  {text:'Pompon se lave les dents. Il enfile son pyjama. Il s’endort.',images:[{e:'🪥',label:'Pompon se lave les dents'},{e:'🛏️',label:'Il enfile son pyjama'},{e:'😴',label:'Il s’endort'}]}
+];
+function histoireRound(){
+  if(!Array.isArray(game.storyDeck)||!game.storyDeck.length)game.storyDeck=shuffle(STORY_ORDERS);
+  const story=game.storyDeck[game.round%game.storyDeck.length];
+  const tiles=shuffle(story.images.map((img,i)=>({...img,idx:i})));
+  return {story,tiles,prompt:`Écoute l’histoire, puis remets les images dans l’ordre. ${story.text}`,tries:0};
+}
+function gameHistoireOrdre(){
+  if(!game.data)game.data=histoireRound();
+  const d=game.data;
+  gameFrame(`<div class="syllable-slots" id="storySlots" aria-live="polite">${d.story.images.map((_,i)=>`<span class="syllable-slot story-slot" data-slot="${i}"></span>`).join('')}</div><div class="choices story-tiles">${d.tiles.map(t=>`<button type="button" class="choice story-tile" data-story="${t.idx}" aria-label="${esc(t.label)}"><span class="big" aria-hidden="true">${t.e}</span></button>`).join('')}</div>`,d.prompt);
+  const tiles=[...document.querySelectorAll('.story-tile')],slots=[...document.querySelectorAll('.story-slot')];
+  let pos=0;
+  tiles.forEach(btn=>addListener(btn,'click',()=>{
+    if(game.locked||!game.data||btn.disabled)return;
+    if(+btn.dataset.story===pos){
+      clearWrongMarks();tiles.forEach(b=>b.classList.remove('hint'));
+      btn.disabled=true;btn.classList.add('correct');
+      if(slots[pos]){slots[pos].textContent=d.story.images[pos].e;slots[pos].classList.add('filled');}
+      pos++;
+      if(pos===d.story.images.length){
+        game.attempts++;game.correct++;game.locked=true;fx('success');
+        const txt=`Oui ! ${d.story.text}`;feedback(txt);speak(txt,'child');gameDelay(nextRound,2000);
+      }else fx('tap');
+    }else{
+      game.attempts++;d.tries=(d.tries||0)+1;markWrong(btn);fx('error');
+      if(d.tries<2){const msg='Que se passe-t-il au début de l’histoire ?';feedback(msg);speak(msg,'child');}
+      else{const good=tiles.find(b=>+b.dataset.story===pos&&!b.disabled);if(good){clearWrongMarks();good.classList.add('hint');}const msg='Pompon montre l’image qui vient maintenant.';feedback(msg);speak(msg,'child');}
+    }
+  }));
 }
 const SECTION_ROUNDS={
   ps_couleurs(){

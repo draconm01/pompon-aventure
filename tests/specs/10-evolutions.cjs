@@ -503,7 +503,7 @@ module.exports = {
       await app.click('[data-world=cahier]');
       await app.waitFor("__pompon.screen === 'cahier'");
       await app.click('[data-chapter=sons]');
-      await app.waitFor("__pompon.screen === 'cahier_sons' && document.querySelectorAll('.learning-step').length === 8");
+      await app.waitFor("__pompon.screen === 'cahier_sons' && document.querySelectorAll('.learning-step').length === 9");
       const sons = JSON.parse(await app.eval(`JSON.stringify({
         intro: (document.querySelector('.chapter-hero p') || {}).textContent || '',
         tip: (document.querySelector('.learning-tip') || {}).textContent || '',
@@ -525,7 +525,7 @@ module.exports = {
       await app.waitFor("!!document.querySelector('.worlds.v5')");
       await app.eval(`window.__voiceList = ${JSON.stringify(SOURCE_VOICES)}; ${STUB_SPEECH}; true`);
       const data = JSON.parse(await app.eval('JSON.stringify({ comp: __pompon.data.COMPREHENSION_ROUNDS, cats: __pompon.data.CATEGORY_LABELS, words: __pompon.data.wordBank.map(w => ({ label: w.label, category: w.category })) })'));
-      assert.ok(data.comp.length >= 10, 'Banque de compréhension (' + data.comp.length + ')');
+      assert.ok(data.comp.length >= 16, 'Banque de compréhension (' + data.comp.length + ')');
       for (const item of data.comp) {
         assert.equal(item.choices.length, 3, '3 choix de compréhension pour « ' + item.text + ' »');
         assert.equal(item.choices.filter(c => c.label === item.answer).length, 1, 'Une seule bonne réponse pour « ' + item.text + ' »');
@@ -584,6 +584,74 @@ module.exports = {
       assert.equal(await app.eval('window.scrollY'), 0, 'Nouvelle manche : retour en haut');
       await app.reload();
       await app.waitFor("!!document.querySelector('.worlds.v5')");
+    });
+
+    await t('Mémoire, attention et compréhension : Cherche et compte, La liste de Pompon et Remets l’histoire dans l’ordre joués en entier', async () => {
+      await app.reload();
+      await app.waitFor("!!document.querySelector('.worlds.v5')");
+      const stub = async () => {
+        await app.eval(`window.__voiceList = ${JSON.stringify(SOURCE_VOICES)}; ${STUB_SPEECH}; true`);
+      };
+      const finish = async (type, skill, expectedCorrect) => {
+        await app.waitFor("!!document.querySelector('.modal[data-app-modal]') && /Bravo/.test(document.getElementById('resultModalTitle').textContent)");
+        const session = JSON.parse(await app.eval('JSON.stringify(__pompon.state.sessions[__pompon.state.sessions.length - 1])'));
+        assert.equal(session.game, type);
+        assert.equal(session.skill, skill);
+        assert.equal(session.correct, expectedCorrect, 'Bonnes réponses pour ' + type);
+        assert.equal(session.attempts, expectedCorrect, 'Tentatives pour ' + type);
+        assert.equal(session.stars, 3);
+        await app.click('.modal[data-app-modal] .primary');
+        await app.waitFor("!document.querySelector('.modal')");
+        await app.reload();
+        await app.waitFor("!!document.querySelector('.worlds.v5')");
+        await stub();
+      };
+
+      await stub();
+      // 1) Cherche et compte : attention visuelle + dénombrement
+      await app.eval('__pompon.startGame("cherche_compte"); true');
+      for (let i = 0; i < 3; i++) {
+        await app.waitFor(`__pompon.game && __pompon.game.type === 'cherche_compte' && __pompon.game.round === ${i} && !!__pompon.game.data`);
+        const info = JSON.parse(await app.eval('JSON.stringify({ count: __pompon.game.data.count, target: __pompon.game.data.target, items: __pompon.game.data.items.length, choices: __pompon.game.data.choices.length })'));
+        assert.ok(info.count >= 2 && info.count <= 6, 'Dénombrement entre 2 et 6');
+        assert.ok(info.items >= 10 && info.choices === 3, 'Grille d’objets et 3 nombres proposés');
+        assert.equal(await app.eval("document.querySelectorAll('[data-compte]').length"), 3);
+        await app.click(`[data-compte="${info.count}"]`);
+        await app.waitFor(`(__pompon.game && __pompon.game.round === ${i + 1} && !!__pompon.game.data) || !!document.querySelector('.modal[data-app-modal]')`);
+      }
+      await finish('cherche_compte', 'attention visuelle', 3);
+
+      // 2) La liste de Pompon : mémoire auditive (2 puis 2 puis 3 mots)
+      await app.eval('__pompon.startGame("liste_pompon"); true');
+      let expectedWords = 0;
+      for (let i = 0; i < 3; i++) {
+        await app.waitFor(`__pompon.game && __pompon.game.type === 'liste_pompon' && __pompon.game.round === ${i} && !!__pompon.game.data`);
+        const targets = await app.eval('__pompon.game.data.choices.map((c, idx) => c.target ? idx : -1).filter(idx => idx >= 0)');
+        assert.ok(targets.length >= 2 && targets.length <= 4, '2 à 4 mots à retrouver');
+        assert.equal(await app.eval("document.querySelectorAll('[data-liste]').length"), 6);
+        assert.equal(await app.eval("!!document.querySelector('#hearList')"), true, 'Bouton Réécouter la liste présent');
+        expectedWords += targets.length;
+        for (const idx of targets) {
+          await app.click(`[data-liste="${idx}"]`);
+          await sleep(30);
+        }
+        await app.waitFor(`(__pompon.game && __pompon.game.round === ${i + 1} && !!__pompon.game.data) || !!document.querySelector('.modal[data-app-modal]')`);
+      }
+      await finish('liste_pompon', 'mémoire auditive', expectedWords);
+
+      // 3) Remets l’histoire dans l’ordre : compréhension de récit
+      await app.eval('__pompon.startGame("histoire_ordre"); true');
+      for (let i = 0; i < 4; i++) {
+        await app.waitFor(`__pompon.game && __pompon.game.type === 'histoire_ordre' && __pompon.game.round === ${i} && !!__pompon.game.data`);
+        assert.equal(await app.eval("document.querySelectorAll('.story-tile').length"), 3, '3 images à ordonner');
+        assert.equal(await app.eval("document.querySelectorAll('.story-slot').length"), 3, '3 cases vides');
+        for (let pos = 0; pos < 3; pos++) {
+          await app.eval(`(() => { const b = document.querySelector('[data-story="${pos}"]'); if (b && !b.disabled) b.click(); return true; })()`);
+          await sleep(30);
+        }
+        await app.waitFor(`(__pompon.game && __pompon.game.round === ${i + 1} && !!__pompon.game.data) || !!document.querySelector('.modal[data-app-modal]')`);
+      }
+      await finish('histoire_ordre', 'compréhension', 4);
     });
 
     await t('Nettoyage : aucune globale de test parasite et fin de spec propre', async () => {
