@@ -7,7 +7,7 @@ Cette branche de travail intègre les priorités PA-AUD-01 à 05 : protection co
 - 3 504 MP3 (52 932 669 octets, 8 597,6 secondes) et 21 effets/notes WAV. Aucune synthèse de voix dynamique et aucun service vocal distant dans le produit ; pas de prénom réel prononcé.
 - Le pack hors connexion est proposé volontairement et vérifié par empreinte : 3 531 ressources, 56 420 791 octets. L'accès Web à froid sans préparation n'est pas garanti.
 - HTML candidat SHA-256 `61be09eaf0b07fe740f4286dfc89c7f11f9bb6b945cdc33052438504b3e2c4b0`, trois copies identiques.
-- Voir `PA_AUDIO_PRE_ENREGISTRES.md`, `PA_AUD_01_05_STOCKAGE.md`, `PA-AUD-02-03-RAPPORT.md`, `PA-AUD-04_OFFLINE.md` et le bilan de qualification du candidat.
+- Voir `PA_AUDIO_PRE_ENREGISTRES.md`, `PA_AUD_01_05_STOCKAGE.md`, `PA-AUD-02-03-RAPPORT.md`, `PA-AUD-04_OFFLINE.md` et `QA_PA_AUD_01_05_20261231.md` (104/104 contrôles/groupes, 4 campagnes).
 - L'APK archivée du 10 décembre ne contient pas cette évolution. La recette Android physique, l'écoute humaine des prononciations et une décision de publication restent distinctes.
 
 Les sections datées ci-dessous sont historiques : les empreintes, états et tests qu'elles décrivent ne s'appliquent qu'aux versions correspondantes.

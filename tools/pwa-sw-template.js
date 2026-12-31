@@ -5,6 +5,10 @@ const SCOPE = self.registration.scope;
 const SCOPE_URL = new URL(SCOPE);
 const PREFIX = 'pompon-aventure-offline:' + encodeURIComponent(SCOPE) + ':';
 const CACHE = PREFIX + POM_MANIFEST.version;
+const MEDIA_CACHE=PREFIX+'immutable-media-v1';
+const sharedEntry=e=>/\.(mp3|wav)$/i.test(e.path);
+function mediaKey(e){const u=new URL(e.url);u.searchParams.set('__pompon_sha256',e.sha256);return u.href;}
+const keyOf=e=>sharedEntry(e)?mediaKey(e):e.url;
 const ENTRIES = POM_MANIFEST.entries.map(e=>Object.assign({},e,{url:new URL(e.path,SCOPE).href}));
 const BY_PATH = new Map(ENTRIES.map(e=>[new URL(e.url).pathname,e]));
 const INDEX = ENTRIES.find(e=>e.path==='index.html');
@@ -22,9 +26,11 @@ async function fetchVerified(entry){
   return res;
 }
 async function cacheStatus(cache){
+  const media=await caches.open(MEDIA_CACHE);
   const urls=new Set((await cache.keys()).map(req=>req.url));
+  const mediaUrls=new Set((await media.keys()).map(req=>req.url));
   let available=0,bytes=0;
-  for(const entry of ENTRIES){if(urls.has(entry.url)){available++;bytes+=entry.bytes;}}
+  for(const entry of ENTRIES){if((sharedEntry(entry)?mediaUrls:urls).has(keyOf(entry))){available++;bytes+=entry.bytes;}}
   return {version:POM_MANIFEST.version,total:ENTRIES.length,available,bytes,totalBytes:TOTAL_BYTES,ready:available===ENTRIES.length};
 }
 async function publishProgress(value){
@@ -41,11 +47,13 @@ async function populate(cache,onlyMissing){
   let cursor=0,error=null;
   // Reuse only independently verified bytes from old versions of this exact project.
   // Never reuse another project's cache, nor modify the old cache before activation.
-  const sourceNames=(await caches.keys()).filter(n=>n.startsWith(PREFIX)&&n!==CACHE);
+  const sourceNames=(await caches.keys()).filter(n=>n.startsWith(PREFIX)&&n!==CACHE&&n!==MEDIA_CACHE);
   const old=await Promise.all(sourceNames.map(n=>caches.open(n)));
+  const media=await caches.open(MEDIA_CACHE);
   const existing=new Set((await cache.keys()).map(req=>req.url));
+  const shared=new Set((await media.keys()).map(req=>req.url));
   let count=0,bytes=0,lastSent=0;
-  if(onlyMissing){for(const e of ENTRIES){if(existing.has(e.url)){count++;bytes+=e.bytes;}}}
+  if(onlyMissing){for(const e of ENTRIES){if((sharedEntry(e)?shared:existing).has(keyOf(e))){count++;bytes+=e.bytes;}}}
   const announce=async(force=false)=>{
     const now=Date.now();
     if(force||now-lastSent>=500||count===ENTRIES.length){lastSent=now;await publishProgress({version:POM_MANIFEST.version,available:count,total:ENTRIES.length,bytes,totalBytes:TOTAL_BYTES});}
@@ -55,14 +63,17 @@ async function populate(cache,onlyMissing){
     while(!error&&cursor<ENTRIES.length){
       const entry=ENTRIES[cursor++];
       try{
-        if(onlyMissing&&existing.has(entry.url))continue;
+        if(onlyMissing&&(sharedEntry(entry)?shared:existing).has(keyOf(entry)))continue;
+        // Immutable media keys contain the digest; only verified writes create them.
+        // No physical copy and no network request for byte-identical media on update.
+        if(sharedEntry(entry)&&shared.has(keyOf(entry))){count++;bytes+=entry.bytes;await announce();continue;}
         let response=null;
         for(const candidate of old){
           const cached=await candidate.match(entry.url);
           if(cached&&await verified(entry,cached)){response=cached;break;}
         }
         if(!response)response=await fetchVerified(entry);
-        await cache.put(entry.url,response);
+        await (sharedEntry(entry)?media:cache).put(keyOf(entry),response);
         count++;bytes+=entry.bytes;
         await announce();
       }catch(e){error=e;}
@@ -92,7 +103,12 @@ self.addEventListener('activate',event=>{
     const current=await status();
     if(current.ready){
       const names=await caches.keys();
-      await Promise.all(names.filter(n=>n.startsWith(PREFIX)&&n!==CACHE).map(n=>caches.delete(n)));
+      await Promise.all(names.filter(n=>n.startsWith(PREFIX)&&n!==CACHE&&n!==MEDIA_CACHE).map(n=>caches.delete(n)));
+    }
+    // Only successful activation can retire superseded keys, never a waiting or failed install.
+    if(current.ready&&!self.registration.installing&&!self.registration.waiting){
+      const media=await caches.open(MEDIA_CACHE),keep=new Set(ENTRIES.filter(sharedEntry).map(mediaKey));
+      for(const request of await media.keys())if(!keep.has(request.url))await media.delete(request);
     }
     await self.clients.claim();
   })());
@@ -136,9 +152,12 @@ async function ranged(response,range){
 }
 async function serve(entry,request){
   try{
-    const cache=await caches.open(CACHE);
-    let response=await cache.match(entry.url);
-    if(!response){response=await fetchVerified(entry);await cache.put(entry.url,response.clone());}
+    const cache=await caches.open(sharedEntry(entry)?MEDIA_CACHE:CACHE);
+    const key=keyOf(entry);
+    let response=await cache.match(key);
+    // Even an externally altered cached response is never served under a different digest.
+    if(response&&sharedEntry(entry)&&!await verified(entry,response)){await cache.delete(key);response=null;const snapshot=await status();delete snapshot.type;await publishProgress(snapshot);}
+    if(!response){response=await fetchVerified(entry);await cache.put(key,response.clone());}
     return await ranged(response,request.headers.get('Range'));
   }catch(e){return unavailable(request.mode==='navigate');}
 }

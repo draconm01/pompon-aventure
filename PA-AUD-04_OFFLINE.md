@@ -1,5 +1,10 @@
 # PA-AUD-04 — Disponibilité Web hors connexion
 
+## Correction d'échelle du cache et qualification du corpus intégral
+
+Sur le premier service worker intégré, le scénario de migration PWA06 dépassait 600 secondes d'attente (661,217 s au total). Les 5 premiers scénarios passaient. La nouvelle architecture conserve les médias immuables sous une clé combinant URL et SHA-256, isolée par scope Pompon ; les données et le cache de présentation demeurent distincts. Un média identique n'est pas recopié lors d'une mise à jour ; un nouveau média est téléchargé et vérifié avant disponibilité. L'ancienne version reste utilisable jusqu'à la fermeture des onglets contrôlés et l'activation. Seule l'activation réussie peut retirer les clés obsolètes, sans suppression du cache d'un autre projet. Chaque média est contrôlé à la lecture ; une corruption est refusée, l'entrée retirée, puis la réparation hors connexion est signalée et possible après reconnexion. L'indicateur « prêt » confirme la présence des ressources et leur vérification à l'écriture ; il n'est pas un audit continu de l'intégralité des octets du stockage.
+
+Rejeu final Firefox 159.0 : **10/10 PASS**, hygiène PASS ; PWA06 en 3,061 s, un clip changé téléchargé, ancienne version isolée, état préservé, corruption rejetée 503 et réparable. Le HTML demeure inchangé et le pack réel compte 3 531 ressources, 56 420 791 octets, dont 3 525 audios. Le nouveau service worker a l'empreinte `6f4c25685cf5a2d902a28e56faab337b254204768090b7b17e908fae92edf379`. Rapport JSON final migration SHA-256 `bce9196b08cbfe7ee0967fa030fcb223355fe5f4c8700d8a475c83aed5006555`. Les résultats de fixture historiques ci-dessous restent historiques.
 ## Portée
 
 Le premier accès à une adresse Web jamais visitée ne fonctionne pas lorsque le

@@ -66,7 +66,7 @@ function allFiles(dir){return fs.readdirSync(dir,{withFileTypes:true}).flatMap(d
    await waitText(page,'Prêt hors connexion');
    const elapsed=Date.now()-clickAt,st=await status(page);
    assert(st.ready);assert.equal(st.version,manifest.version);assert.equal(st.available,entries.size);assert.equal(st.bytes,totalBytes);
-   const cached=await page.evaluate(async version=>{const key=(await caches.keys()).find(k=>k.endsWith(version));return (await (await caches.open(key)).keys()).length;},manifest.version);
+   const cached=await page.evaluate(async version=>{const names=await caches.keys();const v=names.find(k=>k.endsWith(version));const m=names.find(k=>k.endsWith('immutable-media-v1'));return (await (await caches.open(v)).keys()).length+(m?(await (await caches.open(m)).keys()).length:0);},manifest.version);
    assert.equal(cached,entries.size);
    await page.screenshot({path:path.join(out,'CORP03-pret.png')});
    const after=requests.slice(startRequests);return {durationMs:elapsed,quotaBefore,quotaAfter:await estimate(page),cached,expected:entries.size,cacheBytes:st.bytes,successfulRuntimeBytes:after.filter(x=>x.resource&&!x.blocked).reduce((n,x)=>n+x.bytes,0),peakHttpSendsObserved:peak,serviceWorkerParallelLimit:5};
@@ -88,7 +88,7 @@ function allFiles(dir){return fs.readdirSync(dir,{withFileTypes:true}).flatMap(d
  });
  await t('CORP05','Suppression simulée d’un élément : pack incomplet, réparation ciblée',async()=>{
    const victim=audio[0]||manifest.entries.find(e=>e.path!=='index.html');
-   await page.evaluate(async({v,p})=>{const key=(await caches.keys()).find(k=>k.endsWith(v));await (await caches.open(key)).delete(new URL('./'+p,location.href).href);window.dispatchEvent(new Event('offline'));},{v:manifest.version,p:victim.path});
+   await page.evaluate(async({v,p,hash})=>{const media=/\.(mp3|wav)$/i.test(p),key=(await caches.keys()).find(k=>k.endsWith(media?'immutable-media-v1':v));const url=new URL('./'+p,location.href);if(media)url.searchParams.set('__pompon_sha256',hash);await (await caches.open(key)).delete(url.href);window.dispatchEvent(new Event('offline'));},{v:manifest.version,p:victim.path,hash:victim.sha256});
    await waitText(page,'Cache incomplet',30000);assert(!(await status(page)).ready);
    await offline(false);const before=requests.length;await page.locator('#offlineRetry').click();await waitText(page,'Prêt hors connexion',600000);
    const st=await status(page);assert(st.ready);assert.equal(st.available,entries.size);assert.equal(await page.evaluate(()=>localStorage.getItem('pompon-aventure-v4-demo')),saved);

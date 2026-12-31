@@ -6,11 +6,11 @@ Base publique `4431ce11ccfe98357617508f5aadeabd9d5a7603`, corrections isolées d
 
 - HTML : SHA-256 `61be09eaf0b07fe740f4286dfc89c7f11f9bb6b945cdc33052438504b3e2c4b0`.
 - Manifeste de production audio : SHA-256 `a593757628b016c2e81ac3be6e7b6693d52cdde4b463ee315b7fc9611615e42c`, 3 504 MP3 + 21 WAV locaux.
-- Manifeste PWA : SHA-256 `0d96ea0b4c9e7c24e7e82d39ee3435d08485baa6e84f081b9fbd92f979d66ab5`, version `e6bce220b646908afbe2084f18b409edcc950659e29f2a49a4aa435248eb98d6`, 3 531 ressources.
-- Service worker SHA-256 `52501b0becea5aa2bc9cd1fb9b26a1798ba7f4b56708155e8d6f6eedd920fdc7`.
+- Manifeste PWA : SHA-256 `8bea2e95f422f209f736ff26310065a9852486297e549c2fc703c3b18a484de9`, version `49a2038d8e4c1b8b34e39b594031b183055019e230b2d3221d943df74f6cf055`, 3 531 ressources.
+- Service worker SHA-256 `6f4c25685cf5a2d902a28e56faab337b254204768090b7b17e908fae92edf379`.
 - Les données du navigateur restent locales ; la sauvegarde chiffrée est facultative, sans PIN exporté. Les anciens formats sont conservés sans remise à zéro silencieuse.
 - Le pilote Google de l'historique est supersédé par le catalogue Piper/Siwis préenregistré. Aucun moteur de synthèse vocale dynamique n'est utilisé à l'exécution.
-- Qualification : consulter le rapport dédié. Aucun GO Android natif, APK nouvelle ou validation linguistique humaine n'est déduit des tests Web.
+- Qualification : 104/104 contrôles/groupes automatisés, rapport QA_PA_AUD_01_05_20261231.md. Aucun GO Android natif, APK nouvelle ou validation linguistique humaine n'est déduit des tests Web.
 
 Les sections suivantes conservent l'historique du projet.
 
