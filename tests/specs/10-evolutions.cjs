@@ -294,9 +294,9 @@ module.exports = {
       const byId = new Map(data.words.map(w => [w.id, w]));
       assert.equal(byId.size, data.words.length, 'Identifiants de mots uniques');
       assert.ok(data.words.length >= 120, 'Vocabulaire enrichi (' + data.words.length + ' mots)');
-      assert.equal(data.rounds.length,74, 'Manches de syllabes enrichies (' + data.rounds.length + ')');
+      assert.equal(data.rounds.length,73, 'Manches de syllabes enrichies (' + data.rounds.length + ')');
       const syllables = new Set(data.rounds.map(r => r.syllable));
-      assert.equal(syllables.size,74, 'Syllabes distinctes couvertes (' + syllables.size + ')');
+      assert.equal(syllables.size,73, 'Syllabes distinctes couvertes (' + syllables.size + ')');
       for (const round of data.rounds) {
         assert.equal(new Set(round.choices).size, 3, '3 choix distincts pour « ' + round.syllable + ' »');
         for (const id of round.choices) assert.ok(byId.has(id), 'Mot inconnu ' + id + ' dans la manche « ' + round.syllable + ' »');
@@ -316,7 +316,7 @@ module.exports = {
       await app.eval('__pompon.startGame("letters"); true');
       await app.waitFor("__pompon.screen === 'game' && __pompon.game && __pompon.game.type === 'letters' && !!__pompon.game.data");
       const deck = JSON.parse(await app.eval('JSON.stringify({ order: __pompon.game.syllableDeck.map(r => r.syllable), current: __pompon.game.data.syllable })'));
-      assert.equal(deck.order.length,74, 'Paquet de syllabes (' + deck.order.length + ')');
+      assert.equal(deck.order.length,73, 'Paquet de syllabes (' + deck.order.length + ')');
       assert.equal(new Set(deck.order).size, deck.order.length, 'Une seule manche par syllabe dans le paquet');
       assert.equal(deck.current, deck.order[0], 'La première manche suit le paquet mélangé');
       assert.notEqual(deck.order.join('|'), [...syllables].join('|'), 'Le paquet n’est pas dans l’ordre alphabétique du lexique');

@@ -8,7 +8,13 @@
     "id": "v-0009df0e1f632fe52d26",
     "text": "Écoute : « voi ». Trouve toutes les images dont le mot commence par « voi ».",
     "role": "child",
-    "spokenText": "Écoute : voix. Trouve toutes les images dont le mot commence par voix."
+    "spokenText": "Écoute : [[vwa]]. Trouve toutes les images dont le mot commence par [[vwa]]."
+  },
+  {
+    "id": "v-000c3632bce9c1dadb91",
+    "text": "teur",
+    "role": "syllable",
+    "spokenText": "[[tœʁ]]"
   },
   {
     "id": "v-000c913b2c06d3717b53",
@@ -43,7 +49,8 @@
   {
     "id": "v-0080e7d5060793e93fa5",
     "text": "On découpe le mot : pomme.",
-    "role": "child"
+    "role": "child",
+    "spokenText": "On découpe le mot : pomme."
   },
   {
     "id": "v-00ec95c8891563e00d92",
@@ -109,13 +116,13 @@
     "id": "v-01ec7fef2cea40373ce2",
     "text": "Écoute : « chau ». Touche l’image dont le mot commence par « chau ».",
     "role": "child",
-    "spokenText": "Écoute : chaud. Touche l’image dont le mot commence par chaud."
+    "spokenText": "Écoute : [[ʃo]]. Touche l’image dont le mot commence par [[ʃo]]."
   },
   {
     "id": "v-02324c22d99fc65ce147",
     "text": "so… so.",
     "role": "child",
-    "spokenText": "seau. seau."
+    "spokenText": "[[sɔ]]. [[sɔ]]."
   },
   {
     "id": "v-025aca53c383e488789d",
@@ -126,7 +133,7 @@
     "id": "v-025c96365dc221c2638b",
     "text": "Pas cette syllabe. Écoute le début : « cha ».",
     "role": "child",
-    "spokenText": "Pas cette syllabe. Écoute le début : chat."
+    "spokenText": "Pas cette syllabe. Écoute le début : [[ʃa]]."
   },
   {
     "id": "v-025d87704bc6e6b55ece",
@@ -162,7 +169,7 @@
     "id": "v-02f3832ee6a96c8269e6",
     "text": "Écoute : « che ». Touche l’image dont le mot commence par « che ».",
     "role": "child",
-    "spokenText": "Écoute : che. Touche l’image dont le mot commence par che."
+    "spokenText": "Écoute : [[ʃə]]. Touche l’image dont le mot commence par [[ʃə]]."
   },
   {
     "id": "v-02fb71e80d578ac7f7c8",
@@ -216,6 +223,12 @@
     "spokenText": "Pompon entoure la réponse : 4 plus 2 égale 6."
   },
   {
+    "id": "v-038fea35684a5fd17200",
+    "text": "co",
+    "role": "syllable",
+    "spokenText": "[[kɔ]]"
+  },
+  {
     "id": "v-03b3803d4093296513f3",
     "text": "Marcher très lentement",
     "role": "child"
@@ -241,12 +254,6 @@
     "role": "child"
   },
   {
-    "id": "v-043f215bcbafa889fa8f",
-    "text": "phant",
-    "role": "child",
-    "spokenText": "phant"
-  },
-  {
     "id": "v-044edac6bec161124f35",
     "text": "Oui, le ballon a la forme d’un cercle !",
     "role": "child"
@@ -270,12 +277,18 @@
     "id": "v-04980ade229e08df5961",
     "text": "Écoute : « or ». Touche l’image dont le mot commence par « or ».",
     "role": "child",
-    "spokenText": "Écoute : or. Touche l’image dont le mot commence par or."
+    "spokenText": "Écoute : [[ɔʁ]]. Touche l’image dont le mot commence par [[ɔʁ]]."
   },
   {
     "id": "v-049c05c0a9213ef9169b",
     "text": "canard. Un oiseau qui nage et fait coin-coin. Si ce mot est nouveau pour toi, tu peux demander à un adulte de t’en parler.",
     "role": "adult"
+  },
+  {
+    "id": "v-04b3680c064abf4553eb",
+    "text": "nelle",
+    "role": "syllable",
+    "spokenText": "[[nɛl]]"
   },
   {
     "id": "v-04be8da10d67d17b44ab",
@@ -296,6 +309,12 @@
     "id": "v-04f1487edf2c699392c1",
     "text": "Quel mot commence comme « crayon » ?",
     "role": "child"
+  },
+  {
+    "id": "v-04f2432ecebe31f3b0f1",
+    "text": "car",
+    "role": "syllable",
+    "spokenText": "[[kaʁ]]"
   },
   {
     "id": "v-04f9ae35fa067325dcab",
@@ -353,16 +372,10 @@
     "role": "child"
   },
   {
-    "id": "v-05bfa6730b1859c4dfb0",
-    "text": "es",
-    "role": "child",
-    "spokenText": "esse"
-  },
-  {
     "id": "v-05e0a559aa0134a797e0",
     "text": "Pas cette syllabe. Écoute le début : « ca ».",
     "role": "child",
-    "spokenText": "Pas cette syllabe. Écoute le début : cas."
+    "spokenText": "Pas cette syllabe. Écoute le début : [[ka]]."
   },
   {
     "id": "v-0648e83630ef0269e45d",
@@ -373,7 +386,7 @@
     "id": "v-06517c0d08ecc11f7c8a",
     "text": "or… or.",
     "role": "child",
-    "spokenText": "or. or."
+    "spokenText": "[[ɔʁ]]. [[ɔʁ]]."
   },
   {
     "id": "v-06544bd2c010bffcf7f7",
@@ -394,6 +407,11 @@
   {
     "id": "v-066961ae0d0a2a4e39bd",
     "text": "Trouve les deux trèfle.",
+    "role": "child"
+  },
+  {
+    "id": "v-0691b0e889b9b4968028",
+    "text": "Réécouter « pu »",
     "role": "child"
   },
   {
@@ -550,18 +568,12 @@
     "id": "v-0840b0e2850a0ba98e89",
     "text": "Pompon montre la syllabe « phone ».",
     "role": "child",
-    "spokenText": "Pompon montre la syllabe phone."
+    "spokenText": "Pompon montre la syllabe [[fɔn]]."
   },
   {
     "id": "v-08454580ddc74afe9e9b",
     "text": "La lettre W",
     "role": "child"
-  },
-  {
-    "id": "v-08529571c55ee434a9aa",
-    "text": "di",
-    "role": "child",
-    "spokenText": "dit"
   },
   {
     "id": "v-0863fcb57ecb8dc503ad",
@@ -592,13 +604,7 @@
     "id": "v-08b31d8c147843f4f0ed",
     "text": "Écoute : « la ». Trouve toutes les images dont le mot commence par « la ».",
     "role": "child",
-    "spokenText": "Écoute : la. Trouve toutes les images dont le mot commence par la."
-  },
-  {
-    "id": "v-08bacec3bd187fc22e7e",
-    "text": "bou",
-    "role": "child",
-    "spokenText": "boue"
+    "spokenText": "Écoute : [[la]]. Trouve toutes les images dont le mot commence par [[la]]."
   },
   {
     "id": "v-08c1618225724071b80e",
@@ -609,7 +615,7 @@
     "id": "v-08c90f89b2b03ad18d36",
     "text": "Écoute : « cour ». Touche l’image dont le mot commence par « cour ».",
     "role": "child",
-    "spokenText": "Écoute : cour. Touche l’image dont le mot commence par cour."
+    "spokenText": "Écoute : [[kuʁ]]. Touche l’image dont le mot commence par [[kuʁ]]."
   },
   {
     "id": "v-08cc22a8fecacd27a73d",
@@ -658,6 +664,12 @@
     "role": "child"
   },
   {
+    "id": "v-095dd9aae2736e4b2840",
+    "text": "ta",
+    "role": "syllable",
+    "spokenText": "[[ta]]"
+  },
+  {
     "id": "v-0965f89bdb1d4cbbe198",
     "text": "chat",
     "role": "child"
@@ -666,12 +678,6 @@
     "id": "v-096a9e039d81d43be1e2",
     "text": "D",
     "role": "child"
-  },
-  {
-    "id": "v-0992693ed0b9e078e558",
-    "text": "sou",
-    "role": "child",
-    "spokenText": "sou"
   },
   {
     "id": "v-099a499d07f0a933b88c",
@@ -684,12 +690,6 @@
     "role": "child"
   },
   {
-    "id": "v-099e1bc76109064ee5b7",
-    "text": "trac",
-    "role": "child",
-    "spokenText": "trac"
-  },
-  {
     "id": "v-099ed2ec24566a9a43ef",
     "text": "Pompon montre dauphin.",
     "role": "child"
@@ -698,12 +698,6 @@
     "id": "v-09a919a367ca6ae5a5bc",
     "text": "Chaussures",
     "role": "child"
-  },
-  {
-    "id": "v-09b345b8bdf9819d238d",
-    "text": "té",
-    "role": "child",
-    "spokenText": "thé"
   },
   {
     "id": "v-09d4ccbd5678d23cbcbf",
@@ -726,10 +720,16 @@
     "role": "adult"
   },
   {
+    "id": "v-0a090a395ff94ea36f79",
+    "text": "di",
+    "role": "syllable",
+    "spokenText": "[[di]]"
+  },
+  {
     "id": "v-0a0a8c8e7d37ff9f3e19",
     "text": "Écoute : « lu ». Trouve toutes les images dont le mot commence par « lu ».",
     "role": "child",
-    "spokenText": "Écoute : lue. Trouve toutes les images dont le mot commence par lue."
+    "spokenText": "Écoute : [[ly]]. Trouve toutes les images dont le mot commence par [[ly]]."
   },
   {
     "id": "v-0a0fff5b33f717b9b3e3",
@@ -750,12 +750,6 @@
     "id": "v-0a2638c726129d7cb25b",
     "text": "J’ai fini",
     "role": "child"
-  },
-  {
-    "id": "v-0a2fb8ea4cfe460ef79e",
-    "text": "pin",
-    "role": "child",
-    "spokenText": "pin"
   },
   {
     "id": "v-0a31be747dc50bb0b041",
@@ -818,12 +812,6 @@
     "role": "child"
   },
   {
-    "id": "v-0af0666a852f8823b806",
-    "text": "leil",
-    "role": "child",
-    "spokenText": "leil"
-  },
-  {
     "id": "v-0af72c29e174cf9cd707",
     "text": "Oui ! On écrit « éléphant ».",
     "role": "child"
@@ -857,7 +845,7 @@
     "id": "v-0b6a39b8287527d11572",
     "text": "Écoute : « co ». Trouve toutes les images dont le mot commence par « co ».",
     "role": "child",
-    "spokenText": "Écoute : co. Trouve toutes les images dont le mot commence par co."
+    "spokenText": "Écoute : [[kɔ]]. Trouve toutes les images dont le mot commence par [[kɔ]]."
   },
   {
     "id": "v-0b7387e95ad46c35c001",
@@ -865,10 +853,16 @@
     "role": "child"
   },
   {
+    "id": "v-0b7fb0f4395a1ee90cda",
+    "text": "mon",
+    "role": "syllable",
+    "spokenText": "[[mɔ̃]]"
+  },
+  {
     "id": "v-0b8b1c1840e8c26b6493",
     "text": "trac… trac.",
     "role": "child",
-    "spokenText": "trac. trac."
+    "spokenText": "[[tʁak]]. [[tʁak]]."
   },
   {
     "id": "v-0b936422be2e19d29dcd",
@@ -1014,7 +1008,7 @@
     "id": "v-0e3896f832307775564a",
     "text": "Pompon montre la syllabe « car ».",
     "role": "child",
-    "spokenText": "Pompon montre la syllabe car."
+    "spokenText": "Pompon montre la syllabe [[kaʁ]]."
   },
   {
     "id": "v-0e407c96a799380bfe42",
@@ -1156,7 +1150,7 @@
     "id": "v-0fce85775398c66fe40c",
     "text": "Pompon montre la syllabe « lu ».",
     "role": "child",
-    "spokenText": "Pompon montre la syllabe lue."
+    "spokenText": "Pompon montre la syllabe [[ly]]."
   },
   {
     "id": "v-0fd854d88d12a4bb94a8",
@@ -1205,6 +1199,12 @@
     "role": "child"
   },
   {
+    "id": "v-104f8c6a6ce000a188bf",
+    "text": "trac",
+    "role": "syllable",
+    "spokenText": "[[tʁak]]"
+  },
+  {
     "id": "v-10917fef0fe761135abd",
     "text": "Écoute le début de « jumelles ». Quel mot commence par le même son ?",
     "role": "child"
@@ -1238,7 +1238,13 @@
     "id": "v-10e81b5c60a14766bcb4",
     "text": "Pas cette syllabe. Écoute le début : « lo ».",
     "role": "child",
-    "spokenText": "Pas cette syllabe. Écoute le début : lo."
+    "spokenText": "Pas cette syllabe. Écoute le début : [[lo]]."
+  },
+  {
+    "id": "v-10ee9225a02d84b6e24b",
+    "text": "che",
+    "role": "syllable",
+    "spokenText": "[[ʃə]]"
   },
   {
     "id": "v-110cc2bfc4f26fc1137f",
@@ -1310,18 +1316,12 @@
     "id": "v-12a3b4589b9b997e95f9",
     "text": "Pas cette syllabe. Écoute le début : « pluie ».",
     "role": "child",
-    "spokenText": "Pas cette syllabe. Écoute le début : pluie."
+    "spokenText": "Pas cette syllabe. Écoute le début : [[plɥi]]."
   },
   {
     "id": "v-12bd085a449fa58d265c",
     "text": "Oui, le biscuit a la forme d’un cercle !",
     "role": "child"
-  },
-  {
-    "id": "v-12be32afb6820367882e",
-    "text": "mi",
-    "role": "child",
-    "spokenText": "mie"
   },
   {
     "id": "v-12cbb10d4911d6c14b79",
@@ -1332,7 +1332,7 @@
     "id": "v-12d14d08cffdc4eeb5b4",
     "text": "Écoute : « vé ». Trouve toutes les images dont le mot commence par « vé ».",
     "role": "child",
-    "spokenText": "Écoute : vé. Trouve toutes les images dont le mot commence par vé."
+    "spokenText": "Écoute : [[ve]]. Trouve toutes les images dont le mot commence par [[ve]]."
   },
   {
     "id": "v-12d5c9763a19b10795ff",
@@ -1413,7 +1413,7 @@
     "id": "v-13c964c984e0a7beec43",
     "text": "Écoute : « sa ». Trouve toutes les images dont le mot commence par « sa ».",
     "role": "child",
-    "spokenText": "Écoute : ça. Trouve toutes les images dont le mot commence par ça."
+    "spokenText": "Écoute : [[sa]]. Trouve toutes les images dont le mot commence par [[sa]]."
   },
   {
     "id": "v-13cf03cc0ade8a4a17df",
@@ -1424,7 +1424,7 @@
     "id": "v-13d26c61e89cc8713b99",
     "text": "cra… cra.",
     "role": "child",
-    "spokenText": "cra. cra."
+    "spokenText": "[[kʁɛ]]. [[kʁɛ]]."
   },
   {
     "id": "v-13f9462af9fad772b1ce",
@@ -1439,7 +1439,8 @@
   {
     "id": "v-143554309068c62f3c98",
     "text": "Oui. pa, pil, lon. trois syllabes.",
-    "role": "child"
+    "role": "child",
+    "spokenText": "Oui. [[pa]]. [[pi]]. [[jɔ̃]]. trois syllabes."
   },
   {
     "id": "v-14609b54c8bbd934091c",
@@ -1490,7 +1491,7 @@
     "id": "v-14d10c6c48ba46084720",
     "text": "Écoute : « lu ». Touche l’image dont le mot commence par « lu ».",
     "role": "child",
-    "spokenText": "Écoute : lue. Touche l’image dont le mot commence par lue."
+    "spokenText": "Écoute : [[ly]]. Touche l’image dont le mot commence par [[ly]]."
   },
   {
     "id": "v-14d30ec30e378c0994ad",
@@ -1516,13 +1517,14 @@
   {
     "id": "v-1507bb477389524887c1",
     "text": "Oui. coc, ci, nelle. trois syllabes.",
-    "role": "child"
+    "role": "child",
+    "spokenText": "Oui. [[kɔk]]. [[si]]. [[nɛl]]. trois syllabes."
   },
   {
     "id": "v-1515ed482cda695786f0",
     "text": "Pompon montre la syllabe « lé ».",
     "role": "child",
-    "spokenText": "Pompon montre la syllabe les."
+    "spokenText": "Pompon montre la syllabe [[le]]."
   },
   {
     "id": "v-15206ea5cbb29c1b1be9",
@@ -1565,6 +1567,12 @@
     "role": "child"
   },
   {
+    "id": "v-15dbee7c3f4eb5ae655c",
+    "text": "o",
+    "role": "syllable",
+    "spokenText": "[[ɔ]]"
+  },
+  {
     "id": "v-15dd20dd1c2b0967a27e",
     "text": "Effacer",
     "role": "child"
@@ -1590,6 +1598,17 @@
     "role": "child"
   },
   {
+    "id": "v-16297d81b2834d779ddd",
+    "text": "Réécouter « pia »",
+    "role": "child"
+  },
+  {
+    "id": "v-16587accf2a4eac7c0b5",
+    "text": "hi",
+    "role": "syllable",
+    "spokenText": "[[i]]"
+  },
+  {
     "id": "v-16a96c7395779ea1fc0f",
     "text": "Cherche ce que l’ours aime manger.",
     "role": "child"
@@ -1598,6 +1617,12 @@
     "id": "v-16c1621157f4f858dd22",
     "text": "Réécouter « sou »",
     "role": "child"
+  },
+  {
+    "id": "v-16d0be14a86117f980c6",
+    "text": "mai",
+    "role": "syllable",
+    "spokenText": "[[mɛ]]"
   },
   {
     "id": "v-16f30339ba4435747872",
@@ -1613,6 +1638,12 @@
     "id": "v-1706aaa07a4ab77c2685",
     "text": "Touche le plus petit.",
     "role": "child"
+  },
+  {
+    "id": "v-170c7a8da2d83404471c",
+    "text": "got",
+    "role": "syllable",
+    "spokenText": "[[ɡo]]"
   },
   {
     "id": "v-17427036b3dd393bea55",
@@ -1638,6 +1669,12 @@
     "id": "v-1796b016ee9ca221f731",
     "text": "Trouve sucette.",
     "role": "child"
+  },
+  {
+    "id": "v-1798a09ea7dd8d06e857",
+    "text": "pin",
+    "role": "syllable",
+    "spokenText": "[[pɛ̃]]"
   },
   {
     "id": "v-179965ac6ea366ecb1eb",
@@ -1708,13 +1745,13 @@
     "id": "v-18a4f0e0a1bd8b25bc38",
     "text": "Écoute : « es ». Touche l’image dont le mot commence par « es ».",
     "role": "child",
-    "spokenText": "Écoute : esse. Touche l’image dont le mot commence par esse."
+    "spokenText": "Écoute : [[ɛs]]. Touche l’image dont le mot commence par [[ɛs]]."
   },
   {
     "id": "v-18c1a1f75ff08f5a6b2c",
     "text": "Pompon montre la syllabe « cho ».",
     "role": "child",
-    "spokenText": "Pompon montre la syllabe cho."
+    "spokenText": "Pompon montre la syllabe [[ʃɔ]]."
   },
   {
     "id": "v-18df991813f8f5c0944b",
@@ -1735,7 +1772,7 @@
     "id": "v-19360094aa915c8a96c4",
     "text": "Écoute : « re ». Trouve toutes les images dont le mot commence par « re ».",
     "role": "child",
-    "spokenText": "Écoute : re. Trouve toutes les images dont le mot commence par re."
+    "spokenText": "Écoute : [[ʁə]]. Trouve toutes les images dont le mot commence par [[ʁə]]."
   },
   {
     "id": "v-194ad6956d404a1d76da",
@@ -1782,12 +1819,6 @@
     "id": "v-1a06416e4e6e048e598c",
     "text": "Trace la lettre X avec ton doigt.",
     "role": "child"
-  },
-  {
-    "id": "v-1a09a76c28681f514b63",
-    "text": "to",
-    "role": "child",
-    "spokenText": "tôt"
   },
   {
     "id": "v-1a0d40721376fbc24dd6",
@@ -1845,6 +1876,12 @@
     "role": "child"
   },
   {
+    "id": "v-1aeae7284ae3ed7ba71e",
+    "text": "ba",
+    "role": "syllable",
+    "spokenText": "[[ba]]"
+  },
+  {
     "id": "v-1b0a3f9af0e76506ff55",
     "text": "Trouve les deux tournesol.",
     "role": "child"
@@ -1885,21 +1922,10 @@
     "role": "child"
   },
   {
-    "id": "v-1ba28c95960f9380be9b",
-    "text": "sion",
-    "role": "child",
-    "spokenText": "sion"
-  },
-  {
     "id": "v-1ba730cf6af07aad5585",
     "text": "Oui. é, lé, phant. trois syllabes.",
-    "role": "child"
-  },
-  {
-    "id": "v-1baebb533021bb2f0ec0",
-    "text": "lo",
     "role": "child",
-    "spokenText": "lo"
+    "spokenText": "Oui. [[e]]. [[le]]. [[fɑ̃]]. trois syllabes."
   },
   {
     "id": "v-1bb81d8f5aab1c21cba9",
@@ -1915,7 +1941,13 @@
     "id": "v-1bc5163ca509f1187bb7",
     "text": "fo… fo.",
     "role": "child",
-    "spokenText": "faux. faux."
+    "spokenText": "[[fɔ]]. [[fɔ]]."
+  },
+  {
+    "id": "v-1beb57332c623dd32de1",
+    "text": "saure",
+    "role": "syllable",
+    "spokenText": "[[zɔʁ]]"
   },
   {
     "id": "v-1bf88a9e20712f2c1366",
@@ -1946,7 +1978,7 @@
     "id": "v-1c7eacb43d0adbf591c9",
     "text": "Pompon montre la syllabe « sée ».",
     "role": "child",
-    "spokenText": "Pompon montre la syllabe sée."
+    "spokenText": "Pompon montre la syllabe [[ze]]."
   },
   {
     "id": "v-1c881fabda7d566e866d",
@@ -1992,6 +2024,12 @@
     "id": "v-1d39c86b65b44f3a13fb",
     "text": "Quel mot commence comme « sapin » ?",
     "role": "child"
+  },
+  {
+    "id": "v-1d58502fe7efbcbc9841",
+    "text": "ra",
+    "role": "syllable",
+    "spokenText": "[[ʁa]]"
   },
   {
     "id": "v-1d5acee5bd1b0e486091",
@@ -2054,6 +2092,12 @@
     "role": "child"
   },
   {
+    "id": "v-1e478d05fce33ceab0a7",
+    "text": "gi",
+    "role": "syllable",
+    "spokenText": "[[ʒi]]"
+  },
+  {
     "id": "v-1e5509814190d52598c5",
     "text": "Écoute le début de « étoile ». Quel mot commence par le même son ?",
     "role": "child"
@@ -2062,6 +2106,12 @@
     "id": "v-1e68d361ea750a51e430",
     "text": "Pompon montre « banane ».",
     "role": "child"
+  },
+  {
+    "id": "v-1e709a2a6c6a4a5eec94",
+    "text": "bot",
+    "role": "syllable",
+    "spokenText": "[[bo]]"
   },
   {
     "id": "v-1e81c1b19d54855ccd8d",
@@ -2077,6 +2127,12 @@
     "id": "v-1e97545cd7afef03daf1",
     "text": "I",
     "role": "child"
+  },
+  {
+    "id": "v-1ead0150101ac16c613b",
+    "text": "re",
+    "role": "syllable",
+    "spokenText": "[[ʁə]]"
   },
   {
     "id": "v-1ebd08b46e573e8b2302",
@@ -2122,7 +2178,7 @@
     "id": "v-1f2241b30ca869223142",
     "text": "Écoute : « bou ». Trouve toutes les images dont le mot commence par « bou ».",
     "role": "child",
-    "spokenText": "Écoute : boue. Trouve toutes les images dont le mot commence par boue."
+    "spokenText": "Écoute : [[bu]]. Trouve toutes les images dont le mot commence par [[bu]]."
   },
   {
     "id": "v-1f3302821d95619ec5ff",
@@ -2148,7 +2204,7 @@
     "id": "v-1f55b9239d606824277b",
     "text": "Pompon montre la syllabe « sou ».",
     "role": "child",
-    "spokenText": "Pompon montre la syllabe sou."
+    "spokenText": "Pompon montre la syllabe [[su]]."
   },
   {
     "id": "v-1f5bee655c342c5976cd",
@@ -2179,7 +2235,7 @@
     "id": "v-1fa780774bec3a9634c3",
     "text": "Écoute : « a ». Trouve toutes les images dont le mot commence par « a ».",
     "role": "child",
-    "spokenText": "Écoute : a. Trouve toutes les images dont le mot commence par a."
+    "spokenText": "Écoute : [[a]]. Trouve toutes les images dont le mot commence par [[a]]."
   },
   {
     "id": "v-1fa7bbb746cadbc555e6",
@@ -2195,7 +2251,7 @@
     "id": "v-1fba94883a3d86507c60",
     "text": "Écoute : « dau ». Trouve toutes les images dont le mot commence par « dau ».",
     "role": "child",
-    "spokenText": "Écoute : dos. Trouve toutes les images dont le mot commence par dos."
+    "spokenText": "Écoute : [[do]]. Trouve toutes les images dont le mot commence par [[do]]."
   },
   {
     "id": "v-1fbc500e11f811fc497b",
@@ -2252,7 +2308,7 @@
     "id": "v-204059a5db9df49ecead",
     "text": "é… é.",
     "role": "child",
-    "spokenText": "é. é."
+    "spokenText": "[[e]]. [[e]]."
   },
   {
     "id": "v-20935aa1bbd4f8ed27c8",
@@ -2306,6 +2362,18 @@
     "role": "child"
   },
   {
+    "id": "v-21973fc3049767133000",
+    "text": "gue",
+    "role": "syllable",
+    "spokenText": "[[ɡə]]"
+  },
+  {
+    "id": "v-21a088dba992507eeb3b",
+    "text": "man",
+    "role": "syllable",
+    "spokenText": "[[mɑ̃]]"
+  },
+  {
     "id": "v-21bf7898bea68da0a666",
     "text": "9 voitures",
     "role": "child"
@@ -2355,7 +2423,7 @@
     "id": "v-22f1123c6cd860b148f8",
     "text": "ju… ju.",
     "role": "child",
-    "spokenText": "jus. jus."
+    "spokenText": "[[ʒy]]. [[ʒy]]."
   },
   {
     "id": "v-22f98bed4c38b6ab6625",
@@ -2396,7 +2464,7 @@
     "id": "v-2375c0938e5b4ffd045b",
     "text": "Écoute : « té ». Touche l’image dont le mot commence par « té ».",
     "role": "child",
-    "spokenText": "Écoute : thé. Touche l’image dont le mot commence par thé."
+    "spokenText": "Écoute : [[te]]. Touche l’image dont le mot commence par [[te]]."
   },
   {
     "id": "v-23b47c445206a70a113c",
@@ -2482,7 +2550,7 @@
     "id": "v-24a5b50983587abf1c6f",
     "text": "Pompon montre la syllabe « ca ».",
     "role": "child",
-    "spokenText": "Pompon montre la syllabe cas."
+    "spokenText": "Pompon montre la syllabe [[ka]]."
   },
   {
     "id": "v-24c0836feb31b24d2b19",
@@ -2498,7 +2566,7 @@
     "id": "v-24e6e748076c3f0ee841",
     "text": "Pompon montre la syllabe « é ».",
     "role": "child",
-    "spokenText": "Pompon montre la syllabe é."
+    "spokenText": "Pompon montre la syllabe [[e]]."
   },
   {
     "id": "v-24e97c76251d34b41fac",
@@ -2553,7 +2621,8 @@
   {
     "id": "v-2575787b8c8ed0cbaf42",
     "text": "Oui. la, pin. deux syllabes.",
-    "role": "child"
+    "role": "child",
+    "spokenText": "Oui. [[la]]. [[pɛ̃]]. deux syllabes."
   },
   {
     "id": "v-258abff57df1be2b3190",
@@ -2579,13 +2648,7 @@
     "id": "v-25ce1b4921f075688c2a",
     "text": "voi… voi.",
     "role": "child",
-    "spokenText": "voix. voix."
-  },
-  {
-    "id": "v-25d64188fb1f5ca985ad",
-    "text": "cour",
-    "role": "child",
-    "spokenText": "cour"
+    "spokenText": "[[vwa]]. [[vwa]]."
   },
   {
     "id": "v-25e8675a9df23e5d3d89",
@@ -2605,7 +2668,8 @@
   {
     "id": "v-262940906038009d084f",
     "text": "On découpe le mot : lune.",
-    "role": "child"
+    "role": "child",
+    "spokenText": "On découpe le mot : lune."
   },
   {
     "id": "v-262a39d058d91a665783",
@@ -2631,12 +2695,6 @@
     "id": "v-26a0eaaca6e82313bba7",
     "text": "Quel mot rime le mieux avec « ciseaux » ?",
     "role": "child"
-  },
-  {
-    "id": "v-26b9e090f9586409c1bc",
-    "text": "fo",
-    "role": "child",
-    "spokenText": "faux"
   },
   {
     "id": "v-26edffbfad01718036f1",
@@ -2682,6 +2740,12 @@
     "id": "v-27bb6bcd20f83c5b40f9",
     "text": "Que veut dire « Poser un lapin » ? Choisis la bonne image.",
     "role": "child"
+  },
+  {
+    "id": "v-27e101358a8e2c75321a",
+    "text": "bou",
+    "role": "syllable",
+    "spokenText": "[[bu]]"
   },
   {
     "id": "v-27fdbc15dfe3c64437ac",
@@ -2768,7 +2832,7 @@
     "id": "v-28e60d69d5e6bf2cc859",
     "text": "Écoute : « sa ». Touche l’image dont le mot commence par « sa ».",
     "role": "child",
-    "spokenText": "Écoute : ça. Touche l’image dont le mot commence par ça."
+    "spokenText": "Écoute : [[sa]]. Touche l’image dont le mot commence par [[sa]]."
   },
   {
     "id": "v-28f7843fd050f577c05b",
@@ -2779,7 +2843,7 @@
     "id": "v-28fd98f5e793d9763d0b",
     "text": "Pompon montre la syllabe « phant ».",
     "role": "child",
-    "spokenText": "Pompon montre la syllabe phant."
+    "spokenText": "Pompon montre la syllabe [[fɑ̃]]."
   },
   {
     "id": "v-28ff56447fc44bcdb331",
@@ -2820,7 +2884,7 @@
     "id": "v-29e3658f96a8208963a8",
     "text": "Écoute : « fro ». Touche l’image dont le mot commence par « fro ».",
     "role": "child",
-    "spokenText": "Écoute : fro. Touche l’image dont le mot commence par fro."
+    "spokenText": "Écoute : [[fʁɔ]]. Touche l’image dont le mot commence par [[fʁɔ]]."
   },
   {
     "id": "v-29e5c58d8c9e46f74b18",
@@ -2841,7 +2905,7 @@
     "id": "v-2a1e0bc60f7c15445bed",
     "text": "croi… croi.",
     "role": "child",
-    "spokenText": "croix. croix."
+    "spokenText": "[[kʁwa]]. [[kʁwa]]."
   },
   {
     "id": "v-2a3c1b9f0ff2c33b1376",
@@ -2874,6 +2938,12 @@
     "role": "adult"
   },
   {
+    "id": "v-2ac30fa82b3635aeac5b",
+    "text": "coc",
+    "role": "syllable",
+    "spokenText": "[[kɔk]]"
+  },
+  {
     "id": "v-2ad14fcb22cd0468d9e2",
     "text": "Trouve les deux coccinelle.",
     "role": "child"
@@ -2901,7 +2971,8 @@
   {
     "id": "v-2b0a0d53d1eaf276b24e",
     "text": "On découpe le mot : di, no, saure.",
-    "role": "child"
+    "role": "child",
+    "spokenText": "On découpe le mot : [[di]]. [[nɔ]]. [[zɔʁ]]."
   },
   {
     "id": "v-2b1d2190c33a82f12e9f",
@@ -2931,7 +3002,8 @@
   {
     "id": "v-2ba7e3b86b6dea420d32",
     "text": "Oui. mar, gue, rite. trois syllabes.",
-    "role": "child"
+    "role": "child",
+    "spokenText": "Oui. [[maʁ]]. [[ɡə]]. [[ʁit]]. trois syllabes."
   },
   {
     "id": "v-2bb83b0e4f78eff9d9e2",
@@ -2942,7 +3014,7 @@
     "id": "v-2bba7f0f8a9b62e44fc6",
     "text": "Écoute : « tor ». Trouve toutes les images dont le mot commence par « tor ».",
     "role": "child",
-    "spokenText": "Écoute : tor. Trouve toutes les images dont le mot commence par tor."
+    "spokenText": "Écoute : [[tɔʁ]]. Trouve toutes les images dont le mot commence par [[tɔʁ]]."
   },
   {
     "id": "v-2bbbdb3ac52be13473b3",
@@ -2988,6 +3060,12 @@
     "id": "v-2c85b0820a1dfb883afe",
     "text": "Quel mot commence comme « abeille » ?",
     "role": "child"
+  },
+  {
+    "id": "v-2c9985b042aa9f823c60",
+    "text": "chau",
+    "role": "syllable",
+    "spokenText": "[[ʃo]]"
   },
   {
     "id": "v-2c9e7ed254adc733f75a",
@@ -3037,19 +3115,20 @@
   {
     "id": "v-2d2437031b0b0a69e98f",
     "text": "On découpe le mot : to, mate.",
-    "role": "child"
+    "role": "child",
+    "spokenText": "On découpe le mot : [[tɔ]]. [[mat]]."
+  },
+  {
+    "id": "v-2d3326f60a475f1d8771",
+    "text": "saire",
+    "role": "syllable",
+    "spokenText": "[[sɛʁ]]"
   },
   {
     "id": "v-2d39a20829831e7cc271",
     "text": "bo… bo.",
     "role": "child",
-    "spokenText": "beau. beau."
-  },
-  {
-    "id": "v-2d39fd70b5483ad8e466",
-    "text": "man",
-    "role": "child",
-    "spokenText": "ment"
+    "spokenText": "[[bɔ]]. [[bɔ]]."
   },
   {
     "id": "v-2d50dab5caaf1143cefa",
@@ -3060,7 +3139,7 @@
     "id": "v-2d7b06a5a1a966e8ae99",
     "text": "Écoute : « dau ». Touche l’image dont le mot commence par « dau ».",
     "role": "child",
-    "spokenText": "Écoute : dos. Touche l’image dont le mot commence par dos."
+    "spokenText": "Écoute : [[do]]. Touche l’image dont le mot commence par [[do]]."
   },
   {
     "id": "v-2d8402f8d8ccafbf459a",
@@ -3176,18 +3255,12 @@
     "id": "v-2ee81515975da96a074a",
     "text": "coc… coc.",
     "role": "child",
-    "spokenText": "coc. coc."
+    "spokenText": "[[kɔk]]. [[kɔk]]."
   },
   {
     "id": "v-2efbf0302d93463ce5f9",
     "text": "Quel mot rime le mieux avec « camion » ?",
     "role": "child"
-  },
-  {
-    "id": "v-2f048d29ffe748a42fa0",
-    "text": "va",
-    "role": "child",
-    "spokenText": "vas"
   },
   {
     "id": "v-2f130c99bb9aa35014c4",
@@ -3237,7 +3310,8 @@
   {
     "id": "v-2f9e77626a78d756dc3c",
     "text": "Oui. sou, ris. deux syllabes.",
-    "role": "child"
+    "role": "child",
+    "spokenText": "Oui. [[su]]. [[ʁi]]. deux syllabes."
   },
   {
     "id": "v-2fd9dfc2b480cc0a97ec",
@@ -3253,12 +3327,13 @@
     "id": "v-300db345bbf1cb3a5250",
     "text": "Écoute : « ju ». Trouve toutes les images dont le mot commence par « ju ».",
     "role": "child",
-    "spokenText": "Écoute : jus. Trouve toutes les images dont le mot commence par jus."
+    "spokenText": "Écoute : [[ʒy]]. Trouve toutes les images dont le mot commence par [[ʒy]]."
   },
   {
     "id": "v-303471ba0960088e5d62",
     "text": "On découpe le mot : sou, ris.",
-    "role": "child"
+    "role": "child",
+    "spokenText": "On découpe le mot : [[su]]. [[ʁi]]."
   },
   {
     "id": "v-30549f744bb875db1c51",
@@ -3304,7 +3379,13 @@
     "id": "v-30c89841b032bece1b17",
     "text": "Écoute : « ba ». Trouve toutes les images dont le mot commence par « ba ».",
     "role": "child",
-    "spokenText": "Écoute : bah. Trouve toutes les images dont le mot commence par bah."
+    "spokenText": "Écoute : [[ba]]. Trouve toutes les images dont le mot commence par [[ba]]."
+  },
+  {
+    "id": "v-30d960ba6ad91c061cc2",
+    "text": "pomme",
+    "role": "syllable",
+    "spokenText": "pomme"
   },
   {
     "id": "v-30da0e70ce148bcb2690",
@@ -3334,7 +3415,8 @@
   {
     "id": "v-3110ede5466d084b3c7d",
     "text": "On découpe le mot : ba, nane.",
-    "role": "child"
+    "role": "child",
+    "spokenText": "On découpe le mot : [[ba]]. [[nan]]."
   },
   {
     "id": "v-3114061fdc171679effe",
@@ -3350,7 +3432,7 @@
     "id": "v-3123791f5139409cf06d",
     "text": "Pompon montre la syllabe « la ».",
     "role": "child",
-    "spokenText": "Pompon montre la syllabe la."
+    "spokenText": "Pompon montre la syllabe [[la]]."
   },
   {
     "id": "v-31477796c6c0b78fcb02",
@@ -3381,7 +3463,7 @@
     "id": "v-31d8b921f6eb92584c08",
     "text": "man… man.",
     "role": "child",
-    "spokenText": "ment. ment."
+    "spokenText": "[[mɑ̃]]. [[mɑ̃]]."
   },
   {
     "id": "v-31e4d7316c0900fe2db5",
@@ -3427,19 +3509,13 @@
     "id": "v-328a5c0c316b996cfe04",
     "text": "Pompon montre la syllabe « lo ».",
     "role": "child",
-    "spokenText": "Pompon montre la syllabe lo."
-  },
-  {
-    "id": "v-32a68a55e178bdc391dd",
-    "text": "fu",
-    "role": "child",
-    "spokenText": "fut"
+    "spokenText": "Pompon montre la syllabe [[lo]]."
   },
   {
     "id": "v-32b63736df9f20cc910c",
     "text": "Écoute : « fro ». Trouve toutes les images dont le mot commence par « fro ».",
     "role": "child",
-    "spokenText": "Écoute : fro. Trouve toutes les images dont le mot commence par fro."
+    "spokenText": "Écoute : [[fʁɔ]]. Trouve toutes les images dont le mot commence par [[fʁɔ]]."
   },
   {
     "id": "v-32b98340c0a50129b5df",
@@ -3520,7 +3596,7 @@
     "id": "v-33b965ad2546cad916a5",
     "text": "tor… tor.",
     "role": "child",
-    "spokenText": "tor. tor."
+    "spokenText": "[[tɔʁ]]. [[tɔʁ]]."
   },
   {
     "id": "v-33e6b1ba32a531bcbab9",
@@ -3563,6 +3639,12 @@
     "role": "child"
   },
   {
+    "id": "v-3463ef4d55b1493d811c",
+    "text": "Écoute : « pu ». Touche l’image dont le mot commence par « pu ».",
+    "role": "child",
+    "spokenText": "Écoute : [[pœ]]. Touche l’image dont le mot commence par [[pœ]]."
+  },
+  {
     "id": "v-3463efe40cf3daacc935",
     "text": "Pompon montre chapeau.",
     "role": "child"
@@ -3571,7 +3653,7 @@
     "id": "v-3472702b136be6295080",
     "text": "Écoute : « gâ ». Trouve toutes les images dont le mot commence par « gâ ».",
     "role": "child",
-    "spokenText": "Écoute : gâ. Trouve toutes les images dont le mot commence par gâ."
+    "spokenText": "Écoute : [[ga]]. Trouve toutes les images dont le mot commence par [[ga]]."
   },
   {
     "id": "v-3479f3fc1a72e034f181",
@@ -3612,7 +3694,7 @@
     "id": "v-34ce9f6e5d46ee8d94b6",
     "text": "Écoute : « ther ». Touche l’image dont le mot commence par « ther ».",
     "role": "child",
-    "spokenText": "Écoute : ther. Touche l’image dont le mot commence par ther."
+    "spokenText": "Écoute : [[tɛʁ]]. Touche l’image dont le mot commence par [[tɛʁ]]."
   },
   {
     "id": "v-34ecfea4bba34037e16c",
@@ -3640,12 +3722,6 @@
     "role": "child"
   },
   {
-    "id": "v-350e72c5effeda056a7e",
-    "text": "zè",
-    "role": "child",
-    "spokenText": "zè"
-  },
-  {
     "id": "v-351ad6953afbbd7834ac",
     "text": "x",
     "role": "child"
@@ -3659,12 +3735,6 @@
     "id": "v-352fc2d0b346317e59f8",
     "text": "Trouve le cercle.",
     "role": "child"
-  },
-  {
-    "id": "v-353190ca303da10d3037",
-    "text": "ni",
-    "role": "child",
-    "spokenText": "ni"
   },
   {
     "id": "v-353f6bd59b87b57075c6",
@@ -3682,10 +3752,16 @@
     "role": "child"
   },
   {
+    "id": "v-35703ed9e977f4ff8203",
+    "text": "es",
+    "role": "syllable",
+    "spokenText": "[[ɛs]]"
+  },
+  {
     "id": "v-3575d1b6246ef2debd30",
     "text": "Écoute : « re ». Touche l’image dont le mot commence par « re ».",
     "role": "child",
-    "spokenText": "Écoute : re. Touche l’image dont le mot commence par re."
+    "spokenText": "Écoute : [[ʁə]]. Touche l’image dont le mot commence par [[ʁə]]."
   },
   {
     "id": "v-357c3b083b1c06f98e0d",
@@ -3753,16 +3829,16 @@
     "role": "child"
   },
   {
-    "id": "v-3670fbdb8c8f63864164",
-    "text": "nettes",
-    "role": "child",
-    "spokenText": "nettes"
-  },
-  {
     "id": "v-3687fb5f477af91af1fa",
     "text": "sou… sou.",
     "role": "child",
-    "spokenText": "sou. sou."
+    "spokenText": "[[su]]. [[su]]."
+  },
+  {
+    "id": "v-3697295cf97622a9d322",
+    "text": "son",
+    "role": "syllable",
+    "spokenText": "[[sɔ̃]]"
   },
   {
     "id": "v-3698e222a53566c9a21f",
@@ -3779,7 +3855,7 @@
     "id": "v-36bb81c3583abf79669c",
     "text": "Pompon montre la syllabe « son ».",
     "role": "child",
-    "spokenText": "Pompon montre la syllabe son."
+    "spokenText": "Pompon montre la syllabe [[sɔ̃]]."
   },
   {
     "id": "v-36c9bf71fb2ae02cd51b",
@@ -3790,13 +3866,13 @@
     "id": "v-36d8e9c2a8e350703c7a",
     "text": "Pas cette syllabe. Écoute le début : « nettes ».",
     "role": "child",
-    "spokenText": "Pas cette syllabe. Écoute le début : nettes."
+    "spokenText": "Pas cette syllabe. Écoute le début : [[nɛt]]."
   },
   {
     "id": "v-36ed27d510a53475d982",
     "text": "Pas cette syllabe. Écoute le début : « coc ».",
     "role": "child",
-    "spokenText": "Pas cette syllabe. Écoute le début : coc."
+    "spokenText": "Pas cette syllabe. Écoute le début : [[kɔk]]."
   },
   {
     "id": "v-3712443b987eaf46e3ee",
@@ -3837,7 +3913,7 @@
     "id": "v-37bb88fa8b88818cfe9e",
     "text": "Écoute : « fu ». Touche l’image dont le mot commence par « fu ».",
     "role": "child",
-    "spokenText": "Écoute : fut. Touche l’image dont le mot commence par fut."
+    "spokenText": "Écoute : [[fy]]. Touche l’image dont le mot commence par [[fy]]."
   },
   {
     "id": "v-37c7f42c3ca8f3cf3087",
@@ -3858,7 +3934,7 @@
     "id": "v-37f32a063cf55329058b",
     "text": "Écoute : « cra ». Touche l’image dont le mot commence par « cra ».",
     "role": "child",
-    "spokenText": "Écoute : cra. Touche l’image dont le mot commence par cra."
+    "spokenText": "Écoute : [[kʁɛ]]. Touche l’image dont le mot commence par [[kʁɛ]]."
   },
   {
     "id": "v-37f32d4ad8865b070c02",
@@ -3889,6 +3965,12 @@
     "id": "v-385cf3252887f600d676",
     "text": "36 h",
     "role": "child"
+  },
+  {
+    "id": "v-386dbfef32e999a5bce2",
+    "text": "me",
+    "role": "syllable",
+    "spokenText": "[[mə]]"
   },
   {
     "id": "v-388069d4b6c0376144f8",
@@ -3929,6 +4011,12 @@
     "id": "v-38fbb79d97cf7312bec3",
     "text": "mouton",
     "role": "child"
+  },
+  {
+    "id": "v-390356109c69e59f920b",
+    "text": "dau",
+    "role": "syllable",
+    "spokenText": "[[do]]"
   },
   {
     "id": "v-390ce71373c71e342f55",
@@ -3981,10 +4069,16 @@
     "role": "child"
   },
   {
+    "id": "v-399d15e6f45357907402",
+    "text": "mo",
+    "role": "syllable",
+    "spokenText": "[[mɔ]]"
+  },
+  {
     "id": "v-399d24bf613b0c675076",
     "text": "tou… tou.",
     "role": "child",
-    "spokenText": "tout. tout."
+    "spokenText": "[[tu]]. [[tu]]."
   },
   {
     "id": "v-39b8dabaf884f0c18984",
@@ -4015,12 +4109,13 @@
     "id": "v-3a18e4d01badd5e0218e",
     "text": "Écoute : « mai ». Touche l’image dont le mot commence par « mai ».",
     "role": "child",
-    "spokenText": "Écoute : mai. Touche l’image dont le mot commence par mai."
+    "spokenText": "Écoute : [[mɛ]]. Touche l’image dont le mot commence par [[mɛ]]."
   },
   {
     "id": "v-3a341e4d06dc964e8d9f",
     "text": "On découpe le mot : mar, gue, rite.",
-    "role": "child"
+    "role": "child",
+    "spokenText": "On découpe le mot : [[maʁ]]. [[ɡə]]. [[ʁit]]."
   },
   {
     "id": "v-3a37771a53aed048ef54",
@@ -4031,6 +4126,12 @@
     "id": "v-3a7a52374a82e5f7f479",
     "text": "Écoute bien : « poussin ». Touche l’image de poussin.",
     "role": "child"
+  },
+  {
+    "id": "v-3a9811346be0a19d4a3e",
+    "text": "rotte",
+    "role": "syllable",
+    "spokenText": "[[ʁɔt]]"
   },
   {
     "id": "v-3aa085a7a169826bd0bc",
@@ -4046,18 +4147,12 @@
     "id": "v-3ac3652ba36de6db4fbb",
     "text": "Écoute : « ca ». Touche l’image dont le mot commence par « ca ».",
     "role": "child",
-    "spokenText": "Écoute : cas. Touche l’image dont le mot commence par cas."
+    "spokenText": "Écoute : [[ka]]. Touche l’image dont le mot commence par [[ka]]."
   },
   {
     "id": "v-3ae1565360f7dcd0f613",
     "text": "Oui ! panda est un animal.",
     "role": "child"
-  },
-  {
-    "id": "v-3ae7666db31e71608044",
-    "text": "gi",
-    "role": "child",
-    "spokenText": "gît"
   },
   {
     "id": "v-3aec701568e19ecdd701",
@@ -4125,12 +4220,6 @@
     "role": "child"
   },
   {
-    "id": "v-3baa12f11f4ef23057f4",
-    "text": "peau",
-    "role": "child",
-    "spokenText": "peau"
-  },
-  {
     "id": "v-3baded585f9e93ea7b8c",
     "text": "Quel mot commence comme « boussole » ?",
     "role": "child"
@@ -4149,7 +4238,7 @@
     "id": "v-3c06f68ceecf1f122642",
     "text": "Écoute : « croi ». Touche l’image dont le mot commence par « croi ».",
     "role": "child",
-    "spokenText": "Écoute : croix. Touche l’image dont le mot commence par croix."
+    "spokenText": "Écoute : [[kʁwa]]. Touche l’image dont le mot commence par [[kʁwa]]."
   },
   {
     "id": "v-3c098903e09d01770658",
@@ -4182,12 +4271,6 @@
     "role": "child"
   },
   {
-    "id": "v-3c8565748bf915f65f48",
-    "text": "mou",
-    "role": "child",
-    "spokenText": "mou"
-  },
-  {
     "id": "v-3ca7213084cb22e4df40",
     "text": "Trouve nounours.",
     "role": "child"
@@ -4196,7 +4279,7 @@
     "id": "v-3cacbd8a3ce9c16658ff",
     "text": "Pompon montre la syllabe « so ».",
     "role": "child",
-    "spokenText": "Pompon montre la syllabe seau."
+    "spokenText": "Pompon montre la syllabe [[sɔ]]."
   },
   {
     "id": "v-3cb4c41c0e4795abacfd",
@@ -4286,7 +4369,8 @@
   {
     "id": "v-3db956603ae8d285126f",
     "text": "On découpe le mot : or, di, na, teur.",
-    "role": "child"
+    "role": "child",
+    "spokenText": "On découpe le mot : [[ɔʁ]]. [[di]]. [[na]]. [[tœʁ]]."
   },
   {
     "id": "v-3de546cb3633d0104de3",
@@ -4329,10 +4413,22 @@
     "role": "child"
   },
   {
+    "id": "v-3e5a64c263036a4cb057",
+    "text": "la",
+    "role": "syllable",
+    "spokenText": "[[la]]"
+  },
+  {
     "id": "v-3e5b06e1868ab1d0074d",
     "text": "vé… vé.",
     "role": "child",
-    "spokenText": "vé. vé."
+    "spokenText": "[[ve]]. [[ve]]."
+  },
+  {
+    "id": "v-3e5b3a74996be00847f0",
+    "text": "tro",
+    "role": "syllable",
+    "spokenText": "[[tʁɔ]]"
   },
   {
     "id": "v-3e73080d9ec40960df76",
@@ -4348,18 +4444,24 @@
     "id": "v-3ea1fc364f0266ec15b7",
     "text": "Écoute : « che ». Trouve toutes les images dont le mot commence par « che ».",
     "role": "child",
-    "spokenText": "Écoute : che. Trouve toutes les images dont le mot commence par che."
+    "spokenText": "Écoute : [[ʃə]]. Trouve toutes les images dont le mot commence par [[ʃə]]."
   },
   {
     "id": "v-3eae131c34988d8dc84e",
     "text": "Écoute : « ta ». Trouve toutes les images dont le mot commence par « ta ».",
     "role": "child",
-    "spokenText": "Écoute : ta. Trouve toutes les images dont le mot commence par ta."
+    "spokenText": "Écoute : [[ta]]. Trouve toutes les images dont le mot commence par [[ta]]."
   },
   {
     "id": "v-3eb86e9718a5827e0ae8",
     "text": "Pompon montre lampe.",
     "role": "child"
+  },
+  {
+    "id": "v-3edb2e1cd2c546889777",
+    "text": "lune",
+    "role": "syllable",
+    "spokenText": "lune"
   },
   {
     "id": "v-3ee1cdb369f15c9f3e35",
@@ -4385,13 +4487,13 @@
     "id": "v-3f2460c3cb0f27848cbe",
     "text": "Écoute : « car ». Touche l’image dont le mot commence par « car ».",
     "role": "child",
-    "spokenText": "Écoute : car. Touche l’image dont le mot commence par car."
+    "spokenText": "Écoute : [[kaʁ]]. Touche l’image dont le mot commence par [[kaʁ]]."
   },
   {
     "id": "v-3f2bd587ad174afbcabb",
     "text": "car… car.",
     "role": "child",
-    "spokenText": "car. car."
+    "spokenText": "[[kaʁ]]. [[kaʁ]]."
   },
   {
     "id": "v-3f35f87371739b011280",
@@ -4442,7 +4544,7 @@
     "id": "v-400b9807dbbe4e69412e",
     "text": "Écoute : « ri ». Trouve toutes les images dont le mot commence par « ri ».",
     "role": "child",
-    "spokenText": "Écoute : riz. Trouve toutes les images dont le mot commence par riz."
+    "spokenText": "Écoute : [[ʁi]]. Trouve toutes les images dont le mot commence par [[ʁi]]."
   },
   {
     "id": "v-4010002461047e9893bb",
@@ -4463,12 +4565,6 @@
     "id": "v-403b513b3927cda58c73",
     "text": "Écoute le début de « nez ». Quel mot commence par le même son ?",
     "role": "child"
-  },
-  {
-    "id": "v-404590862c2d4e662ca3",
-    "text": "gue",
-    "role": "child",
-    "spokenText": "gue"
   },
   {
     "id": "v-4053d45fb3db09594c4e",
@@ -4499,7 +4595,13 @@
     "id": "v-407d77628f6a2bdaffc6",
     "text": "Écoute : « tro ». Trouve toutes les images dont le mot commence par « tro ».",
     "role": "child",
-    "spokenText": "Écoute : trop. Trouve toutes les images dont le mot commence par trop."
+    "spokenText": "Écoute : [[tʁɔ]]. Trouve toutes les images dont le mot commence par [[tʁɔ]]."
+  },
+  {
+    "id": "v-4085e591831c24311dd5",
+    "text": "teau",
+    "role": "syllable",
+    "spokenText": "[[to]]"
   },
   {
     "id": "v-409221b27acd53aab2c9",
@@ -4510,7 +4612,7 @@
     "id": "v-40a044e634c400161e6a",
     "text": "Écoute : « to ». Touche l’image dont le mot commence par « to ».",
     "role": "child",
-    "spokenText": "Écoute : tôt. Touche l’image dont le mot commence par tôt."
+    "spokenText": "Écoute : [[tɔ]]. Touche l’image dont le mot commence par [[tɔ]]."
   },
   {
     "id": "v-40bf361b1a5cfc9c8c16",
@@ -4602,7 +4704,7 @@
     "id": "v-41e7e605cc40d9b223be",
     "text": "bon… bon.",
     "role": "child",
-    "spokenText": "bon. bon."
+    "spokenText": "[[bɔ̃]]. [[bɔ̃]]."
   },
   {
     "id": "v-41ed358a721f2c5152ff",
@@ -4613,12 +4715,13 @@
     "id": "v-41ef926ade30ae9219f8",
     "text": "Pas cette syllabe. Écoute le début : « son ».",
     "role": "child",
-    "spokenText": "Pas cette syllabe. Écoute le début : son."
+    "spokenText": "Pas cette syllabe. Écoute le début : [[sɔ̃]]."
   },
   {
     "id": "v-41f137c7f15be54813eb",
     "text": "On découpe le mot : té, lé, phone.",
-    "role": "child"
+    "role": "child",
+    "spokenText": "On découpe le mot : [[te]]. [[le]]. [[fɔn]]."
   },
   {
     "id": "v-41f16e29157df5f8398f",
@@ -4668,13 +4771,14 @@
   {
     "id": "v-42799f2456eef7f749ca",
     "text": "Oui. lune. une syllabe.",
-    "role": "child"
+    "role": "child",
+    "spokenText": "Oui. lune. une syllabe."
   },
   {
     "id": "v-42b344fc84a87dc061fb",
     "text": "ci… ci.",
     "role": "child",
-    "spokenText": "si. si."
+    "spokenText": "[[si]]. [[si]]."
   },
   {
     "id": "v-42e80280de88dcf9d251",
@@ -4685,13 +4789,7 @@
     "id": "v-43260b2cea02f8b49ef7",
     "text": "es… es.",
     "role": "child",
-    "spokenText": "esse. esse."
-  },
-  {
-    "id": "v-434f80d95e2f9746330e",
-    "text": "puz… puz.",
-    "role": "child",
-    "spokenText": "puz. puz."
+    "spokenText": "[[ɛs]]. [[ɛs]]."
   },
   {
     "id": "v-4362f76af6aab80d6466",
@@ -4724,12 +4822,6 @@
     "role": "child"
   },
   {
-    "id": "v-4439d4994b34a3ec6ae9",
-    "text": "Écoute : « pi ». Touche l’image dont le mot commence par « pi ».",
-    "role": "child",
-    "spokenText": "Écoute : pie. Touche l’image dont le mot commence par pie."
-  },
-  {
     "id": "v-443e6afbac57832cd970",
     "text": "Oui, l’ours mange le miel.",
     "role": "child"
@@ -4743,12 +4835,6 @@
     "id": "v-4484c90401ddd6fd45d2",
     "text": "5 poissons",
     "role": "child"
-  },
-  {
-    "id": "v-4495fccf3bf87ed4bcf5",
-    "text": "cho",
-    "role": "child",
-    "spokenText": "cho"
   },
   {
     "id": "v-44ac66f729828eb42be7",
@@ -4774,7 +4860,7 @@
     "id": "v-44ed4041d1b948e1f071",
     "text": "Écoute : « ra ». Touche l’image dont le mot commence par « ra ».",
     "role": "child",
-    "spokenText": "Écoute : rat. Touche l’image dont le mot commence par rat."
+    "spokenText": "Écoute : [[ʁa]]. Touche l’image dont le mot commence par [[ʁa]]."
   },
   {
     "id": "v-44ed45ecc8815018e452",
@@ -4789,13 +4875,14 @@
   {
     "id": "v-4531413ca53a1daf772a",
     "text": "Oui. chat. une syllabe.",
-    "role": "child"
+    "role": "child",
+    "spokenText": "Oui. chat. une syllabe."
   },
   {
     "id": "v-453403b128353ac3a621",
     "text": "Écoute : « tou ». Touche l’image dont le mot commence par « tou ».",
     "role": "child",
-    "spokenText": "Écoute : tout. Touche l’image dont le mot commence par tout."
+    "spokenText": "Écoute : [[tu]]. Touche l’image dont le mot commence par [[tu]]."
   },
   {
     "id": "v-453714b061903c77dc3a",
@@ -4813,21 +4900,9 @@
     "role": "child"
   },
   {
-    "id": "v-4555d330cb53d648476b",
-    "text": "saure",
-    "role": "child",
-    "spokenText": "saure"
-  },
-  {
     "id": "v-4556f9ca91e23a581c35",
     "text": "Carte 25 face cachée",
     "role": "child"
-  },
-  {
-    "id": "v-4560cf74c68f0499daff",
-    "text": "ra",
-    "role": "child",
-    "spokenText": "rat"
   },
   {
     "id": "v-45708890118c619ac614",
@@ -4872,7 +4947,8 @@
   {
     "id": "v-45e879b599154761498d",
     "text": "On découpe le mot : pa, pil, lon.",
-    "role": "child"
+    "role": "child",
+    "spokenText": "On découpe le mot : [[pa]]. [[pi]]. [[jɔ̃]]."
   },
   {
     "id": "v-45f1636a3209dd34198d",
@@ -4898,7 +4974,7 @@
     "id": "v-4637df7127e63323650b",
     "text": "Écoute : « va ». Touche l’image dont le mot commence par « va ».",
     "role": "child",
-    "spokenText": "Écoute : vas. Touche l’image dont le mot commence par vas."
+    "spokenText": "Écoute : [[va]]. Touche l’image dont le mot commence par [[va]]."
   },
   {
     "id": "v-46530a88cbb6714a84bc",
@@ -4928,12 +5004,19 @@
   {
     "id": "v-46e3151a2920f9a56362",
     "text": "On découpe le mot : pois, son.",
-    "role": "child"
+    "role": "child",
+    "spokenText": "On découpe le mot : [[pwa]]. [[sɔ̃]]."
   },
   {
     "id": "v-46e3d16be8bc59e823c7",
     "text": "l’oiseau",
     "role": "child"
+  },
+  {
+    "id": "v-46e894723fcb98157cd8",
+    "text": "cour",
+    "role": "syllable",
+    "spokenText": "[[kuʁ]]"
   },
   {
     "id": "v-46e8e6592b3c2820993a",
@@ -4984,12 +5067,18 @@
     "id": "v-47de462f3f743f685641",
     "text": "Écoute : « pou ». Touche l’image dont le mot commence par « pou ».",
     "role": "child",
-    "spokenText": "Écoute : pou. Touche l’image dont le mot commence par pou."
+    "spokenText": "Écoute : [[pu]]. Touche l’image dont le mot commence par [[pu]]."
   },
   {
     "id": "v-47fb6077e3d3aa7ece43",
     "text": "toupie",
     "role": "child"
+  },
+  {
+    "id": "v-47fbaca575badf3abd7a",
+    "text": "ris",
+    "role": "syllable",
+    "spokenText": "[[ʁi]]"
   },
   {
     "id": "v-47ff1cd14dc15d6ce54b",
@@ -5000,6 +5089,12 @@
     "id": "v-4804def9961f046274bb",
     "text": "Oui ! Il y a 2 fleurs.",
     "role": "child"
+  },
+  {
+    "id": "v-48212eca471a75a98d5b",
+    "text": "lon",
+    "role": "syllable",
+    "spokenText": "[[jɔ̃]]"
   },
   {
     "id": "v-4826e3de9b74f4ce8447",
@@ -5022,12 +5117,6 @@
     "role": "child"
   },
   {
-    "id": "v-487bb5100645886394dd",
-    "text": "lu",
-    "role": "child",
-    "spokenText": "lue"
-  },
-  {
     "id": "v-487d23ce85ad06be6248",
     "text": "Pompon montre lion.",
     "role": "child"
@@ -5041,7 +5130,7 @@
     "id": "v-48a0ca81057046bcb533",
     "text": "Écoute : « hi ». Trouve toutes les images dont le mot commence par « hi ».",
     "role": "child",
-    "spokenText": "Écoute : i. Trouve toutes les images dont le mot commence par i."
+    "spokenText": "Écoute : [[i]]. Trouve toutes les images dont le mot commence par [[i]]."
   },
   {
     "id": "v-48ba7a71a846d29702d6",
@@ -5062,7 +5151,7 @@
     "id": "v-4912b992c78ced308730",
     "text": "dau… dau.",
     "role": "child",
-    "spokenText": "dos. dos."
+    "spokenText": "[[do]]. [[do]]."
   },
   {
     "id": "v-4918980828df0ba72e99",
@@ -5128,7 +5217,7 @@
     "id": "v-4a11a1a3d1a83f2e4ce1",
     "text": "Pas cette syllabe. Écoute le début : « té ».",
     "role": "child",
-    "spokenText": "Pas cette syllabe. Écoute le début : thé."
+    "spokenText": "Pas cette syllabe. Écoute le début : [[te]]."
   },
   {
     "id": "v-4a13fc6cd81f1a3e3592",
@@ -5221,27 +5310,9 @@
     "role": "child"
   },
   {
-    "id": "v-4b495be5126e613d9cda",
-    "text": "Écoute : « zè ». Trouve toutes les images dont le mot commence par « zè ».",
-    "role": "child",
-    "spokenText": "Écoute : zè. Trouve toutes les images dont le mot commence par zè."
-  },
-  {
     "id": "v-4b4b72cf2d039141e02c",
     "text": "toupie. Un jouet qui tourne sur lui-même. Si ce mot est nouveau pour toi, tu peux demander à un adulte de t’en parler.",
     "role": "adult"
-  },
-  {
-    "id": "v-4b5321d5303d0b1688b3",
-    "text": "po",
-    "role": "child",
-    "spokenText": "peau"
-  },
-  {
-    "id": "v-4b638f9897201f0db14a",
-    "text": "mo",
-    "role": "child",
-    "spokenText": "mot"
   },
   {
     "id": "v-4b70218db22b321872b1",
@@ -5289,6 +5360,12 @@
     "role": "child"
   },
   {
+    "id": "v-4bd4c6cd9cc7c534c458",
+    "text": "no",
+    "role": "syllable",
+    "spokenText": "[[nɔ]]"
+  },
+  {
     "id": "v-4bea99b3894d9d556b3b",
     "text": "Bravo, tu as su attendre !",
     "role": "child"
@@ -5297,12 +5374,18 @@
     "id": "v-4bf142b6504daabaf844",
     "text": "cou… cou.",
     "role": "child",
-    "spokenText": "cou. cou."
+    "spokenText": "[[ku]]. [[ku]]."
   },
   {
     "id": "v-4c224f957df816e8cc0a",
     "text": "Oui ! O s’écrit o en minuscule.",
     "role": "child"
+  },
+  {
+    "id": "v-4c24f5c246d922c8ae0b",
+    "text": "Écoute : « pia ». Touche l’image dont le mot commence par « pia ».",
+    "role": "child",
+    "spokenText": "Écoute : [[pja]]. Touche l’image dont le mot commence par [[pja]]."
   },
   {
     "id": "v-4c33ec8b5710d61c6785",
@@ -5328,7 +5411,7 @@
     "id": "v-4c6032aa9c9b5a3979b4",
     "text": "Écoute : « four ». Trouve toutes les images dont le mot commence par « four ».",
     "role": "child",
-    "spokenText": "Écoute : four. Trouve toutes les images dont le mot commence par four."
+    "spokenText": "Écoute : [[fuʁ]]. Trouve toutes les images dont le mot commence par [[fuʁ]]."
   },
   {
     "id": "v-4c663fe16ec8733a35da",
@@ -5349,7 +5432,7 @@
     "id": "v-4c94117ce86e174f38ba",
     "text": "cour… cour.",
     "role": "child",
-    "spokenText": "cour. cour."
+    "spokenText": "[[kuʁ]]. [[kuʁ]]."
   },
   {
     "id": "v-4c9d95e6730036bab0d7",
@@ -5370,7 +5453,7 @@
     "id": "v-4cd821de212dde752f99",
     "text": "la… la.",
     "role": "child",
-    "spokenText": "la. la."
+    "spokenText": "[[la]]. [[la]]."
   },
   {
     "id": "v-4cdf88413531a5067dd5",
@@ -5416,7 +5499,7 @@
     "id": "v-4d290f881201c02a1671",
     "text": "Écoute : « ba ». Touche l’image dont le mot commence par « ba ».",
     "role": "child",
-    "spokenText": "Écoute : bah. Touche l’image dont le mot commence par bah."
+    "spokenText": "Écoute : [[ba]]. Touche l’image dont le mot commence par [[ba]]."
   },
   {
     "id": "v-4d2f52371a2f3ee46679",
@@ -5497,7 +5580,7 @@
     "id": "v-4e3a65dd4821cb3131a8",
     "text": "Écoute : « sou ». Trouve toutes les images dont le mot commence par « sou ».",
     "role": "child",
-    "spokenText": "Écoute : sou. Trouve toutes les images dont le mot commence par sou."
+    "spokenText": "Écoute : [[su]]. Trouve toutes les images dont le mot commence par [[su]]."
   },
   {
     "id": "v-4e4a907a9a3e510b24a8",
@@ -5553,7 +5636,7 @@
     "id": "v-4ecbcf9904b1f8cbab9d",
     "text": "Écoute : « coc ». Touche l’image dont le mot commence par « coc ».",
     "role": "child",
-    "spokenText": "Écoute : coc. Touche l’image dont le mot commence par coc."
+    "spokenText": "Écoute : [[kɔk]]. Touche l’image dont le mot commence par [[kɔk]]."
   },
   {
     "id": "v-4ee42428c775896a7947",
@@ -5601,12 +5684,6 @@
     "role": "child"
   },
   {
-    "id": "v-4f9b0eb1199402fe69e2",
-    "text": "pa",
-    "role": "child",
-    "spokenText": "pas"
-  },
-  {
     "id": "v-4f9d63b0f4988290ab15",
     "text": "Écoute le mot « bonnet ». Touche les syllabes dans l’ordre pour écrire le mot.",
     "role": "child"
@@ -5615,7 +5692,7 @@
     "id": "v-4fb68574b98a5ff7bc77",
     "text": "Écoute : « chau ». Trouve toutes les images dont le mot commence par « chau ».",
     "role": "child",
-    "spokenText": "Écoute : chaud. Trouve toutes les images dont le mot commence par chaud."
+    "spokenText": "Écoute : [[ʃo]]. Trouve toutes les images dont le mot commence par [[ʃo]]."
   },
   {
     "id": "v-4fd0e2e6ba85f0b38161",
@@ -5752,7 +5829,7 @@
     "id": "v-511a1b3cb16ecc3d5e4e",
     "text": "Pompon montre la syllabe « ris ».",
     "role": "child",
-    "spokenText": "Pompon montre la syllabe ris."
+    "spokenText": "Pompon montre la syllabe [[ʁi]]."
   },
   {
     "id": "v-51236dae5f94b281ce58",
@@ -5810,11 +5887,6 @@
     "role": "child"
   },
   {
-    "id": "v-527479321279fe7bec58",
-    "text": "Réécouter « pi »",
-    "role": "child"
-  },
-  {
     "id": "v-5285ad188986b73031f5",
     "text": "Cherche le carré.",
     "role": "child"
@@ -5853,13 +5925,7 @@
     "id": "v-52e9951755ced6c98a1f",
     "text": "Pompon montre la syllabe « rotte ».",
     "role": "child",
-    "spokenText": "Pompon montre la syllabe rotte."
-  },
-  {
-    "id": "v-5310b0220021f3a1749f",
-    "text": "ma",
-    "role": "child",
-    "spokenText": "ma"
+    "spokenText": "Pompon montre la syllabe [[ʁɔt]]."
   },
   {
     "id": "v-53367e2413a749f5f7c2",
@@ -5870,7 +5936,7 @@
     "id": "v-536ad57a4c8273be3304",
     "text": "Écoute : « o ». Touche l’image dont le mot commence par « o ».",
     "role": "child",
-    "spokenText": "Écoute : eau. Touche l’image dont le mot commence par eau."
+    "spokenText": "Écoute : [[ɔ]]. Touche l’image dont le mot commence par [[ɔ]]."
   },
   {
     "id": "v-5375acf145dbd030a013",
@@ -5881,7 +5947,7 @@
     "id": "v-53b3c115a9354abe094d",
     "text": "Écoute : « tam ». Trouve toutes les images dont le mot commence par « tam ».",
     "role": "child",
-    "spokenText": "Écoute : tam. Trouve toutes les images dont le mot commence par tam."
+    "spokenText": "Écoute : [[tɑ̃]]. Trouve toutes les images dont le mot commence par [[tɑ̃]]."
   },
   {
     "id": "v-53f42fd435c50ea8ce4c",
@@ -5892,12 +5958,6 @@
     "id": "v-54075f1a9e344c1be095",
     "text": "Oui ! On entend le son « an » dans « éléphant ».",
     "role": "child"
-  },
-  {
-    "id": "v-54470d5c121325fe6d86",
-    "text": "fro",
-    "role": "child",
-    "spokenText": "fro"
   },
   {
     "id": "v-5469ab6da25d3fef46ab",
@@ -5958,7 +6018,7 @@
     "id": "v-550f26359b1b29b1309b",
     "text": "pla… pla.",
     "role": "child",
-    "spokenText": "plat. plat."
+    "spokenText": "[[pla]]. [[pla]]."
   },
   {
     "id": "v-551922ae34b721ff6803",
@@ -5979,7 +6039,7 @@
     "id": "v-5545fa38ad73ab993bc0",
     "text": "Pas cette syllabe. Écoute le début : « teau ».",
     "role": "child",
-    "spokenText": "Pas cette syllabe. Écoute le début : teau."
+    "spokenText": "Pas cette syllabe. Écoute le début : [[to]]."
   },
   {
     "id": "v-5551c2fc801455ea2569",
@@ -6005,7 +6065,7 @@
     "id": "v-557dd2de7adc26c0fe7c",
     "text": "ba… ba.",
     "role": "child",
-    "spokenText": "bah. bah."
+    "spokenText": "[[ba]]. [[ba]]."
   },
   {
     "id": "v-55938880e3e43443a4ac",
@@ -6050,7 +6110,8 @@
   {
     "id": "v-55de7df8a3738327c315",
     "text": "Oui. pa, ra, pluie. trois syllabes.",
-    "role": "child"
+    "role": "child",
+    "spokenText": "Oui. [[pa]]. [[ʁa]]. [[plɥi]]. trois syllabes."
   },
   {
     "id": "v-55e819ff2fd560d49c84",
@@ -6071,7 +6132,7 @@
     "id": "v-5617d2fbbd7e720d47bb",
     "text": "ri… ri.",
     "role": "child",
-    "spokenText": "riz. riz."
+    "spokenText": "[[ʁi]]. [[ʁi]]."
   },
   {
     "id": "v-5641c35929e61bc48f3b",
@@ -6097,7 +6158,7 @@
     "id": "v-56d9867f54e29cdb8c5c",
     "text": "Écoute : « man ». Trouve toutes les images dont le mot commence par « man ».",
     "role": "child",
-    "spokenText": "Écoute : ment. Trouve toutes les images dont le mot commence par ment."
+    "spokenText": "Écoute : [[mɑ̃]]. Trouve toutes les images dont le mot commence par [[mɑ̃]]."
   },
   {
     "id": "v-56e723f777d5cf5c2c5c",
@@ -6168,7 +6229,7 @@
     "id": "v-57de20297ea9130a8cac",
     "text": "a… a.",
     "role": "child",
-    "spokenText": "a. a."
+    "spokenText": "[[a]]. [[a]]."
   },
   {
     "id": "v-57f3254c05aeb61e27ec",
@@ -6179,19 +6240,7 @@
     "id": "v-57fa23f4fa350ae2ebd8",
     "text": "Pompon montre la syllabe « vé ».",
     "role": "child",
-    "spokenText": "Pompon montre la syllabe vé."
-  },
-  {
-    "id": "v-58119ebbf633a4fdde3c",
-    "text": "vé",
-    "role": "child",
-    "spokenText": "vé"
-  },
-  {
-    "id": "v-5821ae9f59f3cbdc156c",
-    "text": "nelle",
-    "role": "child",
-    "spokenText": "nelle"
+    "spokenText": "Pompon montre la syllabe [[ve]]."
   },
   {
     "id": "v-582785deb0ce275b25c8",
@@ -6212,7 +6261,7 @@
     "id": "v-584d312f417fd2439660",
     "text": "Écoute : « or ». Trouve toutes les images dont le mot commence par « or ».",
     "role": "child",
-    "spokenText": "Écoute : or. Trouve toutes les images dont le mot commence par or."
+    "spokenText": "Écoute : [[ɔʁ]]. Trouve toutes les images dont le mot commence par [[ɔʁ]]."
   },
   {
     "id": "v-58869c75910a37859c54",
@@ -6293,7 +6342,7 @@
     "id": "v-59715f280cbe4029c364",
     "text": "Écoute : « ma ». Touche l’image dont le mot commence par « ma ».",
     "role": "child",
-    "spokenText": "Écoute : ma. Touche l’image dont le mot commence par ma."
+    "spokenText": "Écoute : [[ma]]. Touche l’image dont le mot commence par [[ma]]."
   },
   {
     "id": "v-597d0b0f8e8014f408ca",
@@ -6314,6 +6363,12 @@
     "id": "v-59c4ceedd9a6e9acfbf7",
     "text": "1 voitures",
     "role": "child"
+  },
+  {
+    "id": "v-59f83c28e91e6c470c13",
+    "text": "cou",
+    "role": "syllable",
+    "spokenText": "[[ku]]"
   },
   {
     "id": "v-59ff34912977578ebaae",
@@ -6379,7 +6434,7 @@
     "id": "v-5ab28977070fad8a991d",
     "text": "sa… sa.",
     "role": "child",
-    "spokenText": "ça. ça."
+    "spokenText": "[[sa]]. [[sa]]."
   },
   {
     "id": "v-5abb8224439da6d5af1e",
@@ -6387,15 +6442,15 @@
     "role": "child"
   },
   {
-    "id": "v-5aff3a49c86ce6fc1c45",
-    "text": "saire",
-    "role": "child",
-    "spokenText": "saire"
-  },
-  {
     "id": "v-5b1451fec9f8d68ddc06",
     "text": "Trouve les deux vélo.",
     "role": "child"
+  },
+  {
+    "id": "v-5b2d5dd1107750afef5b",
+    "text": "or",
+    "role": "syllable",
+    "spokenText": "[[ɔʁ]]"
   },
   {
     "id": "v-5b3debb477ec5ac09d39",
@@ -6408,10 +6463,10 @@
     "role": "child"
   },
   {
-    "id": "v-5b95a0989af2ad994c96",
-    "text": "phone",
-    "role": "child",
-    "spokenText": "phone"
+    "id": "v-5ba0a6508b62dacb2940",
+    "text": "va",
+    "role": "syllable",
+    "spokenText": "[[va]]"
   },
   {
     "id": "v-5c169c3d4e51cfb8b421",
@@ -6419,16 +6474,10 @@
     "role": "child"
   },
   {
-    "id": "v-5c256d1f482c8d022ce5",
-    "text": "Écoute : « puz ». Touche l’image dont le mot commence par « puz ».",
-    "role": "child",
-    "spokenText": "Écoute : puz. Touche l’image dont le mot commence par puz."
-  },
-  {
     "id": "v-5c2674ef09e0a0cd081c",
     "text": "Écoute : « té ». Trouve toutes les images dont le mot commence par « té ».",
     "role": "child",
-    "spokenText": "Écoute : thé. Trouve toutes les images dont le mot commence par thé."
+    "spokenText": "Écoute : [[te]]. Trouve toutes les images dont le mot commence par [[te]]."
   },
   {
     "id": "v-5c35392beb2b2b38a955",
@@ -6439,7 +6488,7 @@
     "id": "v-5c3c7d077885827be828",
     "text": "Pompon montre la syllabe « gi ».",
     "role": "child",
-    "spokenText": "Pompon montre la syllabe gît."
+    "spokenText": "Pompon montre la syllabe [[ʒi]]."
   },
   {
     "id": "v-5c48a8a7bde9c8de8cf8",
@@ -6457,16 +6506,10 @@
     "role": "child"
   },
   {
-    "id": "v-5c78980d1c324fb02727",
-    "text": "pluie",
-    "role": "child",
-    "spokenText": "pluie"
-  },
-  {
     "id": "v-5c7df53f504db3c43e5e",
     "text": "Écoute : « fo ». Touche l’image dont le mot commence par « fo ».",
     "role": "child",
-    "spokenText": "Écoute : faux. Touche l’image dont le mot commence par faux."
+    "spokenText": "Écoute : [[fɔ]]. Touche l’image dont le mot commence par [[fɔ]]."
   },
   {
     "id": "v-5c84ddebcd69b051c13c",
@@ -6486,7 +6529,8 @@
   {
     "id": "v-5cafddc889c6bb227d36",
     "text": "Oui. pomme. une syllabe.",
-    "role": "child"
+    "role": "child",
+    "spokenText": "Oui. pomme. une syllabe."
   },
   {
     "id": "v-5cc0172ce9a8a1e6fa0b",
@@ -6497,7 +6541,7 @@
     "id": "v-5cde4ed84381dadfe955",
     "text": "poi… poi.",
     "role": "child",
-    "spokenText": "pois. pois."
+    "spokenText": "[[pwa]]. [[pwa]]."
   },
   {
     "id": "v-5cdff143b22bd71f6e7a",
@@ -6553,7 +6597,7 @@
     "id": "v-5d75ba50b81a1758b58b",
     "text": "chau… chau.",
     "role": "child",
-    "spokenText": "chaud. chaud."
+    "spokenText": "[[ʃo]]. [[ʃo]]."
   },
   {
     "id": "v-5d8895cb024547045bd3",
@@ -6564,7 +6608,7 @@
     "id": "v-5dab7fe3832061156965",
     "text": "Écoute : « mi ». Trouve toutes les images dont le mot commence par « mi ».",
     "role": "child",
-    "spokenText": "Écoute : mie. Trouve toutes les images dont le mot commence par mie."
+    "spokenText": "Écoute : [[mi]]. Trouve toutes les images dont le mot commence par [[mi]]."
   },
   {
     "id": "v-5db4f30800fbc35585c3",
@@ -6575,7 +6619,7 @@
     "id": "v-5dbad6df0b1768353777",
     "text": "Pas cette syllabe. Écoute le début : « lu ».",
     "role": "child",
-    "spokenText": "Pas cette syllabe. Écoute le début : lue."
+    "spokenText": "Pas cette syllabe. Écoute le début : [[ly]]."
   },
   {
     "id": "v-5dc67d7842ae9833fa2d",
@@ -6646,7 +6690,7 @@
     "id": "v-5e684d4a8ae9d9d031e1",
     "text": "Écoute : « ci ». Touche l’image dont le mot commence par « ci ».",
     "role": "child",
-    "spokenText": "Écoute : si. Touche l’image dont le mot commence par si."
+    "spokenText": "Écoute : [[si]]. Touche l’image dont le mot commence par [[si]]."
   },
   {
     "id": "v-5e74903bb024be1cb796",
@@ -6662,12 +6706,6 @@
     "id": "v-5e8488e5d02880323bf3",
     "text": "Le groupe de lettres o",
     "role": "child"
-  },
-  {
-    "id": "v-5e9392a2d2abb0b3ebf3",
-    "text": "pas",
-    "role": "child",
-    "spokenText": "passe"
   },
   {
     "id": "v-5eab23c339db53c15de2",
@@ -6738,7 +6776,7 @@
     "id": "v-5fb32ca21cad8bf64dfd",
     "text": "Écoute : « ro ». Touche l’image dont le mot commence par « ro ».",
     "role": "child",
-    "spokenText": "Écoute : rot. Touche l’image dont le mot commence par rot."
+    "spokenText": "Écoute : [[ʁɔ]]. Touche l’image dont le mot commence par [[ʁɔ]]."
   },
   {
     "id": "v-5fd9ead495147fd251f4",
@@ -6776,12 +6814,6 @@
     "role": "child"
   },
   {
-    "id": "v-6045cd01a64bc201f63a",
-    "text": "chau",
-    "role": "child",
-    "spokenText": "chaud"
-  },
-  {
     "id": "v-6078d67deb8389e9418c",
     "text": "Écoute le début de « ballon ». Quel mot commence par le même son ?",
     "role": "child"
@@ -6797,16 +6829,10 @@
     "role": "child"
   },
   {
-    "id": "v-60912a8a563cd02537a0",
-    "text": "ca",
-    "role": "child",
-    "spokenText": "cas"
-  },
-  {
     "id": "v-6091adc829cf83190ec4",
     "text": "Écoute : « cho ». Trouve toutes les images dont le mot commence par « cho ».",
     "role": "child",
-    "spokenText": "Écoute : cho. Trouve toutes les images dont le mot commence par cho."
+    "spokenText": "Écoute : [[ʃɔ]]. Trouve toutes les images dont le mot commence par [[ʃɔ]]."
   },
   {
     "id": "v-60991bfa7122a65edb14",
@@ -6896,7 +6922,8 @@
   {
     "id": "v-61c311a52fe2f7ac05d7",
     "text": "On découpe le mot : an, ni, ver, saire.",
-    "role": "child"
+    "role": "child",
+    "spokenText": "On découpe le mot : [[ɑ̃]]. [[ni]]. [[vɛʁ]]. [[sɛʁ]]."
   },
   {
     "id": "v-61d93fba369163b693df",
@@ -6911,7 +6938,14 @@
   {
     "id": "v-6207350e3a2eb55f1334",
     "text": "Oui. cho, co, lat. trois syllabes.",
-    "role": "child"
+    "role": "child",
+    "spokenText": "Oui. [[ʃɔ]]. [[kɔ]]. [[la]]. trois syllabes."
+  },
+  {
+    "id": "v-6212567be3e9d267360f",
+    "text": "voi",
+    "role": "syllable",
+    "spokenText": "[[vwa]]"
   },
   {
     "id": "v-621cee277ca686778527",
@@ -6977,7 +7011,7 @@
     "id": "v-631b8c4562979eba7bc8",
     "text": "Pas cette syllabe. Écoute le début : « la ».",
     "role": "child",
-    "spokenText": "Pas cette syllabe. Écoute le début : la."
+    "spokenText": "Pas cette syllabe. Écoute le début : [[la]]."
   },
   {
     "id": "v-632cce16a0c93e9572c7",
@@ -7038,7 +7072,7 @@
     "id": "v-63f0c6bfb25c18a08fd8",
     "text": "Écoute : « mé ». Touche l’image dont le mot commence par « mé ».",
     "role": "child",
-    "spokenText": "Écoute : mes. Touche l’image dont le mot commence par mes."
+    "spokenText": "Écoute : [[me]]. Touche l’image dont le mot commence par [[me]]."
   },
   {
     "id": "v-63f34c05f0db88e46df8",
@@ -7079,13 +7113,13 @@
     "id": "v-64522f7f66863a5d6a57",
     "text": "Pas cette syllabe. Écoute le début : « bon ».",
     "role": "child",
-    "spokenText": "Pas cette syllabe. Écoute le début : bon."
+    "spokenText": "Pas cette syllabe. Écoute le début : [[bɔ̃]]."
   },
   {
     "id": "v-64653d1ff0360672714c",
     "text": "té… té.",
     "role": "child",
-    "spokenText": "thé. thé."
+    "spokenText": "[[te]]. [[te]]."
   },
   {
     "id": "v-647e121f8488fc08dca0",
@@ -7096,7 +7130,7 @@
     "id": "v-64800f2ca3571bd8d670",
     "text": "Écoute : « ra ». Trouve toutes les images dont le mot commence par « ra ».",
     "role": "child",
-    "spokenText": "Écoute : rat. Trouve toutes les images dont le mot commence par rat."
+    "spokenText": "Écoute : [[ʁa]]. Trouve toutes les images dont le mot commence par [[ʁa]]."
   },
   {
     "id": "v-649db00a2267f1d13997",
@@ -7107,7 +7141,7 @@
     "id": "v-64a32d028d149dfee98d",
     "text": "Écoute : « pla ». Touche l’image dont le mot commence par « pla ».",
     "role": "child",
-    "spokenText": "Écoute : plat. Touche l’image dont le mot commence par plat."
+    "spokenText": "Écoute : [[pla]]. Touche l’image dont le mot commence par [[pla]]."
   },
   {
     "id": "v-64aace09e254b9d1218f",
@@ -7123,7 +7157,7 @@
     "id": "v-64c62a14483f85daadf2",
     "text": "Pas cette syllabe. Écoute le début : « é ».",
     "role": "child",
-    "spokenText": "Pas cette syllabe. Écoute le début : é."
+    "spokenText": "Pas cette syllabe. Écoute le début : [[e]]."
   },
   {
     "id": "v-64cfb57eed638103daa0",
@@ -7191,6 +7225,12 @@
     "role": "child"
   },
   {
+    "id": "v-65b2bc43b4e8d938c320",
+    "text": "croi",
+    "role": "syllable",
+    "spokenText": "[[kʁwa]]"
+  },
+  {
     "id": "v-65c03a24ae6697ac1b55",
     "text": "Réécouter « chau »",
     "role": "child"
@@ -7211,12 +7251,6 @@
     "role": "child"
   },
   {
-    "id": "v-66017ff7a1508961b68b",
-    "text": "dau",
-    "role": "child",
-    "spokenText": "dos"
-  },
-  {
     "id": "v-662ba697b4101fecd23a",
     "text": "Écoute bien : « hibou ». Touche l’image de hibou.",
     "role": "child"
@@ -7225,18 +7259,6 @@
     "id": "v-6631f88c08b8e990b59f",
     "text": "Carte 35 face cachée",
     "role": "child"
-  },
-  {
-    "id": "v-6636ed87746a55588006",
-    "text": "pois",
-    "role": "child",
-    "spokenText": "pois"
-  },
-  {
-    "id": "v-663711a0d7f464ef86dd",
-    "text": "na",
-    "role": "child",
-    "spokenText": "n’a"
   },
   {
     "id": "v-66390d9db44e5f0f34d8",
@@ -7277,7 +7299,7 @@
     "id": "v-6705002b94e1ebde9781",
     "text": "Écoute : « trac ». Trouve toutes les images dont le mot commence par « trac ».",
     "role": "child",
-    "spokenText": "Écoute : trac. Trouve toutes les images dont le mot commence par trac."
+    "spokenText": "Écoute : [[tʁak]]. Trouve toutes les images dont le mot commence par [[tʁak]]."
   },
   {
     "id": "v-6726f7fa238c4edb53bf",
@@ -7298,6 +7320,12 @@
     "id": "v-678bcfd918c71e0d827d",
     "text": "Pompon montre hérisson.",
     "role": "child"
+  },
+  {
+    "id": "v-679e48922cfd566461fa",
+    "text": "mou",
+    "role": "syllable",
+    "spokenText": "[[mu]]"
   },
   {
     "id": "v-67c4385be68ef6967736",
@@ -7333,7 +7361,7 @@
     "id": "v-67fb6bd48049b8547c7e",
     "text": "Pompon montre la syllabe « té ».",
     "role": "child",
-    "spokenText": "Pompon montre la syllabe thé."
+    "spokenText": "Pompon montre la syllabe [[te]]."
   },
   {
     "id": "v-6806c2fcfda70d17311a",
@@ -7379,7 +7407,7 @@
     "id": "v-68d96b1a46b01f17e2c8",
     "text": "Pompon montre la syllabe « leil ».",
     "role": "child",
-    "spokenText": "Pompon montre la syllabe leil."
+    "spokenText": "Pompon montre la syllabe [[lɛj]]."
   },
   {
     "id": "v-68e2ced646b5c839448d",
@@ -7425,7 +7453,7 @@
     "id": "v-694a900814610032f305",
     "text": "Écoute : « pla ». Trouve toutes les images dont le mot commence par « pla ».",
     "role": "child",
-    "spokenText": "Écoute : plat. Trouve toutes les images dont le mot commence par plat."
+    "spokenText": "Écoute : [[pla]]. Trouve toutes les images dont le mot commence par [[pla]]."
   },
   {
     "id": "v-6959343963a69c08e521",
@@ -7473,6 +7501,12 @@
     "role": "child"
   },
   {
+    "id": "v-69daf19ec12c15c5973b",
+    "text": "tou",
+    "role": "syllable",
+    "spokenText": "[[tu]]"
+  },
+  {
     "id": "v-69dd88c3403ae572df52",
     "text": "Pose le bout de la langue juste derrière les dents du haut : lll.",
     "role": "child"
@@ -7481,7 +7515,7 @@
     "id": "v-6a041041bba5588d445a",
     "text": "Écoute : « hi ». Touche l’image dont le mot commence par « hi ».",
     "role": "child",
-    "spokenText": "Écoute : i. Touche l’image dont le mot commence par i."
+    "spokenText": "Écoute : [[i]]. Touche l’image dont le mot commence par [[i]]."
   },
   {
     "id": "v-6a0dc6acf7404e8fbb49",
@@ -7492,7 +7526,7 @@
     "id": "v-6a169e41199d4edc0383",
     "text": "Pompon montre la syllabe « rafe ».",
     "role": "child",
-    "spokenText": "Pompon montre la syllabe rafe."
+    "spokenText": "Pompon montre la syllabe [[ʁaf]]."
   },
   {
     "id": "v-6a5098c0dd7bdc2aa668",
@@ -7503,24 +7537,18 @@
     "id": "v-6a5272898de9281717e3",
     "text": "Pompon montre la syllabe « cha ».",
     "role": "child",
-    "spokenText": "Pompon montre la syllabe chat."
+    "spokenText": "Pompon montre la syllabe [[ʃa]]."
   },
   {
     "id": "v-6a5c600904eb5a2f3e04",
     "text": "Écoute : « é ». Trouve toutes les images dont le mot commence par « é ».",
     "role": "child",
-    "spokenText": "Écoute : é. Trouve toutes les images dont le mot commence par é."
+    "spokenText": "Écoute : [[e]]. Trouve toutes les images dont le mot commence par [[e]]."
   },
   {
     "id": "v-6a85c0d2f5458064951f",
     "text": "Pompon montre éléphant.",
     "role": "child"
-  },
-  {
-    "id": "v-6aab494d008ff4375945",
-    "text": "co",
-    "role": "child",
-    "spokenText": "co"
   },
   {
     "id": "v-6ae5a285491d41ab15c8",
@@ -7561,7 +7589,7 @@
     "id": "v-6be875fbdd3c53c1b652",
     "text": "che… che.",
     "role": "child",
-    "spokenText": "che. che."
+    "spokenText": "[[ʃə]]. [[ʃə]]."
   },
   {
     "id": "v-6c01dde6fc3e0d40a48f",
@@ -7648,13 +7676,7 @@
     "id": "v-6d45fbe2ef250a9286fa",
     "text": "four… four.",
     "role": "child",
-    "spokenText": "four. four."
-  },
-  {
-    "id": "v-6d46314bc9922bdeb287",
-    "text": "ther",
-    "role": "child",
-    "spokenText": "ther"
+    "spokenText": "[[fuʁ]]. [[fuʁ]]."
   },
   {
     "id": "v-6d47333176b3860a1388",
@@ -7722,12 +7744,6 @@
     "role": "child"
   },
   {
-    "id": "v-6e5e9b139c164c37c810",
-    "text": "sa",
-    "role": "child",
-    "spokenText": "ça"
-  },
-  {
     "id": "v-6e6fb9da1805ae736f4c",
     "text": "miroir. Un objet dans lequel on voit son reflet. Si ce mot est nouveau pour toi, tu peux demander à un adulte de t’en parler.",
     "role": "adult"
@@ -7756,7 +7772,7 @@
     "id": "v-6ea9873ccdf945ea1c99",
     "text": "Pompon montre la syllabe « lat ».",
     "role": "child",
-    "spokenText": "Pompon montre la syllabe lat."
+    "spokenText": "Pompon montre la syllabe [[la]]."
   },
   {
     "id": "v-6eb7d3a6cb33f6328731",
@@ -7776,7 +7792,8 @@
   {
     "id": "v-6f199c109492c5f91607",
     "text": "Oui. di, no, saure. trois syllabes.",
-    "role": "child"
+    "role": "child",
+    "spokenText": "Oui. [[di]]. [[nɔ]]. [[zɔʁ]]. trois syllabes."
   },
   {
     "id": "v-6f21cfa195812276d3a0",
@@ -7853,7 +7870,7 @@
     "id": "v-70195538b49066f15f46",
     "text": "Pompon montre la syllabe « co ».",
     "role": "child",
-    "spokenText": "Pompon montre la syllabe co."
+    "spokenText": "Pompon montre la syllabe [[kɔ]]."
   },
   {
     "id": "v-701ef5be5372504941ab",
@@ -7879,19 +7896,19 @@
     "id": "v-707ed818287f95331372",
     "text": "Écoute : « bis ». Trouve toutes les images dont le mot commence par « bis ».",
     "role": "child",
-    "spokenText": "Écoute : bisse. Trouve toutes les images dont le mot commence par bisse."
+    "spokenText": "Écoute : [[bis]]. Trouve toutes les images dont le mot commence par [[bis]]."
   },
   {
     "id": "v-7092797c245c36b52f4e",
     "text": "cha… cha.",
     "role": "child",
-    "spokenText": "chat. chat."
+    "spokenText": "[[ʃa]]. [[ʃa]]."
   },
   {
     "id": "v-7099bca95cc5eef9cc2f",
     "text": "Pas cette syllabe. Écoute le début : « got ».",
     "role": "child",
-    "spokenText": "Pas cette syllabe. Écoute le début : got."
+    "spokenText": "Pas cette syllabe. Écoute le début : [[ɡo]]."
   },
   {
     "id": "v-70c1c2a967ada1e42d16",
@@ -7954,12 +7971,6 @@
     "role": "child"
   },
   {
-    "id": "v-719479fb2d8e51d8aa95",
-    "text": "ba",
-    "role": "child",
-    "spokenText": "bah"
-  },
-  {
     "id": "v-719c8f117cae58765269",
     "text": "Écoute le début de « poire ». Quel mot commence par le même son ?",
     "role": "child"
@@ -7973,6 +7984,12 @@
     "id": "v-71b178242318ad18a522",
     "text": "main",
     "role": "child"
+  },
+  {
+    "id": "v-71bd4f9baa87926f3721",
+    "text": "tor",
+    "role": "syllable",
+    "spokenText": "[[tɔʁ]]"
   },
   {
     "id": "v-71d18a527f746153e8a7",
@@ -8023,7 +8040,7 @@
     "id": "v-72629e4fee79b68a6a13",
     "text": "Pas cette syllabe. Écoute le début : « ci ».",
     "role": "child",
-    "spokenText": "Pas cette syllabe. Écoute le début : si."
+    "spokenText": "Pas cette syllabe. Écoute le début : [[si]]."
   },
   {
     "id": "v-7277bfff97740cdd7397",
@@ -8124,7 +8141,7 @@
     "id": "v-73d3dbf653ba39150f53",
     "text": "Pas cette syllabe. Écoute le début : « co ».",
     "role": "child",
-    "spokenText": "Pas cette syllabe. Écoute le début : co."
+    "spokenText": "Pas cette syllabe. Écoute le début : [[kɔ]]."
   },
   {
     "id": "v-73d88a0efe6cd0bc9957",
@@ -8152,21 +8169,9 @@
     "role": "child"
   },
   {
-    "id": "v-743183e04c2dae4d64cd",
-    "text": "pan",
-    "role": "child",
-    "spokenText": "pan"
-  },
-  {
     "id": "v-7461b2d378012b4f9ea5",
     "text": "Tom n’a pas mangé ce matin. À l’école, il a très faim.",
     "role": "child"
-  },
-  {
-    "id": "v-74927d4b8018b5e48952",
-    "text": "lon",
-    "role": "child",
-    "spokenText": "lon"
   },
   {
     "id": "v-74d11c42618fd99cea98",
@@ -8192,7 +8197,7 @@
     "id": "v-74e6bd222b496530232f",
     "text": "Écoute : « man ». Touche l’image dont le mot commence par « man ».",
     "role": "child",
-    "spokenText": "Écoute : ment. Touche l’image dont le mot commence par ment."
+    "spokenText": "Écoute : [[mɑ̃]]. Touche l’image dont le mot commence par [[mɑ̃]]."
   },
   {
     "id": "v-74e80ffe0e0978cb786c",
@@ -8200,15 +8205,15 @@
     "role": "child"
   },
   {
+    "id": "v-74f17f173e686d6c2953",
+    "text": "Écoute : « pia ». Trouve toutes les images dont le mot commence par « pia ».",
+    "role": "child",
+    "spokenText": "Écoute : [[pja]]. Trouve toutes les images dont le mot commence par [[pja]]."
+  },
+  {
     "id": "v-75041ed89563a9772e1e",
     "text": "La lettre S",
     "role": "child"
-  },
-  {
-    "id": "v-752131811798f41651f6",
-    "text": "voi",
-    "role": "child",
-    "spokenText": "voix"
   },
   {
     "id": "v-752a8019861cca2e7407",
@@ -8246,15 +8251,15 @@
     "role": "child"
   },
   {
-    "id": "v-75c2742cd2ec1838cc17",
-    "text": "ci",
-    "role": "child",
-    "spokenText": "si"
-  },
-  {
     "id": "v-75fb56f801ec4a621ada",
     "text": "Quel mot commence comme « bateau » ?",
     "role": "child"
+  },
+  {
+    "id": "v-761a35ee07ff0ae0c2e0",
+    "text": "cra",
+    "role": "syllable",
+    "spokenText": "[[kʁɛ]]"
   },
   {
     "id": "v-76256cdee289d14bfcd0",
@@ -8267,6 +8272,12 @@
     "role": "child"
   },
   {
+    "id": "v-762d5449134dda60c694",
+    "text": "poi",
+    "role": "syllable",
+    "spokenText": "[[pwa]]"
+  },
+  {
     "id": "v-76373ccdd263c433ceee",
     "text": "Oui ! poussin est un animal.",
     "role": "child"
@@ -8275,7 +8286,7 @@
     "id": "v-7661eec380bc206ef3ff",
     "text": "Pompon montre la syllabe « mate ».",
     "role": "child",
-    "spokenText": "Pompon montre la syllabe mate."
+    "spokenText": "Pompon montre la syllabe [[mat]]."
   },
   {
     "id": "v-7667eb24aed56d8f3f45",
@@ -8286,7 +8297,7 @@
     "id": "v-7672850912b5df9f2532",
     "text": "Écoute : « ju ». Touche l’image dont le mot commence par « ju ».",
     "role": "child",
-    "spokenText": "Écoute : jus. Touche l’image dont le mot commence par jus."
+    "spokenText": "Écoute : [[ʒy]]. Touche l’image dont le mot commence par [[ʒy]]."
   },
   {
     "id": "v-767418a32705cc8edc0a",
@@ -8341,7 +8352,8 @@
   {
     "id": "v-77368b1c1b4f7fd6490f",
     "text": "Oui. té, lé, phone. trois syllabes.",
-    "role": "child"
+    "role": "child",
+    "spokenText": "Oui. [[te]]. [[le]]. [[fɔn]]. trois syllabes."
   },
   {
     "id": "v-774ec65febfb291fbc07",
@@ -8377,12 +8389,6 @@
     "id": "v-77bdfb29df890b612c96",
     "text": "Écoute bien : « tomate ». Touche l’image de tomate.",
     "role": "child"
-  },
-  {
-    "id": "v-77cb4466ae70dc3843ea",
-    "text": "no",
-    "role": "child",
-    "spokenText": "nos"
   },
   {
     "id": "v-77d36a06774ed3c70950",
@@ -8520,9 +8526,21 @@
     "role": "child"
   },
   {
+    "id": "v-795e7739e9612f18aef3",
+    "text": "po",
+    "role": "syllable",
+    "spokenText": "[[pɔ]]"
+  },
+  {
     "id": "v-798015a6e88bd4b97f69",
     "text": "Pompon montre papillon.",
     "role": "child"
+  },
+  {
+    "id": "v-79925f01f6c66aea9d05",
+    "text": "lo",
+    "role": "syllable",
+    "spokenText": "[[lo]]"
   },
   {
     "id": "v-79a19774f455174a0045",
@@ -8563,7 +8581,7 @@
     "id": "v-7a1975ecff0585d06db3",
     "text": "Écoute : « cou ». Trouve toutes les images dont le mot commence par « cou ».",
     "role": "child",
-    "spokenText": "Écoute : cou. Trouve toutes les images dont le mot commence par cou."
+    "spokenText": "Écoute : [[ku]]. Trouve toutes les images dont le mot commence par [[ku]]."
   },
   {
     "id": "v-7a24c2d86e082334fc16",
@@ -8606,6 +8624,12 @@
     "role": "child"
   },
   {
+    "id": "v-7ab63e7edeb287c59635",
+    "text": "gâ",
+    "role": "syllable",
+    "spokenText": "[[ga]]"
+  },
+  {
     "id": "v-7ae5aab45ec9a893510f",
     "text": "Quel mot rime le mieux avec « fleur » ?",
     "role": "child"
@@ -8644,7 +8668,7 @@
     "id": "v-7b21ee54b320d2c2aa82",
     "text": "pan… pan.",
     "role": "child",
-    "spokenText": "pan. pan."
+    "spokenText": "[[pɑ̃]]. [[pɑ̃]]."
   },
   {
     "id": "v-7b28ae4071f6de1aca56",
@@ -8711,7 +8735,7 @@
     "id": "v-7bdc8211c6d0ddca5777",
     "text": "Pas cette syllabe. Écoute le début : « mai ».",
     "role": "child",
-    "spokenText": "Pas cette syllabe. Écoute le début : mai."
+    "spokenText": "Pas cette syllabe. Écoute le début : [[mɛ]]."
   },
   {
     "id": "v-7c0f21c5b6a5644b84a6",
@@ -8727,6 +8751,12 @@
     "id": "v-7c177c63a02d7e66afef",
     "text": "1 syllabe",
     "role": "child"
+  },
+  {
+    "id": "v-7c2d76ba77c99d1e23e9",
+    "text": "ri",
+    "role": "syllable",
+    "spokenText": "[[ʁi]]"
   },
   {
     "id": "v-7c35e49fd8be99ab8ebf",
@@ -8787,7 +8817,7 @@
     "id": "v-7cda8b6d550b0b374e3f",
     "text": "Pas cette syllabe. Écoute le début : « lé ».",
     "role": "child",
-    "spokenText": "Pas cette syllabe. Écoute le début : les."
+    "spokenText": "Pas cette syllabe. Écoute le début : [[le]]."
   },
   {
     "id": "v-7d36f77e13b87a0d3865",
@@ -8835,6 +8865,12 @@
     "role": "child"
   },
   {
+    "id": "v-7dd6900327f4b5d2a2bb",
+    "text": "peau",
+    "role": "syllable",
+    "spokenText": "[[po]]"
+  },
+  {
     "id": "v-7def2f75aec16af85c15",
     "text": "Bravo ! Tu as bien observé.",
     "role": "child"
@@ -8848,7 +8884,7 @@
     "id": "v-7e059bfe9ccdcac2e270",
     "text": "Pas cette syllabe. Écoute le début : « lat ».",
     "role": "child",
-    "spokenText": "Pas cette syllabe. Écoute le début : lat."
+    "spokenText": "Pas cette syllabe. Écoute le début : [[la]]."
   },
   {
     "id": "v-7e251e74ced90e984f27",
@@ -8856,16 +8892,10 @@
     "role": "child"
   },
   {
-    "id": "v-7e269e6a9ab2cf2b917e",
-    "text": "bis",
-    "role": "child",
-    "spokenText": "bisse"
-  },
-  {
     "id": "v-7e2939ba297824d27897",
     "text": "Pas cette syllabe. Écoute le début : « phone ».",
     "role": "child",
-    "spokenText": "Pas cette syllabe. Écoute le début : phone."
+    "spokenText": "Pas cette syllabe. Écoute le début : [[fɔn]]."
   },
   {
     "id": "v-7e63e78c42f056990c5e",
@@ -8951,12 +8981,18 @@
     "id": "v-7f8430dbecf28d4f4445",
     "text": "Pompon montre la syllabe « pluie ».",
     "role": "child",
-    "spokenText": "Pompon montre la syllabe pluie."
+    "spokenText": "Pompon montre la syllabe [[plɥi]]."
   },
   {
     "id": "v-7f87180325f8d7adbc29",
     "text": "Écoute le début de « brique ». Quel mot commence par le même son ?",
     "role": "child"
+  },
+  {
+    "id": "v-7f90ba21369d821419c0",
+    "text": "nane",
+    "role": "syllable",
+    "spokenText": "[[nan]]"
   },
   {
     "id": "v-7f9e97d794016cf495c9",
@@ -8989,12 +9025,6 @@
     "role": "child"
   },
   {
-    "id": "v-7fe4145414d83713d00a",
-    "text": "che",
-    "role": "child",
-    "spokenText": "che"
-  },
-  {
     "id": "v-7fe78b272785b0c374fc",
     "text": "Quel mot rime le mieux avec « fromage » ?",
     "role": "child"
@@ -9013,12 +9043,6 @@
     "id": "v-80029137fa69ac39caaa",
     "text": "Combien de syllabes dans le mot « soleil » ?",
     "role": "child"
-  },
-  {
-    "id": "v-8014b3693d0aff4227b4",
-    "text": "pil",
-    "role": "child",
-    "spokenText": "pil"
   },
   {
     "id": "v-8028f2413873069aff17",
@@ -9089,7 +9113,7 @@
     "id": "v-80db1e3d99200d38a66f",
     "text": "to… to.",
     "role": "child",
-    "spokenText": "tôt. tôt."
+    "spokenText": "[[tɔ]]. [[tɔ]]."
   },
   {
     "id": "v-80e654ad1460f134ce23",
@@ -9163,18 +9187,6 @@
     "role": "child"
   },
   {
-    "id": "v-824ed71a5803e1577034",
-    "text": "so",
-    "role": "child",
-    "spokenText": "seau"
-  },
-  {
-    "id": "v-825e2041a2692e99313f",
-    "text": "croi",
-    "role": "child",
-    "spokenText": "croix"
-  },
-  {
     "id": "v-827487fe4820aaf1e3a7",
     "text": "2 h",
     "role": "child"
@@ -9225,15 +9237,15 @@
     "role": "child"
   },
   {
-    "id": "v-82c360876034173e9aaf",
-    "text": "bo",
-    "role": "child",
-    "spokenText": "beau"
-  },
-  {
     "id": "v-82cf210b21a9c29530df",
     "text": "Quel mot rime le mieux avec « boussole » ?",
     "role": "child"
+  },
+  {
+    "id": "v-831037c0056132f18758",
+    "text": "cha",
+    "role": "syllable",
+    "spokenText": "[[ʃa]]"
   },
   {
     "id": "v-8312edb3da6c5dfc4d04",
@@ -9329,7 +9341,13 @@
     "id": "v-842fea969a533c990614",
     "text": "Écoute : « bro ». Trouve toutes les images dont le mot commence par « bro ».",
     "role": "child",
-    "spokenText": "Écoute : bro. Trouve toutes les images dont le mot commence par bro."
+    "spokenText": "Écoute : [[bʁɔ]]. Trouve toutes les images dont le mot commence par [[bʁɔ]]."
+  },
+  {
+    "id": "v-843f420f93d2ea89d67a",
+    "text": "pa",
+    "role": "syllable",
+    "spokenText": "[[pa]]"
   },
   {
     "id": "v-8471469c3f523d33cf78",
@@ -9392,15 +9410,15 @@
     "role": "child"
   },
   {
-    "id": "v-853e8326187f242ba61a",
-    "text": "poi",
-    "role": "child",
-    "spokenText": "pois"
-  },
-  {
     "id": "v-8564522e80ada3f0e0cd",
     "text": "Oui, la pièce a la forme d’un cercle !",
     "role": "child"
+  },
+  {
+    "id": "v-8568a4bdfd7e140f8db6",
+    "text": "tam",
+    "role": "syllable",
+    "spokenText": "[[tɑ̃]]"
   },
   {
     "id": "v-8595141e83eafa06ffb4",
@@ -9408,9 +9426,27 @@
     "role": "child"
   },
   {
+    "id": "v-85aa0d02600842dfd286",
+    "text": "sée",
+    "role": "syllable",
+    "spokenText": "[[ze]]"
+  },
+  {
     "id": "v-85ba50b0bd2c6dd03ed6",
     "text": "Le nombre 36",
     "role": "child"
+  },
+  {
+    "id": "v-85df13d5424dafd668a0",
+    "text": "four",
+    "role": "syllable",
+    "spokenText": "[[fuʁ]]"
+  },
+  {
+    "id": "v-85dfde9845c344d96de8",
+    "text": "ma",
+    "role": "syllable",
+    "spokenText": "[[ma]]"
   },
   {
     "id": "v-85e54e2aba141aee307d",
@@ -9471,7 +9507,7 @@
     "id": "v-867ec48b2f7b3366cd4c",
     "text": "gâ… gâ.",
     "role": "child",
-    "spokenText": "gâ. gâ."
+    "spokenText": "[[ga]]. [[ga]]."
   },
   {
     "id": "v-86847cdabeb6d7d2b36e",
@@ -9497,7 +9533,13 @@
     "id": "v-86e43b0606fd11f76b13",
     "text": "Écoute : « cour ». Trouve toutes les images dont le mot commence par « cour ».",
     "role": "child",
-    "spokenText": "Écoute : cour. Trouve toutes les images dont le mot commence par cour."
+    "spokenText": "Écoute : [[kuʁ]]. Trouve toutes les images dont le mot commence par [[kuʁ]]."
+  },
+  {
+    "id": "v-8704db3f205d30fe196a",
+    "text": "pas",
+    "role": "syllable",
+    "spokenText": "[[pas]]"
   },
   {
     "id": "v-8705ffe70cc529658da3",
@@ -9508,7 +9550,7 @@
     "id": "v-870fdfb08aa9562eb121",
     "text": "Pas cette syllabe. Écoute le début : « rafe ».",
     "role": "child",
-    "spokenText": "Pas cette syllabe. Écoute le début : rafe."
+    "spokenText": "Pas cette syllabe. Écoute le début : [[ʁaf]]."
   },
   {
     "id": "v-875890059c8e1d4b837e",
@@ -9526,6 +9568,12 @@
     "role": "child"
   },
   {
+    "id": "v-8766d21428c9cf684b4a",
+    "text": "mar",
+    "role": "syllable",
+    "spokenText": "[[maʁ]]"
+  },
+  {
     "id": "v-877951344aed92ae4c65",
     "text": "Trouve la lettre minuscule qui correspond à « M ».",
     "role": "child"
@@ -9536,12 +9584,6 @@
     "role": "child"
   },
   {
-    "id": "v-87876b4bb35b78a6e26e",
-    "text": "mé",
-    "role": "child",
-    "spokenText": "mes"
-  },
-  {
     "id": "v-8788ffcb7851e6f2dde8",
     "text": "Trouve les deux ballon.",
     "role": "child"
@@ -9550,6 +9592,12 @@
     "id": "v-878ae8b8862ff7feccb2",
     "text": "On découpe le mot : cho-co-lat.",
     "role": "child"
+  },
+  {
+    "id": "v-87a2ca75bfd3778782f4",
+    "text": "pla",
+    "role": "syllable",
+    "spokenText": "[[pla]]"
   },
   {
     "id": "v-87a60f7c8f4eb3cc7855",
@@ -9590,7 +9638,7 @@
     "id": "v-881ca7cc672fcdff0846",
     "text": "Pas cette syllabe. Écoute le début : « phant ».",
     "role": "child",
-    "spokenText": "Pas cette syllabe. Écoute le début : phant."
+    "spokenText": "Pas cette syllabe. Écoute le début : [[fɑ̃]]."
   },
   {
     "id": "v-88329f513cef1b92aae2",
@@ -9626,7 +9674,7 @@
     "id": "v-88c55bb0128dd2ecd895",
     "text": "ca… ca.",
     "role": "child",
-    "spokenText": "cas. cas."
+    "spokenText": "[[ka]]. [[ka]]."
   },
   {
     "id": "v-88d488060eef519c29dd",
@@ -9642,7 +9690,7 @@
     "id": "v-89158efd3f6ee149de84",
     "text": "pas… pas.",
     "role": "child",
-    "spokenText": "passe. passe."
+    "spokenText": "[[pas]]. [[pas]]."
   },
   {
     "id": "v-8918b8b8c52df8582b5e",
@@ -9653,7 +9701,7 @@
     "id": "v-891f50ece8987c0c6a07",
     "text": "Pompon montre la syllabe « peau ».",
     "role": "child",
-    "spokenText": "Pompon montre la syllabe peau."
+    "spokenText": "Pompon montre la syllabe [[po]]."
   },
   {
     "id": "v-89295ea7412982999a5c",
@@ -9669,7 +9717,7 @@
     "id": "v-896da06a470494947f9a",
     "text": "Écoute : « ma ». Trouve toutes les images dont le mot commence par « ma ».",
     "role": "child",
-    "spokenText": "Écoute : ma. Trouve toutes les images dont le mot commence par ma."
+    "spokenText": "Écoute : [[ma]]. Trouve toutes les images dont le mot commence par [[ma]]."
   },
   {
     "id": "v-897adbd456d09bd56b54",
@@ -9753,6 +9801,12 @@
     "role": "child"
   },
   {
+    "id": "v-8a2fdbf1395f7ec2bdde",
+    "text": "é",
+    "role": "syllable",
+    "spokenText": "[[e]]"
+  },
+  {
     "id": "v-8a3ac365eda5a1ac466e",
     "text": "bus",
     "role": "child"
@@ -9765,7 +9819,8 @@
   {
     "id": "v-8a48cb916abc99d787b8",
     "text": "Oui. or, di, na, teur. quatre syllabes.",
-    "role": "child"
+    "role": "child",
+    "spokenText": "Oui. [[ɔʁ]]. [[di]]. [[na]]. [[tœʁ]]. quatre syllabes."
   },
   {
     "id": "v-8a49bdf267cbdd3c0ce7",
@@ -9778,6 +9833,12 @@
     "role": "child"
   },
   {
+    "id": "v-8a99897d0f4a90d9038b",
+    "text": "lé",
+    "role": "syllable",
+    "spokenText": "[[le]]"
+  },
+  {
     "id": "v-8aa8d1cf86a989647d3e",
     "text": "Écoute le début de « taxi ». Quel mot commence par le même son ?",
     "role": "child"
@@ -9786,13 +9847,7 @@
     "id": "v-8aacbf7817207f08493a",
     "text": "Écoute : « bon ». Trouve toutes les images dont le mot commence par « bon ».",
     "role": "child",
-    "spokenText": "Écoute : bon. Trouve toutes les images dont le mot commence par bon."
-  },
-  {
-    "id": "v-8ab369861b8ad6be0455",
-    "text": "hé",
-    "role": "child",
-    "spokenText": "hé"
+    "spokenText": "Écoute : [[bɔ̃]]. Trouve toutes les images dont le mot commence par [[bɔ̃]]."
   },
   {
     "id": "v-8aba89cdb77d9a01be3b",
@@ -9813,7 +9868,7 @@
     "id": "v-8b2734caa27d38dfa42d",
     "text": "hé… hé.",
     "role": "child",
-    "spokenText": "hé. hé."
+    "spokenText": "[[e]]. [[e]]."
   },
   {
     "id": "v-8b6b7d33c5d385bce205",
@@ -9856,15 +9911,15 @@
     "role": "child"
   },
   {
+    "id": "v-8be29bd8026a880c4310",
+    "text": "net",
+    "role": "syllable",
+    "spokenText": "[[nɛ]]"
+  },
+  {
     "id": "v-8bfceef32f09c1b117c7",
     "text": "Oui ! hi-po-po-tame : 4 syllabes.",
     "role": "child"
-  },
-  {
-    "id": "v-8bfde45a795efe13707e",
-    "text": "ri",
-    "role": "child",
-    "spokenText": "riz"
   },
   {
     "id": "v-8c146d699ea30dbb9e8f",
@@ -9880,13 +9935,13 @@
     "id": "v-8c36bd3455ae3aa613c7",
     "text": "hi… hi.",
     "role": "child",
-    "spokenText": "i. i."
+    "spokenText": "[[i]]. [[i]]."
   },
   {
     "id": "v-8c55993da7c7c3b47dcd",
     "text": "Pas cette syllabe. Écoute le début : « pil ».",
     "role": "child",
-    "spokenText": "Pas cette syllabe. Écoute le début : pil."
+    "spokenText": "Pas cette syllabe. Écoute le début : [[pi]]."
   },
   {
     "id": "v-8c5ba891a6c060b62ac6",
@@ -9916,7 +9971,8 @@
   {
     "id": "v-8cbe4118ad364e793b1b",
     "text": "Oui. ba, nane. deux syllabes.",
-    "role": "child"
+    "role": "child",
+    "spokenText": "Oui. [[ba]]. [[nan]]. deux syllabes."
   },
   {
     "id": "v-8cd84d6eac5904e8250c",
@@ -9927,18 +9983,12 @@
     "id": "v-8cdd0c71bf36ff6526db",
     "text": "mai… mai.",
     "role": "child",
-    "spokenText": "mai. mai."
+    "spokenText": "[[mɛ]]. [[mɛ]]."
   },
   {
     "id": "v-8ce9f7cd9a8cf4135962",
     "text": "Oui ! rat est un animal.",
     "role": "child"
-  },
-  {
-    "id": "v-8cebe58b5b6767ca03f2",
-    "text": "nane",
-    "role": "child",
-    "spokenText": "nane"
   },
   {
     "id": "v-8d0f833013f980a92a82",
@@ -9979,7 +10029,8 @@
   {
     "id": "v-8d6aacc6cd2ae191f2cc",
     "text": "On découpe le mot : coc, ci, nelle.",
-    "role": "child"
+    "role": "child",
+    "spokenText": "On découpe le mot : [[kɔk]]. [[si]]. [[nɛl]]."
   },
   {
     "id": "v-8d71061ca065b28c7d3f",
@@ -10000,19 +10051,19 @@
     "id": "v-8d79f288d52bc9c39129",
     "text": "mou… mou.",
     "role": "child",
-    "spokenText": "mou. mou."
+    "spokenText": "[[mu]]. [[mu]]."
   },
   {
     "id": "v-8d7b1c05331557ccc942",
     "text": "lu… lu.",
     "role": "child",
-    "spokenText": "lue. lue."
+    "spokenText": "[[ly]]. [[ly]]."
   },
   {
     "id": "v-8d83220ddbf7bb15b254",
     "text": "Pompon montre la syllabe « teau ».",
     "role": "child",
-    "spokenText": "Pompon montre la syllabe teau."
+    "spokenText": "Pompon montre la syllabe [[to]]."
   },
   {
     "id": "v-8d93ee528c6334ac5b77",
@@ -10035,6 +10086,12 @@
     "role": "child"
   },
   {
+    "id": "v-8e00aceca001ea450722",
+    "text": "ther",
+    "role": "syllable",
+    "spokenText": "[[tɛʁ]]"
+  },
+  {
     "id": "v-8e0336f8401b0043a9d7",
     "text": "Trouvé !",
     "role": "child"
@@ -10053,7 +10110,7 @@
     "id": "v-8e39ff6aa4cdece31e8e",
     "text": "Écoute : « coc ». Trouve toutes les images dont le mot commence par « coc ».",
     "role": "child",
-    "spokenText": "Écoute : coc. Trouve toutes les images dont le mot commence par coc."
+    "spokenText": "Écoute : [[kɔk]]. Trouve toutes les images dont le mot commence par [[kɔk]]."
   },
   {
     "id": "v-8e633b000f8b6bde1399",
@@ -10069,7 +10126,7 @@
     "id": "v-8e6806eb3886be78269f",
     "text": "Écoute : « ca ». Trouve toutes les images dont le mot commence par « ca ».",
     "role": "child",
-    "spokenText": "Écoute : cas. Trouve toutes les images dont le mot commence par cas."
+    "spokenText": "Écoute : [[ka]]. Trouve toutes les images dont le mot commence par [[ka]]."
   },
   {
     "id": "v-8e84d9986c8be47d59be",
@@ -10132,6 +10189,12 @@
     "role": "child"
   },
   {
+    "id": "v-8f4a42131bcfaa647e39",
+    "text": "bis",
+    "role": "syllable",
+    "spokenText": "[[bis]]"
+  },
+  {
     "id": "v-8f4f109964cfd99c219b",
     "text": "Écoute le son « a » comme dans « chat ». Quel mot contient aussi ce son ?",
     "role": "child"
@@ -10145,7 +10208,7 @@
     "id": "v-8f5ffe3fe4ec7c5d1cc3",
     "text": "Écoute : « cho ». Touche l’image dont le mot commence par « cho ».",
     "role": "child",
-    "spokenText": "Écoute : cho. Touche l’image dont le mot commence par cho."
+    "spokenText": "Écoute : [[ʃɔ]]. Touche l’image dont le mot commence par [[ʃɔ]]."
   },
   {
     "id": "v-8f836da0cf702472931d",
@@ -10168,12 +10231,6 @@
     "role": "child"
   },
   {
-    "id": "v-8fa36caa3011cdc96b26",
-    "text": "gâ",
-    "role": "child",
-    "spokenText": "gâ"
-  },
-  {
     "id": "v-8fced74494043267d350",
     "text": "Trouve note de musique.",
     "role": "child"
@@ -10187,7 +10244,7 @@
     "id": "v-901bef1e80e2ad18fab0",
     "text": "ther… ther.",
     "role": "child",
-    "spokenText": "ther. ther."
+    "spokenText": "[[tɛʁ]]. [[tɛʁ]]."
   },
   {
     "id": "v-90231fcd145f9c9b057b",
@@ -10200,6 +10257,12 @@
     "role": "child"
   },
   {
+    "id": "v-9030b7f88f0c04d67dad",
+    "text": "vé",
+    "role": "syllable",
+    "spokenText": "[[ve]]"
+  },
+  {
     "id": "v-903d1855a42cf3978429",
     "text": "38",
     "role": "child"
@@ -10208,7 +10271,7 @@
     "id": "v-903e4c922442d60e6cb4",
     "text": "fu… fu.",
     "role": "child",
-    "spokenText": "fut. fut."
+    "spokenText": "[[fy]]. [[fy]]."
   },
   {
     "id": "v-904e6d15cacd47876cca",
@@ -10243,7 +10306,8 @@
   {
     "id": "v-910900d273570cb70538",
     "text": "On découpe le mot : cho, co, lat.",
-    "role": "child"
+    "role": "child",
+    "spokenText": "On découpe le mot : [[ʃɔ]]. [[kɔ]]. [[la]]."
   },
   {
     "id": "v-9114773d04f4942673cc",
@@ -10274,7 +10338,7 @@
     "id": "v-91719bc204ec69c88e9a",
     "text": "Pompon montre la syllabe « bon ».",
     "role": "child",
-    "spokenText": "Pompon montre la syllabe bon."
+    "spokenText": "Pompon montre la syllabe [[bɔ̃]]."
   },
   {
     "id": "v-918d695c138d2639b476",
@@ -10287,15 +10351,15 @@
     "role": "child"
   },
   {
-    "id": "v-91a36512255f9a0f2fd9",
-    "text": "Écoute : « zè ». Touche l’image dont le mot commence par « zè ».",
-    "role": "child",
-    "spokenText": "Écoute : zè. Touche l’image dont le mot commence par zè."
-  },
-  {
     "id": "v-91a42cecf354b4938a0a",
     "text": "6 ballons",
     "role": "child"
+  },
+  {
+    "id": "v-91cab5bce36d4002663d",
+    "text": "mé",
+    "role": "syllable",
+    "spokenText": "[[me]]"
   },
   {
     "id": "v-91cad6a25e3d212d4e23",
@@ -10364,12 +10428,6 @@
     "role": "child"
   },
   {
-    "id": "v-92afb5cf7d533906dd7e",
-    "text": "é",
-    "role": "child",
-    "spokenText": "é"
-  },
-  {
     "id": "v-92b0eee13a2aa5d6efa0",
     "text": "Carte 8 face cachée",
     "role": "child"
@@ -10408,7 +10466,7 @@
     "id": "v-93601a822f8b70533179",
     "text": "mé… mé.",
     "role": "child",
-    "spokenText": "mes. mes."
+    "spokenText": "[[me]]. [[me]]."
   },
   {
     "id": "v-93634e07ccda3bfe4184",
@@ -10473,7 +10531,8 @@
   {
     "id": "v-9439f27040d53a8c788d",
     "text": "On découpe le mot : hi, po, po, tame.",
-    "role": "child"
+    "role": "child",
+    "spokenText": "On découpe le mot : [[i]]. [[pɔ]]. [[pɔ]]. [[tam]]."
   },
   {
     "id": "v-944c1ac8f97768b28bfa",
@@ -10499,7 +10558,7 @@
     "id": "v-94916d3fffa062ee02d6",
     "text": "Écoute : « co ». Touche l’image dont le mot commence par « co ».",
     "role": "child",
-    "spokenText": "Écoute : co. Touche l’image dont le mot commence par co."
+    "spokenText": "Écoute : [[kɔ]]. Touche l’image dont le mot commence par [[kɔ]]."
   },
   {
     "id": "v-94a4adf72aba242d8c19",
@@ -10507,10 +10566,16 @@
     "role": "child"
   },
   {
+    "id": "v-94a5546be8f98aed02b1",
+    "text": "an",
+    "role": "syllable",
+    "spokenText": "[[ɑ̃]]"
+  },
+  {
     "id": "v-94bbb635b8d93b804bc0",
     "text": "Écoute : « hé ». Trouve toutes les images dont le mot commence par « hé ».",
     "role": "child",
-    "spokenText": "Écoute : hé. Trouve toutes les images dont le mot commence par hé."
+    "spokenText": "Écoute : [[e]]. Trouve toutes les images dont le mot commence par [[e]]."
   },
   {
     "id": "v-94d65ffbd26b73ea7bfd",
@@ -10526,6 +10591,12 @@
     "id": "v-950ccd1cc212f3ad4e8f",
     "text": "Oui ! « Prendre ses jambes à son cou » veut dire : S’enfuir en courant très vite.",
     "role": "child"
+  },
+  {
+    "id": "v-950efd046d876afb500c",
+    "text": "sion",
+    "role": "syllable",
+    "spokenText": "[[zjɔ̃]]"
   },
   {
     "id": "v-951c933ace5768075330",
@@ -10561,7 +10632,7 @@
     "id": "v-955fd333ad4c57416479",
     "text": "Écoute : « fu ». Trouve toutes les images dont le mot commence par « fu ».",
     "role": "child",
-    "spokenText": "Écoute : fut. Trouve toutes les images dont le mot commence par fut."
+    "spokenText": "Écoute : [[fy]]. Trouve toutes les images dont le mot commence par [[fy]]."
   },
   {
     "id": "v-956b443ef0a1dd21e010",
@@ -10615,6 +10686,12 @@
     "role": "child"
   },
   {
+    "id": "v-95d0ba7cf84d9aeba2f7",
+    "text": "vi",
+    "role": "syllable",
+    "spokenText": "[[vi]]"
+  },
+  {
     "id": "v-95e101601e5f7751834f",
     "text": "Trace la lettre M avec ton doigt.",
     "role": "child"
@@ -10661,12 +10738,6 @@
     "role": "child"
   },
   {
-    "id": "v-9646920fbaa1b9d4ce94",
-    "text": "mai",
-    "role": "child",
-    "spokenText": "mai"
-  },
-  {
     "id": "v-9649ff1bdccab655fa22",
     "text": "31 h",
     "role": "child"
@@ -10695,7 +10766,7 @@
     "id": "v-969b977d104232b32758",
     "text": "Écoute : « sou ». Touche l’image dont le mot commence par « sou ».",
     "role": "child",
-    "spokenText": "Écoute : sou. Touche l’image dont le mot commence par sou."
+    "spokenText": "Écoute : [[su]]. Touche l’image dont le mot commence par [[su]]."
   },
   {
     "id": "v-96c9b4660a938fb61727",
@@ -10752,7 +10823,7 @@
     "id": "v-975e32bd3490c22a3473",
     "text": "Pompon montre la syllabe « nelle ».",
     "role": "child",
-    "spokenText": "Pompon montre la syllabe nelle."
+    "spokenText": "Pompon montre la syllabe [[nɛl]]."
   },
   {
     "id": "v-9769e13db1bee753c218",
@@ -10835,12 +10906,6 @@
     "role": "child"
   },
   {
-    "id": "v-9847cb873cae3bc922e7",
-    "text": "me",
-    "role": "child",
-    "spokenText": "me"
-  },
-  {
     "id": "v-9856d122c0206d44c261",
     "text": "Oui, c’est bien la couleur jaune !",
     "role": "child"
@@ -10865,7 +10930,7 @@
     "id": "v-988b409c8822e8fc17bf",
     "text": "Écoute : « cra ». Trouve toutes les images dont le mot commence par « cra ».",
     "role": "child",
-    "spokenText": "Écoute : cra. Trouve toutes les images dont le mot commence par cra."
+    "spokenText": "Écoute : [[kʁɛ]]. Trouve toutes les images dont le mot commence par [[kʁɛ]]."
   },
   {
     "id": "v-989f8a475b286d366d9b",
@@ -10891,7 +10956,7 @@
     "id": "v-98f07287ffa9ede6ca7f",
     "text": "gi… gi.",
     "role": "child",
-    "spokenText": "gît. gît."
+    "spokenText": "[[ʒi]]. [[ʒi]]."
   },
   {
     "id": "v-98fd5bb93ac37cd5468f",
@@ -10906,7 +10971,8 @@
   {
     "id": "v-99330f6482809a9924bc",
     "text": "Oui. an, ni, ver, saire. quatre syllabes.",
-    "role": "child"
+    "role": "child",
+    "spokenText": "Oui. [[ɑ̃]]. [[ni]]. [[vɛʁ]]. [[sɛʁ]]. quatre syllabes."
   },
   {
     "id": "v-9950fe652118c30d399a",
@@ -10979,11 +11045,6 @@
     "role": "child"
   },
   {
-    "id": "v-9b53e42c6f4e9bd07a3c",
-    "text": "Réécouter « zè »",
-    "role": "child"
-  },
-  {
     "id": "v-9b77225726d9c8216645",
     "text": "camion. Un grand véhicule qui transporte des choses. Si ce mot est nouveau pour toi, tu peux demander à un adulte de t’en parler.",
     "role": "adult"
@@ -10991,7 +11052,8 @@
   {
     "id": "v-9ba97fe2bdbb4b9e2bf6",
     "text": "On découpe le mot : gâ, teau.",
-    "role": "child"
+    "role": "child",
+    "spokenText": "On découpe le mot : [[ga]]. [[to]]."
   },
   {
     "id": "v-9bad66fbc7cd104e7992",
@@ -11009,15 +11071,15 @@
     "role": "child"
   },
   {
+    "id": "v-9bf3b795e5acaf4f7f24",
+    "text": "cho",
+    "role": "syllable",
+    "spokenText": "[[ʃɔ]]"
+  },
+  {
     "id": "v-9c06376087673868024e",
     "text": "Écoute bien : « girafe ». Touche l’image de girafe.",
     "role": "child"
-  },
-  {
-    "id": "v-9c0c3e38927593692921",
-    "text": "sée",
-    "role": "child",
-    "spokenText": "sée"
   },
   {
     "id": "v-9c0eb509bb4f51d60fb4",
@@ -11028,7 +11090,7 @@
     "id": "v-9c23d97639e2406fdc16",
     "text": "Écoute : « pan ». Trouve toutes les images dont le mot commence par « pan ».",
     "role": "child",
-    "spokenText": "Écoute : pan. Trouve toutes les images dont le mot commence par pan."
+    "spokenText": "Écoute : [[pɑ̃]]. Trouve toutes les images dont le mot commence par [[pɑ̃]]."
   },
   {
     "id": "v-9c27aa55873b97131d71",
@@ -11054,6 +11116,12 @@
     "id": "v-9c7cd86834674ec2ba35",
     "text": "Écoute le son « ou » comme dans « loup ». Quel mot contient aussi ce son ?",
     "role": "child"
+  },
+  {
+    "id": "v-9c8029ee97e7ab5881f2",
+    "text": "pia… pia.",
+    "role": "child",
+    "spokenText": "[[pja]]. [[pja]]."
   },
   {
     "id": "v-9c955061a453dfbdbde4",
@@ -11095,7 +11163,7 @@
     "id": "v-9d03a8036a08f4b37d6c",
     "text": "Écoute : « car ». Trouve toutes les images dont le mot commence par « car ».",
     "role": "child",
-    "spokenText": "Écoute : car. Trouve toutes les images dont le mot commence par car."
+    "spokenText": "Écoute : [[kaʁ]]. Trouve toutes les images dont le mot commence par [[kaʁ]]."
   },
   {
     "id": "v-9d13f793e75359418850",
@@ -11131,13 +11199,13 @@
     "id": "v-9d954128e151f75ce11e",
     "text": "me… me.",
     "role": "child",
-    "spokenText": "me. me."
+    "spokenText": "[[mə]]. [[mə]]."
   },
   {
     "id": "v-9dd6707afca7d8c676c3",
     "text": "Pompon montre la syllabe « pin ».",
     "role": "child",
-    "spokenText": "Pompon montre la syllabe pin."
+    "spokenText": "Pompon montre la syllabe [[pɛ̃]]."
   },
   {
     "id": "v-9df8dc8428a4adc20538",
@@ -11153,7 +11221,7 @@
     "id": "v-9e0189c2488846d563eb",
     "text": "Pas cette syllabe. Écoute le début : « so ».",
     "role": "child",
-    "spokenText": "Pas cette syllabe. Écoute le début : seau."
+    "spokenText": "Pas cette syllabe. Écoute le début : [[sɔ]]."
   },
   {
     "id": "v-9e0402dee44f12357f93",
@@ -11164,7 +11232,7 @@
     "id": "v-9e08a06c71061056ccbf",
     "text": "Écoute : « gâ ». Touche l’image dont le mot commence par « gâ ».",
     "role": "child",
-    "spokenText": "Écoute : gâ. Touche l’image dont le mot commence par gâ."
+    "spokenText": "Écoute : [[ga]]. Touche l’image dont le mot commence par [[ga]]."
   },
   {
     "id": "v-9e4894635f5c97700d49",
@@ -11197,12 +11265,6 @@
     "role": "child"
   },
   {
-    "id": "v-9ef4be29247008993ea8",
-    "text": "four",
-    "role": "child",
-    "spokenText": "four"
-  },
-  {
     "id": "v-9f1dce41ab5171d7ae4a",
     "text": "Oui ! orage est un élément de la nature.",
     "role": "child"
@@ -11228,9 +11290,21 @@
     "role": "child"
   },
   {
+    "id": "v-9f2cd2c773ded4df9dc0",
+    "text": "ca",
+    "role": "syllable",
+    "spokenText": "[[ka]]"
+  },
+  {
     "id": "v-9f3227fb6537480a8e6a",
     "text": "La lettre j",
     "role": "child"
+  },
+  {
+    "id": "v-9f5d81cfe91908060cbd",
+    "text": "to",
+    "role": "syllable",
+    "spokenText": "[[tɔ]]"
   },
   {
     "id": "v-9f6b4bd7bc64c832da43",
@@ -11241,6 +11315,12 @@
     "id": "v-9f919e76a709f9e5e00a",
     "text": "Combien y a-t-il de poissons ?",
     "role": "child"
+  },
+  {
+    "id": "v-9f9f6ec879494792569c",
+    "text": "hé",
+    "role": "syllable",
+    "spokenText": "[[e]]"
   },
   {
     "id": "v-9fbb9e3834fb8efb5726",
@@ -11308,6 +11388,12 @@
     "role": "child"
   },
   {
+    "id": "v-a0ad42f83712b05bdc4c",
+    "text": "tame",
+    "role": "syllable",
+    "spokenText": "[[tam]]"
+  },
+  {
     "id": "v-a0afe7bcf552843fca2d",
     "text": "Pompon montre sapin.",
     "role": "child"
@@ -11351,7 +11437,7 @@
     "id": "v-a0f17f19613890a9b379",
     "text": "Pas cette syllabe. Écoute le début : « nane ».",
     "role": "child",
-    "spokenText": "Pas cette syllabe. Écoute le début : nane."
+    "spokenText": "Pas cette syllabe. Écoute le début : [[nan]]."
   },
   {
     "id": "v-a108071b4a9077690b93",
@@ -11362,7 +11448,7 @@
     "id": "v-a141913cd0ad02f3d559",
     "text": "mon… mon.",
     "role": "child",
-    "spokenText": "mon. mon."
+    "spokenText": "[[mɔ̃]]. [[mɔ̃]]."
   },
   {
     "id": "v-a1441dedb2ab10ef3e61",
@@ -11378,12 +11464,6 @@
     "id": "v-a153b64098a9c6a3008f",
     "text": "Écoute bien : « poisson ». Touche l’image de poisson.",
     "role": "child"
-  },
-  {
-    "id": "v-a167cfbab7c6277d4642",
-    "text": "cham",
-    "role": "child",
-    "spokenText": "champ"
   },
   {
     "id": "v-a17abaf780cab49a8d1c",
@@ -11434,7 +11514,7 @@
     "id": "v-a23643b20b4ca8b14b47",
     "text": "Écoute : « bis ». Touche l’image dont le mot commence par « bis ».",
     "role": "child",
-    "spokenText": "Écoute : bisse. Touche l’image dont le mot commence par bisse."
+    "spokenText": "Écoute : [[bis]]. Touche l’image dont le mot commence par [[bis]]."
   },
   {
     "id": "v-a23b585c4f84de138c69",
@@ -11507,12 +11587,6 @@
     "role": "child"
   },
   {
-    "id": "v-a2d9a98cbcfcf125a030",
-    "text": "cha",
-    "role": "child",
-    "spokenText": "chat"
-  },
-  {
     "id": "v-a2e8dc65c1ebb248a673",
     "text": "h",
     "role": "child"
@@ -11580,13 +11654,14 @@
   {
     "id": "v-a3c85e2a89d419723aca",
     "text": "Oui. hi, po, po, tame. quatre syllabes.",
-    "role": "child"
+    "role": "child",
+    "spokenText": "Oui. [[i]]. [[pɔ]]. [[pɔ]]. [[tam]]. quatre syllabes."
   },
   {
     "id": "v-a4197b27812b174a32de",
     "text": "Pas cette syllabe. Écoute le début : « net ».",
     "role": "child",
-    "spokenText": "Pas cette syllabe. Écoute le début : net."
+    "spokenText": "Pas cette syllabe. Écoute le début : [[nɛ]]."
   },
   {
     "id": "v-a41bdc25c0981b6eaaca",
@@ -11597,7 +11672,7 @@
     "id": "v-a41c554a5179a8e4434d",
     "text": "Écoute : « tou ». Trouve toutes les images dont le mot commence par « tou ».",
     "role": "child",
-    "spokenText": "Écoute : tout. Trouve toutes les images dont le mot commence par tout."
+    "spokenText": "Écoute : [[tu]]. Trouve toutes les images dont le mot commence par [[tu]]."
   },
   {
     "id": "v-a41d87c704a9edea4c0b",
@@ -11640,12 +11715,6 @@
     "role": "child"
   },
   {
-    "id": "v-a485f4da5d32ebd46070",
-    "text": "hi",
-    "role": "child",
-    "spokenText": "i"
-  },
-  {
     "id": "v-a4ab6f5f39d8f3ee7021",
     "text": "Oui ! éléphant est un animal.",
     "role": "child"
@@ -11654,6 +11723,12 @@
     "id": "v-a4b7bcc524d481149867",
     "text": "brique",
     "role": "child"
+  },
+  {
+    "id": "v-a4e1a53d348d37e3e474",
+    "text": "pu… pu.",
+    "role": "child",
+    "spokenText": "[[pœ]]. [[pœ]]."
   },
   {
     "id": "v-a4e3678cda556d23f69f",
@@ -11720,7 +11795,7 @@
     "id": "v-a570456e7484337d25fe",
     "text": "pa… pa.",
     "role": "child",
-    "spokenText": "pas. pas."
+    "spokenText": "[[pa]]. [[pa]]."
   },
   {
     "id": "v-a590a76afdb1f9308e81",
@@ -11741,7 +11816,7 @@
     "id": "v-a5fbf7ffd0a420446bb8",
     "text": "Écoute : « gi ». Trouve toutes les images dont le mot commence par « gi ».",
     "role": "child",
-    "spokenText": "Écoute : gît. Trouve toutes les images dont le mot commence par gît."
+    "spokenText": "Écoute : [[ʒi]]. Trouve toutes les images dont le mot commence par [[ʒi]]."
   },
   {
     "id": "v-a61191f63966400c0115",
@@ -11757,7 +11832,7 @@
     "id": "v-a630a84b303de90ff215",
     "text": "Écoute : « so ». Touche l’image dont le mot commence par « so ».",
     "role": "child",
-    "spokenText": "Écoute : seau. Touche l’image dont le mot commence par seau."
+    "spokenText": "Écoute : [[sɔ]]. Touche l’image dont le mot commence par [[sɔ]]."
   },
   {
     "id": "v-a638f9c7e58bfdc35777",
@@ -11788,7 +11863,7 @@
     "id": "v-a69f1a28433ba98781d9",
     "text": "Pompon montre la syllabe « mo ».",
     "role": "child",
-    "spokenText": "Pompon montre la syllabe mot."
+    "spokenText": "Pompon montre la syllabe [[mɔ]]."
   },
   {
     "id": "v-a6d472ed947196cdaf09",
@@ -11899,7 +11974,7 @@
     "id": "v-a81e34b45329ada5fdfb",
     "text": "Écoute : « es ». Trouve toutes les images dont le mot commence par « es ».",
     "role": "child",
-    "spokenText": "Écoute : esse. Trouve toutes les images dont le mot commence par esse."
+    "spokenText": "Écoute : [[ɛs]]. Trouve toutes les images dont le mot commence par [[ɛs]]."
   },
   {
     "id": "v-a83078b6cbb2c662ad5f",
@@ -11910,7 +11985,7 @@
     "id": "v-a85428bb7d008576e8cc",
     "text": "Pas cette syllabe. Écoute le début : « pa ».",
     "role": "child",
-    "spokenText": "Pas cette syllabe. Écoute le début : pas."
+    "spokenText": "Pas cette syllabe. Écoute le début : [[pa]]."
   },
   {
     "id": "v-a86a7ac2cbed08390a70",
@@ -11966,7 +12041,7 @@
     "id": "v-a9b99bf025a40aab222c",
     "text": "Écoute : « cha ». Trouve toutes les images dont le mot commence par « cha ».",
     "role": "child",
-    "spokenText": "Écoute : chat. Trouve toutes les images dont le mot commence par chat."
+    "spokenText": "Écoute : [[ʃa]]. Trouve toutes les images dont le mot commence par [[ʃa]]."
   },
   {
     "id": "v-a9decbb2c5b04dec7df2",
@@ -12009,9 +12084,21 @@
     "role": "child"
   },
   {
+    "id": "v-aa1791abdc5eed40df7f",
+    "text": "leil",
+    "role": "syllable",
+    "spokenText": "[[lɛj]]"
+  },
+  {
     "id": "v-aa3e0cf29010e43f45b5",
     "text": "Le nombre 15",
     "role": "child"
+  },
+  {
+    "id": "v-aa40e725231126607f2a",
+    "text": "sa",
+    "role": "syllable",
+    "spokenText": "[[sa]]"
   },
   {
     "id": "v-aa820ac4d00c6a492f39",
@@ -12042,7 +12129,7 @@
     "id": "v-ab03fedcc716304287a0",
     "text": "Écoute : « pan ». Touche l’image dont le mot commence par « pan ».",
     "role": "child",
-    "spokenText": "Écoute : pan. Touche l’image dont le mot commence par pan."
+    "spokenText": "Écoute : [[pɑ̃]]. Touche l’image dont le mot commence par [[pɑ̃]]."
   },
   {
     "id": "v-ab09acb86ac7a0d2918a",
@@ -12193,7 +12280,7 @@
     "id": "v-ad42c69793257a1cb6b3",
     "text": "Écoute : « cou ». Touche l’image dont le mot commence par « cou ».",
     "role": "child",
-    "spokenText": "Écoute : cou. Touche l’image dont le mot commence par cou."
+    "spokenText": "Écoute : [[ku]]. Touche l’image dont le mot commence par [[ku]]."
   },
   {
     "id": "v-ad73ce4c03321e51a99e",
@@ -12224,7 +12311,7 @@
     "id": "v-ad98764fc46d258846e4",
     "text": "Pompon montre la syllabe « net ».",
     "role": "child",
-    "spokenText": "Pompon montre la syllabe net."
+    "spokenText": "Pompon montre la syllabe [[nɛ]]."
   },
   {
     "id": "v-ada585c1517aa35d8abc",
@@ -12255,6 +12342,12 @@
     "id": "v-adc5d0c376306487efc4",
     "text": "5 poussins",
     "role": "child"
+  },
+  {
+    "id": "v-addd55425f4c7a458fb8",
+    "text": "phant",
+    "role": "syllable",
+    "spokenText": "[[fɑ̃]]"
   },
   {
     "id": "v-ade6232a214b663fcb3c",
@@ -12330,7 +12423,7 @@
     "id": "v-aee1de4e6b201faa7ca2",
     "text": "Écoute : « mon ». Trouve toutes les images dont le mot commence par « mon ».",
     "role": "child",
-    "spokenText": "Écoute : mon. Trouve toutes les images dont le mot commence par mon."
+    "spokenText": "Écoute : [[mɔ̃]]. Trouve toutes les images dont le mot commence par [[mɔ̃]]."
   },
   {
     "id": "v-aef0415dbf7ce8effa01",
@@ -12458,15 +12551,15 @@
     "role": "child"
   },
   {
+    "id": "v-b0b82c0bc82591267987",
+    "text": "bon",
+    "role": "syllable",
+    "spokenText": "[[bɔ̃]]"
+  },
+  {
     "id": "v-b0c00444779fe174aab2",
     "text": "3 fraises",
     "role": "child"
-  },
-  {
-    "id": "v-b0d3a3f9d797130c92fc",
-    "text": "tam",
-    "role": "child",
-    "spokenText": "tam"
   },
   {
     "id": "v-b0d7a7e5004de0b43b9c",
@@ -12507,7 +12600,7 @@
     "id": "v-b14ea08477860f3ba0b2",
     "text": "Pas cette syllabe. Écoute le début : « es ».",
     "role": "child",
-    "spokenText": "Pas cette syllabe. Écoute le début : esse."
+    "spokenText": "Pas cette syllabe. Écoute le début : [[ɛs]]."
   },
   {
     "id": "v-b14fd9fc25733bab8787",
@@ -12565,22 +12658,16 @@
     "role": "child"
   },
   {
-    "id": "v-b208fb4db5a4ed18ad2c",
-    "text": "zè… zè.",
-    "role": "child",
-    "spokenText": "zè. zè."
-  },
-  {
     "id": "v-b213613e9d1fee8aa03b",
     "text": "Écoute : « poi ». Trouve toutes les images dont le mot commence par « poi ».",
     "role": "child",
-    "spokenText": "Écoute : pois. Trouve toutes les images dont le mot commence par pois."
+    "spokenText": "Écoute : [[pwa]]. Trouve toutes les images dont le mot commence par [[pwa]]."
   },
   {
     "id": "v-b220856c74633e5330ce",
     "text": "Écoute : « é ». Touche l’image dont le mot commence par « é ».",
     "role": "child",
-    "spokenText": "Écoute : é. Touche l’image dont le mot commence par é."
+    "spokenText": "Écoute : [[e]]. Touche l’image dont le mot commence par [[e]]."
   },
   {
     "id": "v-b22a4fc812a32f599cbf",
@@ -12616,7 +12703,7 @@
     "id": "v-b2821416ec9c702dbfb4",
     "text": "Pas cette syllabe. Écoute le début : « sou ».",
     "role": "child",
-    "spokenText": "Pas cette syllabe. Écoute le début : sou."
+    "spokenText": "Pas cette syllabe. Écoute le début : [[su]]."
   },
   {
     "id": "v-b2832cbd87712967ab65",
@@ -12632,7 +12719,7 @@
     "id": "v-b2a561a750db0fb9c1ea",
     "text": "Écoute : « mo ». Trouve toutes les images dont le mot commence par « mo ».",
     "role": "child",
-    "spokenText": "Écoute : mot. Trouve toutes les images dont le mot commence par mot."
+    "spokenText": "Écoute : [[mɔ]]. Trouve toutes les images dont le mot commence par [[mɔ]]."
   },
   {
     "id": "v-b2b716bb5eb99cd57ce6",
@@ -12648,7 +12735,7 @@
     "id": "v-b2c92615ea21d29b01f3",
     "text": "Écoute : « four ». Touche l’image dont le mot commence par « four ».",
     "role": "child",
-    "spokenText": "Écoute : four. Touche l’image dont le mot commence par four."
+    "spokenText": "Écoute : [[fuʁ]]. Touche l’image dont le mot commence par [[fuʁ]]."
   },
   {
     "id": "v-b2d53cb43b0177428093",
@@ -12711,6 +12798,12 @@
     "role": "child"
   },
   {
+    "id": "v-b369d72e3a2a229ca194",
+    "text": "cham",
+    "role": "syllable",
+    "spokenText": "[[ʃɑ̃]]"
+  },
+  {
     "id": "v-b36f6e258b6679a4edc0",
     "text": "Trouve les deux brosse à dents.",
     "role": "child"
@@ -12760,13 +12853,13 @@
     "id": "v-b456c3014686f139ed51",
     "text": "Écoute : « bo ». Trouve toutes les images dont le mot commence par « bo ».",
     "role": "child",
-    "spokenText": "Écoute : beau. Trouve toutes les images dont le mot commence par beau."
+    "spokenText": "Écoute : [[bɔ]]. Trouve toutes les images dont le mot commence par [[bɔ]]."
   },
   {
     "id": "v-b45f8a4272a5768819b4",
     "text": "Écoute : « mo ». Touche l’image dont le mot commence par « mo ».",
     "role": "child",
-    "spokenText": "Écoute : mot. Touche l’image dont le mot commence par mot."
+    "spokenText": "Écoute : [[mɔ]]. Touche l’image dont le mot commence par [[mɔ]]."
   },
   {
     "id": "v-b474b36162000e737edd",
@@ -12828,7 +12921,7 @@
     "id": "v-b50490a000b5c1e57288",
     "text": "Pas cette syllabe. Écoute le début : « rotte ».",
     "role": "child",
-    "spokenText": "Pas cette syllabe. Écoute le début : rotte."
+    "spokenText": "Pas cette syllabe. Écoute le début : [[ʁɔt]]."
   },
   {
     "id": "v-b520ba67cebe8a8fa383",
@@ -12846,6 +12939,12 @@
     "role": "child"
   },
   {
+    "id": "v-b569ec05188796aa54fc",
+    "text": "na",
+    "role": "syllable",
+    "spokenText": "[[na]]"
+  },
+  {
     "id": "v-b571ea3eb04c074cf4b9",
     "text": "t",
     "role": "child"
@@ -12854,7 +12953,7 @@
     "id": "v-b57c8c8dbf3fe299987b",
     "text": "Pompon montre la syllabe « pil ».",
     "role": "child",
-    "spokenText": "Pompon montre la syllabe pil."
+    "spokenText": "Pompon montre la syllabe [[pi]]."
   },
   {
     "id": "v-b5843b1d095872691986",
@@ -12926,12 +13025,13 @@
     "id": "v-b6c90bf1b1f7ee8b7a9a",
     "text": "Écoute : « poi ». Touche l’image dont le mot commence par « poi ».",
     "role": "child",
-    "spokenText": "Écoute : pois. Touche l’image dont le mot commence par pois."
+    "spokenText": "Écoute : [[pwa]]. Touche l’image dont le mot commence par [[pwa]]."
   },
   {
     "id": "v-b6ca7e55223db047fc1d",
     "text": "On découpe le mot : so, leil.",
-    "role": "child"
+    "role": "child",
+    "spokenText": "On découpe le mot : [[sɔ]]. [[lɛj]]."
   },
   {
     "id": "v-b6d2e6b03b3f4e16c002",
@@ -12972,7 +13072,7 @@
     "id": "v-b75e97144a6a72498eae",
     "text": "Pompon montre la syllabe « ba ».",
     "role": "child",
-    "spokenText": "Pompon montre la syllabe bah."
+    "spokenText": "Pompon montre la syllabe [[ba]]."
   },
   {
     "id": "v-b76c028ae0016f589288",
@@ -12989,12 +13089,6 @@
     "id": "v-b7b5ce5a86eecfac2a22",
     "text": "Pompon montre bonnet.",
     "role": "child"
-  },
-  {
-    "id": "v-b7f048f10bd6e9295d96",
-    "text": "or",
-    "role": "child",
-    "spokenText": "or"
   },
   {
     "id": "v-b7fba95e5bb16b22883b",
@@ -13025,7 +13119,7 @@
     "id": "v-b8285561fa981224c58e",
     "text": "Pompon montre la syllabe « coc ».",
     "role": "child",
-    "spokenText": "Pompon montre la syllabe coc."
+    "spokenText": "Pompon montre la syllabe [[kɔk]]."
   },
   {
     "id": "v-b83322022487c7e77e38",
@@ -13066,7 +13160,7 @@
     "id": "v-b8971b36f7b41047e44e",
     "text": "mo… mo.",
     "role": "child",
-    "spokenText": "mot. mot."
+    "spokenText": "[[mɔ]]. [[mɔ]]."
   },
   {
     "id": "v-b8a2bece13229b743c48",
@@ -13087,12 +13181,6 @@
     "id": "v-b8e7ee6e309c3df4cc9e",
     "text": "Pompon montre bonbon.",
     "role": "child"
-  },
-  {
-    "id": "v-b8f36e2dec27dfe519c6",
-    "text": "son",
-    "role": "child",
-    "spokenText": "son"
   },
   {
     "id": "v-b90bcda231f88e104192",
@@ -13123,7 +13211,7 @@
     "id": "v-b9419f136719b23992c3",
     "text": "Écoute : « o ». Trouve toutes les images dont le mot commence par « o ».",
     "role": "child",
-    "spokenText": "Écoute : eau. Trouve toutes les images dont le mot commence par eau."
+    "spokenText": "Écoute : [[ɔ]]. Trouve toutes les images dont le mot commence par [[ɔ]]."
   },
   {
     "id": "v-b94b28f183e703b3fd3e",
@@ -13139,7 +13227,7 @@
     "id": "v-b9888aad1229bcfdecad",
     "text": "Écoute : « bro ». Touche l’image dont le mot commence par « bro ».",
     "role": "child",
-    "spokenText": "Écoute : bro. Touche l’image dont le mot commence par bro."
+    "spokenText": "Écoute : [[bʁɔ]]. Touche l’image dont le mot commence par [[bʁɔ]]."
   },
   {
     "id": "v-b99e69bee36406e7b0c4",
@@ -13147,9 +13235,21 @@
     "role": "child"
   },
   {
+    "id": "v-b9db4f35913cddd13ad5",
+    "text": "mi",
+    "role": "syllable",
+    "spokenText": "[[mi]]"
+  },
+  {
     "id": "v-ba03251efd1af3f19b20",
     "text": "Écoute bien : « trottinette ». Touche l’image de trottinette.",
     "role": "child"
+  },
+  {
+    "id": "v-ba79103938b9f5b1406c",
+    "text": "rite",
+    "role": "syllable",
+    "spokenText": "[[ʁit]]"
   },
   {
     "id": "v-baa3c652edbb89e6a2e7",
@@ -13170,7 +13270,7 @@
     "id": "v-baee50a7a8f845f4a953",
     "text": "Pompon montre la syllabe « lon ».",
     "role": "child",
-    "spokenText": "Pompon montre la syllabe lon."
+    "spokenText": "Pompon montre la syllabe [[jɔ̃]]."
   },
   {
     "id": "v-bb239f91e5d945c3510c",
@@ -13181,7 +13281,7 @@
     "id": "v-bb2b94637546639aecd6",
     "text": "Pas cette syllabe. Écoute le début : « leil ».",
     "role": "child",
-    "spokenText": "Pas cette syllabe. Écoute le début : leil."
+    "spokenText": "Pas cette syllabe. Écoute le début : [[lɛj]]."
   },
   {
     "id": "v-bb42fa59b8d0e24ea85d",
@@ -13237,7 +13337,7 @@
     "id": "v-bbd5e8725521bf18dcb6",
     "text": "Pompon montre la syllabe « pa ».",
     "role": "child",
-    "spokenText": "Pompon montre la syllabe pas."
+    "spokenText": "Pompon montre la syllabe [[pa]]."
   },
   {
     "id": "v-bbddbbebbf0476d72348",
@@ -13280,12 +13380,6 @@
     "role": "child"
   },
   {
-    "id": "v-bc337140c06c9694f0ea",
-    "text": "ju",
-    "role": "child",
-    "spokenText": "jus"
-  },
-  {
     "id": "v-bc3f9f55d7855e95db3a",
     "text": "Oui ! « chat » devient « rat » : on a changé le premier son.",
     "role": "child"
@@ -13319,7 +13413,7 @@
     "id": "v-bc79ed6f8c99cc897e54",
     "text": "o… o.",
     "role": "child",
-    "spokenText": "eau. eau."
+    "spokenText": "[[ɔ]]. [[ɔ]]."
   },
   {
     "id": "v-bc8c423c2169c57070d8",
@@ -13380,13 +13474,13 @@
     "id": "v-bd7ba74d3e721c352208",
     "text": "tro… tro.",
     "role": "child",
-    "spokenText": "trop. trop."
+    "spokenText": "[[tʁɔ]]. [[tʁɔ]]."
   },
   {
-    "id": "v-bda10d536e31a3498dcc",
-    "text": "re",
-    "role": "child",
-    "spokenText": "re"
+    "id": "v-bdd96162d5c72eb76790",
+    "text": "so",
+    "role": "syllable",
+    "spokenText": "[[sɔ]]"
   },
   {
     "id": "v-bdebd4e2394b619fea7b",
@@ -13413,7 +13507,7 @@
     "id": "v-be8f86029c5f2e9c78dc",
     "text": "Pas cette syllabe. Écoute le début : « car ».",
     "role": "child",
-    "spokenText": "Pas cette syllabe. Écoute le début : car."
+    "spokenText": "Pas cette syllabe. Écoute le début : [[kaʁ]]."
   },
   {
     "id": "v-be95f0d8e1927410ee6a",
@@ -13434,6 +13528,12 @@
     "id": "v-beaf335c239f24c82f2b",
     "text": "Pompon montre nez.",
     "role": "child"
+  },
+  {
+    "id": "v-befff02fd39cb3b6b2e3",
+    "text": "pluie",
+    "role": "syllable",
+    "spokenText": "[[plɥi]]"
   },
   {
     "id": "v-bf0c9cc8f38dc387bad2",
@@ -13471,10 +13571,10 @@
     "role": "child"
   },
   {
-    "id": "v-bf957adc87469a3afe9d",
-    "text": "tame",
-    "role": "child",
-    "spokenText": "tame"
+    "id": "v-bf8a4d884db305dace4e",
+    "text": "sou",
+    "role": "syllable",
+    "spokenText": "[[su]]"
   },
   {
     "id": "v-bfa17a5d1d4222dd1099",
@@ -13507,21 +13607,21 @@
     "role": "child"
   },
   {
+    "id": "v-bff17ebb359aaed41fd1",
+    "text": "a",
+    "role": "syllable",
+    "spokenText": "[[a]]"
+  },
+  {
     "id": "v-bff3ddaaf656cae6f890",
     "text": "Écoute : « ther ». Trouve toutes les images dont le mot commence par « ther ».",
     "role": "child",
-    "spokenText": "Écoute : ther. Trouve toutes les images dont le mot commence par ther."
+    "spokenText": "Écoute : [[tɛʁ]]. Trouve toutes les images dont le mot commence par [[tɛʁ]]."
   },
   {
     "id": "v-c058e2367151618ca852",
     "text": "Pompon montre pantalon.",
     "role": "child"
-  },
-  {
-    "id": "v-c0773dadae2029fe345d",
-    "text": "mon",
-    "role": "child",
-    "spokenText": "mon"
   },
   {
     "id": "v-c08c9a02c149c5dd3865",
@@ -13548,7 +13648,7 @@
     "id": "v-c0ebec915fa8700372a2",
     "text": "Écoute : « bo ». Touche l’image dont le mot commence par « bo ».",
     "role": "child",
-    "spokenText": "Écoute : beau. Touche l’image dont le mot commence par beau."
+    "spokenText": "Écoute : [[bɔ]]. Touche l’image dont le mot commence par [[bɔ]]."
   },
   {
     "id": "v-c0f85a792f3f05c896b9",
@@ -13569,13 +13669,7 @@
     "id": "v-c157de1695f10814e211",
     "text": "Écoute : « pa ». Trouve toutes les images dont le mot commence par « pa ».",
     "role": "child",
-    "spokenText": "Écoute : pas. Trouve toutes les images dont le mot commence par pas."
-  },
-  {
-    "id": "v-c165639dc75c8802e726",
-    "text": "pla",
-    "role": "child",
-    "spokenText": "plat"
+    "spokenText": "Écoute : [[pa]]. Trouve toutes les images dont le mot commence par [[pa]]."
   },
   {
     "id": "v-c16d3f52efe2a4fde860",
@@ -13591,7 +13685,7 @@
     "id": "v-c19304feb352d5df9623",
     "text": "Pas cette syllabe. Écoute le début : « ro ».",
     "role": "child",
-    "spokenText": "Pas cette syllabe. Écoute le début : rot."
+    "spokenText": "Pas cette syllabe. Écoute le début : [[ʁɔ]]."
   },
   {
     "id": "v-c193ef4bb924d42db051",
@@ -13609,12 +13703,6 @@
     "role": "child"
   },
   {
-    "id": "v-c1cd1281ff60615c9e84",
-    "text": "ta",
-    "role": "child",
-    "spokenText": "ta"
-  },
-  {
     "id": "v-c1e3f31a19fdc419ebdd",
     "text": "Écoute le début de « gâteau ». Quel mot commence par le même son ?",
     "role": "child"
@@ -13628,7 +13716,7 @@
     "id": "v-c1fd36ae55886afa0a0b",
     "text": "Écoute : « mon ». Touche l’image dont le mot commence par « mon ».",
     "role": "child",
-    "spokenText": "Écoute : mon. Touche l’image dont le mot commence par mon."
+    "spokenText": "Écoute : [[mɔ̃]]. Touche l’image dont le mot commence par [[mɔ̃]]."
   },
   {
     "id": "v-c21de25ca015efd6779d",
@@ -13648,7 +13736,8 @@
   {
     "id": "v-c2444419f41b0e144e42",
     "text": "On découpe le mot : la, pin.",
-    "role": "child"
+    "role": "child",
+    "spokenText": "On découpe le mot : [[la]]. [[pɛ̃]]."
   },
   {
     "id": "v-c24dd269caf42c107293",
@@ -13659,13 +13748,13 @@
     "id": "v-c2566f32fa57e4b1e4c0",
     "text": "re… re.",
     "role": "child",
-    "spokenText": "re. re."
+    "spokenText": "[[ʁə]]. [[ʁə]]."
   },
   {
     "id": "v-c25c6d50ddd864033baf",
     "text": "va… va.",
     "role": "child",
-    "spokenText": "vas. vas."
+    "spokenText": "[[va]]. [[va]]."
   },
   {
     "id": "v-c28db1e8def98bcbb578",
@@ -13708,10 +13797,16 @@
     "role": "adult"
   },
   {
+    "id": "v-c348d05e6b9580794158",
+    "text": "ju",
+    "role": "syllable",
+    "spokenText": "[[ʒy]]"
+  },
+  {
     "id": "v-c3721241adec7e4af030",
     "text": "bis… bis.",
     "role": "child",
-    "spokenText": "bisse. bisse."
+    "spokenText": "[[bis]]. [[bis]]."
   },
   {
     "id": "v-c3852398055bb2e08457",
@@ -13732,7 +13827,7 @@
     "id": "v-c3ea076cbcfaed65afb1",
     "text": "Écoute : « bou ». Touche l’image dont le mot commence par « bou ».",
     "role": "child",
-    "spokenText": "Écoute : boue. Touche l’image dont le mot commence par boue."
+    "spokenText": "Écoute : [[bu]]. Touche l’image dont le mot commence par [[bu]]."
   },
   {
     "id": "v-c40559f019346cbc2c63",
@@ -13753,7 +13848,7 @@
     "id": "v-c419084605da156fd272",
     "text": "Écoute : « me ». Trouve toutes les images dont le mot commence par « me ».",
     "role": "child",
-    "spokenText": "Écoute : me. Trouve toutes les images dont le mot commence par me."
+    "spokenText": "Écoute : [[mə]]. Trouve toutes les images dont le mot commence par [[mə]]."
   },
   {
     "id": "v-c431c490f985dcf9929a",
@@ -13776,12 +13871,6 @@
     "role": "child"
   },
   {
-    "id": "v-c4625d084def7f0e16ee",
-    "text": "tou",
-    "role": "child",
-    "spokenText": "tout"
-  },
-  {
     "id": "v-c46a8ba3c79e51b24308",
     "text": "Que veut dire « Crier sur les toits » ? Choisis la bonne image.",
     "role": "child"
@@ -13789,18 +13878,26 @@
   {
     "id": "v-c46ce574485f42f5949f",
     "text": "Oui. gâ, teau. deux syllabes.",
-    "role": "child"
+    "role": "child",
+    "spokenText": "Oui. [[ga]]. [[to]]. deux syllabes."
   },
   {
     "id": "v-c4922f385879e09ca208",
     "text": "Écoute : « fo ». Trouve toutes les images dont le mot commence par « fo ».",
     "role": "child",
-    "spokenText": "Écoute : faux. Trouve toutes les images dont le mot commence par faux."
+    "spokenText": "Écoute : [[fɔ]]. Trouve toutes les images dont le mot commence par [[fɔ]]."
+  },
+  {
+    "id": "v-c4a7f13c73284d9bf547",
+    "text": "phone",
+    "role": "syllable",
+    "spokenText": "[[fɔn]]"
   },
   {
     "id": "v-c4ad6be6a682aea9e93b",
     "text": "Oui. pois, son. deux syllabes.",
-    "role": "child"
+    "role": "child",
+    "spokenText": "Oui. [[pwa]]. [[sɔ̃]]. deux syllabes."
   },
   {
     "id": "v-c4c617c2809b67706b0a",
@@ -13825,7 +13922,8 @@
   {
     "id": "v-c4fa1dbb77eb03c15cd4",
     "text": "On découpe le mot : chat.",
-    "role": "child"
+    "role": "child",
+    "spokenText": "On découpe le mot : chat."
   },
   {
     "id": "v-c4fe3dece84fe77636ea",
@@ -13869,21 +13967,15 @@
     "role": "child"
   },
   {
-    "id": "v-c547152dd29ffff85594",
-    "text": "bot",
-    "role": "child",
-    "spokenText": "bot"
-  },
-  {
     "id": "v-c57bb58725aa4ff3b90a",
     "text": "Pompon montre planète.",
     "role": "child"
   },
   {
-    "id": "v-c5a2d6c80e7e68a2e439",
-    "text": "car",
-    "role": "child",
-    "spokenText": "car"
+    "id": "v-c5929d53275fae0e5891",
+    "text": "bro",
+    "role": "syllable",
+    "spokenText": "[[bʁɔ]]"
   },
   {
     "id": "v-c5a5239adbfb307dc037",
@@ -14022,7 +14114,7 @@
     "id": "v-c7314252aa649c225df0",
     "text": "Pas cette syllabe. Écoute le début : « peau ».",
     "role": "child",
-    "spokenText": "Pas cette syllabe. Écoute le début : peau."
+    "spokenText": "Pas cette syllabe. Écoute le début : [[po]]."
   },
   {
     "id": "v-c7341e88d854e0652bfb",
@@ -14125,12 +14217,6 @@
     "role": "child"
   },
   {
-    "id": "v-c88cbef712abf0fa094b",
-    "text": "lat",
-    "role": "child",
-    "spokenText": "lat"
-  },
-  {
     "id": "v-c88f1bd2c10ecda26cf3",
     "text": "chocolat. Un aliment sucré fabriqué avec du cacao. Si ce mot est nouveau pour toi, tu peux demander à un adulte de t’en parler.",
     "role": "adult"
@@ -14204,7 +14290,7 @@
     "id": "v-c9ae8e1fbb246ee94615",
     "text": "Écoute : « pas ». Touche l’image dont le mot commence par « pas ».",
     "role": "child",
-    "spokenText": "Écoute : passe. Touche l’image dont le mot commence par passe."
+    "spokenText": "Écoute : [[pas]]. Touche l’image dont le mot commence par [[pas]]."
   },
   {
     "id": "v-c9c4e0f819431ee6618f",
@@ -14229,7 +14315,8 @@
   {
     "id": "v-ca05cd77353b71636d1f",
     "text": "Oui. to, mate. deux syllabes.",
-    "role": "child"
+    "role": "child",
+    "spokenText": "Oui. [[tɔ]]. [[mat]]. deux syllabes."
   },
   {
     "id": "v-ca0cd121d487eaf0bf4a",
@@ -14270,7 +14357,7 @@
     "id": "v-ca7cb70d124aae671479",
     "text": "Écoute : « me ». Touche l’image dont le mot commence par « me ».",
     "role": "child",
-    "spokenText": "Écoute : me. Touche l’image dont le mot commence par me."
+    "spokenText": "Écoute : [[mə]]. Touche l’image dont le mot commence par [[mə]]."
   },
   {
     "id": "v-ca81153f2ed116bc1195",
@@ -14296,7 +14383,7 @@
     "id": "v-cab2b5f62310368c2c9d",
     "text": "ma… ma.",
     "role": "child",
-    "spokenText": "ma. ma."
+    "spokenText": "[[ma]]. [[ma]]."
   },
   {
     "id": "v-cad76cbcd7b0f4246f1f",
@@ -14312,7 +14399,7 @@
     "id": "v-cafb423e4f0cb5bdf561",
     "text": "Pompon montre la syllabe « mai ».",
     "role": "child",
-    "spokenText": "Pompon montre la syllabe mai."
+    "spokenText": "Pompon montre la syllabe [[mɛ]]."
   },
   {
     "id": "v-cb0438d2fe866ac19e32",
@@ -14323,7 +14410,7 @@
     "id": "v-cb0aefbb5793c3be3bbf",
     "text": "Écoute : « ro ». Trouve toutes les images dont le mot commence par « ro ».",
     "role": "child",
-    "spokenText": "Écoute : rot. Trouve toutes les images dont le mot commence par rot."
+    "spokenText": "Écoute : [[ʁɔ]]. Trouve toutes les images dont le mot commence par [[ʁɔ]]."
   },
   {
     "id": "v-cb463cb5b7ab0a6dac3d",
@@ -14341,10 +14428,16 @@
     "role": "child"
   },
   {
+    "id": "v-cb8e1a86d396bac2b3f8",
+    "text": "bo",
+    "role": "syllable",
+    "spokenText": "[[bɔ]]"
+  },
+  {
     "id": "v-cbae2a81e221d83aaf56",
     "text": "Écoute : « to ». Trouve toutes les images dont le mot commence par « to ».",
     "role": "child",
-    "spokenText": "Écoute : tôt. Trouve toutes les images dont le mot commence par tôt."
+    "spokenText": "Écoute : [[tɔ]]. Trouve toutes les images dont le mot commence par [[tɔ]]."
   },
   {
     "id": "v-cbb2c992141181568170",
@@ -14360,7 +14453,7 @@
     "id": "v-cbcbae132fd981aec15a",
     "text": "Pompon montre la syllabe « gâ ».",
     "role": "child",
-    "spokenText": "Pompon montre la syllabe gâ."
+    "spokenText": "Pompon montre la syllabe [[ga]]."
   },
   {
     "id": "v-cbd3c2bdd53c7b07d98d",
@@ -14371,6 +14464,12 @@
     "id": "v-cbd414f868f6c55d9637",
     "text": "Réécouter « pa »",
     "role": "child"
+  },
+  {
+    "id": "v-cbd7be1470f0d12b9936",
+    "text": "pil",
+    "role": "syllable",
+    "spokenText": "[[pi]]"
   },
   {
     "id": "v-cbdef95f120a0e433030",
@@ -14426,13 +14525,13 @@
     "id": "v-cc99fa4e10291992296c",
     "text": "Pas cette syllabe. Écoute le début : « lon ».",
     "role": "child",
-    "spokenText": "Pas cette syllabe. Écoute le début : lon."
+    "spokenText": "Pas cette syllabe. Écoute le début : [[jɔ̃]]."
   },
   {
     "id": "v-ccbf61e14c7d6209c4e1",
     "text": "Écoute : « pas ». Trouve toutes les images dont le mot commence par « pas ».",
     "role": "child",
-    "spokenText": "Écoute : passe. Trouve toutes les images dont le mot commence par passe."
+    "spokenText": "Écoute : [[pas]]. Trouve toutes les images dont le mot commence par [[pas]]."
   },
   {
     "id": "v-cce2606772b2e78fe2c8",
@@ -14448,7 +14547,7 @@
     "id": "v-cd1022f6e71947f7a00b",
     "text": "Écoute : « ri ». Touche l’image dont le mot commence par « ri ».",
     "role": "child",
-    "spokenText": "Écoute : riz. Touche l’image dont le mot commence par riz."
+    "spokenText": "Écoute : [[ʁi]]. Touche l’image dont le mot commence par [[ʁi]]."
   },
   {
     "id": "v-cd18c8b28f5d96d0cabd",
@@ -14519,7 +14618,7 @@
     "id": "v-ce3a0899676048aa70a2",
     "text": "Pas cette syllabe. Écoute le début : « bot ».",
     "role": "child",
-    "spokenText": "Pas cette syllabe. Écoute le début : bot."
+    "spokenText": "Pas cette syllabe. Écoute le début : [[bo]]."
   },
   {
     "id": "v-ce526e0332e3bb90b3a3",
@@ -14530,7 +14629,7 @@
     "id": "v-ce5f297f75d3a1aa7677",
     "text": "bou… bou.",
     "role": "child",
-    "spokenText": "boue. boue."
+    "spokenText": "[[bu]]. [[bu]]."
   },
   {
     "id": "v-ce6b643b11481dadad9a",
@@ -14596,7 +14695,7 @@
     "id": "v-cf7eef1de605fcf9fbef",
     "text": "Pas cette syllabe. Écoute le début : « ris ».",
     "role": "child",
-    "spokenText": "Pas cette syllabe. Écoute le début : ris."
+    "spokenText": "Pas cette syllabe. Écoute le début : [[ʁi]]."
   },
   {
     "id": "v-cfa2419fe0c97a51c06f",
@@ -14612,19 +14711,13 @@
     "id": "v-cfb61b420a1844469554",
     "text": "Écoute : « cham ». Trouve toutes les images dont le mot commence par « cham ».",
     "role": "child",
-    "spokenText": "Écoute : champ. Trouve toutes les images dont le mot commence par champ."
+    "spokenText": "Écoute : [[ʃɑ̃]]. Trouve toutes les images dont le mot commence par [[ʃɑ̃]]."
   },
   {
     "id": "v-cfde07dd83d9ee9e52b5",
     "text": "Pompon montre la syllabe « nane ».",
     "role": "child",
-    "spokenText": "Pompon montre la syllabe nane."
-  },
-  {
-    "id": "v-cff1d8944a1871fbf8d1",
-    "text": "bro",
-    "role": "child",
-    "spokenText": "bro"
+    "spokenText": "Pompon montre la syllabe [[nan]]."
   },
   {
     "id": "v-d0010570ab8ccccfc048",
@@ -14705,7 +14798,14 @@
   {
     "id": "v-d0a04fdfbb57e9515a16",
     "text": "On découpe le mot : té, lé, vi, sion.",
-    "role": "child"
+    "role": "child",
+    "spokenText": "On découpe le mot : [[te]]. [[le]]. [[vi]]. [[zjɔ̃]]."
+  },
+  {
+    "id": "v-d0a3a97443dd7ed3fd2d",
+    "text": "lat",
+    "role": "syllable",
+    "spokenText": "[[la]]"
   },
   {
     "id": "v-d0ac23d82ea9bb3fd899",
@@ -14750,7 +14850,8 @@
   {
     "id": "v-d0e2f71c2ca6cca66489",
     "text": "Oui. té, lé, vi, sion. quatre syllabes.",
-    "role": "child"
+    "role": "child",
+    "spokenText": "Oui. [[te]]. [[le]]. [[vi]]. [[zjɔ̃]]. quatre syllabes."
   },
   {
     "id": "v-d106a1957a620806332b",
@@ -14772,12 +14873,6 @@
     "text": "Pompon entoure la réponse : 1 + 3 = 4.",
     "role": "child",
     "spokenText": "Pompon entoure la réponse : 1 plus 3 égale 4."
-  },
-  {
-    "id": "v-d12f5d6069b06e40730f",
-    "text": "lé",
-    "role": "child",
-    "spokenText": "les"
   },
   {
     "id": "v-d15bc5c1da8f3faba6d6",
@@ -14818,7 +14913,7 @@
     "id": "v-d1c618fa9ca5d6da9bd8",
     "text": "Pompon montre la syllabe « got ».",
     "role": "child",
-    "spokenText": "Pompon montre la syllabe got."
+    "spokenText": "Pompon montre la syllabe [[ɡo]]."
   },
   {
     "id": "v-d1c65e40b40aee6ecd40",
@@ -14856,6 +14951,12 @@
     "role": "child"
   },
   {
+    "id": "v-d24ed1caa023a2b8a31f",
+    "text": "té",
+    "role": "syllable",
+    "spokenText": "[[te]]"
+  },
+  {
     "id": "v-d29d8955c4905d10ae31",
     "text": "Un canard tout froid",
     "role": "child"
@@ -14889,7 +14990,7 @@
     "id": "v-d31d56591e46fca4ab9b",
     "text": "Pompon montre la syllabe « es ».",
     "role": "child",
-    "spokenText": "Pompon montre la syllabe esse."
+    "spokenText": "Pompon montre la syllabe [[ɛs]]."
   },
   {
     "id": "v-d31ffad8a8d2c9f4b741",
@@ -14905,7 +15006,7 @@
     "id": "v-d3842f22bc247fd69f95",
     "text": "Pas cette syllabe. Écoute le début : « ra ».",
     "role": "child",
-    "spokenText": "Pas cette syllabe. Écoute le début : rat."
+    "spokenText": "Pas cette syllabe. Écoute le début : [[ʁa]]."
   },
   {
     "id": "v-d3977875da06f51b3095",
@@ -14943,10 +15044,10 @@
     "role": "child"
   },
   {
-    "id": "v-d3c6792b6f4a26d538db",
-    "text": "mar",
-    "role": "child",
-    "spokenText": "mar"
+    "id": "v-d3cdb3d465fd68f7d963",
+    "text": "chat",
+    "role": "syllable",
+    "spokenText": "chat"
   },
   {
     "id": "v-d3fbda00a71940562005",
@@ -14957,7 +15058,7 @@
     "id": "v-d3fe88b3b043667bf52b",
     "text": "Écoute : « voi ». Touche l’image dont le mot commence par « voi ».",
     "role": "child",
-    "spokenText": "Écoute : voix. Touche l’image dont le mot commence par voix."
+    "spokenText": "Écoute : [[vwa]]. Touche l’image dont le mot commence par [[vwa]]."
   },
   {
     "id": "v-d407cd1395960446baaf",
@@ -14965,15 +15066,15 @@
     "role": "child"
   },
   {
-    "id": "v-d4113d521f1b82ccd6f0",
-    "text": "teau",
-    "role": "child",
-    "spokenText": "teau"
-  },
-  {
     "id": "v-d413cfe3f5709d42459b",
     "text": "Écoute le mot « souris ». Touche les syllabes dans l’ordre pour écrire le mot.",
     "role": "child"
+  },
+  {
+    "id": "v-d41db1934987313059f5",
+    "text": "ni",
+    "role": "syllable",
+    "spokenText": "[[ni]]"
   },
   {
     "id": "v-d42116dc17b1bdde56b4",
@@ -14996,6 +15097,12 @@
     "role": "child"
   },
   {
+    "id": "v-d44249618d3a78e3bfb9",
+    "text": "lu",
+    "role": "syllable",
+    "spokenText": "[[ly]]"
+  },
+  {
     "id": "v-d44d24d26a97152e6001",
     "text": "Oui ! pomme est un aliment.",
     "role": "child"
@@ -15009,7 +15116,7 @@
     "id": "v-d452a7ec7f6ae71cfbcb",
     "text": "Pompon montre la syllabe « nettes ».",
     "role": "child",
-    "spokenText": "Pompon montre la syllabe nettes."
+    "spokenText": "Pompon montre la syllabe [[nɛt]]."
   },
   {
     "id": "v-d48479142ca8dc1f11e2",
@@ -15050,7 +15157,7 @@
     "id": "v-d4d282367017ac61cfc6",
     "text": "Écoute : « cham ». Touche l’image dont le mot commence par « cham ».",
     "role": "child",
-    "spokenText": "Écoute : champ. Touche l’image dont le mot commence par champ."
+    "spokenText": "Écoute : [[ʃɑ̃]]. Touche l’image dont le mot commence par [[ʃɑ̃]]."
   },
   {
     "id": "v-d4dcb3af4cc275c49fff",
@@ -15101,19 +15208,13 @@
     "id": "v-d5a59d15fa6ad339b08c",
     "text": "Pas cette syllabe. Écoute le début : « mate ».",
     "role": "child",
-    "spokenText": "Pas cette syllabe. Écoute le début : mate."
-  },
-  {
-    "id": "v-d5a6039cac205e9c8967",
-    "text": "cra",
-    "role": "child",
-    "spokenText": "cra"
+    "spokenText": "Pas cette syllabe. Écoute le début : [[mat]]."
   },
   {
     "id": "v-d5a9f3e2810d7047223f",
     "text": "Pas cette syllabe. Écoute le début : « vé ».",
     "role": "child",
-    "spokenText": "Pas cette syllabe. Écoute le début : vé."
+    "spokenText": "Pas cette syllabe. Écoute le début : [[ve]]."
   },
   {
     "id": "v-d5aec97a47d1d3d74672",
@@ -15191,6 +15292,12 @@
     "role": "child"
   },
   {
+    "id": "v-d68a897d0a3295317cd6",
+    "text": "pia",
+    "role": "syllable",
+    "spokenText": "[[pja]]"
+  },
+  {
     "id": "v-d6ab3062bbbe16e27cb8",
     "text": "Écoute bien : « canard ». Touche l’image de canard.",
     "role": "child"
@@ -15226,16 +15333,10 @@
     "role": "child"
   },
   {
-    "id": "v-d6fbccdfc6c1596ad5f4",
-    "text": "Écoute : « pi ». Trouve toutes les images dont le mot commence par « pi ».",
-    "role": "child",
-    "spokenText": "Écoute : pie. Trouve toutes les images dont le mot commence par pie."
-  },
-  {
     "id": "v-d706232629eba38b645b",
     "text": "Écoute : « mé ». Trouve toutes les images dont le mot commence par « mé ».",
     "role": "child",
-    "spokenText": "Écoute : mes. Trouve toutes les images dont le mot commence par mes."
+    "spokenText": "Écoute : [[me]]. Trouve toutes les images dont le mot commence par [[me]]."
   },
   {
     "id": "v-d714867cf81ee49dcfcf",
@@ -15293,12 +15394,6 @@
     "role": "child"
   },
   {
-    "id": "v-d7c7b601fb90980c7398",
-    "text": "puz",
-    "role": "child",
-    "spokenText": "puz"
-  },
-  {
     "id": "v-d7cbd2e39a78b9d7256e",
     "text": "Quel mot rime le mieux avec « main » ?",
     "role": "child"
@@ -15319,6 +15414,12 @@
     "role": "child"
   },
   {
+    "id": "v-d82f8e9f08fe1be51123",
+    "text": "ci",
+    "role": "syllable",
+    "spokenText": "[[si]]"
+  },
+  {
     "id": "v-d85364200f4a10c67ac9",
     "text": "Écoute bien le son au milieu de « panda ».",
     "role": "child"
@@ -15337,7 +15438,7 @@
     "id": "v-d88fc873fcdb474dffe1",
     "text": "pou… pou.",
     "role": "child",
-    "spokenText": "pou. pou."
+    "spokenText": "[[pu]]. [[pu]]."
   },
   {
     "id": "v-d8a0cc9795df9dbaca7a",
@@ -15358,12 +15459,6 @@
     "id": "v-d9072310b4e3c4c9b5b0",
     "text": "Écoute le début de « bonbon ». Quel mot commence par le même son ?",
     "role": "child"
-  },
-  {
-    "id": "v-d9202a96b97a132fc844",
-    "text": "got",
-    "role": "child",
-    "spokenText": "got"
   },
   {
     "id": "v-d970e90e3003d14c6c3d",
@@ -15424,7 +15519,7 @@
     "id": "v-d9d435d784441d9ee39c",
     "text": "Écoute : « pou ». Trouve toutes les images dont le mot commence par « pou ».",
     "role": "child",
-    "spokenText": "Écoute : pou. Trouve toutes les images dont le mot commence par pou."
+    "spokenText": "Écoute : [[pu]]. Trouve toutes les images dont le mot commence par [[pu]]."
   },
   {
     "id": "v-d9dc7e28ff945d6e73c3",
@@ -15435,6 +15530,12 @@
     "id": "v-d9ea3a8ed0e142a1f574",
     "text": "la fraise",
     "role": "child"
+  },
+  {
+    "id": "v-d9ebf4bca02114c3280b",
+    "text": "Écoute : « pu ». Trouve toutes les images dont le mot commence par « pu ».",
+    "role": "child",
+    "spokenText": "Écoute : [[pœ]]. Trouve toutes les images dont le mot commence par [[pœ]]."
   },
   {
     "id": "v-da1127ce5cf967a067f4",
@@ -15465,7 +15566,7 @@
     "id": "v-da85aafc54a55a4727fc",
     "text": "Pompon montre la syllabe « to ».",
     "role": "child",
-    "spokenText": "Pompon montre la syllabe tôt."
+    "spokenText": "Pompon montre la syllabe [[tɔ]]."
   },
   {
     "id": "v-da89cce4d3237703561c",
@@ -15473,10 +15574,16 @@
     "role": "child"
   },
   {
+    "id": "v-da9b91da81c2072a46a0",
+    "text": "fu",
+    "role": "syllable",
+    "spokenText": "[[fy]]"
+  },
+  {
     "id": "v-dab2de3ed9da67a190bf",
     "text": "Écoute : « mou ». Trouve toutes les images dont le mot commence par « mou ».",
     "role": "child",
-    "spokenText": "Écoute : mou. Trouve toutes les images dont le mot commence par mou."
+    "spokenText": "Écoute : [[mu]]. Trouve toutes les images dont le mot commence par [[mu]]."
   },
   {
     "id": "v-dab4753555f5cdc82a5f",
@@ -15560,12 +15667,6 @@
     "spokenText": "Oui ! 1 plus 4 égale 5."
   },
   {
-    "id": "v-dbac8d08479658ff330f",
-    "text": "rotte",
-    "role": "child",
-    "spokenText": "rotte"
-  },
-  {
     "id": "v-dbb02a50d53a47fc1340",
     "text": "note de musique",
     "role": "child"
@@ -15584,7 +15685,7 @@
     "id": "v-dbe02868cff9df89faab",
     "text": "ta… ta.",
     "role": "child",
-    "spokenText": "ta. ta."
+    "spokenText": "[[ta]]. [[ta]]."
   },
   {
     "id": "v-dbf51d01dcbbcdb467e0",
@@ -15600,7 +15701,7 @@
     "id": "v-dc1e5f208c65853d9911",
     "text": "cho… cho.",
     "role": "child",
-    "spokenText": "cho. cho."
+    "spokenText": "[[ʃɔ]]. [[ʃɔ]]."
   },
   {
     "id": "v-dc2ca1db2d1fdcd9ee1f",
@@ -15647,7 +15748,7 @@
     "id": "v-dc9f913e6011466e0722",
     "text": "ra… ra.",
     "role": "child",
-    "spokenText": "rat. rat."
+    "spokenText": "[[ʁa]]. [[ʁa]]."
   },
   {
     "id": "v-dca6fb467ee56c99a5aa",
@@ -15705,10 +15806,10 @@
     "role": "child"
   },
   {
-    "id": "v-dd5ac3da237f9ff4b7ac",
-    "text": "net",
-    "role": "child",
-    "spokenText": "net"
+    "id": "v-dd689330820b2cf7453e",
+    "text": "pu",
+    "role": "syllable",
+    "spokenText": "[[pœ]]"
   },
   {
     "id": "v-dda668f36cbf3fbacd84",
@@ -15716,21 +15817,9 @@
     "role": "child"
   },
   {
-    "id": "v-dda67b3d5cce5cc8339e",
-    "text": "vi",
-    "role": "child",
-    "spokenText": "vie"
-  },
-  {
     "id": "v-ddaf9f7417e32adc61b2",
     "text": "Il neige. Je mets mes gants et mon bonnet.",
     "role": "child"
-  },
-  {
-    "id": "v-ddc1a4808f4e1f9e4183",
-    "text": "cou",
-    "role": "child",
-    "spokenText": "cou"
   },
   {
     "id": "v-ddc4fe3ae59140fbdc30",
@@ -15903,11 +15992,6 @@
     "role": "child"
   },
   {
-    "id": "v-e044548ec877959bedf8",
-    "text": "Réécouter « puz »",
-    "role": "child"
-  },
-  {
     "id": "v-e055f90e840c8aba17bb",
     "text": "Pompon a 0 bonbon. Combien en manque-t-il pour en avoir 5 ?",
     "role": "child"
@@ -15946,7 +16030,7 @@
     "id": "v-e0b0ce656541476f1dd3",
     "text": "Écoute : « hé ». Touche l’image dont le mot commence par « hé ».",
     "role": "child",
-    "spokenText": "Écoute : hé. Touche l’image dont le mot commence par hé."
+    "spokenText": "Écoute : [[e]]. Touche l’image dont le mot commence par [[e]]."
   },
   {
     "id": "v-e0b27e33121e39816e54",
@@ -15977,7 +16061,7 @@
     "id": "v-e121a5efcc501d646dc0",
     "text": "Écoute : « tam ». Touche l’image dont le mot commence par « tam ».",
     "role": "child",
-    "spokenText": "Écoute : tam. Touche l’image dont le mot commence par tam."
+    "spokenText": "Écoute : [[tɑ̃]]. Touche l’image dont le mot commence par [[tɑ̃]]."
   },
   {
     "id": "v-e15e978dd2aa516cfd34",
@@ -16038,7 +16122,7 @@
     "id": "v-e1cdef19104898e14971",
     "text": "Pas cette syllabe. Écoute le début : « gâ ».",
     "role": "child",
-    "spokenText": "Pas cette syllabe. Écoute le début : gâ."
+    "spokenText": "Pas cette syllabe. Écoute le début : [[ga]]."
   },
   {
     "id": "v-e1f9ef2ee70093588460",
@@ -16049,12 +16133,6 @@
     "id": "v-e25ace9f35c03146ef8a",
     "text": "La lettre R",
     "role": "child"
-  },
-  {
-    "id": "v-e26bd913634f20c4ace6",
-    "text": "mate",
-    "role": "child",
-    "spokenText": "mate"
   },
   {
     "id": "v-e27aab229331e6ed7adc",
@@ -16085,13 +16163,13 @@
     "id": "v-e2ba5fb013d1ff4ac548",
     "text": "Écoute : « a ». Touche l’image dont le mot commence par « a ».",
     "role": "child",
-    "spokenText": "Écoute : a. Touche l’image dont le mot commence par a."
+    "spokenText": "Écoute : [[a]]. Touche l’image dont le mot commence par [[a]]."
   },
   {
     "id": "v-e2cea9288be3f51ab5ea",
     "text": "bro… bro.",
     "role": "child",
-    "spokenText": "bro. bro."
+    "spokenText": "[[bʁɔ]]. [[bʁɔ]]."
   },
   {
     "id": "v-e2f9a72f6e228c8ece54",
@@ -16112,12 +16190,6 @@
     "id": "v-e2ffdad495d604b7d7fe",
     "text": "GO !",
     "role": "child"
-  },
-  {
-    "id": "v-e3099d9b63387a619afb",
-    "text": "Écoute : « puz ». Trouve toutes les images dont le mot commence par « puz ».",
-    "role": "child",
-    "spokenText": "Écoute : puz. Trouve toutes les images dont le mot commence par puz."
   },
   {
     "id": "v-e31504a894b752a3693e",
@@ -16143,7 +16215,7 @@
     "id": "v-e355b1d170897d429dda",
     "text": "Écoute : « gi ». Touche l’image dont le mot commence par « gi ».",
     "role": "child",
-    "spokenText": "Écoute : gît. Touche l’image dont le mot commence par gît."
+    "spokenText": "Écoute : [[ʒi]]. Touche l’image dont le mot commence par [[ʒi]]."
   },
   {
     "id": "v-e36674287a84dbbd3771",
@@ -16159,7 +16231,7 @@
     "id": "v-e37a53352b376f5bedc3",
     "text": "Écoute : « va ». Trouve toutes les images dont le mot commence par « va ».",
     "role": "child",
-    "spokenText": "Écoute : vas. Trouve toutes les images dont le mot commence par vas."
+    "spokenText": "Écoute : [[va]]. Trouve toutes les images dont le mot commence par [[va]]."
   },
   {
     "id": "v-e3811416771e204a29b1",
@@ -16170,7 +16242,7 @@
     "id": "v-e3900dea1ebd28b13014",
     "text": "Pompon montre la syllabe « ci ».",
     "role": "child",
-    "spokenText": "Pompon montre la syllabe si."
+    "spokenText": "Pompon montre la syllabe [[si]]."
   },
   {
     "id": "v-e3ab040f4cf9ca2d7f49",
@@ -16178,10 +16250,10 @@
     "role": "child"
   },
   {
-    "id": "v-e3ddb16f033d99c11fd8",
-    "text": "pou",
-    "role": "child",
-    "spokenText": "pou"
+    "id": "v-e3ed3cf19dc96f45ae23",
+    "text": "fo",
+    "role": "syllable",
+    "spokenText": "[[fɔ]]"
   },
   {
     "id": "v-e41adb763b50e5da5922",
@@ -16247,7 +16319,7 @@
     "id": "v-e50c1bd9ac83d12a6b0a",
     "text": "Pas cette syllabe. Écoute le début : « gi ».",
     "role": "child",
-    "spokenText": "Pas cette syllabe. Écoute le début : gît."
+    "spokenText": "Pas cette syllabe. Écoute le début : [[ʒi]]."
   },
   {
     "id": "v-e50cb514838557236b48",
@@ -16303,12 +16375,6 @@
     "id": "v-e5c06477b26cc6256d31",
     "text": "Oui, c’est bien la couleur orange !",
     "role": "child"
-  },
-  {
-    "id": "v-e5c0e67413d0bc850d1e",
-    "text": "an",
-    "role": "child",
-    "spokenText": "an"
   },
   {
     "id": "v-e5eb6c879fe16059eb3a",
@@ -16384,7 +16450,7 @@
     "id": "v-e6d335a76dfbdbd9ca7e",
     "text": "Écoute : « so ». Trouve toutes les images dont le mot commence par « so ».",
     "role": "child",
-    "spokenText": "Écoute : seau. Trouve toutes les images dont le mot commence par seau."
+    "spokenText": "Écoute : [[sɔ]]. Trouve toutes les images dont le mot commence par [[sɔ]]."
   },
   {
     "id": "v-e6dc2714c8ae94ef6f41",
@@ -16397,10 +16463,16 @@
     "role": "child"
   },
   {
+    "id": "v-e70b395d9dbb776cc932",
+    "text": "pan",
+    "role": "syllable",
+    "spokenText": "[[pɑ̃]]"
+  },
+  {
     "id": "v-e735b2f652c11f4dbfda",
     "text": "co… co.",
     "role": "child",
-    "spokenText": "co. co."
+    "spokenText": "[[kɔ]]. [[kɔ]]."
   },
   {
     "id": "v-e738b885971f415e8ead",
@@ -16411,12 +16483,6 @@
     "id": "v-e741340165f4a205b91b",
     "text": "Écoute le début de « fromage ». Quel mot commence par le même son ?",
     "role": "child"
-  },
-  {
-    "id": "v-e74f10fc4067bf68f777",
-    "text": "ro",
-    "role": "child",
-    "spokenText": "rot"
   },
   {
     "id": "v-e757c3682280b6a71c5b",
@@ -16462,7 +16528,7 @@
     "id": "v-e7b546a1a787fc353ea8",
     "text": "Écoute : « tor ». Touche l’image dont le mot commence par « tor ».",
     "role": "child",
-    "spokenText": "Écoute : tor. Touche l’image dont le mot commence par tor."
+    "spokenText": "Écoute : [[tɔʁ]]. Touche l’image dont le mot commence par [[tɔʁ]]."
   },
   {
     "id": "v-e7b9dac1d67cd11c1041",
@@ -16478,12 +16544,6 @@
     "id": "v-e7de04d97b3d5eb20c79",
     "text": "Écoute le début de « hibou ». Quel mot commence par le même son ?",
     "role": "child"
-  },
-  {
-    "id": "v-e7f145b9ea9b2a1dd364",
-    "text": "la",
-    "role": "child",
-    "spokenText": "la"
   },
   {
     "id": "v-e7f17cfc5c09d0919ca0",
@@ -16504,13 +16564,13 @@
     "id": "v-e81f6a6a123b9c6b7aec",
     "text": "cham… cham.",
     "role": "child",
-    "spokenText": "champ. champ."
+    "spokenText": "[[ʃɑ̃]]. [[ʃɑ̃]]."
   },
   {
     "id": "v-e827affc3e326fb2e309",
     "text": "ro… ro.",
     "role": "child",
-    "spokenText": "rot. rot."
+    "spokenText": "[[ʁɔ]]. [[ʁɔ]]."
   },
   {
     "id": "v-e8358a629501643d139e",
@@ -16527,12 +16587,6 @@
     "text": "Oui ! 4 + 1 = 5.",
     "role": "child",
     "spokenText": "Oui ! 4 plus 1 égale 5."
-  },
-  {
-    "id": "v-e86ef51a3537bea9ca48",
-    "text": "rite",
-    "role": "child",
-    "spokenText": "rite"
   },
   {
     "id": "v-e889f309133411a45777",
@@ -16563,7 +16617,7 @@
     "id": "v-e8e2c66b9de401a1f995",
     "text": "Pas cette syllabe. Écoute le début : « to ».",
     "role": "child",
-    "spokenText": "Pas cette syllabe. Écoute le début : tôt."
+    "spokenText": "Pas cette syllabe. Écoute le début : [[tɔ]]."
   },
   {
     "id": "v-e924efeb21f0b0d1fdf1",
@@ -16579,12 +16633,6 @@
     "id": "v-e94638ae710f404bbe13",
     "text": "Réécouter « la »",
     "role": "child"
-  },
-  {
-    "id": "v-e9699d52f37941a7ba9a",
-    "text": "pi",
-    "role": "child",
-    "spokenText": "pie"
   },
   {
     "id": "v-e96b44d68ec05485e3ae",
@@ -16635,7 +16683,7 @@
     "id": "v-ea08e31a24757040eb26",
     "text": "Pas cette syllabe. Écoute le début : « fu ».",
     "role": "child",
-    "spokenText": "Pas cette syllabe. Écoute le début : fut."
+    "spokenText": "Pas cette syllabe. Écoute le début : [[fy]]."
   },
   {
     "id": "v-ea12b4a05b33eb357961",
@@ -16653,12 +16701,6 @@
     "role": "child"
   },
   {
-    "id": "v-ea317b53965ecccf0b68",
-    "text": "pi… pi.",
-    "role": "child",
-    "spokenText": "pie. pie."
-  },
-  {
     "id": "v-ea53152f3b4517f686cd",
     "text": "Quel mot rime le mieux avec « lit » ?",
     "role": "child"
@@ -16672,7 +16714,7 @@
     "id": "v-ea7a41ec71f46fb13445",
     "text": "Écoute : « vé ». Touche l’image dont le mot commence par « vé ».",
     "role": "child",
-    "spokenText": "Écoute : vé. Touche l’image dont le mot commence par vé."
+    "spokenText": "Écoute : [[ve]]. Touche l’image dont le mot commence par [[ve]]."
   },
   {
     "id": "v-ea8a97dd7e8f4b4cb33f",
@@ -16723,13 +16765,13 @@
     "id": "v-eb17c1f172e04faebfb6",
     "text": "Écoute : « mi ». Touche l’image dont le mot commence par « mi ».",
     "role": "child",
-    "spokenText": "Écoute : mie. Touche l’image dont le mot commence par mie."
+    "spokenText": "Écoute : [[mi]]. Touche l’image dont le mot commence par [[mi]]."
   },
   {
     "id": "v-eb1e1a732d4ee6c59919",
     "text": "Écoute : « bon ». Touche l’image dont le mot commence par « bon ».",
     "role": "child",
-    "spokenText": "Écoute : bon. Touche l’image dont le mot commence par bon."
+    "spokenText": "Écoute : [[bɔ̃]]. Touche l’image dont le mot commence par [[bɔ̃]]."
   },
   {
     "id": "v-eb1e79cb22415aaa2af0",
@@ -16750,12 +16792,6 @@
     "id": "v-eb82d16b64fd0b04dd4a",
     "text": "Détective : retrouve brosse à dents.",
     "role": "child"
-  },
-  {
-    "id": "v-eb84b89c67a07632ec18",
-    "text": "tro",
-    "role": "child",
-    "spokenText": "trop"
   },
   {
     "id": "v-eb8a95b32a5195cee6e1",
@@ -16857,7 +16893,7 @@
     "id": "v-ed17a32b087d7302a932",
     "text": "Écoute : « tro ». Touche l’image dont le mot commence par « tro ».",
     "role": "child",
-    "spokenText": "Écoute : trop. Touche l’image dont le mot commence par trop."
+    "spokenText": "Écoute : [[tʁɔ]]. Touche l’image dont le mot commence par [[tʁɔ]]."
   },
   {
     "id": "v-ed21d758a2489aed17a2",
@@ -16916,6 +16952,12 @@
     "role": "child"
   },
   {
+    "id": "v-edff15f98e68952f5c4f",
+    "text": "ro",
+    "role": "syllable",
+    "spokenText": "[[ʁɔ]]"
+  },
+  {
     "id": "v-ee176e0f2bec29659c26",
     "text": "Réécouter « mon »",
     "role": "child"
@@ -16944,7 +16986,7 @@
     "id": "v-ee8f871a3282cad740ca",
     "text": "Écoute : « trac ». Touche l’image dont le mot commence par « trac ».",
     "role": "child",
-    "spokenText": "Écoute : trac. Touche l’image dont le mot commence par trac."
+    "spokenText": "Écoute : [[tʁak]]. Touche l’image dont le mot commence par [[tʁak]]."
   },
   {
     "id": "v-ee9b618bdbe220a30d34",
@@ -16987,12 +17029,6 @@
     "role": "child"
   },
   {
-    "id": "v-ef6806b801abf0b940e4",
-    "text": "teur",
-    "role": "child",
-    "spokenText": "teur"
-  },
-  {
     "id": "v-ef68243cd67ce00db4ad",
     "text": "Trouve la lettre majuscule qui correspond à « n ».",
     "role": "child"
@@ -17008,10 +17044,10 @@
     "role": "child"
   },
   {
-    "id": "v-ef913bf4b28f2fbbf00d",
-    "text": "coc",
-    "role": "child",
-    "spokenText": "coc"
+    "id": "v-efcd142099e784ad87b4",
+    "text": "nettes",
+    "role": "syllable",
+    "spokenText": "[[nɛt]]"
   },
   {
     "id": "v-efebbe0f068ac0771361",
@@ -17022,7 +17058,7 @@
     "id": "v-f00399566df4b5af31d9",
     "text": "Écoute : « ci ». Trouve toutes les images dont le mot commence par « ci ».",
     "role": "child",
-    "spokenText": "Écoute : si. Trouve toutes les images dont le mot commence par si."
+    "spokenText": "Écoute : [[si]]. Trouve toutes les images dont le mot commence par [[si]]."
   },
   {
     "id": "v-f04bbc0b8cc76d80bc0d",
@@ -17073,7 +17109,7 @@
     "id": "v-f1030854d01ef9622b1b",
     "text": "Écoute : « mou ». Touche l’image dont le mot commence par « mou ».",
     "role": "child",
-    "spokenText": "Écoute : mou. Touche l’image dont le mot commence par mou."
+    "spokenText": "Écoute : [[mu]]. Touche l’image dont le mot commence par [[mu]]."
   },
   {
     "id": "v-f188430756ede49bb9dc",
@@ -17104,12 +17140,6 @@
     "id": "v-f1c8ef60f1ddb531ab6e",
     "text": "Quel mot commence comme « balai » ?",
     "role": "child"
-  },
-  {
-    "id": "v-f1caf7465d5e02300136",
-    "text": "rafe",
-    "role": "child",
-    "spokenText": "rafe"
   },
   {
     "id": "v-f1cf9b3089b1583434a5",
@@ -17170,7 +17200,7 @@
     "id": "v-f23a687da9d72c9fa2c3",
     "text": "Écoute : « mai ». Trouve toutes les images dont le mot commence par « mai ».",
     "role": "child",
-    "spokenText": "Écoute : mai. Trouve toutes les images dont le mot commence par mai."
+    "spokenText": "Écoute : [[mɛ]]. Trouve toutes les images dont le mot commence par [[mɛ]]."
   },
   {
     "id": "v-f23bb6388933b1b9c006",
@@ -17216,6 +17246,12 @@
     "id": "v-f2de19f12f6573875bc7",
     "text": "Frappe doucement dans tes mains en disant « poisson ».",
     "role": "child"
+  },
+  {
+    "id": "v-f31c7016a191fe937b97",
+    "text": "pou",
+    "role": "syllable",
+    "spokenText": "[[pu]]"
   },
   {
     "id": "v-f3371abb64e72e7a5558",
@@ -17271,7 +17307,13 @@
     "id": "v-f40e55671d578b23639b",
     "text": "Écoute : « pa ». Touche l’image dont le mot commence par « pa ».",
     "role": "child",
-    "spokenText": "Écoute : pas. Touche l’image dont le mot commence par pas."
+    "spokenText": "Écoute : [[pa]]. Touche l’image dont le mot commence par [[pa]]."
+  },
+  {
+    "id": "v-f43c73a2c78eb19c8708",
+    "text": "fro",
+    "role": "syllable",
+    "spokenText": "[[fʁɔ]]"
   },
   {
     "id": "v-f440d4f3cdf8ba6ef01f",
@@ -17307,7 +17349,7 @@
     "id": "v-f4f1886ad834f97d0803",
     "text": "mi… mi.",
     "role": "child",
-    "spokenText": "mie. mie."
+    "spokenText": "[[mi]]. [[mi]]."
   },
   {
     "id": "v-f51ef07290ea0efeb49d",
@@ -17339,7 +17381,7 @@
     "id": "v-f578d48bb705089d731f",
     "text": "Écoute : « ta ». Touche l’image dont le mot commence par « ta ».",
     "role": "child",
-    "spokenText": "Écoute : ta. Touche l’image dont le mot commence par ta."
+    "spokenText": "Écoute : [[ta]]. Touche l’image dont le mot commence par [[ta]]."
   },
   {
     "id": "v-f591c1fa523f5e1a67da",
@@ -17354,7 +17396,8 @@
   {
     "id": "v-f5beb66e8aee8d524aeb",
     "text": "Oui. so, leil. deux syllabes.",
-    "role": "child"
+    "role": "child",
+    "spokenText": "Oui. [[sɔ]]. [[lɛj]]. deux syllabes."
   },
   {
     "id": "v-f5c50adc070a66636fd9",
@@ -17365,12 +17408,6 @@
     "id": "v-f5d2754de1c567be686b",
     "text": "Trouve les deux livre.",
     "role": "child"
-  },
-  {
-    "id": "v-f5ef7316597357c2a9c3",
-    "text": "tor",
-    "role": "child",
-    "spokenText": "tor"
   },
   {
     "id": "v-f5f911591320909735e6",
@@ -17477,7 +17514,8 @@
   {
     "id": "v-f784b254e9cdaf36d44e",
     "text": "On découpe le mot : é, lé, phant.",
-    "role": "child"
+    "role": "child",
+    "spokenText": "On découpe le mot : [[e]]. [[le]]. [[fɑ̃]]."
   },
   {
     "id": "v-f7c58bab17eb763556c1",
@@ -17508,7 +17546,7 @@
     "id": "v-f801fd0f55715b742f8f",
     "text": "Pompon montre la syllabe « ra ».",
     "role": "child",
-    "spokenText": "Pompon montre la syllabe rat."
+    "spokenText": "Pompon montre la syllabe [[ʁa]]."
   },
   {
     "id": "v-f81e0909f4c690296950",
@@ -17529,7 +17567,7 @@
     "id": "v-f84078e73fa3b72dfa69",
     "text": "tam… tam.",
     "role": "child",
-    "spokenText": "tam. tam."
+    "spokenText": "[[tɑ̃]]. [[tɑ̃]]."
   },
   {
     "id": "v-f851e5e973792939d454",
@@ -17582,10 +17620,16 @@
     "role": "child"
   },
   {
+    "id": "v-f94799abba5098511e9c",
+    "text": "pois",
+    "role": "syllable",
+    "spokenText": "[[pwa]]"
+  },
+  {
     "id": "v-f96e259879c7b979718b",
     "text": "Écoute : « croi ». Trouve toutes les images dont le mot commence par « croi ».",
     "role": "child",
-    "spokenText": "Écoute : croix. Trouve toutes les images dont le mot commence par croix."
+    "spokenText": "Écoute : [[kʁwa]]. Trouve toutes les images dont le mot commence par [[kʁwa]]."
   },
   {
     "id": "v-f980eb18322cfdadbbaa",
@@ -17641,13 +17685,13 @@
     "id": "v-f9ed90e844a37cd6efba",
     "text": "Pompon montre la syllabe « bot ».",
     "role": "child",
-    "spokenText": "Pompon montre la syllabe bot."
+    "spokenText": "Pompon montre la syllabe [[bo]]."
   },
   {
     "id": "v-fa24c8d18feb525d1523",
     "text": "Pas cette syllabe. Écoute le début : « ba ».",
     "role": "child",
-    "spokenText": "Pas cette syllabe. Écoute le début : bah."
+    "spokenText": "Pas cette syllabe. Écoute le début : [[ba]]."
   },
   {
     "id": "v-fa370688eb325dbce142",
@@ -17693,7 +17737,7 @@
     "id": "v-fb68464d393cd2cef559",
     "text": "Pas cette syllabe. Écoute le début : « cho ».",
     "role": "child",
-    "spokenText": "Pas cette syllabe. Écoute le début : cho."
+    "spokenText": "Pas cette syllabe. Écoute le début : [[ʃɔ]]."
   },
   {
     "id": "v-fb717235ebc1884a7a77",
@@ -17704,12 +17748,6 @@
     "id": "v-fb7a14376c3390463716",
     "text": "Pompon se lave les dents. Il enfile son pyjama. Il s’endort.",
     "role": "child"
-  },
-  {
-    "id": "v-fb913b35234cb3c3c137",
-    "text": "ver",
-    "role": "child",
-    "spokenText": "ver"
   },
   {
     "id": "v-fba5a1601c835fed76a3",
@@ -17725,7 +17763,7 @@
     "id": "v-fbb3e2d87141bebcc7db",
     "text": "Pas cette syllabe. Écoute le début : « pin ».",
     "role": "child",
-    "spokenText": "Pas cette syllabe. Écoute le début : pin."
+    "spokenText": "Pas cette syllabe. Écoute le début : [[pɛ̃]]."
   },
   {
     "id": "v-fbd2bcdfdad489998cfa",
@@ -17736,7 +17774,7 @@
     "id": "v-fbf72aade0ff812c0964",
     "text": "Écoute : « la ». Touche l’image dont le mot commence par « la ».",
     "role": "child",
-    "spokenText": "Écoute : la. Touche l’image dont le mot commence par la."
+    "spokenText": "Écoute : [[la]]. Touche l’image dont le mot commence par [[la]]."
   },
   {
     "id": "v-fc0d843e2be4b3cf8b02",
@@ -17783,7 +17821,7 @@
     "id": "v-fc9b1a6203785e97420a",
     "text": "Écoute : « cha ». Touche l’image dont le mot commence par « cha ».",
     "role": "child",
-    "spokenText": "Écoute : chat. Touche l’image dont le mot commence par chat."
+    "spokenText": "Écoute : [[ʃa]]. Touche l’image dont le mot commence par [[ʃa]]."
   },
   {
     "id": "v-fcd0f68f52cb0fd52d68",
@@ -17829,13 +17867,13 @@
     "id": "v-fd98ddf951bb65baa955",
     "text": "Pompon montre la syllabe « ro ».",
     "role": "child",
-    "spokenText": "Pompon montre la syllabe rot."
+    "spokenText": "Pompon montre la syllabe [[ʁɔ]]."
   },
   {
     "id": "v-fda7bddabff5cf4dff60",
     "text": "Pas cette syllabe. Écoute le début : « nelle ».",
     "role": "child",
-    "spokenText": "Pas cette syllabe. Écoute le début : nelle."
+    "spokenText": "Pas cette syllabe. Écoute le début : [[nɛl]]."
   },
   {
     "id": "v-fdbb67142e0cc3b844d8",
@@ -17856,7 +17894,7 @@
     "id": "v-fde2a4e482f52db97202",
     "text": "Pas cette syllabe. Écoute le début : « sée ».",
     "role": "child",
-    "spokenText": "Pas cette syllabe. Écoute le début : sée."
+    "spokenText": "Pas cette syllabe. Écoute le début : [[ze]]."
   },
   {
     "id": "v-fde311089ca5b823488e",
@@ -17877,24 +17915,30 @@
     "id": "v-fe1b0dca484d2bf268c3",
     "text": "Pas cette syllabe. Écoute le début : « mo ».",
     "role": "child",
-    "spokenText": "Pas cette syllabe. Écoute le début : mot."
+    "spokenText": "Pas cette syllabe. Écoute le début : [[mɔ]]."
   },
   {
     "id": "v-fe2cc06405c800677dd9",
     "text": "fro… fro.",
     "role": "child",
-    "spokenText": "fro. fro."
+    "spokenText": "[[fʁɔ]]. [[fʁɔ]]."
   },
   {
     "id": "v-fe57ee0945a930999e65",
     "text": "Pompon montre la syllabe « fu ».",
     "role": "child",
-    "spokenText": "Pompon montre la syllabe fut."
+    "spokenText": "Pompon montre la syllabe [[fy]]."
   },
   {
     "id": "v-fe713eef2916da894dc5",
     "text": "Une tête dans les nuages",
     "role": "child"
+  },
+  {
+    "id": "v-fe7661f18e01deee05ab",
+    "text": "mate",
+    "role": "syllable",
+    "spokenText": "[[mat]]"
   },
   {
     "id": "v-fe7cafcbfb122af13f2a",
@@ -17916,6 +17960,12 @@
     "id": "v-feba11055fec20c87e1a",
     "text": "Écoute le début de « citron ». Quel mot commence par le même son ?",
     "role": "child"
+  },
+  {
+    "id": "v-fecbc9be54885154d6c0",
+    "text": "rafe",
+    "role": "syllable",
+    "spokenText": "[[ʁaf]]"
   },
   {
     "id": "v-fee4a3fc9f90fad65ba3",
@@ -17940,7 +17990,8 @@
   {
     "id": "v-ff135cb4211b0a96c8a3",
     "text": "On découpe le mot : pa, ra, pluie.",
-    "role": "child"
+    "role": "child",
+    "spokenText": "On découpe le mot : [[pa]]. [[ʁa]]. [[plɥi]]."
   },
   {
     "id": "v-ff30b6110e6d3244f3e2",
@@ -17978,10 +18029,10 @@
     "role": "child"
   },
   {
-    "id": "v-ffdcc18cc1e079846530",
-    "text": "ris",
-    "role": "child",
-    "spokenText": "ris"
+    "id": "v-ffdcf5617d7de5ecb5f9",
+    "text": "ver",
+    "role": "syllable",
+    "spokenText": "[[vɛʁ]]"
   },
   {
     "id": "v-ffebaaac52fb39b88f00",

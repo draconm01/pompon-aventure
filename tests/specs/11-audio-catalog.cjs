@@ -8,7 +8,7 @@ module.exports={id:'11',title:'Catalogue audio : couverture déterministe des ac
     const check=(text,role='child',where='')=>{if(typeof text!=='string'||!text.trim())return;const normalized=text.replace(/^\\p{P}+ /u,'').trim();if(!api.voiceParts(normalized,role).length)misses.set(role+'|'+normalized,where)};
     const inspect=(where,role='child')=>{
       check(document.querySelector('.prompt')?.textContent,role,where);
-      for(const b of document.querySelectorAll('button'))if(api.shouldAnnounceButton(b))check(api.buttonSpeechLabel(b).replace(/^[^\\p{L}\\p{N}]+/u,''),'child',where+' button');
+      for(const b of document.querySelectorAll('button'))if(api.shouldAnnounceButton(b))check(api.buttonSpeechLabel(b).replace(/^[^\\p{L}\\p{N}]+/u,''),b.dataset.syllable?'syllable':'child',where+' button');
       const d=api.game?.data||{};
       for(const k of ['success','successSay','hint','hintSay','help2','help2Say','listText'])check(d[k],role,where+' '+k);
     };
