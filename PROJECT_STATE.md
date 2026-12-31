@@ -4,7 +4,7 @@
 
 Base publique `4431ce11ccfe98357617508f5aadeabd9d5a7603`, branche `fix/pa-priorites-01-05` fusionnée dans `main` le 31 décembre 2026 (voix Piper/Siwis validées par le porteur). L'audit et la banque audio sont intégrés dans les trois arbres de ressources ; les corrections documentaires de l'audit (dépôt public, licence, confidentialité, sécurité, archives) sont conservées. Les versions antérieures et l'APK historique demeurent inchangées.
 
-- HTML : SHA-256 `61be09eaf0b07fe740f4286dfc89c7f11f9bb6b945cdc33052438504b3e2c4b0`.
+- HTML : SHA-256 `3779d80e109ec4fe916fd835a1460c7d281606a13b16fb369539fcf597d04515`.
 - Manifeste de production audio : SHA-256 `a593757628b016c2e81ac3be6e7b6693d52cdde4b463ee315b7fc9611615e42c`, 3 504 MP3 + 21 WAV locaux.
 - Manifeste PWA : SHA-256 `8bea2e95f422f209f736ff26310065a9852486297e549c2fc703c3b18a484de9`, version `49a2038d8e4c1b8b34e39b594031b183055019e230b2d3221d943df74f6cf055`, 3 531 ressources.
 - Service worker SHA-256 `6f4c25685cf5a2d902a28e56faab337b254204768090b7b17e908fae92edf379`.
@@ -180,5 +180,12 @@ Rapports d'origine : Pompon_Alpha1_5_1_Rapport_correctifs.md, RAPPORT_POMPON_TAB
 
 - **Fusion** : `fix/pa-priorites-01-05` (`1dce5bc`) fusionnée dans `main` avec résolution des conflits documentaires (`.gitattributes`, `CREDITS.md`, `NEXT_STEPS.md`) ; `README.md`, `PROJECT_STATE.md` et `VOICE-PILOT.md` harmonisés. Les documents d'audit publics (`LICENSE`, `PRIVACY.md`, `SECURITY.md`, `CHANGELOG.md`, `ARCHIVES.md`) sont conservés.
 - **Voix validées** : le porteur du projet valide la banque Piper/Siwis ; `CREDITS.md` et `PRIVACY.md` décrivent les audios locaux préenregistrés (aucune synthèse dynamique, aucun Google TTS à l'exécution). `VOICE-PILOT.md` reste marqué historique/inactif.
-- **Vérifications** : 81/81 contrôles Chrome dans le dépôt fusionné ; les copies `docs/index.html` et Android restent identiques (SHA-256 `61be09eaf0b07fe740f4286dfc89c7f11f9bb6b945cdc33052438504b3e2c4b0`, 518 275 octets).
+- **Vérifications** : 81/81 contrôles Chrome dans le dépôt fusionné ; les copies `docs/index.html` et Android restent identiques (SHA-256 `3779d80e109ec4fe916fd835a1460c7d281606a13b16fb369539fcf597d04515`, 518 275 octets).
 - **Après fusion** : la publication GitHub Pages sert désormais la version avec audios et PWA ; recette Android physique, TalkBack et nouvelle APK signée restent à faire. Le texte du présent paragraphe est ajouté après la fusion ; le commit de fusion reste `1dce5bc` + merge.
+
+## Correctif post-fusion : bouton hors connexion non annoncé — 31 décembre 2026 (suite 19)
+
+- Le test de la spec 11 contre l'URL HTTPS publiée a révélé une clé audio manquante : le bouton `#offlineRetry` (« Préparer hors connexion ») apparaît en contexte sécurisé (service worker) et était annoncé au clavier par `shouldAnnounceButton`, sans clip audio correspondant. Il est désormais exclu de l'annonce vocale automatique (`NO_ANNOUNCE_BUTTON_IDS`), comme `repeatPrompt`, `repeatWelcome` et `parentBtn` ; son nom accessible reste présent pour les lecteurs d'écran.
+- Le pack hors connexion a été régénéré : 3 531 ressources, 56 420 806 octets ; `sw.js` et `offline-manifest.json` mis à jour, puis `docs/index.html`, `sw.js` et `offline-manifest.json` recopiés à l'identique dans `app/www` et les assets Android. Aucun audio modifié (3 504 MP3 + 21 WAV inchangés).
+- **HTML courant** : 518 290 octets, SHA-256 `3779d80e109ec4fe916fd835a1460c7d281606a13b16fb369539fcf597d04515`, trois copies identiques. Les empreintes `61be09ea…` de `QA_PA_AUD_01_05_20261231.md` restent celles du candidat de qualification historique.
+- **Tests** : 81/81 en local et 81/81 contre l'URL publiée après redéploiement ; la spec 11 passe aussi en contexte HTTPS avec service worker.

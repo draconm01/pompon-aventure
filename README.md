@@ -5,8 +5,8 @@
 Cette version, fusionnée dans `main`, intègre les priorités PA-AUD-01 à 05 : protection contre les écritures concurrentes, lexique corrigé, voix locale préenregistrée, préparation volontaire hors connexion et sauvegarde/restauration parentale vérifiée.
 
 - **Voix préenregistrées Piper/Siwis** : 3 504 MP3 (52 932 669 octets, 8 597,6 secondes) et 21 effets/notes WAV, identiques dans `docs/audio`, `app/www/audio` et les assets Android. Aucune synthèse vocale dynamique ni API distante dans l'application ; aucun prénom réel n'est prononcé. Voix validées par le porteur du projet.
-- **Hors connexion** : pack volontaire vérifié par empreinte (3 531 ressources, 56 420 791 octets), service worker et manifeste PWA. L'accès Web à froid sans préparation n'est pas garanti.
-- **HTML courant** : 518 275 octets, SHA-256 `61be09eaf0b07fe740f4286dfc89c7f11f9bb6b945cdc33052438504b3e2c4b0`, identique dans `app/www/index.html`, `docs/index.html` (publié) et `app/android/app/src/main/assets/public/index.html`.
+- **Hors connexion** : pack volontaire vérifié par empreinte (3 531 ressources, 56 420 806 octets), service worker et manifeste PWA. L'accès Web à froid sans préparation n'est pas garanti.
+- **HTML courant** : 518 290 octets, SHA-256 `3779d80e109ec4fe916fd835a1460c7d281606a13b16fb369539fcf597d04515`, identique dans `app/www/index.html`, `docs/index.html` (publié) et `app/android/app/src/main/assets/public/index.html`.
 - **Tests** : 81/81 contrôles Chrome en local (104/104 avec les campagnes Firefox complémentaires) ; voir `QA_PA_AUD_01_05_20261231.md`.
 - **Documents** : `PA_AUDIO_PRE_ENREGISTRES.md`, `PA_AUD_01_05_STOCKAGE.md`, `PA-AUD-02-03-RAPPORT.md`, `PA-AUD-04_OFFLINE.md`, `QA_PA_AUD_01_05_20261231.md`, `LICENSE`, `PRIVACY.md`, `SECURITY.md`, `CREDITS.md`, `ARCHIVES.md`, `CHANGELOG.md`.
 - L'APK archivée du 10 décembre ne contient pas cette évolution. La recette Android physique, TalkBack et la compilation d'une nouvelle APK signée restent à faire.

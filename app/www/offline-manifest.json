@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": "49a2038d8e4c1b8b34e39b594031b183055019e230b2d3221d943df74f6cf055",
+  "version": "2f876aed05c254e3b00bd0538d4090eeb9d8c840cb7ffc505269a2aac58a8f66",
   "entries": [
     {
       "path": "audio/audio-build-manifest.json",
@@ -17649,8 +17649,8 @@
     },
     {
       "path": "index.html",
-      "bytes": 518275,
-      "sha256": "61be09eaf0b07fe740f4286dfc89c7f11f9bb6b945cdc33052438504b3e2c4b0"
+      "bytes": 518290,
+      "sha256": "3779d80e109ec4fe916fd835a1460c7d281606a13b16fb369539fcf597d04515"
     },
     {
       "path": "manifest.webmanifest",
