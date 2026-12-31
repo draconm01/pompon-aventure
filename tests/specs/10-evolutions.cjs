@@ -434,6 +434,50 @@ module.exports = {
       assert.equal(await app.eval('__pompon.state.sessions.length'), before + 1);
     });
 
+    await t('Atelier des mots : 4 ateliers (son, graphème, syllabes, phonème) joués en entier', async () => {
+      await app.reload();
+      await app.waitFor("!!document.querySelector('.worlds.v5')");
+      await app.eval(`window.__voiceList = ${JSON.stringify(SOURCE_VOICES)}; ${STUB_SPEECH}; true`);
+      const data = JSON.parse(await app.eval('JSON.stringify({ sounds: __pompon.data.ATELIER_SOUNDS, graphemes: __pompon.data.ATELIER_GRAPHEMES, syllableWords: __pompon.data.ATELIER_SYLLABLE_WORDS, pairs: __pompon.data.PHONEME_PAIRS })'));
+      assert.ok(data.sounds.length >= 6, 'Sons de l’atelier (' + data.sounds.length + ')');
+      assert.ok(data.graphemes.length >= 8, 'Graphèmes de l’atelier (' + data.graphemes.length + ')');
+      assert.ok(data.syllableWords.length >= 20, 'Mots à syllabes (' + data.syllableWords.length + ')');
+      assert.ok(data.pairs.length >= 5, 'Paires de phonèmes (' + data.pairs.length + ')');
+      for (const g of data.graphemes) assert.equal(g.before + g.answer + g.after, g.word, 'Graphème cohérent pour ' + g.word);
+      for (const w of data.syllableWords) assert.equal(w.syllables.join(''), w.label, 'Découpage syllabique cohérent pour ' + w.label);
+      for (const snd of data.sounds) assert.ok([snd.correct, ...snd.wrongs].every(o => o.label && o.emoji), 'Options du son ' + snd.sound);
+      for (const pair of data.pairs) assert.ok(pair.source.label && pair.target.label && pair.swapWord, 'Paire de phonèmes valide');
+
+      await app.eval('__pompon.startGame("atelier_mots"); true');
+      const kinds = ['sound', 'grapheme', 'syllables', 'phoneme'];
+      for (let i = 0; i < 4; i++) {
+        await app.waitFor(`__pompon.screen === 'game' && __pompon.game && __pompon.game.type === 'atelier_mots' && __pompon.game.round === ${i} && !!__pompon.game.data && __pompon.game.data.kind === '${kinds[i]}'`);
+        const d = JSON.parse(await app.eval('JSON.stringify({ kind: __pompon.game.data.kind, correct: __pompon.game.data.correct, syllables: __pompon.game.data.syllables || null })'));
+        if (d.kind === 'syllables') {
+          assert.ok(Array.isArray(d.syllables) && d.syllables.length >= 2, 'Syllabes du mot à assembler');
+          for (const syl of d.syllables) {
+            await app.eval(`(() => { const b = [...document.querySelectorAll('.syllable-tile')].find(x => x.dataset.syllable === ${JSON.stringify(syl)} && !x.disabled); if (b) b.click(); return !!b; })()`);
+            await sleep(40);
+          }
+        } else {
+          assert.equal(await app.eval("document.querySelectorAll('[data-atelier]').length"), 3, '3 options pour l’atelier ' + d.kind);
+          await app.click(`[data-atelier="${d.correct}"]`);
+        }
+        await app.waitFor(`(__pompon.game && __pompon.game.round === ${i + 1} && !!__pompon.game.data) || !!document.querySelector('.modal[data-app-modal]')`);
+      }
+      await app.waitFor("!!document.querySelector('.modal[data-app-modal]') && /Bravo/.test(document.getElementById('resultModalTitle').textContent)");
+      const session = JSON.parse(await app.eval('JSON.stringify(__pompon.state.sessions[__pompon.state.sessions.length - 1])'));
+      assert.equal(session.game, 'atelier_mots');
+      assert.equal(session.skill, 'lecture');
+      assert.equal(session.correct, 4, '4 ateliers réussis');
+      assert.equal(session.attempts, 4, 'Une tentative par atelier sans erreur');
+      assert.equal(session.stars, 3);
+      await app.click('.modal[data-app-modal] .primary');
+      await app.waitFor("!document.querySelector('.modal')");
+      await app.reload();
+      await app.waitFor("!!document.querySelector('.worlds.v5')");
+    });
+
     await t('Nettoyage : aucune globale de test parasite et fin de spec propre', async () => {
       const stored = await app.store();
       assert.equal(stored.profile.name, 'Lou');
