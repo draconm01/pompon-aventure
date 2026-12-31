@@ -562,6 +562,30 @@ module.exports = {
       await app.waitFor("!!document.querySelector('.worlds.v5')");
     });
 
+    await t('Fluidité : navigation, démarrage de jeu et nouvelle manche reviennent en haut de page', async () => {
+      await app.reload();
+      await app.waitFor("!!document.querySelector('.worlds.v5')");
+      await app.setViewport(390, 844);
+      await app.eval(`window.__voiceList = ${JSON.stringify(SOURCE_VOICES)}; ${STUB_SPEECH}; true`);
+      await app.eval('window.scrollTo(0, document.body.scrollHeight); true');
+      assert.ok(await app.eval('window.scrollY') > 100, 'Page accueil défilée avant navigation');
+      await app.eval("document.querySelector('[data-world=\"cahier\"]').click(); true");
+      await app.waitFor("__pompon.screen === 'cahier'");
+      assert.equal(await app.eval('window.scrollY'), 0, 'Navigation vers une nouvelle page : retour en haut');
+      await app.eval('window.scrollTo(0, document.body.scrollHeight); true');
+      await app.eval('__pompon.startGame("categories"); true');
+      await app.waitFor("__pompon.screen === 'game' && __pompon.game && __pompon.game.type === 'categories' && !!__pompon.game.data");
+      assert.equal(await app.eval('window.scrollY'), 0, 'Démarrage d’un jeu : retour en haut');
+      await app.waitFor('window.__voiceSpy.said.length > 0');
+      await app.eval('window.scrollTo(0, 500); true');
+      const correct = await app.eval('__pompon.game.data.correct');
+      await app.eval(`document.querySelector('[data-atelier="${correct}"]').click(); true`);
+      await app.waitFor("__pompon.game && __pompon.game.round === 1 && !!__pompon.game.data");
+      assert.equal(await app.eval('window.scrollY'), 0, 'Nouvelle manche : retour en haut');
+      await app.reload();
+      await app.waitFor("!!document.querySelector('.worlds.v5')");
+    });
+
     await t('Nettoyage : aucune globale de test parasite et fin de spec propre', async () => {
       const stored = await app.store();
       assert.equal(stored.profile.name, 'Lou');

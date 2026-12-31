@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="fr"><head><meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-y0pA2pLqZLTX1PBH051y0D+vv0LO4nJWOsDIblTZE0Q=' 'sha256-gAYZIi00euKcDpnV/6I3buL/aIsLLzwbLhkWwa/C3s4='; style-src 'unsafe-inline'; connect-src 'none'; base-uri 'none'; form-action 'none'; object-src 'none'"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#37b9bd"><title>Pompon Aventure V5 — Alpha 1.5.1 TEST</title><meta name="description" content="Pompon Aventure V5 : jeux éducatifs hors ligne pour la maternelle (petite, moyenne et grande section)."><style>:root{
+<html lang="fr"><head><meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-y0pA2pLqZLTX1PBH051y0D+vv0LO4nJWOsDIblTZE0Q=' 'sha256-JMBOPQnGB2/AH2IPbkZWJUjp84RpZfZclkZjcqMWCuY='; style-src 'unsafe-inline'; connect-src 'none'; base-uri 'none'; form-action 'none'; object-src 'none'"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#37b9bd"><title>Pompon Aventure V5 — Alpha 1.5.1 TEST</title><meta name="description" content="Pompon Aventure V5 : jeux éducatifs hors ligne pour la maternelle (petite, moyenne et grande section)."><style>:root{
   --ink:#263451;--muted:#65738f;--paper:#fffdf8;--cream:#fff3cb;--sky:#dff4ff;
   --turq:#37b9bd;--coral:#ff7c73;--honey:#f5c84b;--lilac:#b9a5ee;--green:#8bd49b;
   --edge:#e4c55e;--shadow:0 10px 28px rgba(38,52,81,.13);--radius:24px;
@@ -291,7 +291,7 @@ body{
 .voice-picker{background:linear-gradient(180deg,#f8fcfd,#eff8fa);border:2px solid #dbedf0;border-radius:20px}
 .stat{background:linear-gradient(180deg,#f8fbfe,#eff6fb);border:1px solid #e3eef7;border-radius:20px}
 .skill-row{background:linear-gradient(180deg,#fffdf8,#faf8f1);border:1px solid #eee8da;border-radius:16px}
-.modal{background:rgba(27,36,57,.5);-webkit-backdrop-filter:blur(3px);backdrop-filter:blur(3px)}
+.modal{background:rgba(27,36,57,.55)}
 .modal-card{border:1px solid rgba(255,255,255,.9);border-radius:32px;background:linear-gradient(180deg,#fff,#fffdf8);box-shadow:0 26px 70px rgba(20,30,52,.30)}
 .modal-card .v5-kicker{margin-top:6px;color:#0c727a}
 .modal-card p{color:#566682;line-height:1.5}
@@ -1317,7 +1317,8 @@ function shell(content){
   addListener(document.querySelector('#fullscreenBtn'), 'click', ()=>{ensureAudio();fx('tap');toggleFullscreen();});
   syncFullscreenButton();
 }
-function go(next){stopVoice();clearTimeout(sessionTimer);sessionTimer=null;clearGameTimers();gameRunId++;queryAll('.modal[data-app-modal]').forEach(m=>{const release=m.__release;if(typeof release==='function')release();m.remove()});screen=next;game=null;render();}
+function scrollToTop(){try{window.scrollTo(0,0);document.documentElement.scrollTop=0;document.body.scrollTop=0;}catch{}}
+function go(next){stopVoice();clearTimeout(sessionTimer);sessionTimer=null;clearGameTimers();gameRunId++;queryAll('.modal[data-app-modal]').forEach(m=>{const release=m.__release;if(typeof release==='function')release();m.remove()});screen=next;game=null;render();scrollToTop();}
 
 function render(){
   if(!state.profile.name){renderSetup();return;}
@@ -1394,7 +1395,7 @@ function startGame(type, step=null){
   const level=cognitiveTypes.has(type)?masteryFor(type).level:1; const sg=SECTION_GAMES[type]; const rounds = state.settings.focus ? 3 : (sg ? sg.rounds : (cognitiveTypes.has(type)?Math.min(5,3+Math.floor(level/7)):4));
   game={type,step,round:0,rounds,correct:0,attempts:0,hints:0,assistedCorrect:0,maxHelpLevel:0,data:null,locked:false,finished:false,level}; gameStartedAt=Date.now(); screen='game';
   if(state.settings.maxSessionMinutes>0){const ms=state.settings.maxSessionMinutes*60*1000;sessionTimer=setTimeout(()=>{sessionTimer=null;if(screen==='game'&&game)showModal('Petite pause 🌿','Le temps choisi par ton parent est terminé. On pourra reprendre plus tard.',()=>go('home'));},ms)}
-  renderGame();
+  renderGame();scrollToTop();
 }
 function dots(){return `<div class="progress-dots" role="progressbar" aria-label="Progression de la partie" aria-valuemin="0" aria-valuemax="${game.rounds}" aria-valuenow="${game.round}">${Array.from({length:game.rounds},(_,i)=>`<i class="dot ${i<game.round?'done':''}" aria-hidden="true"></i>`).join('')}</div>`}
 function gameFrame(body,prompt='',options={}){
@@ -1405,7 +1406,7 @@ function gameFrame(body,prompt='',options={}){
   if(prompt&&!options.silent){const active=game,round=game.round;gameDelay(()=>{if(game===active&&game.round===round&&!game.locked)speak(strip(prompt),role);},150);}
 }
 function strip(s){const d=document.createElement('div');d.innerHTML=s;return d.textContent;}
-function nextRound(){if(!game||screen!=='game'||game.finished)return;game.round++;game.data=null;game.locked=false;if(game.round>=game.rounds)return finishGame();renderGame();}
+function nextRound(){if(!game||screen!=='game'||game.finished)return;game.round++;game.data=null;game.locked=false;if(game.round>=game.rounds)return finishGame();renderGame();scrollToTop();}
 function answer(ok, el, prompt=''){
   if(game.locked)return; game.attempts++;
   if(ok){game.correct++;game.locked=true;clearWrongMarks();el?.classList.add('correct');feedback('Bravo ! Tu as trouvé !');fx('success');speak('Bravo ! Tu as trouvé !','child');gameDelay(nextRound,850)}
