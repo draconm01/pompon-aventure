@@ -16,8 +16,11 @@ module.exports = {
       assert.ok(labelledBy && await app.eval(`!!document.getElementById(${JSON.stringify(labelledBy)})`), 'Titre du dialogue référencé');
       assert.equal(await app.eval('document.activeElement && document.activeElement.id'), 'setupName');
       assert.deepEqual(await app.unnamedButtons(), [], 'Boutons sans nom accessible sur l’ouverture');
+      // PA-AUD-05 adds a recovery button; a visible PWA preparation button is also tabbable.
+      assert.equal(await app.eval("!!document.querySelector('#setupRestore') && document.querySelector('#setupRestore').offsetParent !== null"), true, 'Restauration parent accessible');
+      const last = await app.eval("document.querySelector('#offlineRetry').hidden ? 'setupRestore' : 'offlineRetry'");
       await app.pressTab(true);
-      assert.equal(await app.eval('document.activeElement && document.activeElement.id'), 'setupGo', 'Maj+Tab depuis le premier champ boucle vers le dernier bouton');
+      assert.equal(await app.eval('document.activeElement && document.activeElement.id'), last, 'Maj+Tab depuis le premier champ boucle vers le dernier bouton visible');
       await app.pressTab(false);
       assert.equal(await app.eval('document.activeElement && document.activeElement.id'), 'setupName', 'Tab depuis le dernier bouton boucle vers le premier champ');
     });

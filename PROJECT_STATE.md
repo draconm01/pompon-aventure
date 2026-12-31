@@ -1,4 +1,19 @@
 # État de reprise — 27 décembre 2026
+
+## Candidat intégré du 31 décembre 2026 — PA-AUD-01 à 05
+
+Base publique `4431ce11ccfe98357617508f5aadeabd9d5a7603`, corrections isolées dans une branche de travail. L'audit et la banque audio sont intégrés dans les trois arbres de ressources. Les versions antérieures et l'APK historique demeurent inchangées.
+
+- HTML : SHA-256 `61be09eaf0b07fe740f4286dfc89c7f11f9bb6b945cdc33052438504b3e2c4b0`.
+- Manifeste de production audio : SHA-256 `a593757628b016c2e81ac3be6e7b6693d52cdde4b463ee315b7fc9611615e42c`, 3 504 MP3 + 21 WAV locaux.
+- Manifeste PWA : SHA-256 `0d96ea0b4c9e7c24e7e82d39ee3435d08485baa6e84f081b9fbd92f979d66ab5`, version `e6bce220b646908afbe2084f18b409edcc950659e29f2a49a4aa435248eb98d6`, 3 531 ressources.
+- Service worker SHA-256 `52501b0becea5aa2bc9cd1fb9b26a1798ba7f4b56708155e8d6f6eedd920fdc7`.
+- Les données du navigateur restent locales ; la sauvegarde chiffrée est facultative, sans PIN exporté. Les anciens formats sont conservés sans remise à zéro silencieuse.
+- Le pilote Google de l'historique est supersédé par le catalogue Piper/Siwis préenregistré. Aucun moteur de synthèse vocale dynamique n'est utilisé à l'exécution.
+- Qualification : consulter le rapport dédié. Aucun GO Android natif, APK nouvelle ou validation linguistique humaine n'est déduit des tests Web.
+
+Les sections suivantes conservent l'historique du projet.
+
 Le dépôt est initialisé à partir de la dernière archive de sources identifiée : POMPON_ALPHA1_5_1_QA_TABLETTE_SOURCES_PREUVES.zip du 20 décembre. Son SHA-256 est 8a522913a73e8c96a196a705a8044fd10ef78930ce5d91bed5d55010a2642940. 93 fichiers source et preuve sont extraits sans modification ; les 89 empreintes de SHA256.txt concordent. Les trois documents annexes et le manifeste lui-même sont également préservés et inclus au manifeste d'import.
 - Alpha 1.5.1 QA (10/12) : 34/34 contrôles Chromium sur le HTML embarqué attestés par le rapport historique, APK debug compilée et vérifiée ; Android physique non qualifié sur cette version.
 - Lot tablette (20/12) : 12/12 statiques + analyse ES2020 et 16/16 contrôles Chrome PC attestés ; le HTML candidat est identique dans www et assets Android. Tablette physique, WebView/APK, audio audible, TalkBack, texte 200 % et rotation Android native non exécutés.

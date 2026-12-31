@@ -386,12 +386,16 @@ module.exports = {
         note: !!document.querySelector('.prototype-note'),
         hero: [...document.querySelectorAll('.hero p')].map(p => p.textContent.trim()).filter(Boolean),
         mission: (document.querySelector('.mission-banner p') || {}).textContent || '',
-        footer: (document.querySelector('.footer-note') || {}).textContent || ''
+        footer: [...document.querySelector('.footer-note').childNodes].filter(n => n.nodeType === Node.TEXT_NODE).map(n => n.textContent).join(''),
+        offline: document.querySelector('#offlineStatus').textContent.trim(),
+        offlineStatusRole: document.querySelector('#offlineStatus').getAttribute('role')
       })`));
       assert.equal(home.note, false, 'Plus de note de maquette sur l’accueil');
       assert.equal(home.hero.some(t => /t’accompagne/.test(t)), false, 'Plus de paragraphe adulte dans le héros');
       assert.ok(home.mission.trim().length <= 75, 'Mission courte (' + home.mission.trim().length + ' caractères)');
       assert.ok(home.footer.trim().length <= 60, 'Pied de page sobre (' + home.footer.trim().length + ' caractères)');
+      assert.equal(home.offlineStatusRole, 'status', 'Information hors connexion accessible');
+      assert.ok(home.offline.length > 0 && home.offline.length <= 160, 'Statut hors connexion concis');
 
       await app.eval(`window.__voiceList = ${JSON.stringify(SOURCE_VOICES)}; ${STUB_SPEECH}; true`);
       await app.eval('__pompon.startGame("letters"); true');

@@ -101,7 +101,7 @@ bruts. Le scénario C corrompt délibérément un fichier après son empreinte.
 
 Commande (PC_LUMIERE) :
 
-    $env:PLAYWRIGHT_BROWSERS_PATH='C:\Users\Mario\AppData\Local\ms-playwright'
+    $env:PLAYWRIGHT_BROWSERS_PATH='<dossier des navigateurs Playwright>'
     node tests/pwa-offline-firefox.cjs tests/rapports/pwa-offline
 
 PLAYWRIGHT_MODULE permet de sélectionner le module Playwright déjà installé.

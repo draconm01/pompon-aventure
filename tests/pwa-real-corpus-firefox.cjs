@@ -3,7 +3,7 @@
 const fs=require('node:fs'),path=require('node:path'),http=require('node:http'),assert=require('node:assert/strict'),crypto=require('node:crypto');
 const root=path.resolve(__dirname,'..'),docs=path.resolve(process.argv[2]||path.join(root,'docs')),out=path.resolve(process.argv[3]||path.join(root,'tests','rapports','pwa-corpus-reel'));
 fs.mkdirSync(out,{recursive:true});
-const {firefox}=require(process.env.PLAYWRIGHT_MODULE||'C:/Users/Mario/IdeaProjects/jdc-technologie/tests/active/node_modules/playwright');
+const {firefox}=require(process.env.PLAYWRIGHT_MODULE||'playwright');
 const sha=b=>crypto.createHash('sha256').update(b).digest('hex');
 const manifest=JSON.parse(fs.readFileSync(path.join(docs,'offline-manifest.json'),'utf8'));
 const entries=new Map(manifest.entries.map(e=>[e.path,e]));

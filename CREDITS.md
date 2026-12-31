@@ -1,5 +1,8 @@
 # Crédits et cadre d'exploitation — Pompon Aventure
 
+> **Voix du candidat PA-AUD-01 à 05 :** ressources synthétiques locales Piper/Siwis, attribution des données source et licences détaillées dans PA_AUDIO_PRE_ENREGISTRES.md. Aucun modèle ou exécutable de synthèse livré.
+
+
 Ce document accompagne la visée commerciale de l'application (même si elle reste aujourd'hui privée/familiale). Il doit être relu avant toute diffusion publique ou vente.
 
 ## Contenus originaux
