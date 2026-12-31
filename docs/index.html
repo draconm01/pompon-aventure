@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="fr"><head><meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-y0pA2pLqZLTX1PBH051y0D+vv0LO4nJWOsDIblTZE0Q=' 'sha256-YHsk6um9HflgXBrGqrtJUTT9uxhDux3eJuWaF+iBRPY='; style-src 'unsafe-inline'; connect-src 'none'; base-uri 'none'; form-action 'none'; object-src 'none'; worker-src 'self'; child-src 'self'; manifest-src 'self'; media-src 'self'; img-src 'self' data:"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#37b9bd"><title>Pompon Aventure V5 — Alpha 1.5.1 TEST</title><meta name="description" content="Pompon Aventure V5 : jeux éducatifs hors ligne pour la maternelle (petite, moyenne et grande section)."><style>:root{
+<html lang="fr"><head><meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-y0pA2pLqZLTX1PBH051y0D+vv0LO4nJWOsDIblTZE0Q=' 'sha256-DF7F1ukO26vTMMDLMH4TA9DhMjUqyLKHOy+2Fv9CfHM='; style-src 'unsafe-inline'; connect-src 'none'; base-uri 'none'; form-action 'none'; object-src 'none'; worker-src 'self'; child-src 'self'; manifest-src 'self'; media-src 'self'; img-src 'self' data:"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#37b9bd"><title>Pompon Aventure V5 — Alpha 1.5.1 TEST – écriture corrigée</title><meta name="description" content="Pompon Aventure V5 : jeux éducatifs hors ligne pour la maternelle (petite, moyenne et grande section)."><style>:root{
   --ink:#263451;--muted:#65738f;--paper:#fffdf8;--cream:#fff3cb;--sky:#dff4ff;
   --turq:#37b9bd;--coral:#ff7c73;--honey:#f5c84b;--lilac:#b9a5ee;--green:#8bd49b;
   --edge:#e4c55e;--shadow:0 10px 28px rgba(38,52,81,.13);--radius:24px;
@@ -328,7 +328,7 @@ body{
 .syllable-tiles .syllable-tile{min-height:72px;font-size:26px;letter-spacing:.02em}
 @media(prefers-reduced-motion:reduce){.world-card:hover,.choice:hover,.compare-option:hover,.primary:hover,.secondary:hover,.danger:hover,.activity:hover,.icon-btn:hover,.section-tab:hover,.section-choice:hover,.character-choice:hover,.learning-step:hover,.step:hover,.chapter-card:hover{transform:none}}
 #offlineRetry{margin:8px;display:inline-block}#offlineRetry[hidden]{display:none!important}
-</style><link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 64 64%27%3E%3Crect width=%2764%27 height=%2764%27 rx=%2714%27 fill=%27%2337b9bd%27/%3E%3Ctext x=%2732%27 y=%2747%27 text-anchor=%27middle%27 font-family=%27sans-serif%27 font-size=%2744%27 font-weight=%27bold%27 fill=%27white%27%3EP%3C/text%3E%3C/svg%3E"><meta name="pompon-offline-pack" content="3531:56420806"></head><body><noscript><p class="boot-notice">Pompon Aventure a besoin de JavaScript pour fonctionner. Active JavaScript dans ton navigateur puis recharge la page.</p></noscript><div id="localStorageNotice" class="storage-notice" role="status" hidden></div><div id="app"><p class="boot-notice">Chargement de Pompon…</p></div><script>(function () {
+</style><link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 64 64%27%3E%3Crect width=%2764%27 height=%2764%27 rx=%2714%27 fill=%27%2337b9bd%27/%3E%3Ctext x=%2732%27 y=%2747%27 text-anchor=%27middle%27 font-family=%27sans-serif%27 font-size=%2744%27 font-weight=%27bold%27 fill=%27white%27%3EP%3C/text%3E%3C/svg%3E"><meta name="pompon-offline-pack" content="3531:56424551"></head><body><noscript><p class="boot-notice">Pompon Aventure a besoin de JavaScript pour fonctionner. Active JavaScript dans ton navigateur puis recharge la page.</p></noscript><div id="localStorageNotice" class="storage-notice" role="status" hidden></div><div id="app"><p class="boot-notice">Chargement de Pompon…</p></div><script>(function () {
   var loaded = false;
   window.pomponBootReady = function () { loaded = true; };
   window.addEventListener('DOMContentLoaded', function () {
@@ -1280,7 +1280,7 @@ function shell(content){
   const soundOn=state.settings.masterVolume>0;
   const audioIcon=soundOn?'🔊':'🔇';
   const audioLabel=soundOn?'Couper le son':'Rétablir le son';
-  app.innerHTML=`<main class="app-shell"><header class="topbar"><button type="button" class="icon-btn" id="homeBtn" aria-label="Accueil">🏠</button><div class="brand"><span class="brand-mark" aria-hidden="true">P</span> Pompon Aventure V5</div><div class="top-actions"><button type="button" class="icon-btn" id="fullscreenBtn" aria-label="Passer en plein écran" aria-pressed="false">⛶</button><button type="button" class="icon-btn" id="audioBtn" aria-label="${audioLabel}">${audioIcon}</button><button type="button" class="icon-btn" id="parentBtn" aria-label="Espace parent">⚙️</button></div></header>${content}<div class="footer-note">Sans publicité • <span id="offlineStatus" role="status">Vérification hors connexion.</span> • V5 Alpha 1.5.1 TEST <button type="button" class="secondary" id="offlineRetry" hidden>Réessayer le cache</button></div></main>`;
+  app.innerHTML=`<main class="app-shell"><header class="topbar"><button type="button" class="icon-btn" id="homeBtn" aria-label="Accueil">🏠</button><div class="brand"><span class="brand-mark" aria-hidden="true">P</span> Pompon Aventure V5</div><div class="top-actions"><button type="button" class="icon-btn" id="fullscreenBtn" aria-label="Passer en plein écran" aria-pressed="false">⛶</button><button type="button" class="icon-btn" id="audioBtn" aria-label="${audioLabel}">${audioIcon}</button><button type="button" class="icon-btn" id="parentBtn" aria-label="Espace parent">⚙️</button></div></header>${content}<div class="footer-note">Sans publicité • <span id="offlineStatus" role="status">Vérification hors connexion.</span> • V5 Alpha 1.5.1 TEST – écriture corrigée <button type="button" class="secondary" id="offlineRetry" hidden>Réessayer le cache</button></div></main>`;
   offlineBadge();
   addListener(document.querySelector('#homeBtn'), 'click', ()=>{ensureAudio();fx('tap');go('home')});
   addListener(document.querySelector('#parentBtn'), 'click', ()=>{ensureAudio();fx('tap');openParentGate()});
@@ -1589,9 +1589,106 @@ function gameFaith(){
   const {story,choices}=game.data;const prompt=`${story.title}. ${story.text}`;gameFrame(`<div class="panel" style="background:#fff9e8"><h3>${story.title}</h3><p style="font-size:18px;line-height:1.6">${story.text}</p></div><div class="prompt" style="font-size:21px">${story.question}</div><div class="choices">${choices.map(c=>`<button type="button" class="choice faith-choice" data-faith="${encodeURIComponent(c)}">${c}</button>`).join('')}</div>`,prompt);document.querySelectorAll('[data-faith]').forEach(b=>addListener(b, 'click', ()=>answer(decodeURIComponent(b.dataset.faith)===story.correct,b)));
 }
 function gameWriting(){
-  const letters=['I','L','T','A'];if(!game.data)game.data={letter:letters[game.round%letters.length],points:0};const d=game.data;gameFrame(`<div class="trace-wrap"><div class="trace-model">${d.letter}</div><canvas class="trace-canvas" id="traceCanvas" role="img" aria-label="Zone de tracé de la lettre ${d.letter}"></canvas></div><div class="toolbar"><button type="button" class="secondary" id="clearTrace">Effacer</button><button type="button" class="primary" id="validateTrace">J’ai tracé</button></div>` ,`Trace la lettre ${d.letter} avec ton doigt.`);setupTrace();
+  const letters=['I','L','T','A'];if(!game.data)game.data={letter:letters[game.round%letters.length]};const d=game.data;gameFrame(`<div class="trace-wrap"><canvas class="trace-canvas" id="traceCanvas" role="img" aria-label="Zone de tracé de la lettre ${d.letter}"></canvas></div><div class="toolbar"><button type="button" class="secondary" id="clearTrace">Effacer</button><button type="button" class="primary" id="validateTrace">J’ai tracé</button></div>` ,`Trace la lettre ${d.letter} avec ton doigt.`);setupTrace();
 }
-function setupTrace(){const c=document.querySelector('#traceCanvas');const box=c.getBoundingClientRect();c.width=box.width*devicePixelRatio;c.height=box.height*devicePixelRatio;const ctx=c.getContext('2d');ctx.scale(devicePixelRatio,devicePixelRatio);ctx.lineWidth=14;ctx.lineCap='round';ctx.lineJoin='round';ctx.strokeStyle='#37b9bd';let down=false,last=null,dist=0;const p=e=>{const r=c.getBoundingClientRect();return{x:e.clientX-r.left,y:e.clientY-r.top}};addListener(c, 'pointerdown', e=>{down=true;last=p(e);c.setPointerCapture(e.pointerId)});addListener(c, 'pointermove', e=>{if(!down)return;const q=p(e);ctx.beginPath();ctx.moveTo(last.x,last.y);ctx.lineTo(q.x,q.y);ctx.stroke();dist+=Math.hypot(q.x-last.x,q.y-last.y);last=q});addListener(c, 'pointerup', ()=>{down=false;game.data.points=dist});addListener(document.querySelector('#clearTrace'), 'click', ()=>{ctx.clearRect(0,0,box.width,box.height);dist=0;game.data.points=0});addListener(document.querySelector('#validateTrace'), 'click', e=>{if(game.locked)return;game.attempts++;if(game.data.points>110){game.correct++;game.locked=true;e.currentTarget.disabled=true;feedback('Bravo pour ton tracé !');fx('success');speak('Bravo pour ton tracé !','child');gameDelay(nextRound,700)}else{feedback('Trace encore un peu la lettre.');fx('error');speak('Trace encore un peu la lettre.','child')}})}
+/* PA-ECR-01: one geometric model for the visible guide and its validation.
+   Coordinates are fractions of a square; independent of viewport and DPR. */
+const WRITING_GUIDES={
+  I:[[[.5,.20],[.5,.80]]],
+  L:[[[.32,.20],[.32,.80],[.72,.80]]],
+  T:[[[.24,.23],[.76,.23]],[[.5,.23],[.5,.80]]],
+  A:[[[.24,.80],[.5,.20],[.76,.80]],[[.34,.57],[.66,.57]]]
+};
+const WRITING_TOLERANCE=.075;
+function writingDistance(p,q){return Math.hypot(p[0]-q[0],p[1]-q[1]);}
+function writingSegmentDistance(p,a,b){
+  const dx=b[0]-a[0],dy=b[1]-a[1],t=Math.max(0,Math.min(1,((p[0]-a[0])*dx+(p[1]-a[1])*dy)/(dx*dx+dy*dy||1)));
+  return Math.hypot(p[0]-a[0]-t*dx,p[1]-a[1]-t*dy);
+}
+function writingSegments(paths){
+  const out=[];for(const path of paths)for(let i=1;i<path.length;i++)if(writingDistance(path[i-1],path[i])>0)out.push([path[i-1],path[i]]);
+  return out;
+}
+function writingSamples(a,b){
+  const n=Math.max(1,Math.ceil(writingDistance(a,b)/.015));
+  return Array.from({length:n+1},(_,i)=>[a[0]+(b[0]-a[0])*i/n,a[1]+(b[1]-a[1])*i/n]);
+}
+function validateWriting(letter,strokes){
+  const guide=WRITING_GUIDES[letter];
+  if(!guide||!Array.isArray(strokes)||!strokes.length||strokes.length>40||
+    strokes.some(s=>!Array.isArray(s)||!s.length||s.some(p=>!Array.isArray(p)||p.length!==2||!p.every(Number.isFinite))))return false;
+  const target=writingSegments(guide),ink=writingSegments(strokes);
+  const targetLength=target.reduce((s,[a,b])=>s+writingDistance(a,b),0);
+  const inkLength=ink.reduce((s,[a,b])=>s+writingDistance(a,b),0);
+  if(inkLength<targetLength*.70||inkLength>targetLength*1.65)return false;
+  if(strokes.some(s=>s.some(p=>p.some(v=>v<0||v>1))))return false;
+  // Every branch must be covered, including the bar of A/T.
+  for(const [a,b] of target){
+    const points=writingSamples(a,b);
+    if(points.filter(p=>ink.some(([x,y])=>writingSegmentDistance(p,x,y)<=WRITING_TOLERANCE)).length/points.length<.88)return false;
+  }
+  // Sample by segment length, not pointer event count. Reject scribbles and overshoot.
+  let inside=0;
+  for(const [a,b] of ink){
+    const points=writingSamples(a,b),len=writingDistance(a,b);
+    inside+=len*points.filter(p=>target.some(([x,y])=>writingSegmentDistance(p,x,y)<=WRITING_TOLERANCE)).length/points.length;
+  }
+  return inside/inkLength>=.90;
+}
+function setupTrace(){
+  const c=document.querySelector('#traceCanvas'),ctx=c.getContext('2d');
+  const roundGame=game,round=game.round,letter=game.data.letter,strokes=[];
+  let active=null,pointer=null;
+  const valid=()=>game===roundGame&&game.round===round&&!game.locked;
+  const square=()=>{const r=c.getBoundingClientRect(),size=Math.min(r.width,r.height);return {r,size,x:(r.width-size)/2,y:(r.height-size)/2};};
+  const point=e=>{const b=square();return [(e.clientX-b.r.left-b.x)/b.size,(e.clientY-b.r.top-b.y)/b.size];};
+  function renderTrace(){
+    if(!c.isConnected)return;
+    const b=square(),dpr=window.devicePixelRatio||1;
+    if(!b.size)return;
+    c.width=Math.round(b.r.width*dpr);c.height=Math.round(b.r.height*dpr);
+    ctx.setTransform(dpr*b.size,0,0,dpr*b.size,dpr*b.x,dpr*b.y);
+    ctx.lineCap='round';ctx.lineJoin='round';
+    function draw(paths,color,width){
+      ctx.strokeStyle=color;ctx.lineWidth=width;
+      for(const path of paths){if(path.length<2)continue;ctx.beginPath();ctx.moveTo(...path[0]);for(const p of path.slice(1))ctx.lineTo(...p);ctx.stroke();}
+    }
+    draw(WRITING_GUIDES[letter],'#dce4ec',.095);
+    draw(strokes.concat(active?[active]:[]),'#37b9bd',.055);
+  }
+  renderTrace();
+  if(typeof ResizeObserver==='function'){
+    const observer=new ResizeObserver(()=>{if(!c.isConnected){observer.disconnect();return;}renderTrace();});
+    observer.observe(c);
+  }
+  addListener(c,'pointerdown',e=>{
+    if(!valid()||pointer!==null||strokes.length>=40||e.button!==0)return;
+    pointer=e.pointerId;active=[point(e)];c.setPointerCapture(pointer);
+  });
+  addListener(c,'pointermove',e=>{
+    if(!valid()||pointer!==e.pointerId||!active)return;
+    const p=point(e);if(writingDistance(p,active[active.length-1])>=.003){active.push(p);renderTrace();}
+  });
+  addListener(c,'pointerup',e=>{
+    if(pointer!==e.pointerId||!active)return;
+    if(valid()){active.push(point(e));strokes.push(active);}
+    pointer=null;active=null;renderTrace();
+  });
+  const cancel=e=>{if(pointer===e.pointerId){pointer=null;active=null;renderTrace();}};
+  addListener(c,'pointercancel',cancel);addListener(c,'lostpointercapture',cancel);
+  addListener(document.querySelector('#clearTrace'),'click',()=>{
+    if(!valid())return;strokes.length=0;pointer=null;active=null;feedback('');renderTrace();
+  });
+  addListener(document.querySelector('#validateTrace'),'click',e=>{
+    if(!valid()||pointer!==null)return;
+    game.attempts++;
+    if(validateWriting(letter,strokes)){
+      game.correct++;game.locked=true;e.currentTarget.disabled=true;feedback('Bravo pour ton tracé !');fx('success');speak('Bravo pour ton tracé !','child');gameDelay(nextRound,700);
+    }else{
+      feedback('Trace encore un peu la lettre.');fx('error');speak('Trace encore un peu la lettre.','child');
+    }
+  });
+}
 
 /* ——— Défis de classe : exercices par section (Petite, Moyenne, Grande section) ——— */
 function profileSection(){const id=state.profile.section;if(SECTIONS[id])return id;const age=Number(state.profile.age)||5;return age<=4?'ps':age>=6?'gs':'ms';}
