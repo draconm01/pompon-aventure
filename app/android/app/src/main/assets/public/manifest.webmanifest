@@ -1,2 +1,1 @@
-{"name":"Pompon Aventure","short_name":"Pompon","lang":"fr","description":"Jeux éducatifs pour la maternelle","start_url":"./","scope":"./","display":"standalone","background_color":"#f8fbff","theme_color":"#37b9bd","icons":[{"src":"icons/pompon-192.png","sizes":"192x192","type":"image/png"},{"src":"icons/pompon-512.png","sizes":"512x512","type":"image/png"}]}
-
+{"name":"Pompon Aventure","short_name":"Pompon","lang":"fr","description":"Jeux éducatifs de la petite section au CM2","start_url":"./","scope":"./","display":"standalone","background_color":"#f8fbff","theme_color":"#37b9bd","icons":[{"src":"icons/pompon-192.png","sizes":"192x192","type":"image/png"},{"src":"icons/pompon-512.png","sizes":"512x512","type":"image/png"}]}

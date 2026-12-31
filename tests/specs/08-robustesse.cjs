@@ -45,7 +45,7 @@ module.exports = {
       await app.reload();
       await app.waitFor("!!document.querySelector('#setupName')");
       const state = await app.eval('JSON.parse(JSON.stringify(__pompon.state))');
-      assert.deepEqual(state.profile, { name: '', age: 8, section: '', character: 'girl' });
+      assert.deepEqual(state.profile, { name: '', age: 11, section: '', character: 'girl' });
       assert.equal(state.settings.focus, false);
       assert.equal(state.settings.maxSessionMinutes, 5);
       assert.equal(state.settings.masterVolume, 1);

@@ -25,13 +25,13 @@ module.exports = {
       assert.equal(await app.eval('document.activeElement && document.activeElement.id'), 'setupName', 'Tab depuis le dernier bouton boucle vers le premier champ');
     });
 
-    await t('Tous les boutons visibles ont un nom accessible (accueil, défis, 15 jeux, portail, espace parent)', async () => {
-      await app.createProfile('Lou', 'gs');
+    await t('Tous les boutons visibles ont un nom accessible (accueil, parcours, 37 activités, portail, espace parent)', async () => {
+      await app.createProfile('Lou', 'cm2');
       assert.deepEqual(await app.unnamedButtons(), [], 'Accueil');
       await app.goSection();
-      for (const section of ['ps', 'ms', 'gs']) {
-        await app.selectSectionTab(section);
-        assert.deepEqual(await app.unnamedButtons(), [], 'Défis ' + section);
+      for (const domain of ['maths', 'langage', 'logique', 'decouverte']) {
+        await app.selectDomainTab(domain);
+        assert.deepEqual(await app.unnamedButtons(), [], 'Parcours ' + domain);
         const ids = await app.eval("[...document.querySelectorAll('.section-activity')].map(b => b.dataset.game)");
         for (const id of ids) {
           await app.openGame(id);
@@ -52,7 +52,7 @@ module.exports = {
 
     await t('Progression : role=progressbar avec aria-valuenow et aria-valuemax à jour', async () => {
       await app.goSection();
-      await app.selectSectionTab('gs');
+      await app.selectDomainTab('maths');
       await app.openGame('gs_calcule');
       const read = () => app.eval("(() => { const el = document.querySelector('.progress-dots'); return { role: el.getAttribute('role'), min: el.getAttribute('aria-valuemin'), max: el.getAttribute('aria-valuemax'), now: el.getAttribute('aria-valuenow'), label: el.getAttribute('aria-label'), hiddenDots: [...el.children].every(d => d.getAttribute('aria-hidden') === 'true') }; })()");
       const initial = await read();
@@ -65,12 +65,13 @@ module.exports = {
     });
 
     await t('Choix d’images nommés : couleurs, comptage, comparaison', async () => {
-      await app.selectSectionTab('ps');
+      await app.selectDomainTab('decouverte');
       await app.openGame('ps_couleurs');
       const colors = await app.eval("[...document.querySelectorAll('[data-pick]')].map(b => b.getAttribute('aria-label'))");
       assert.equal(colors.length, 3);
       for (const label of colors) assert.match(label || '', /^Couleur (rouge|bleu|jaune|vert|orange|violet)$/);
       await app.backFromGame('section');
+      await app.selectDomainTab('maths');
 
       await app.openGame('ps_compte');
       const countLabels = await app.eval("[...document.querySelectorAll('[data-count]')].map(b => b.getAttribute('aria-label'))");
@@ -88,7 +89,7 @@ module.exports = {
     });
 
     await t('Modale de résultat : dialogue titré, focus sur Continuer, Échap ferme et revient aux défis', async () => {
-      await app.selectSectionTab('ps');
+      await app.selectDomainTab('decouverte');
       const result = await app.playSectionGame('ps_couleurs', { keepModal: true });
       assert.equal(result.stars, 3);
       assert.equal(await app.eval("document.querySelector('.modal[data-app-modal] .modal-card').getAttribute('role')"), 'dialog');
@@ -99,10 +100,11 @@ module.exports = {
       assert.deepEqual(await app.unnamedButtons(), [], 'Modale de résultat');
       await app.pressEscape();
       await app.waitFor("!document.querySelector('.modal') && __pompon.screen === 'section' && !!document.querySelector('.section-activity')");
-      assert.equal(await app.eval('__pompon.sectionView'), 'ps');
+      assert.equal(await app.eval('__pompon.sectionView'), 'decouverte');
     });
 
     await t('Échap pendant une partie en cours ne quitte pas le jeu', async () => {
+      await app.selectDomainTab('logique');
       await app.openGame('ps_formes');
       await app.pressEscape();
       await sleep(80);

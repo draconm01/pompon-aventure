@@ -58,12 +58,12 @@ module.exports = {
       assert.equal(await app.eval('document.activeElement && document.activeElement.id'), 'parentBtn');
     });
 
-    await t('Espace parent : champ Âge remplacé par Classe (3 classes, GS sélectionnée)', async () => {
+    await t('Espace parent : champ Âge remplacé par Classe (8 classes, GS sélectionnée)', async () => {
       await app.openParentSpace();
       assert.equal(await app.eval("document.querySelector('#pAge')"), null);
       assert.match(await app.eval("document.querySelector('#pSection').closest('label').textContent"), /Classe/);
       const options = await app.eval("[...document.querySelectorAll('#pSection option')].map(o => o.value + ':' + o.selected)");
-      assert.deepEqual(options, ['ps:false', 'ms:false', 'gs:true']);
+      assert.deepEqual(options, ['ps:false', 'ms:false', 'gs:true', 'cp:false', 'ce1:false', 'ce2:false', 'cm1:false', 'cm2:false']);
     });
 
     await t('Changement de classe enregistré (PS, âge 4) : modale confirmée, Échap la ferme', async () => {
@@ -79,20 +79,20 @@ module.exports = {
       assert.equal(stored.profile.age, 4);
     });
 
-    await t('Accueil et défis suivent la nouvelle classe ; rechargement conserve la progression', async () => {
+    await t('Accueil et parcours suivent la nouvelle classe ; rechargement conserve la progression', async () => {
       await app.goHome();
       assert.match(await app.text('.section-pill'), /Petite section/);
       await app.click('[data-world=section]');
-      await app.waitFor("__pompon.screen === 'section' && !!document.querySelector('[data-section-tab]')");
-      assert.equal(await app.eval('__pompon.sectionView'), 'ps');
-      assert.equal(await app.eval("document.querySelector('.section-activity').dataset.game"), 'ps_couleurs');
+      await app.waitFor("__pompon.screen === 'section' && !!document.querySelector('[data-domain-tab]')");
+      assert.equal(await app.eval('__pompon.sectionView'), 'maths');
+      assert.equal(await app.eval("document.querySelector('.section-activity').dataset.game"), 'ps_compte');
       await app.reload();
       await app.waitFor("!!document.querySelector('.worlds.v5')");
       assert.match(await app.text('.section-pill'), /Petite section/);
       assert.equal(await app.eval('__pompon.state.profile.section'), 'ps');
     });
 
-    await t('Ancien profil sans classe : classe déduite de l’âge (4 ans → PS, 7 ans → GS)', async () => {
+    await t('Ancien profil sans classe : classe déduite de l’âge (4 ans → PS, 7 ans → CP, 10 ans → CM1)', async () => {
       const stored = await app.store();
       stored.profile = { name: 'Ancien', age: 4, character: 'boy' };
       await app.setStore(stored);
@@ -101,15 +101,22 @@ module.exports = {
       assert.match(await app.text('.section-pill'), /Petite section/);
       assert.equal(await app.eval('__pompon.profileSection()'), 'ps');
       await app.click('[data-world=section]');
-      await app.waitFor("__pompon.screen === 'section' && !!document.querySelector('[data-section-tab]')");
-      assert.equal(await app.eval("document.querySelector('.section-tab.active').dataset.sectionTab"), 'ps');
+      await app.waitFor("__pompon.screen === 'section' && !!document.querySelector('[data-domain-tab]')");
+      assert.equal(await app.eval("document.querySelector('.path-tab.active').dataset.domainTab"), 'maths');
       const stored2 = await app.store();
       stored2.profile = { name: 'Ancien', age: 7, character: 'boy' };
       await app.setStore(stored2);
       await app.reload();
       await app.waitFor("!!document.querySelector('.worlds.v5')");
-      assert.match(await app.text('.section-pill'), /Grande section/);
-      assert.equal(await app.eval('__pompon.profileSection()'), 'gs');
+      assert.match(await app.text('.section-pill'), /CP/);
+      assert.equal(await app.eval('__pompon.profileSection()'), 'cp');
+      const stored3 = await app.store();
+      stored3.profile = { name: 'Ancien', age: 10, character: 'boy' };
+      await app.setStore(stored3);
+      await app.reload();
+      await app.waitFor("!!document.querySelector('.worlds.v5')");
+      assert.match(await app.text('.section-pill'), /CM1/);
+      assert.equal(await app.eval('__pompon.profileSection()'), 'cm1');
     });
 
     await t('Code parental : PIN chiffré (PBKDF2) enregistré puis exigé à l’ouverture suivante', async () => {

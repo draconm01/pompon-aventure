@@ -340,12 +340,12 @@ class App {
   async goSection() {
     await this.goHome();
     await this.click('[data-world=section]');
-    await this.waitFor("__pompon.screen === 'section' && !!document.querySelector('[data-section-tab]')");
+    await this.waitFor("__pompon.screen === 'section' && !!document.querySelector('[data-domain-tab]')");
   }
 
-  async selectSectionTab(section) {
-    await this.click('[data-section-tab=' + section + ']');
-    await this.waitFor(`__pompon.sectionView === ${q(section)} && !!document.querySelector('.section-tab.active[data-section-tab=' + ${q(section)} + ']')`);
+  async selectDomainTab(domain) {
+    await this.click('[data-domain-tab=' + domain + ']');
+    await this.waitFor(`__pompon.sectionView === ${q(domain)} && !!document.querySelector('.path-tab.active[data-domain-tab=' + ${q(domain)} + ']')`);
   }
 
   async openGame(id) {

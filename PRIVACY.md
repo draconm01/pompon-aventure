@@ -11,7 +11,7 @@ L'application Pompon Aventure fonctionne dans le navigateur et **ne collecte auc
 - Ces données ne sont envoyées à personne. Elles peuvent être effacées par l'utilisateur en vidant les données du site ou depuis l'espace parent lorsque l'option est disponible.
 
 ## Voix et contenus
-- Les voix sont des fichiers audio **locaux préenregistrés** (3 504 MP3 Piper/Siwis et 21 WAV d'effets/notes) servis avec l'application ; aucune synthèse vocale dynamique, aucun appel à Google Cloud TTS et aucune API vocale distante ne sont effectués à l'exécution.
+- Les voix sont des fichiers audio **locaux préenregistrés** (4 203 MP3 Piper/Siwis et 21 WAV d'effets/notes) servis avec l'application ; aucune synthèse vocale dynamique, aucun appel à Google Cloud TTS et aucune API vocale distante ne sont effectués à l'exécution.
 - Les effets sonores et notes sont des fichiers WAV locaux.
 - Aucune ressource externe (police, image, script, iframe) n'est chargée par l'application.
 - Le pack hors connexion est téléchargé uniquement après action volontaire de l'utilisateur (bouton « Préparer hors connexion ») ; aucune donnée d'enfant n'est envoyée lors de cette préparation.

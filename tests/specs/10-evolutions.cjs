@@ -19,7 +19,7 @@ module.exports = {
     await t('Sortie de page : fichier vocal interrompu et minuterie annulée', async () => {
       await app.freshSetup(); await app.createProfile('Lou','gs');
       await app.eval(STUB_SPEECH);
-      await app.goSection(); await app.selectSectionTab('gs'); await app.openGame('gs_calcule');
+      await app.goSection(); await app.selectDomainTab('maths'); await app.openGame('gs_calcule');
       const correct=await app.eval('__pompon.game.data.correct');
       await app.eval(`document.querySelector('[data-pick="${correct}"]').click(); true`);
       await app.eval("window.dispatchEvent(new PageTransitionEvent('pagehide',{persisted:false}));true");
@@ -70,7 +70,7 @@ module.exports = {
       assert.deepEqual(await app.eval('window.__voiceSpy.said'), [], 'Bouton Espace parent non annoncé');
 
       await app.goSection();
-      await app.selectSectionTab('gs');
+      await app.selectDomainTab('maths');
       await app.openGame('gs_calcule');
       await sleep(80);
       await app.eval('window.__voiceSpy.said = []; document.querySelector("#repeatPrompt").focus(); true');
@@ -324,7 +324,7 @@ module.exports = {
       await app.waitFor("!!document.querySelector('.worlds.v5')");
 
       await app.goSection();
-      await app.selectSectionTab('gs');
+      await app.selectDomainTab('langage');
       const before = await app.eval('__pompon.state.sessions.length');
       const result = await app.playSectionGame('gs_expressions');
       assert.equal(result.stars, 3, 'Jeu d’expressions terminé avec 3 étoiles');

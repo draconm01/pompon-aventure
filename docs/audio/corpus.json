@@ -53,6 +53,16 @@
     "spokenText": "On découpe le mot : pomme."
   },
   {
+    "id": "v-00b4056625ff1179aa65",
+    "text": "Combien font 91 moins 46 ?",
+    "role": "child"
+  },
+  {
+    "id": "v-00c4e94379b55f56aab4",
+    "text": "Combien font 4 fois 6 ?",
+    "role": "child"
+  },
+  {
     "id": "v-00ec95c8891563e00d92",
     "text": "Quel mot commence comme « canard » ?",
     "role": "child"
@@ -80,6 +90,11 @@
   {
     "id": "v-015291b10d869013de25",
     "text": "On réécoute la consigne.",
+    "role": "child"
+  },
+  {
+    "id": "v-01555afba06ad46eb61a",
+    "text": "Combien font 39 plus 44 ?",
     "role": "child"
   },
   {
@@ -117,6 +132,11 @@
     "text": "Écoute : « chau ». Touche l’image dont le mot commence par « chau ».",
     "role": "child",
     "spokenText": "Écoute : [[ʃo]]. Touche l’image dont le mot commence par [[ʃo]]."
+  },
+  {
+    "id": "v-01efafe7d1013f756a30",
+    "text": "76",
+    "role": "child"
   },
   {
     "id": "v-02324c22d99fc65ce147",
@@ -158,6 +178,11 @@
   {
     "id": "v-028e9194f6f5e097874d",
     "text": "Le chat dort sur le lit. Où dort le chat ?",
+    "role": "child"
+  },
+  {
+    "id": "v-02b06ea4260209e91f6b",
+    "text": "Les couleurs",
     "role": "child"
   },
   {
@@ -217,6 +242,11 @@
     "role": "child"
   },
   {
+    "id": "v-037d7a77ad163fb0db36",
+    "text": "leur",
+    "role": "child"
+  },
+  {
     "id": "v-037e7b616fc3c6a72278",
     "text": "Pompon entoure la réponse : 4 + 2 = 6.",
     "role": "child",
@@ -229,8 +259,23 @@
     "spokenText": "[[kɔ]]"
   },
   {
+    "id": "v-03a5cb16d8a12f57a5d2",
+    "text": "Le nombre 56",
+    "role": "child"
+  },
+  {
     "id": "v-03b3803d4093296513f3",
     "text": "Marcher très lentement",
+    "role": "child"
+  },
+  {
+    "id": "v-03c84c0f183592b86098",
+    "text": "Bruxelles",
+    "role": "child"
+  },
+  {
+    "id": "v-03f0b2f8e86e05ce81e8",
+    "text": "Dix",
     "role": "child"
   },
   {
@@ -251,6 +296,11 @@
   {
     "id": "v-043428eb531037d93166",
     "text": "Oui ! La suite continue avec 1.",
+    "role": "child"
+  },
+  {
+    "id": "v-043c1e286ac3ad6ff291",
+    "text": "Liège",
     "role": "child"
   },
   {
@@ -293,6 +343,11 @@
   {
     "id": "v-04be8da10d67d17b44ab",
     "text": "Écoute bien : « lunettes ». Touche l’image de lunettes.",
+    "role": "child"
+  },
+  {
+    "id": "v-04db937c1a19b990ecb4",
+    "text": "Pompon entoure le verbe conjugué.",
     "role": "child"
   },
   {
@@ -378,6 +433,11 @@
     "spokenText": "Pas cette syllabe. Écoute le début : [[ka]]."
   },
   {
+    "id": "v-05f912fb650d990f3051",
+    "text": "Combien font 9 fois 9 ?",
+    "role": "child"
+  },
+  {
     "id": "v-0648e83630ef0269e45d",
     "text": "Un cœur posé sur la main",
     "role": "child"
@@ -410,6 +470,21 @@
     "role": "child"
   },
   {
+    "id": "v-066fcb917a3bb9997af9",
+    "text": "Hambourg",
+    "role": "child"
+  },
+  {
+    "id": "v-06702701aec15e04c7c1",
+    "text": "L’énergie solaire",
+    "role": "child"
+  },
+  {
+    "id": "v-068b4cfe2b42b34aecca",
+    "text": "canapé",
+    "role": "child"
+  },
+  {
     "id": "v-0691b0e889b9b4968028",
     "text": "Réécouter « pu »",
     "role": "child"
@@ -437,6 +512,11 @@
   {
     "id": "v-06ad98d344f7ff6af7d2",
     "text": "Cherche ce que le chien aime manger.",
+    "role": "child"
+  },
+  {
+    "id": "v-06c1621f0be5db6591e2",
+    "text": "l’automne",
     "role": "child"
   },
   {
@@ -475,6 +555,11 @@
     "role": "child"
   },
   {
+    "id": "v-073092450e1793408b75",
+    "text": "Combien font 3 + 5 ?",
+    "role": "child"
+  },
+  {
     "id": "v-07402fd0b73bd62aac36",
     "text": "39 h",
     "role": "child"
@@ -482,6 +567,11 @@
   {
     "id": "v-07512a2ad02bf729bbef",
     "text": "26",
+    "role": "child"
+  },
+  {
+    "id": "v-076837f1ac90c800d584",
+    "text": "Quelle est la capitale de l’Autriche ?",
     "role": "child"
   },
   {
@@ -535,6 +625,11 @@
     "role": "child"
   },
   {
+    "id": "v-07c9606b0a48a06459dc",
+    "text": "Combien font 9 fois 3 ?",
+    "role": "child"
+  },
+  {
     "id": "v-07da61ad4b6cb4b2f11e",
     "text": "Jésus accueille les enfants. Des enfants viennent vers Jésus. Jésus les accueille avec tendresse et leur montre qu’ils ont de la valeur.",
     "role": "child"
@@ -552,6 +647,11 @@
   {
     "id": "v-07e94170705cea4b881d",
     "text": "Pompon entoure la fenêtre.",
+    "role": "child"
+  },
+  {
+    "id": "v-07ea84f35d5f80db578c",
+    "text": "Le nombre 59",
     "role": "child"
   },
   {
@@ -601,6 +701,11 @@
     "role": "child"
   },
   {
+    "id": "v-08ab9523589219d4bde1",
+    "text": "Le nombre 44",
+    "role": "child"
+  },
+  {
     "id": "v-08b31d8c147843f4f0ed",
     "text": "Écoute : « la ». Trouve toutes les images dont le mot commence par « la ».",
     "role": "child",
@@ -630,6 +735,11 @@
   {
     "id": "v-08d126e5da64289ba874",
     "text": "Couleur vert",
+    "role": "child"
+  },
+  {
+    "id": "v-09018733a20f1b62c6e9",
+    "text": "Manchester",
     "role": "child"
   },
   {
@@ -700,6 +810,11 @@
     "role": "child"
   },
   {
+    "id": "v-09b85ee1d955f4b446b9",
+    "text": "Vénus",
+    "role": "child"
+  },
+  {
     "id": "v-09d4ccbd5678d23cbcbf",
     "text": "Écoute bien : « orage ». Touche l’image de orage.",
     "role": "child"
@@ -718,6 +833,11 @@
     "id": "v-09e4b92e505201a61872",
     "text": "écharpe. Un vêtement chaud que l’on met autour du cou. Si ce mot est nouveau pour toi, tu peux demander à un adulte de t’en parler.",
     "role": "adult"
+  },
+  {
+    "id": "v-0a027f7b043bda353c35",
+    "text": "Je lis un mot",
+    "role": "child"
   },
   {
     "id": "v-0a090a395ff94ea36f79",
@@ -817,6 +937,11 @@
     "role": "child"
   },
   {
+    "id": "v-0af86fd806ce16765c98",
+    "text": "Combien font 84 moins 29 ?",
+    "role": "child"
+  },
+  {
     "id": "v-0b1256cf47f1b4fee317",
     "text": "Oui ! Il y a 10 ballons.",
     "role": "child"
@@ -829,6 +954,11 @@
   {
     "id": "v-0b2e7bec44a83efc60a9",
     "text": "Pompon montre « il neige ».",
+    "role": "child"
+  },
+  {
+    "id": "v-0b4d516a5f4955358328",
+    "text": "Cherche la règle commune aux autres nombres.",
     "role": "child"
   },
   {
@@ -875,6 +1005,16 @@
     "role": "child"
   },
   {
+    "id": "v-0baee3af07cca57fd2e6",
+    "text": "Quel nombre vient après 4, 8, 12, 16 ?",
+    "role": "child"
+  },
+  {
+    "id": "v-0bb1fe30d2de0acddc8e",
+    "text": "Berlin",
+    "role": "child"
+  },
+  {
     "id": "v-0bbe3a6a3905780ad67b",
     "text": "Écoute le début de « champignon ». Quel mot commence par le même son ?",
     "role": "child"
@@ -887,6 +1027,11 @@
   {
     "id": "v-0be8627d49d636eb7f95",
     "text": "Donner un coup de main",
+    "role": "child"
+  },
+  {
+    "id": "v-0bf8a54edaa759d06e76",
+    "text": "Pompon entoure le contraire.",
     "role": "child"
   },
   {
@@ -935,6 +1080,11 @@
     "role": "child"
   },
   {
+    "id": "v-0ce08dfe087950200a67",
+    "text": "Du sable",
+    "role": "child"
+  },
+  {
     "id": "v-0d056f475a81562ce75b",
     "text": "Trace la lettre P avec ton doigt.",
     "role": "child"
@@ -942,6 +1092,11 @@
   {
     "id": "v-0d10cf7a2ede25292de4",
     "text": "Combien de syllabes dans le mot « banane » ?",
+    "role": "child"
+  },
+  {
+    "id": "v-0d2a14b03f77666a1873",
+    "text": "cassé",
     "role": "child"
   },
   {
@@ -970,6 +1125,11 @@
     "role": "child"
   },
   {
+    "id": "v-0d6466c68f9f6a32b527",
+    "text": "Quel nombre vient après 10, 20, 30, 40 ?",
+    "role": "child"
+  },
+  {
     "id": "v-0d8fba2633cbd41aa76b",
     "text": "Oui ! piano est un jouet.",
     "role": "child"
@@ -978,6 +1138,11 @@
     "id": "v-0d928d50e2ef93f3b8ff",
     "text": "valise. Un bagage que l’on emporte en voyage. Si ce mot est nouveau pour toi, tu peux demander à un adulte de t’en parler.",
     "role": "adult"
+  },
+  {
+    "id": "v-0dcd7fa0067b18516961",
+    "text": "Calculs jusqu’à 100",
+    "role": "child"
   },
   {
     "id": "v-0dd05665726d4c83bb1c",
@@ -1016,8 +1181,18 @@
     "role": "child"
   },
   {
+    "id": "v-0e4a3e5265e7451d7919",
+    "text": "Combien font 72 moins 35 ?",
+    "role": "child"
+  },
+  {
     "id": "v-0e57b829ee162babde65",
     "text": "elle lit un livre",
+    "role": "child"
+  },
+  {
+    "id": "v-0e6abdb3f8b157ac5b50",
+    "text": "Vous",
     "role": "child"
   },
   {
@@ -1028,6 +1203,11 @@
   {
     "id": "v-0e760cd444b4f8d1ac3e",
     "text": "Pompon montre montagne.",
+    "role": "child"
+  },
+  {
+    "id": "v-0e8e023ac5a31208cce3",
+    "text": "samedi",
     "role": "child"
   },
   {
@@ -1058,6 +1238,11 @@
   {
     "id": "v-0ee2e6136e852e4702a3",
     "text": "Pompon montre « une pomme ».",
+    "role": "child"
+  },
+  {
+    "id": "v-0ee304676485b5b6a7c8",
+    "text": "Saturne",
     "role": "child"
   },
   {
@@ -1107,6 +1292,11 @@
     "role": "child"
   },
   {
+    "id": "v-0f54b5a76da8e76f8976",
+    "text": "Combien font 93 moins 57 ?",
+    "role": "child"
+  },
+  {
     "id": "v-0f55568145024859df4c",
     "text": "Carte 26 face cachée",
     "role": "child"
@@ -1127,6 +1317,11 @@
     "role": "adult"
   },
   {
+    "id": "v-0f93c1436e16de61d589",
+    "text": "Quelle énergie vient du Soleil ?",
+    "role": "child"
+  },
+  {
     "id": "v-0f94d2cb1de0059d3516",
     "text": "fourchette. Un ustensile avec des dents pour manger. Si ce mot est nouveau pour toi, tu peux demander à un adulte de t’en parler.",
     "role": "adult"
@@ -1135,6 +1330,11 @@
     "id": "v-0f972e053e3851dcf7a1",
     "text": "champignon. Un être vivant qui n’est ni un animal ni une plante ; certains champignons se mangent. Si ce mot est nouveau pour toi, tu peux demander à un adulte de t’en parler.",
     "role": "adult"
+  },
+  {
+    "id": "v-0f9b28dc610017ea118a",
+    "text": "La pluie tombe doucement.",
+    "role": "child"
   },
   {
     "id": "v-0fa0889eac0dceaf25ef",
@@ -1199,6 +1399,11 @@
     "role": "child"
   },
   {
+    "id": "v-103717f072d70fb6ec92",
+    "text": "Le nombre 90",
+    "role": "child"
+  },
+  {
     "id": "v-104f8c6a6ce000a188bf",
     "text": "trac",
     "role": "syllable",
@@ -1220,6 +1425,16 @@
     "role": "child"
   },
   {
+    "id": "v-10a13a195ecda0bf8bcc",
+    "text": "Combien font 63 moins 27 ?",
+    "role": "child"
+  },
+  {
+    "id": "v-10b246a991e0322222b7",
+    "text": "Le nombre 51",
+    "role": "child"
+  },
+  {
     "id": "v-10c1c847ac5080eea963",
     "text": "Trouve un animal.",
     "role": "child"
@@ -1227,6 +1442,11 @@
   {
     "id": "v-10cee5bdfd5c7d10f21b",
     "text": "le carré",
+    "role": "child"
+  },
+  {
+    "id": "v-10d3cb14e2bd1245da43",
+    "text": "Amsterdam",
     "role": "child"
   },
   {
@@ -1247,8 +1467,33 @@
     "spokenText": "[[ʃə]]"
   },
   {
+    "id": "v-1104a26bee2f6fe60105",
+    "text": "Combien font 4 fois 4 ?",
+    "role": "child"
+  },
+  {
     "id": "v-110cc2bfc4f26fc1137f",
     "text": "Quel mot rime le mieux avec « loup » ?",
+    "role": "child"
+  },
+  {
+    "id": "v-111232d9257bde297190",
+    "text": "96",
+    "role": "child"
+  },
+  {
+    "id": "v-111a363fd129a4bfea90",
+    "text": "Combien font 6 fois 5 ?",
+    "role": "child"
+  },
+  {
+    "id": "v-11474cdad801c6d46d49",
+    "text": "85",
+    "role": "child"
+  },
+  {
+    "id": "v-117aa64d990a77899152",
+    "text": "Pourcentages simples",
     "role": "child"
   },
   {
@@ -1272,6 +1517,11 @@
     "role": "child"
   },
   {
+    "id": "v-119f98ebb69e5acd8361",
+    "text": "Le nombre 46",
+    "role": "child"
+  },
+  {
     "id": "v-11b1b94d04e005e634fd",
     "text": "Écoute : « main ». Change le premier son par le son du début de « papa ». Quel mot obtient-on ?",
     "role": "child"
@@ -1284,6 +1534,11 @@
   {
     "id": "v-11f76e96c17f0702aaec",
     "text": "Carte 3 face cachée",
+    "role": "child"
+  },
+  {
+    "id": "v-11f880b4b6179d980d6b",
+    "text": "97",
     "role": "child"
   },
   {
@@ -1365,6 +1620,11 @@
     "role": "child"
   },
   {
+    "id": "v-131aefb7e82e7931a192",
+    "text": "La vapeur d’eau",
+    "role": "child"
+  },
+  {
     "id": "v-131c91c6af9a52b6c5d2",
     "text": "Détective : retrouve papillon.",
     "role": "child"
@@ -1372,6 +1632,11 @@
   {
     "id": "v-13252043f106016ef7e5",
     "text": "Écoute bien ce que boit Mia.",
+    "role": "child"
+  },
+  {
+    "id": "v-13276111ae5dbde61930",
+    "text": "Les oiseaux volent dans le ciel.",
     "role": "child"
   },
   {
@@ -1392,6 +1657,11 @@
   {
     "id": "v-136840cb7705eca4e919",
     "text": "Il s’endort",
+    "role": "child"
+  },
+  {
+    "id": "v-1381d31bbbb423684f56",
+    "text": "Combien font 2 fois 2 ?",
     "role": "child"
   },
   {
@@ -1443,6 +1713,11 @@
     "spokenText": "Oui. [[pa]]. [[pi]]. [[jɔ̃]]. trois syllabes."
   },
   {
+    "id": "v-14422c1d31317cea1832",
+    "text": "Quelle est la planète la plus proche du Soleil ?",
+    "role": "child"
+  },
+  {
     "id": "v-14609b54c8bbd934091c",
     "text": "Oui ! camion est un moyen de transport.",
     "role": "child"
@@ -1473,6 +1748,11 @@
     "role": "child"
   },
   {
+    "id": "v-148c3256149c4a7e8117",
+    "text": "Oui, c’est bien l’intrus !",
+    "role": "child"
+  },
+  {
     "id": "v-1494c6609e411a90aa87",
     "text": "Oui ! Il y a 2 coccinelles.",
     "role": "child"
@@ -1499,9 +1779,19 @@
     "role": "child"
   },
   {
+    "id": "v-14d3cbf23a63091143d4",
+    "text": "tomber",
+    "role": "child"
+  },
+  {
     "id": "v-14e2ec7080fd23326fd7",
     "text": "taxi. Une voiture que l’on prend pour se faire transporter. Si ce mot est nouveau pour toi, tu peux demander à un adulte de t’en parler.",
     "role": "adult"
+  },
+  {
+    "id": "v-14e9a186890a0288c73f",
+    "text": "Orion",
+    "role": "child"
   },
   {
     "id": "v-1500028e04e6b19f9c09",
@@ -1562,6 +1852,11 @@
     "role": "child"
   },
   {
+    "id": "v-15b4222679934aaa2110",
+    "text": "Vous rangez les jouets.",
+    "role": "child"
+  },
+  {
     "id": "v-15c4629d1132c51d71f6",
     "text": "Carte 18 face cachée",
     "role": "child"
@@ -1575,6 +1870,11 @@
   {
     "id": "v-15dd20dd1c2b0967a27e",
     "text": "Effacer",
+    "role": "child"
+  },
+  {
+    "id": "v-15e00475d996256debf1",
+    "text": "43",
     "role": "child"
   },
   {
@@ -1607,6 +1907,16 @@
     "text": "hi",
     "role": "syllable",
     "spokenText": "[[i]]"
+  },
+  {
+    "id": "v-1663df95d5319f628618",
+    "text": "Combien font 5 fois 5 ?",
+    "role": "child"
+  },
+  {
+    "id": "v-16790dcd095d0db21ccb",
+    "text": "Que devient l’eau quand elle gèle ?",
+    "role": "child"
   },
   {
     "id": "v-16a96c7395779ea1fc0f",
@@ -1687,6 +1997,11 @@
     "role": "child"
   },
   {
+    "id": "v-17b00fa1dd7fad5110f4",
+    "text": "Combien font 5 + 9 ?",
+    "role": "child"
+  },
+  {
     "id": "v-17b125b306ae6594d0d7",
     "text": "Oui ! Il y a 8 poissons.",
     "role": "child"
@@ -1742,6 +2057,11 @@
     "role": "adult"
   },
   {
+    "id": "v-189778cff72439056ed0",
+    "text": "Combien font 4 fois 10 ?",
+    "role": "child"
+  },
+  {
     "id": "v-18a4f0e0a1bd8b25bc38",
     "text": "Écoute : « es ». Touche l’image dont le mot commence par « es ».",
     "role": "child",
@@ -1766,6 +2086,11 @@
   {
     "id": "v-19143e6d7af0e8bdd2fe",
     "text": "Elle joue dans la neige",
+    "role": "child"
+  },
+  {
+    "id": "v-192c839dfd6f9db299c9",
+    "text": "Quel astre brille le jour ?",
     "role": "child"
   },
   {
@@ -1796,8 +2121,23 @@
     "role": "child"
   },
   {
+    "id": "v-19960a8f91173a197f08",
+    "text": "Combien font 75 pour cent de 80 ?",
+    "role": "child"
+  },
+  {
     "id": "v-199f42ef12569bf3caf6",
     "text": "Oui, c’est le groupe qui en a le plus : 6 voitures.",
+    "role": "child"
+  },
+  {
+    "id": "v-19bc866e891d4d657b64",
+    "text": "La Haye",
+    "role": "child"
+  },
+  {
+    "id": "v-19cf8d01c93723048aa0",
+    "text": "Le verbe dit ce que fait le sujet.",
     "role": "child"
   },
   {
@@ -1841,8 +2181,18 @@
     "role": "child"
   },
   {
+    "id": "v-1a5e41eab15ad6590880",
+    "text": "87",
+    "role": "child"
+  },
+  {
     "id": "v-1a7880abb50e5af6f50a",
     "text": "Oui ! savon est un objet de la maison.",
+    "role": "child"
+  },
+  {
+    "id": "v-1a78c066b9003d41c891",
+    "text": "Nous chantons une chanson.",
     "role": "child"
   },
   {
@@ -1866,8 +2216,18 @@
     "role": "child"
   },
   {
+    "id": "v-1abd05ce7a2cf69685da",
+    "text": "leurs",
+    "role": "child"
+  },
+  {
     "id": "v-1ace2350256adb837d78",
     "text": "Écoute le début de « sapin ». Quel mot commence par le même son ?",
+    "role": "child"
+  },
+  {
+    "id": "v-1ad800b43dcd8722e0ca",
+    "text": "Homophones et accords",
     "role": "child"
   },
   {
@@ -1922,6 +2282,11 @@
     "role": "child"
   },
   {
+    "id": "v-1b81935a302a0ad7cc89",
+    "text": "Le poisson",
+    "role": "child"
+  },
+  {
     "id": "v-1ba730cf6af07aad5585",
     "text": "Oui. é, lé, phant. trois syllabes.",
     "role": "child",
@@ -1960,6 +2325,11 @@
     "role": "adult"
   },
   {
+    "id": "v-1c23e1f1092bb637b84b",
+    "text": "Que faut-il pour que le feu brûle ?",
+    "role": "child"
+  },
+  {
     "id": "v-1c2f1afe537ca87a3332",
     "text": "coccinelle. Un petit insecte souvent rouge avec des points noirs. Si ce mot est nouveau pour toi, tu peux demander à un adulte de t’en parler.",
     "role": "adult"
@@ -1975,14 +2345,34 @@
     "role": "child"
   },
   {
+    "id": "v-1c48a6dd87429cd1c6e5",
+    "text": "Combien font 56 moins 18 ?",
+    "role": "child"
+  },
+  {
     "id": "v-1c7eacb43d0adbf591c9",
     "text": "Pompon montre la syllabe « sée ».",
     "role": "child",
     "spokenText": "Pompon montre la syllabe [[ze]]."
   },
   {
+    "id": "v-1c8027138c7251f9eb66",
+    "text": "46",
+    "role": "child"
+  },
+  {
     "id": "v-1c881fabda7d566e866d",
     "text": "Le bon Samaritain. Un homme blessé reçoit l’aide d’un voyageur qui prend soin de lui avec compassion.",
+    "role": "child"
+  },
+  {
+    "id": "v-1c9697652ea3dd485b49",
+    "text": "Oui, c’est le bon résultat !",
+    "role": "child"
+  },
+  {
+    "id": "v-1c9bfbf33c730c2e0f13",
+    "text": "et",
     "role": "child"
   },
   {
@@ -2006,6 +2396,11 @@
     "role": "child"
   },
   {
+    "id": "v-1cf518d1d6894ce85c35",
+    "text": "ont",
+    "role": "child"
+  },
+  {
     "id": "v-1cfddaf78157e8d93003",
     "text": "Combien y a-t-il de pommes en tout ?",
     "role": "child"
@@ -2013,6 +2408,11 @@
   {
     "id": "v-1d0bdb453ddbac038420",
     "text": "Écoute le début de « train ». Quel mot commence par le même son ?",
+    "role": "child"
+  },
+  {
+    "id": "v-1d0dd27225ee62dd5c5c",
+    "text": "Combien font 8 fois 5 ?",
     "role": "child"
   },
   {
@@ -2037,8 +2437,18 @@
     "role": "adult"
   },
   {
+    "id": "v-1d70f3bd0213faa27f6d",
+    "text": "Le nombre 49",
+    "role": "child"
+  },
+  {
     "id": "v-1d74d07bdda77b5bcf9a",
     "text": "rocher",
+    "role": "child"
+  },
+  {
+    "id": "v-1d877c958be0315e43fa",
+    "text": "Elle ne sert à rien",
     "role": "child"
   },
   {
@@ -2155,6 +2565,11 @@
     "role": "child"
   },
   {
+    "id": "v-1ef1f04fae8f53f71ed8",
+    "text": "Le nombre 98",
+    "role": "child"
+  },
+  {
     "id": "v-1ef647c185e6e60c95aa",
     "text": "planète. Un astre qui tourne autour d’une étoile, comme la Terre autour du Soleil. Si ce mot est nouveau pour toi, tu peux demander à un adulte de t’en parler.",
     "role": "adult"
@@ -2212,6 +2627,11 @@
     "role": "child"
   },
   {
+    "id": "v-1f6c4f2bba0bcf7d2839",
+    "text": "Combien font 9 fois 7 ?",
+    "role": "child"
+  },
+  {
     "id": "v-1f782cfc48ff0d3d5404",
     "text": "Oui ! maison est un objet de la maison.",
     "role": "child"
@@ -2243,6 +2663,11 @@
     "role": "child"
   },
   {
+    "id": "v-1fb672cd2d2709095471",
+    "text": "Tables de 6 à 9",
+    "role": "child"
+  },
+  {
     "id": "v-1fb6da2d969688f994d4",
     "text": "Quel groupe a le moins de poissons ?",
     "role": "child"
@@ -2256,6 +2681,11 @@
   {
     "id": "v-1fbc500e11f811fc497b",
     "text": "Trouve la couleur orange.",
+    "role": "child"
+  },
+  {
+    "id": "v-1fc85c38d9e04e6f7311",
+    "text": "Je pense à un nombre. Je lui retire 12 et j’obtiens 30. Quel est ce nombre ?",
     "role": "child"
   },
   {
@@ -2294,6 +2724,16 @@
     "role": "child"
   },
   {
+    "id": "v-20105021c09db6ebe6f0",
+    "text": "42",
+    "role": "child"
+  },
+  {
+    "id": "v-201a4a2dc3d2ab2c2e80",
+    "text": "Quatre",
+    "role": "child"
+  },
+  {
     "id": "v-202d2ed54b05b705fdd9",
     "text": "Oui ! té - lé - phone : téléphone.",
     "role": "child"
@@ -2311,8 +2751,18 @@
     "spokenText": "[[e]]. [[e]]."
   },
   {
+    "id": "v-20875607cc5785f81a08",
+    "text": "plein",
+    "role": "child"
+  },
+  {
     "id": "v-20935aa1bbd4f8ed27c8",
     "text": "Oui ! so - leil : soleil.",
+    "role": "child"
+  },
+  {
+    "id": "v-20b4e595c78b79a4761f",
+    "text": "82",
     "role": "child"
   },
   {
@@ -2390,6 +2840,11 @@
     "role": "adult"
   },
   {
+    "id": "v-2231729d6374df28a78a",
+    "text": "Combien font 5 + 5 ?",
+    "role": "child"
+  },
+  {
     "id": "v-22419bd2a6430251d4e2",
     "text": "Oui ! marionnette est un jouet.",
     "role": "child"
@@ -2417,6 +2872,11 @@
   {
     "id": "v-22ba1e3652a9f242f28b",
     "text": "Pompon montre « moto ».",
+    "role": "child"
+  },
+  {
+    "id": "v-22ee128daf928bc2c982",
+    "text": "Le bois",
     "role": "child"
   },
   {
@@ -2472,6 +2932,11 @@
     "role": "child"
   },
   {
+    "id": "v-23c2451e5ca83bcf2565",
+    "text": "Milan",
+    "role": "child"
+  },
+  {
     "id": "v-23c39304a2d6e372ea69",
     "text": "coquillage",
     "role": "child"
@@ -2497,6 +2962,11 @@
     "role": "child"
   },
   {
+    "id": "v-23fb82b92d6fbc09e063",
+    "text": "le printemps",
+    "role": "child"
+  },
+  {
     "id": "v-2403ef796a5a9481e3f9",
     "text": "U",
     "role": "child"
@@ -2504,6 +2974,11 @@
   {
     "id": "v-240cf4fddd967131276b",
     "text": "Réécouter « mai »",
+    "role": "child"
+  },
+  {
+    "id": "v-241d07bf1f18524f277a",
+    "text": "Combien font 63 plus 29 ?",
     "role": "child"
   },
   {
@@ -2517,8 +2992,18 @@
     "role": "child"
   },
   {
+    "id": "v-243f26b1a8df94e459d3",
+    "text": "Je",
+    "role": "child"
+  },
+  {
     "id": "v-24520d6c94e3edb141ab",
     "text": "Réécouter « man »",
+    "role": "child"
+  },
+  {
+    "id": "v-245517e406b9d892fbb9",
+    "text": "soir",
     "role": "child"
   },
   {
@@ -2534,6 +3019,11 @@
   {
     "id": "v-247029582a14eb5c354a",
     "text": "Écoute le début de « ordinateur ». Quel mot commence par le même son ?",
+    "role": "child"
+  },
+  {
+    "id": "v-247bc991e441e18afc8f",
+    "text": "Le nombre 95",
     "role": "child"
   },
   {
@@ -2553,8 +3043,23 @@
     "spokenText": "Pompon montre la syllabe [[ka]]."
   },
   {
+    "id": "v-24ad19b7e46fb390abdd",
+    "text": "Combien font 7 fois 7 ?",
+    "role": "child"
+  },
+  {
+    "id": "v-24b61de95621db3ef884",
+    "text": "Combien font 50 pour cent de 40 ?",
+    "role": "child"
+  },
+  {
     "id": "v-24c0836feb31b24d2b19",
     "text": "vache",
+    "role": "child"
+  },
+  {
+    "id": "v-24c14b4366fe6e8a80e9",
+    "text": "Je pense à un nombre. Je lui ajoute 9 et j’obtiens 31. Quel est ce nombre ?",
     "role": "child"
   },
   {
@@ -2567,6 +3072,11 @@
     "text": "Pompon montre la syllabe « é ».",
     "role": "child",
     "spokenText": "Pompon montre la syllabe [[e]]."
+  },
+  {
+    "id": "v-24e8c2479bc5d5b004f0",
+    "text": "Quelle planète est célèbre pour ses anneaux ?",
+    "role": "child"
   },
   {
     "id": "v-24e97c76251d34b41fac",
@@ -2609,8 +3119,23 @@
     "role": "child"
   },
   {
+    "id": "v-2564eef8dad611005eb9",
+    "text": "marche",
+    "role": "child"
+  },
+  {
+    "id": "v-256cddcc19ef0f65006a",
+    "text": "Quel nombre vient après 2, 4, 8, 16, 32 ?",
+    "role": "child"
+  },
+  {
     "id": "v-256d4bfaa3470bac9396",
     "text": "Quel mot rime le mieux avec « jumelles » ?",
+    "role": "child"
+  },
+  {
+    "id": "v-25703ff9d30f02e54e1c",
+    "text": "Combien font 4 + 4 ?",
     "role": "child"
   },
   {
@@ -2651,6 +3176,11 @@
     "spokenText": "[[vwa]]. [[vwa]]."
   },
   {
+    "id": "v-25d64188fb1f5ca985ad",
+    "text": "cour",
+    "role": "child"
+  },
+  {
     "id": "v-25e8675a9df23e5d3d89",
     "text": "Écoute le début de « savon ». Quel mot commence par le même son ?",
     "role": "child"
@@ -2658,6 +3188,11 @@
   {
     "id": "v-25fe15b627314a2ca7da",
     "text": "Que boit Mia ?",
+    "role": "child"
+  },
+  {
+    "id": "v-2610c973563de5f0aa14",
+    "text": "Combien font 4 fois 2 ?",
     "role": "child"
   },
   {
@@ -2670,6 +3205,11 @@
     "text": "On découpe le mot : lune.",
     "role": "child",
     "spokenText": "On découpe le mot : lune."
+  },
+  {
+    "id": "v-2629c54fbecf85edc4b1",
+    "text": "Combien font 75 pour cent de 60 ?",
+    "role": "child"
   },
   {
     "id": "v-262a39d058d91a665783",
@@ -2697,8 +3237,23 @@
     "role": "child"
   },
   {
+    "id": "v-26e1c1c4ad9be3d2d48b",
+    "text": "72",
+    "role": "child"
+  },
+  {
     "id": "v-26edffbfad01718036f1",
     "text": "Oui ! gâteau est un aliment.",
+    "role": "child"
+  },
+  {
+    "id": "v-2701f3ca6904569f31d2",
+    "text": "Elle est toujours sale",
+    "role": "child"
+  },
+  {
+    "id": "v-271983ca753095e2472e",
+    "text": "Le nombre 74",
     "role": "child"
   },
   {
@@ -2712,8 +3267,18 @@
     "role": "child"
   },
   {
+    "id": "v-2727b56f20a52fb6ffda",
+    "text": "44",
+    "role": "child"
+  },
+  {
     "id": "v-2739aa241151cdf2aa20",
     "text": "Écoute le mot « vélo ». Touche les syllabes dans l’ordre pour écrire le mot.",
+    "role": "child"
+  },
+  {
+    "id": "v-2752faed0abe811a6bd9",
+    "text": "Le chien aboie après le facteur.",
     "role": "child"
   },
   {
@@ -2778,6 +3343,11 @@
     "role": "child"
   },
   {
+    "id": "v-2862b2f4e949b34f6e13",
+    "text": "seul",
+    "role": "child"
+  },
+  {
     "id": "v-286502f8f7904224bb48",
     "text": "Z",
     "role": "child"
@@ -2803,6 +3373,11 @@
     "role": "child"
   },
   {
+    "id": "v-28a8ca51f143be421300",
+    "text": "Combien font 8 fois 4 ?",
+    "role": "child"
+  },
+  {
     "id": "v-28ac090e60e26fc3f660",
     "text": "Oui ! 4 + 5 = 9.",
     "role": "child",
@@ -2821,6 +3396,11 @@
   {
     "id": "v-28bdca40da0db43d74a5",
     "text": "Oui ! poisson est un animal.",
+    "role": "child"
+  },
+  {
+    "id": "v-28cad69c1e249ca268cc",
+    "text": "Combien font 2 fois 7 ?",
     "role": "child"
   },
   {
@@ -2856,8 +3436,23 @@
     "role": "child"
   },
   {
+    "id": "v-2904ff15589013a58c31",
+    "text": "ou",
+    "role": "child"
+  },
+  {
     "id": "v-291452bff9689a153564",
     "text": "Pompon montre « un yaourt ».",
+    "role": "child"
+  },
+  {
+    "id": "v-292da97281089fb652fb",
+    "text": "Combien font 6 fois 2 ?",
+    "role": "child"
+  },
+  {
+    "id": "v-2935666a1e98513cdb2f",
+    "text": "Une étoile filante",
     "role": "child"
   },
   {
@@ -2868,6 +3463,11 @@
   {
     "id": "v-296a75109cc1f00bdd43",
     "text": "Oui ! lapin est un animal.",
+    "role": "child"
+  },
+  {
+    "id": "v-296f86c22b21a4a244b2",
+    "text": "Séville",
     "role": "child"
   },
   {
@@ -2897,8 +3497,18 @@
     "role": "child"
   },
   {
+    "id": "v-29f946485ebd73e7ea6f",
+    "text": "Pompon entoure le bon mot.",
+    "role": "child"
+  },
+  {
     "id": "v-29fe1a2e6496669a5358",
     "text": "Détective : retrouve trèfle.",
+    "role": "child"
+  },
+  {
+    "id": "v-29fff91308defb08d62b",
+    "text": "Le nombre 43",
     "role": "child"
   },
   {
@@ -2906,6 +3516,11 @@
     "text": "croi… croi.",
     "role": "child",
     "spokenText": "[[kʁwa]]. [[kʁwa]]."
+  },
+  {
+    "id": "v-2a2367ff355fed7d6fae",
+    "text": "71",
+    "role": "child"
   },
   {
     "id": "v-2a3c1b9f0ff2c33b1376",
@@ -2933,9 +3548,19 @@
     "role": "child"
   },
   {
+    "id": "v-2a8cfbbf1bd6e7b83953",
+    "text": "Combien font 8 fois 9 ?",
+    "role": "child"
+  },
+  {
     "id": "v-2aa71ab7c206f9bbc210",
     "text": "boussole. Un objet qui aide à trouver les directions. Si ce mot est nouveau pour toi, tu peux demander à un adulte de t’en parler.",
     "role": "adult"
+  },
+  {
+    "id": "v-2ac0a416ff865246243b",
+    "text": "Le nombre 48",
+    "role": "child"
   },
   {
     "id": "v-2ac30fa82b3635aeac5b",
@@ -2956,6 +3581,11 @@
   {
     "id": "v-2aea513218a9a0373f20",
     "text": "Poser un lapin par terre",
+    "role": "child"
+  },
+  {
+    "id": "v-2af0d4aa8f6200caf4a6",
+    "text": "Le papier",
     "role": "child"
   },
   {
@@ -2995,8 +3625,18 @@
     "role": "child"
   },
   {
+    "id": "v-2b6d232cd7ca004ea8cd",
+    "text": "grand",
+    "role": "child"
+  },
+  {
     "id": "v-2b6dff73879bfad507b0",
     "text": "Trouve la lettre majuscule qui correspond à « p ».",
+    "role": "child"
+  },
+  {
+    "id": "v-2b9b4f05338b47ee90b4",
+    "text": "Combien font 9 fois 2 ?",
     "role": "child"
   },
   {
@@ -3004,6 +3644,16 @@
     "text": "Oui. mar, gue, rite. trois syllabes.",
     "role": "child",
     "spokenText": "Oui. [[maʁ]]. [[ɡə]]. [[ʁit]]. trois syllabes."
+  },
+  {
+    "id": "v-2baddd4f0813a31bc14f",
+    "text": "Relis doucement les lettres du mot.",
+    "role": "child"
+  },
+  {
+    "id": "v-2bb0ea6721a11ca69751",
+    "text": "Rotterdam",
+    "role": "child"
   },
   {
     "id": "v-2bb83b0e4f78eff9d9e2",
@@ -3027,6 +3677,11 @@
     "role": "child"
   },
   {
+    "id": "v-2bdec9f732d7af487ecd",
+    "text": "Combien font 67 moins 28 ?",
+    "role": "child"
+  },
+  {
     "id": "v-2be83a49e6acc46e7083",
     "text": "s",
     "role": "child"
@@ -3042,8 +3697,23 @@
     "role": "child"
   },
   {
+    "id": "v-2c3c35b6d039b1540a0a",
+    "text": "Quel est le contraire de « grand » ?",
+    "role": "child"
+  },
+  {
+    "id": "v-2c43bd315bdc791a9795",
+    "text": "Quel nombre vient après 7, 14, 21, 28 ?",
+    "role": "child"
+  },
+  {
     "id": "v-2c4c6be2c9ee1a3fc6ff",
     "text": "Oui ! renard est un animal.",
+    "role": "child"
+  },
+  {
+    "id": "v-2c4e1fddea22301381ee",
+    "text": "on",
     "role": "child"
   },
   {
@@ -3088,6 +3758,16 @@
     "role": "child"
   },
   {
+    "id": "v-2cc7cdfe8b677ddb0994",
+    "text": "L’intrus des nombres",
+    "role": "child"
+  },
+  {
+    "id": "v-2cee3f3058a6ce640ec0",
+    "text": "Combien font 8 fois 6 ?",
+    "role": "child"
+  },
+  {
     "id": "v-2cee5baa277374a3a644",
     "text": "Réécouter « ri »",
     "role": "child"
@@ -3100,6 +3780,11 @@
   {
     "id": "v-2cf5e2c5d28caaeb7e21",
     "text": "la poule",
+    "role": "child"
+  },
+  {
+    "id": "v-2cfddf07fc3b6afb638a",
+    "text": "Petites sciences",
     "role": "child"
   },
   {
@@ -3242,6 +3927,11 @@
     "role": "child"
   },
   {
+    "id": "v-2eb1ab3d7fb96cac96e3",
+    "text": "Le Rhône",
+    "role": "child"
+  },
+  {
     "id": "v-2ec0d18dec8aff24d911",
     "text": "Combien de syllabes dans le mot « souris » ?",
     "role": "child"
@@ -3256,6 +3946,11 @@
     "text": "coc… coc.",
     "role": "child",
     "spokenText": "[[kɔk]]. [[kɔk]]."
+  },
+  {
+    "id": "v-2ef9b2cdec442d1b071f",
+    "text": "Quel est le contraire de « ouvert » ?",
+    "role": "child"
   },
   {
     "id": "v-2efbf0302d93463ce5f9",
@@ -3280,6 +3975,11 @@
   {
     "id": "v-2f451cc845c776b820ec",
     "text": "L’assiette n’est pas un instrument de musique.",
+    "role": "child"
+  },
+  {
+    "id": "v-2f49a7d29bddadd3abdb",
+    "text": "ces",
     "role": "child"
   },
   {
@@ -3314,6 +4014,16 @@
     "spokenText": "Oui. [[su]]. [[ʁi]]. deux syllabes."
   },
   {
+    "id": "v-2fa42ff83bb25b96e2e9",
+    "text": "Quel est le contraire de « plein » ?",
+    "role": "child"
+  },
+  {
+    "id": "v-2fa9526a093051a67304",
+    "text": "Combien font 4 + 5 ?",
+    "role": "child"
+  },
+  {
     "id": "v-2fd9dfc2b480cc0a97ec",
     "text": "On ne casse pas vraiment ses oreilles ! Pense à un bruit très, très fort.",
     "role": "child"
@@ -3328,6 +4038,11 @@
     "text": "Écoute : « ju ». Trouve toutes les images dont le mot commence par « ju ».",
     "role": "child",
     "spokenText": "Écoute : [[ʒy]]. Trouve toutes les images dont le mot commence par [[ʒy]]."
+  },
+  {
+    "id": "v-3033c4eda4b3baab0a7a",
+    "text": "La racine",
+    "role": "child"
   },
   {
     "id": "v-303471ba0960088e5d62",
@@ -3366,6 +4081,11 @@
     "role": "child"
   },
   {
+    "id": "v-308ef5a54570d3865e0d",
+    "text": "Combien font 75 pour cent de 100 ?",
+    "role": "child"
+  },
+  {
     "id": "v-30a13ec1d7a89fe30613",
     "text": "Oui ! pa - ra - pluie : parapluie.",
     "role": "child"
@@ -3400,6 +4120,11 @@
   {
     "id": "v-30ee3aeb601c3122e2e9",
     "text": "Cherche la couleur rouge.",
+    "role": "child"
+  },
+  {
+    "id": "v-30effefc7e4252b23057",
+    "text": "Le goût",
     "role": "child"
   },
   {
@@ -3450,6 +4175,11 @@
     "role": "child"
   },
   {
+    "id": "v-31817b5d71dd5e29ca2e",
+    "text": "Le nombre 80",
+    "role": "child"
+  },
+  {
     "id": "v-319386328059aec8d063",
     "text": "Oui ! v s’écrit V en majuscule.",
     "role": "child"
@@ -3468,6 +4198,16 @@
   {
     "id": "v-31e4d7316c0900fe2db5",
     "text": "Écoute le début de « cahier ». Quel mot commence par le même son ?",
+    "role": "child"
+  },
+  {
+    "id": "v-31eb433350500fa6b2e7",
+    "text": "Quel est le contraire de « riche » ?",
+    "role": "child"
+  },
+  {
+    "id": "v-31faaa6edc7112459249",
+    "text": "Langage",
     "role": "child"
   },
   {
@@ -3543,8 +4283,18 @@
     "role": "child"
   },
   {
+    "id": "v-330addaae6705d7cee09",
+    "text": "Combien font 2 + 2 ?",
+    "role": "child"
+  },
+  {
     "id": "v-333863fc809358c6fdd6",
     "text": "Trouve les deux soleil.",
+    "role": "child"
+  },
+  {
+    "id": "v-333fbdd13bdf4c530f4c",
+    "text": "Quel jour vient après mardi ?",
     "role": "child"
   },
   {
@@ -3599,6 +4349,11 @@
     "spokenText": "[[tɔʁ]]. [[tɔʁ]]."
   },
   {
+    "id": "v-33ba72e937d2e8efeaee",
+    "text": "Combien font 45 plus 38 ?",
+    "role": "child"
+  },
+  {
     "id": "v-33e6b1ba32a531bcbab9",
     "text": "Écoute le début de « maison ». Quel mot commence par le même son ?",
     "role": "child"
@@ -3606,6 +4361,11 @@
   {
     "id": "v-33f1dd800ad61a8a2852",
     "text": "Pompon montre orage.",
+    "role": "child"
+  },
+  {
+    "id": "v-3407aeae7928f3fa03b4",
+    "text": "Combien font 5 fois 1 ?",
     "role": "child"
   },
   {
@@ -3619,6 +4379,11 @@
     "role": "child"
   },
   {
+    "id": "v-342d75572b554f1288f9",
+    "text": "Combien font 75 moins 39 ?",
+    "role": "child"
+  },
+  {
     "id": "v-34350f7791ca4d469de1",
     "text": "Combien y a-t-il de fraises en tout ?",
     "role": "child"
@@ -3626,6 +4391,11 @@
   {
     "id": "v-343b26f691f82bb88a5e",
     "text": "ballon",
+    "role": "child"
+  },
+  {
+    "id": "v-344ce6db3ef79a1347ba",
+    "text": "grimper",
     "role": "child"
   },
   {
@@ -3695,6 +4465,11 @@
     "text": "Écoute : « ther ». Touche l’image dont le mot commence par « ther ».",
     "role": "child",
     "spokenText": "Écoute : [[tɛʁ]]. Touche l’image dont le mot commence par [[tɛʁ]]."
+  },
+  {
+    "id": "v-34df6bfc5b1efe21f95f",
+    "text": "Combien font 7 fois 10 ?",
+    "role": "child"
   },
   {
     "id": "v-34ecfea4bba34037e16c",
@@ -3799,6 +4574,11 @@
     "role": "child"
   },
   {
+    "id": "v-35e2e3c6942cdcc065a2",
+    "text": "58",
+    "role": "child"
+  },
+  {
     "id": "v-361f1d4256c26dc55b00",
     "text": "Cherche un objet qui ressemble à un cercle.",
     "role": "child"
@@ -3826,6 +4606,21 @@
   {
     "id": "v-36549f39177db305f450",
     "text": "Pompon montre « pain ».",
+    "role": "child"
+  },
+  {
+    "id": "v-36729305e930bd5e7c12",
+    "text": "Je pense à un nombre. Je le partage en deux et j’obtiens 14. Quel est ce nombre ?",
+    "role": "child"
+  },
+  {
+    "id": "v-36822b0676c41625b28a",
+    "text": "Quelle est la capitale de la Belgique ?",
+    "role": "child"
+  },
+  {
+    "id": "v-36829e393dd04cbb1ce8",
+    "text": "Combien font 3 + 4 ?",
     "role": "child"
   },
   {
@@ -3875,6 +4670,11 @@
     "spokenText": "Pas cette syllabe. Écoute le début : [[kɔk]]."
   },
   {
+    "id": "v-3701a26caa1127e35853",
+    "text": "CE1 7–8 ans",
+    "role": "child"
+  },
+  {
     "id": "v-3712443b987eaf46e3ee",
     "text": "Oui ! b s’écrit B en majuscule.",
     "role": "child"
@@ -3887,6 +4687,16 @@
   {
     "id": "v-373235b158e13ce085e1",
     "text": "Pompon montre loup.",
+    "role": "child"
+  },
+  {
+    "id": "v-37479f229801f76cf26d",
+    "text": "Quel est le plus grand océan du monde ?",
+    "role": "child"
+  },
+  {
+    "id": "v-37492a44d257aacfb705",
+    "text": "L’énergie éolienne",
     "role": "child"
   },
   {
@@ -3928,6 +4738,11 @@
   {
     "id": "v-37e122ab9b8866ab75f9",
     "text": "Oui, c’est le groupe qui en a le plus : 5 pommes.",
+    "role": "child"
+  },
+  {
+    "id": "v-37e4c510097f7388386f",
+    "text": "tiède",
     "role": "child"
   },
   {
@@ -3988,6 +4803,11 @@
     "role": "child"
   },
   {
+    "id": "v-38ba54bb76a58c15c44d",
+    "text": "Quel nombre vient après 100, 90, 81, 73 ?",
+    "role": "child"
+  },
+  {
     "id": "v-38c2f327740c154fe006",
     "text": "Le nombre 14",
     "role": "child"
@@ -4008,6 +4828,11 @@
     "role": "child"
   },
   {
+    "id": "v-38efb0e215fb5ae10863",
+    "text": "Combien font 25 pour cent de 80 ?",
+    "role": "child"
+  },
+  {
     "id": "v-38fbb79d97cf7312bec3",
     "text": "mouton",
     "role": "child"
@@ -4021,6 +4846,11 @@
   {
     "id": "v-390ce71373c71e342f55",
     "text": "Oui ! On entend le son « a » dans « banane ».",
+    "role": "child"
+  },
+  {
+    "id": "v-3917cdd9b7d9944df9c7",
+    "text": "Salzbourg",
     "role": "child"
   },
   {
@@ -4064,6 +4894,11 @@
     "role": "child"
   },
   {
+    "id": "v-399410f1209059b669a5",
+    "text": "Combien font 5 fois 9 ?",
+    "role": "child"
+  },
+  {
     "id": "v-39978733cbb8ac54647a",
     "text": "Écoute le début de « poule ». Quel mot commence par le même son ?",
     "role": "child"
@@ -4103,6 +4938,11 @@
   {
     "id": "v-39faaf2c138dbde309ad",
     "text": "Écoute : « bouche ». Change le premier son par le son du début de « deux ». Quel mot obtient-on ?",
+    "role": "child"
+  },
+  {
+    "id": "v-39fcd09ce8083ccfc437",
+    "text": "84",
     "role": "child"
   },
   {
@@ -4150,6 +4990,11 @@
     "spokenText": "Écoute : [[ka]]. Touche l’image dont le mot commence par [[ka]]."
   },
   {
+    "id": "v-3adef21f2a3e0e0b1054",
+    "text": "Les formes",
+    "role": "child"
+  },
+  {
     "id": "v-3ae1565360f7dcd0f613",
     "text": "Oui ! panda est un animal.",
     "role": "child"
@@ -4177,6 +5022,11 @@
   {
     "id": "v-3b00f739723bcff45701",
     "text": "arbre",
+    "role": "child"
+  },
+  {
+    "id": "v-3b03e5d573619b9aeba2",
+    "text": "Combien font 75 pour cent de 40 ?",
     "role": "child"
   },
   {
@@ -4230,8 +5080,18 @@
     "role": "child"
   },
   {
+    "id": "v-3be4ec29e25e587e02ae",
+    "text": "Athènes",
+    "role": "child"
+  },
+  {
     "id": "v-3bf1dc2c14e35148f44c",
     "text": "Quel mot rime le mieux avec « girafe » ?",
+    "role": "child"
+  },
+  {
+    "id": "v-3bf594d49441b73b290b",
+    "text": "Quel nombre vient après 1, 1, 2, 3, 5, 8 ?",
     "role": "child"
   },
   {
@@ -4261,6 +5121,11 @@
     "role": "child"
   },
   {
+    "id": "v-3c5ea45a72bcaa9a78aa",
+    "text": "Combien font 2 fois 5 ?",
+    "role": "child"
+  },
+  {
     "id": "v-3c68ef7871da6ef7975f",
     "text": "Regarde bien chaque objet : trois vont ensemble.",
     "role": "child"
@@ -4280,6 +5145,11 @@
     "text": "Pompon montre la syllabe « so ».",
     "role": "child",
     "spokenText": "Pompon montre la syllabe [[sɔ]]."
+  },
+  {
+    "id": "v-3cb0fe6674dd22c23854",
+    "text": "Quel nombre vient après 3, 6, 12, 24 ?",
+    "role": "child"
   },
   {
     "id": "v-3cb4c41c0e4795abacfd",
@@ -4304,6 +5174,11 @@
   {
     "id": "v-3cdde46e8138b0f824f1",
     "text": "9 poussins",
+    "role": "child"
+  },
+  {
+    "id": "v-3ce9450b636c0d4829bc",
+    "text": "lourd",
     "role": "child"
   },
   {
@@ -4347,6 +5222,11 @@
     "role": "child"
   },
   {
+    "id": "v-3d74a6df4d59f44715de",
+    "text": "Quel nombre vient après 6, 12, 18, 24 ?",
+    "role": "child"
+  },
+  {
     "id": "v-3d79cc1a1219a83b053f",
     "text": "un gâteau",
     "role": "child"
@@ -4376,6 +5256,11 @@
     "id": "v-3de546cb3633d0104de3",
     "text": "Respirons doucement ensemble.",
     "role": "adult"
+  },
+  {
+    "id": "v-3e16ea08ca71605be695",
+    "text": "51",
+    "role": "child"
   },
   {
     "id": "v-3e1a4d47dd0f693b69d5",
@@ -4521,8 +5406,18 @@
     "role": "child"
   },
   {
+    "id": "v-3f8692ce6665195171fa",
+    "text": "On",
+    "role": "child"
+  },
+  {
     "id": "v-3f8f5113b884708dc1ee",
     "text": "Quel mot commence comme « cahier » ?",
+    "role": "child"
+  },
+  {
+    "id": "v-3fb395421507602120c9",
+    "text": "De nouvelles matières premières",
     "role": "child"
   },
   {
@@ -4567,6 +5462,11 @@
     "role": "child"
   },
   {
+    "id": "v-403c71da0a8e311375c3",
+    "text": "Combien font 6 fois 7 ?",
+    "role": "child"
+  },
+  {
     "id": "v-4053d45fb3db09594c4e",
     "text": "Se salir ou manger salement.",
     "role": "child"
@@ -4606,6 +5506,11 @@
   {
     "id": "v-409221b27acd53aab2c9",
     "text": "Détective : retrouve voiture.",
+    "role": "child"
+  },
+  {
+    "id": "v-409e029880429cb06190",
+    "text": "Les homophones",
     "role": "child"
   },
   {
@@ -4686,8 +5591,18 @@
     "role": "child"
   },
   {
+    "id": "v-41a3c11f78b15772c6c2",
+    "text": "Combien font 5 + 6 ?",
+    "role": "child"
+  },
+  {
     "id": "v-41ac96bbd0d97970d1ca",
     "text": "Quel mot commence comme « chaussure » ?",
+    "role": "child"
+  },
+  {
+    "id": "v-41af8beae6f13eeec3d6",
+    "text": "Je pense à un nombre. Je lui ajoute 8 et j’obtiens 20. Quel est ce nombre ?",
     "role": "child"
   },
   {
@@ -4739,6 +5654,11 @@
     "role": "child"
   },
   {
+    "id": "v-4218d59634db4179ba2a",
+    "text": "Oui, c’est la bonne réponse !",
+    "role": "child"
+  },
+  {
     "id": "v-42253b130e3550172dac",
     "text": "N",
     "role": "child"
@@ -4751,6 +5671,11 @@
   {
     "id": "v-422d5a1a08ead704cf18",
     "text": "sucette",
+    "role": "child"
+  },
+  {
+    "id": "v-42344e6265109464d924",
+    "text": "Oui, c’est le bon homophone !",
     "role": "child"
   },
   {
@@ -4781,8 +5706,38 @@
     "spokenText": "[[si]]. [[si]]."
   },
   {
+    "id": "v-42bc81c59b5ec44bb9ac",
+    "text": "Combien font 9 fois 4 ?",
+    "role": "child"
+  },
+  {
+    "id": "v-42db40e217626a9b96be",
+    "text": "Quelle partie de la plante boit l’eau du sol ?",
+    "role": "child"
+  },
+  {
+    "id": "v-42e0788e23b6a0d4bb3f",
+    "text": "Le boulanger vend du pain.",
+    "role": "child"
+  },
+  {
     "id": "v-42e80280de88dcf9d251",
     "text": "Écoute bien : « savon ». Touche l’image de savon.",
+    "role": "child"
+  },
+  {
+    "id": "v-42f3348e4f5d74ddfbdb",
+    "text": "Le nombre 92",
+    "role": "child"
+  },
+  {
+    "id": "v-42fe394b573c472d139b",
+    "text": "Quelle est la capitale du Royaume-Uni ?",
+    "role": "child"
+  },
+  {
+    "id": "v-4306877cf62ded286c6b",
+    "text": "Quel gaz respirons-nous pour vivre ?",
     "role": "child"
   },
   {
@@ -4792,8 +5747,18 @@
     "spokenText": "[[ɛs]]. [[ɛs]]."
   },
   {
+    "id": "v-43420a2053737c5f41dc",
+    "text": "Compte encore doucement.",
+    "role": "child"
+  },
+  {
     "id": "v-4362f76af6aab80d6466",
     "text": "Trouve ballon.",
+    "role": "child"
+  },
+  {
+    "id": "v-439366d049eb5ad867b5",
+    "text": "60",
     "role": "child"
   },
   {
@@ -4839,6 +5804,11 @@
   {
     "id": "v-44ac66f729828eb42be7",
     "text": "10 poussins",
+    "role": "child"
+  },
+  {
+    "id": "v-44ae0ac72d86d50436a3",
+    "text": "Pense aux vêtements et au temps qu’il fait.",
     "role": "child"
   },
   {
@@ -4920,6 +5890,11 @@
     "role": "child"
   },
   {
+    "id": "v-45a8fb5da0dfc6af456b",
+    "text": "dessines",
+    "role": "child"
+  },
+  {
     "id": "v-45ae53e267238454534d",
     "text": "Rapproche les dents et laisse passer un filet d’air : sss.",
     "role": "child"
@@ -4966,6 +5941,11 @@
     "role": "child"
   },
   {
+    "id": "v-461f3d11815efd922e2c",
+    "text": "Combien font 7 fois 9 ?",
+    "role": "child"
+  },
+  {
     "id": "v-461fbc86bd6c3db8468f",
     "text": "Que veut dire « Mettre les pieds dans le plat » ? Choisis la bonne image.",
     "role": "child"
@@ -4975,6 +5955,11 @@
     "text": "Écoute : « va ». Touche l’image dont le mot commence par « va ».",
     "role": "child",
     "spokenText": "Écoute : [[va]]. Touche l’image dont le mot commence par [[va]]."
+  },
+  {
+    "id": "v-464b9825b51ea7b33799",
+    "text": "Combien font 10 pour cent de 40 ?",
+    "role": "child"
   },
   {
     "id": "v-46530a88cbb6714a84bc",
@@ -5029,6 +6014,11 @@
     "role": "child"
   },
   {
+    "id": "v-4730b5948ac0bf0cffcb",
+    "text": "Quelle est la capitale du Portugal ?",
+    "role": "child"
+  },
+  {
     "id": "v-4755cce428e36be2be3e",
     "text": "Détective : retrouve livre rouge.",
     "role": "child"
@@ -5046,6 +6036,11 @@
   {
     "id": "v-47749189545fc7fbaefa",
     "text": "Oui ! coc - ci - nelle : coccinelle.",
+    "role": "child"
+  },
+  {
+    "id": "v-478291a12fa07ba6bc5c",
+    "text": "Sur quelle planète vivons-nous ?",
     "role": "child"
   },
   {
@@ -5068,6 +6063,11 @@
     "text": "Écoute : « pou ». Touche l’image dont le mot commence par « pou ».",
     "role": "child",
     "spokenText": "Écoute : [[pu]]. Touche l’image dont le mot commence par [[pu]]."
+  },
+  {
+    "id": "v-47e167d15c956a76302a",
+    "text": "Combien font 2 + 6 ?",
+    "role": "child"
   },
   {
     "id": "v-47fb6077e3d3aa7ece43",
@@ -5117,6 +6117,16 @@
     "role": "child"
   },
   {
+    "id": "v-4864c109f56206271ba6",
+    "text": "Le nombre 66",
+    "role": "child"
+  },
+  {
+    "id": "v-48651cee928cfced9481",
+    "text": "Édimbourg",
+    "role": "child"
+  },
+  {
     "id": "v-487d23ce85ad06be6248",
     "text": "Pompon montre lion.",
     "role": "child"
@@ -5159,6 +6169,11 @@
     "role": "adult"
   },
   {
+    "id": "v-4918e3ce4632ca312f8a",
+    "text": "Pompon entoure le bon résultat.",
+    "role": "child"
+  },
+  {
     "id": "v-491a0e44db371ef05514",
     "text": "Mia boit du lait. Que boit Mia ?",
     "role": "child"
@@ -5174,6 +6189,11 @@
     "role": "child"
   },
   {
+    "id": "v-496ab1bb7699847498f0",
+    "text": "Le repas des animaux",
+    "role": "child"
+  },
+  {
     "id": "v-49882c3d20890a6991e6",
     "text": "Détective : retrouve soleil.",
     "role": "child"
@@ -5181,6 +6201,11 @@
   {
     "id": "v-4989d5ae0b63a22dd4ed",
     "text": "Trouve trèfle.",
+    "role": "child"
+  },
+  {
+    "id": "v-498ef3ac008c5478fa64",
+    "text": "Les contraires",
     "role": "child"
   },
   {
@@ -5260,13 +6285,38 @@
     "role": "child"
   },
   {
+    "id": "v-4a9afa40e5778e8b9f8c",
+    "text": "Le nombre 64",
+    "role": "child"
+  },
+  {
     "id": "v-4a9d00e0609d30858b92",
     "text": "Écoute le début de « canard ». Quel mot commence par le même son ?",
     "role": "child"
   },
   {
+    "id": "v-4a9e2181880f143f146d",
+    "text": "41",
+    "role": "child"
+  },
+  {
+    "id": "v-4aa6b23a18820e3cb5c0",
+    "text": "enfants",
+    "role": "child"
+  },
+  {
     "id": "v-4aab411476538ae459fa",
     "text": "Oui ! « Avoir une peur bleue » veut dire : Avoir très très peur.",
+    "role": "child"
+  },
+  {
+    "id": "v-4aab953f85cd7e82911c",
+    "text": "CM1 9–10 ans",
+    "role": "child"
+  },
+  {
+    "id": "v-4abb6702a91786d4ec96",
+    "text": "Je compte les syllabes",
     "role": "child"
   },
   {
@@ -5297,6 +6347,11 @@
   {
     "id": "v-4b1bcbc149119f293629",
     "text": "Écoute bien : « forêt ». Touche l’image de forêt.",
+    "role": "child"
+  },
+  {
+    "id": "v-4b26db254d60f2c34e96",
+    "text": "Quelle planète est la plus grande du système solaire ?",
     "role": "child"
   },
   {
@@ -5377,6 +6432,11 @@
     "spokenText": "[[ku]]. [[ku]]."
   },
   {
+    "id": "v-4bfedb01396433d5b055",
+    "text": "La photosynthèse",
+    "role": "child"
+  },
+  {
     "id": "v-4c224f957df816e8cc0a",
     "text": "Oui ! O s’écrit o en minuscule.",
     "role": "child"
@@ -5429,6 +6489,11 @@
     "role": "child"
   },
   {
+    "id": "v-4c8f6d555893a8e05215",
+    "text": "Combien font 2 + 9 ?",
+    "role": "child"
+  },
+  {
     "id": "v-4c94117ce86e174f38ba",
     "text": "cour… cour.",
     "role": "child",
@@ -5468,6 +6533,11 @@
   {
     "id": "v-4cf06ae773da8a17e3ec",
     "text": "Que mange l’écureuil ?",
+    "role": "child"
+  },
+  {
+    "id": "v-4cf261ac9798ffe86303",
+    "text": "Que boit une plante pour grandir ?",
     "role": "child"
   },
   {
@@ -5519,6 +6589,11 @@
   {
     "id": "v-4d4e75bc16008fa5a2ed",
     "text": "Écoute bien : « soupe ». Touche l’image de soupe.",
+    "role": "child"
+  },
+  {
+    "id": "v-4d5dfc168a638cfc4bdc",
+    "text": "Combien font 4 + 8 ?",
     "role": "child"
   },
   {
@@ -5608,6 +6683,11 @@
     "role": "child"
   },
   {
+    "id": "v-4eadda1c91de0ba3a17d",
+    "text": "50",
+    "role": "child"
+  },
+  {
     "id": "v-4eaed39d048b63271bbf",
     "text": "Réécouter « fu »",
     "role": "child"
@@ -5637,6 +6717,16 @@
     "text": "Écoute : « coc ». Touche l’image dont le mot commence par « coc ».",
     "role": "child",
     "spokenText": "Écoute : [[kɔk]]. Touche l’image dont le mot commence par [[kɔk]]."
+  },
+  {
+    "id": "v-4ed262373de47433aea6",
+    "text": "On ramasse les champignons et les feuilles sont rouges. Quelle saison est-ce ?",
+    "role": "child"
+  },
+  {
+    "id": "v-4eda2c54f97bb2ee3884",
+    "text": "court",
+    "role": "child"
   },
   {
     "id": "v-4ee42428c775896a7947",
@@ -5705,8 +6795,23 @@
     "role": "child"
   },
   {
+    "id": "v-4fd9556c6f8667bc4e38",
+    "text": "Combien font 3 + 3 ?",
+    "role": "child"
+  },
+  {
+    "id": "v-4fe388ba95fea6f9fac1",
+    "text": "93",
+    "role": "child"
+  },
+  {
     "id": "v-4febf7dcdc19abd94921",
     "text": "On découpe le mot : sou-ris.",
+    "role": "child"
+  },
+  {
+    "id": "v-4ff588fe086c53668fed",
+    "text": "matin",
     "role": "child"
   },
   {
@@ -5847,6 +6952,11 @@
     "role": "child"
   },
   {
+    "id": "v-5152362afd08ebe3374c",
+    "text": "Quelle saison vient après l’hiver ?",
+    "role": "child"
+  },
+  {
     "id": "v-51565538fbd8cd6be67e",
     "text": "Réécouter « tam »",
     "role": "child"
@@ -5867,6 +6977,11 @@
     "role": "child"
   },
   {
+    "id": "v-51b045df1a0d6e2d4ec6",
+    "text": "Combien font 8 fois 10 ?",
+    "role": "child"
+  },
+  {
     "id": "v-5213f70b04e38da3c50c",
     "text": "Pompon prend son parapluie car il pleut. Pourquoi prend-il son parapluie ?",
     "role": "child"
@@ -5884,6 +6999,11 @@
   {
     "id": "v-524adc6492490f281f60",
     "text": "Regarde bien la taille des deux images.",
+    "role": "child"
+  },
+  {
+    "id": "v-526c82545eb99c90daf6",
+    "text": "Combien font 3 + 6 ?",
     "role": "child"
   },
   {
@@ -5917,6 +7037,11 @@
     "role": "child"
   },
   {
+    "id": "v-52dde2ff281f662ac31e",
+    "text": "Combien font 3 fois 4 ?",
+    "role": "child"
+  },
+  {
     "id": "v-52e926b60da7bf973522",
     "text": "Pompon montre « poule ».",
     "role": "child"
@@ -5944,6 +7069,16 @@
     "role": "child"
   },
   {
+    "id": "v-53a57ad4b906672cb3f4",
+    "text": "L’odorat",
+    "role": "child"
+  },
+  {
+    "id": "v-53ac3adbd55241d87cb4",
+    "text": "Pense à ce que tu as appris sur l’espace.",
+    "role": "child"
+  },
+  {
     "id": "v-53b3c115a9354abe094d",
     "text": "Écoute : « tam ». Trouve toutes les images dont le mot commence par « tam ».",
     "role": "child",
@@ -5957,6 +7092,21 @@
   {
     "id": "v-54075f1a9e344c1be095",
     "text": "Oui ! On entend le son « an » dans « éléphant ».",
+    "role": "child"
+  },
+  {
+    "id": "v-540f8460be5ddcd63f4e",
+    "text": "L’océan Indien",
+    "role": "child"
+  },
+  {
+    "id": "v-54595f4a3512a58664ef",
+    "text": "Le nombre 55",
+    "role": "child"
+  },
+  {
+    "id": "v-545e91841a1a7206049f",
+    "text": "Quel est le nom de notre planète ?",
     "role": "child"
   },
   {
@@ -5982,6 +7132,11 @@
   {
     "id": "v-549bbbd5ddc959e55ca8",
     "text": "Trouve les deux cerf-volant.",
+    "role": "child"
+  },
+  {
+    "id": "v-549c0b1150843f802591",
+    "text": "Le nombre 42",
     "role": "child"
   },
   {
@@ -6052,6 +7207,11 @@
     "role": "child"
   },
   {
+    "id": "v-555da10a2e2bd5e62f19",
+    "text": "La Lune",
+    "role": "child"
+  },
+  {
     "id": "v-55687c92b9211d03f5e7",
     "text": "Oui ! f s’écrit F en majuscule.",
     "role": "child"
@@ -6070,6 +7230,11 @@
   {
     "id": "v-55938880e3e43443a4ac",
     "text": "Oui ! Mia ouvre le réfrigérateur et prend un yaourt.",
+    "role": "child"
+  },
+  {
+    "id": "v-5593b0bddec870c528f3",
+    "text": "Lyon",
     "role": "child"
   },
   {
@@ -6124,8 +7289,18 @@
     "role": "adult"
   },
   {
+    "id": "v-55f70599988e6214e992",
+    "text": "La pluie",
+    "role": "child"
+  },
+  {
     "id": "v-55f70eee18a220c2254d",
     "text": "Quel mot rime le mieux avec « chien » ?",
+    "role": "child"
+  },
+  {
+    "id": "v-560f6dc264a6b3494311",
+    "text": "Graz",
     "role": "child"
   },
   {
@@ -6137,6 +7312,11 @@
   {
     "id": "v-5641c35929e61bc48f3b",
     "text": "Carte 0 face cachée",
+    "role": "child"
+  },
+  {
+    "id": "v-564c64d8888b4bd6d8cd",
+    "text": "Quel nombre vient après 15, 14, 13, 12 ?",
     "role": "child"
   },
   {
@@ -6152,6 +7332,16 @@
   {
     "id": "v-567a20dbabaa3329ec76",
     "text": "Détective : retrouve chaussure.",
+    "role": "child"
+  },
+  {
+    "id": "v-56bafed12b6d1ebee16f",
+    "text": "Pense à ce que tu as appris sur la Terre et le vivant.",
+    "role": "child"
+  },
+  {
+    "id": "v-56c6ddc38eeeaf55fe71",
+    "text": "Quel nombre vient après 96, 48, 24, 12 ?",
     "role": "child"
   },
   {
@@ -6211,6 +7401,16 @@
     "role": "child"
   },
   {
+    "id": "v-5767df77724b4d7d6f66",
+    "text": "l’hiver",
+    "role": "child"
+  },
+  {
+    "id": "v-5770f0640b6bd9211345",
+    "text": "mince",
+    "role": "child"
+  },
+  {
     "id": "v-5776702a964c5f6307c3",
     "text": "Écoute le mot « éléphant ». Touche les syllabes dans l’ordre pour écrire le mot.",
     "role": "child"
@@ -6243,6 +7443,11 @@
     "spokenText": "Pompon montre la syllabe [[ve]]."
   },
   {
+    "id": "v-58195370f5a2b14ec74d",
+    "text": "Suites et carrés",
+    "role": "child"
+  },
+  {
     "id": "v-582785deb0ce275b25c8",
     "text": "Le nombre 22",
     "role": "child"
@@ -6250,6 +7455,11 @@
   {
     "id": "v-582d2e89b2bd4f5c3850",
     "text": "carotte",
+    "role": "child"
+  },
+  {
+    "id": "v-583435df5c18da51ebfb",
+    "text": "52",
     "role": "child"
   },
   {
@@ -6276,6 +7486,11 @@
   {
     "id": "v-5894968ac0575de92c5b",
     "text": "Il pleut",
+    "role": "child"
+  },
+  {
+    "id": "v-58b3ab932281f64a7eea",
+    "text": "Pompon entoure la bonne saison.",
     "role": "child"
   },
   {
@@ -6319,6 +7534,11 @@
     "role": "child"
   },
   {
+    "id": "v-59400bb43cc0bce9c903",
+    "text": "Vienne",
+    "role": "child"
+  },
+  {
     "id": "v-59490a197c806f1cc506",
     "text": "Oui ! an-ni-ver-saire : 4 syllabes.",
     "role": "child"
@@ -6334,6 +7554,16 @@
     "role": "child"
   },
   {
+    "id": "v-595f8ffd53fbb3e57639",
+    "text": "Combien font 2 + 7 ?",
+    "role": "child"
+  },
+  {
+    "id": "v-5961936bf3b6842832ea",
+    "text": "Quel phénomène fait tourner l’eau entre la Terre et le ciel ?",
+    "role": "child"
+  },
+  {
     "id": "v-597080f72e7c9ac43e90",
     "text": "Frappe doucement dans tes mains en disant « téléphone ».",
     "role": "child"
@@ -6345,8 +7575,18 @@
     "spokenText": "Écoute : [[ma]]. Touche l’image dont le mot commence par [[ma]]."
   },
   {
+    "id": "v-597a76e05cf502b1eb63",
+    "text": "Quel nombre vient après 3, 6, 9, 12 ?",
+    "role": "child"
+  },
+  {
     "id": "v-597d0b0f8e8014f408ca",
     "text": "Écoute le début de « manteau ». Quel mot commence par le même son ?",
+    "role": "child"
+  },
+  {
+    "id": "v-59950a8a0d0098e4e5d8",
+    "text": "Pompon entoure l’intrus.",
     "role": "child"
   },
   {
@@ -6401,6 +7641,11 @@
     "role": "child"
   },
   {
+    "id": "v-5a58ad6d395de5e58400",
+    "text": "Quel fleuve traverse Paris ?",
+    "role": "child"
+  },
+  {
     "id": "v-5a5dd1793c372eaf2777",
     "text": "Quel mot commence comme « horloge » ?",
     "role": "child"
@@ -6413,6 +7658,11 @@
   {
     "id": "v-5a77b2599c0ef3535730",
     "text": "le fromage",
+    "role": "child"
+  },
+  {
+    "id": "v-5a7b60b269b24cf970f9",
+    "text": "Combien font 9 fois 10 ?",
     "role": "child"
   },
   {
@@ -6447,6 +7697,11 @@
     "role": "child"
   },
   {
+    "id": "v-5b1c695a3262f8dc4ae5",
+    "text": "Quelle est la capitale de la France ?",
+    "role": "child"
+  },
+  {
     "id": "v-5b2d5dd1107750afef5b",
     "text": "or",
     "role": "syllable",
@@ -6469,6 +7724,11 @@
     "spokenText": "[[va]]"
   },
   {
+    "id": "v-5bd6e02e16ae8949442b",
+    "text": "Mon parcours",
+    "role": "child"
+  },
+  {
     "id": "v-5c169c3d4e51cfb8b421",
     "text": "Écoute le début de « papillon ». Quel mot commence par le même son ?",
     "role": "child"
@@ -6478,6 +7738,11 @@
     "text": "Écoute : « té ». Trouve toutes les images dont le mot commence par « té ».",
     "role": "child",
     "spokenText": "Écoute : [[te]]. Trouve toutes les images dont le mot commence par [[te]]."
+  },
+  {
+    "id": "v-5c31ff6ac4870b778f90",
+    "text": "Quel nombre vient après 64, 56, 48, 40 ?",
+    "role": "child"
   },
   {
     "id": "v-5c35392beb2b2b38a955",
@@ -6503,6 +7768,11 @@
   {
     "id": "v-5c70f82ccce721bffd0f",
     "text": "Quel mot rime le mieux avec « marionnette » ?",
+    "role": "child"
+  },
+  {
+    "id": "v-5c78980d1c324fb02727",
+    "text": "pluie",
     "role": "child"
   },
   {
@@ -6533,9 +7803,19 @@
     "spokenText": "Oui. pomme. une syllabe."
   },
   {
+    "id": "v-5cbcfe93263383f39775",
+    "text": "90",
+    "role": "child"
+  },
+  {
     "id": "v-5cc0172ce9a8a1e6fa0b",
     "text": "abeille. Un insecte qui fabrique du miel. Si ce mot est nouveau pour toi, tu peux demander à un adulte de t’en parler.",
     "role": "adult"
+  },
+  {
+    "id": "v-5cc81a2d51a5863a3339",
+    "text": "La digestion",
+    "role": "child"
   },
   {
     "id": "v-5cde4ed84381dadfe955",
@@ -6546,6 +7826,11 @@
   {
     "id": "v-5cdff143b22bd71f6e7a",
     "text": "Écoute le début de « rivière ». Quel mot commence par le même son ?",
+    "role": "child"
+  },
+  {
+    "id": "v-5cf39ac385ff1c8d0fb8",
+    "text": "Le nombre 82",
     "role": "child"
   },
   {
@@ -6687,6 +7972,11 @@
     "role": "child"
   },
   {
+    "id": "v-5e5f0fa79b066582f10f",
+    "text": "Le nombre mystère",
+    "role": "child"
+  },
+  {
     "id": "v-5e684d4a8ae9d9d031e1",
     "text": "Écoute : « ci ». Touche l’image dont le mot commence par « ci ».",
     "role": "child",
@@ -6708,6 +7998,11 @@
     "role": "child"
   },
   {
+    "id": "v-5e961f1259c48583e318",
+    "text": "Je pense à un nombre. Je lui ajoute 5 et j’obtiens 12. Quel est ce nombre ?",
+    "role": "child"
+  },
+  {
     "id": "v-5eab23c339db53c15de2",
     "text": "Oui ! Pompon met son manteau car il fait froid.",
     "role": "child"
@@ -6718,8 +8013,18 @@
     "role": "child"
   },
   {
+    "id": "v-5ee0a2783c055e154c4a",
+    "text": "Oui, c’est la logique de la suite !",
+    "role": "child"
+  },
+  {
     "id": "v-5f03480bf8f11bc1c6fc",
     "text": "Quel mot commence comme « lion » ?",
+    "role": "child"
+  },
+  {
+    "id": "v-5f03e05b299fd3af8920",
+    "text": "Combien font 10 pour cent de 100 ?",
     "role": "child"
   },
   {
@@ -6779,6 +8084,11 @@
     "spokenText": "Écoute : [[ʁɔ]]. Touche l’image dont le mot commence par [[ʁɔ]]."
   },
   {
+    "id": "v-5fcb866fd47e22315120",
+    "text": "mercredi",
+    "role": "child"
+  },
+  {
     "id": "v-5fd9ead495147fd251f4",
     "text": "La Clairière",
     "role": "child"
@@ -6786,6 +8096,16 @@
   {
     "id": "v-5fe105f20d28a5e1c6e2",
     "text": "Le poisson nage dans l’eau.",
+    "role": "child"
+  },
+  {
+    "id": "v-5ff19718bfd335974786",
+    "text": "Le nombre 68",
+    "role": "child"
+  },
+  {
+    "id": "v-5ff309fd67db03f6ab4b",
+    "text": "Calculer les tables de 2, 3, 4 et 5.",
     "role": "child"
   },
   {
@@ -6900,6 +8220,16 @@
     "role": "child"
   },
   {
+    "id": "v-618b8ed2591c7b987174",
+    "text": "ses",
+    "role": "child"
+  },
+  {
+    "id": "v-618ebaf005c26805e574",
+    "text": "Le nombre 81",
+    "role": "child"
+  },
+  {
     "id": "v-6194663fa7fd4b494b61",
     "text": "Oui ! forêt est un élément de la nature.",
     "role": "child"
@@ -6936,6 +8266,16 @@
     "role": "child"
   },
   {
+    "id": "v-61e1392a4d6854a28f12",
+    "text": "Cherche comment la suite avance.",
+    "role": "child"
+  },
+  {
+    "id": "v-61ed52fde7d744852613",
+    "text": "Les jours de la semaine",
+    "role": "child"
+  },
+  {
     "id": "v-6207350e3a2eb55f1334",
     "text": "Oui. cho, co, lat. trois syllabes.",
     "role": "child",
@@ -6946,6 +8286,11 @@
     "text": "voi",
     "role": "syllable",
     "spokenText": "[[vwa]]"
+  },
+  {
+    "id": "v-621b172fd4dc0709cad5",
+    "text": "64",
+    "role": "child"
   },
   {
     "id": "v-621cee277ca686778527",
@@ -6983,8 +8328,18 @@
     "role": "adult"
   },
   {
+    "id": "v-628ee6a8712beba2e3a8",
+    "text": "Combien font 4 + 6 ?",
+    "role": "child"
+  },
+  {
     "id": "v-628ff95742cc9257be2a",
     "text": "Trouve les deux fleur.",
+    "role": "child"
+  },
+  {
+    "id": "v-62a1570c89a7ae70c2fe",
+    "text": "fermé",
     "role": "child"
   },
   {
@@ -7064,6 +8419,11 @@
     "role": "child"
   },
   {
+    "id": "v-63d83fe1b3a48d312014",
+    "text": "Papa",
+    "role": "child"
+  },
+  {
     "id": "v-63eb5677981d2e28e9e7",
     "text": "Oui, le cadeau a la forme d’un carré !",
     "role": "child"
@@ -7073,6 +8433,11 @@
     "text": "Écoute : « mé ». Touche l’image dont le mot commence par « mé ».",
     "role": "child",
     "spokenText": "Écoute : [[me]]. Touche l’image dont le mot commence par [[me]]."
+  },
+  {
+    "id": "v-63f185b87e5e74ffdabe",
+    "text": "Le nombre 72",
+    "role": "child"
   },
   {
     "id": "v-63f34c05f0db88e46df8",
@@ -7107,6 +8472,11 @@
   {
     "id": "v-642ba8d9630b64f94196",
     "text": "Carte 4 face cachée",
+    "role": "child"
+  },
+  {
+    "id": "v-64415617c8121755b330",
+    "text": "Relis la phrase entière pour choisir.",
     "role": "child"
   },
   {
@@ -7170,8 +8540,28 @@
     "role": "child"
   },
   {
+    "id": "v-64e8c5bff0c745eba746",
+    "text": "Quel sens utilise-t-on pour sentir une fleur ?",
+    "role": "child"
+  },
+  {
+    "id": "v-650d21d7360dbe50cf57",
+    "text": "Combien font 3 + 9 ?",
+    "role": "child"
+  },
+  {
     "id": "v-650df9ebf8ad22a4ee94",
     "text": "le biscuit",
+    "role": "child"
+  },
+  {
+    "id": "v-651cbd23cabd937e0b1c",
+    "text": "Le nombre 61",
+    "role": "child"
+  },
+  {
+    "id": "v-651d8496658d8bf609b5",
+    "text": "Quelle saison vient après l’été ?",
     "role": "child"
   },
   {
@@ -7192,6 +8582,16 @@
   {
     "id": "v-654348b0628fec5e259f",
     "text": "Les fleurs poussent",
+    "role": "child"
+  },
+  {
+    "id": "v-6552d8cca64c9da1dc86",
+    "text": "Mars",
+    "role": "child"
+  },
+  {
+    "id": "v-657b3426e5801f3166c7",
+    "text": "Ont",
     "role": "child"
   },
   {
@@ -7217,6 +8617,11 @@
   {
     "id": "v-65a3250361b252a316f4",
     "text": "Faire le cochon",
+    "role": "child"
+  },
+  {
+    "id": "v-65a5fbe4e5b1f64e5b3c",
+    "text": "Quel nombre vient après 25, 30, 35, 40 ?",
     "role": "child"
   },
   {
@@ -7248,6 +8653,11 @@
   {
     "id": "v-65e6063a300c33abb3a3",
     "text": "C",
+    "role": "child"
+  },
+  {
+    "id": "v-6623dba91853645995a9",
+    "text": "Pense à la ville où se trouve le gouvernement.",
     "role": "child"
   },
   {
@@ -7317,6 +8727,11 @@
     "role": "child"
   },
   {
+    "id": "v-6771334438fa223bea2f",
+    "text": "Comment appelle-t-on l’eau qui s’évapore et monte dans le ciel ?",
+    "role": "child"
+  },
+  {
     "id": "v-678bcfd918c71e0d827d",
     "text": "Pompon montre hérisson.",
     "role": "child"
@@ -7326,6 +8741,11 @@
     "text": "mou",
     "role": "syllable",
     "spokenText": "[[mu]]"
+  },
+  {
+    "id": "v-67a8a9b483514787b8b5",
+    "text": "derrière",
+    "role": "child"
   },
   {
     "id": "v-67c4385be68ef6967736",
@@ -7374,6 +8794,11 @@
     "role": "child"
   },
   {
+    "id": "v-683600006067cab5815d",
+    "text": "81",
+    "role": "child"
+  },
+  {
     "id": "v-684d5e105001b38381f6",
     "text": "Oui ! abeille est un animal.",
     "role": "child"
@@ -7389,8 +8814,18 @@
     "role": "child"
   },
   {
+    "id": "v-6871280b9eba673cb6e2",
+    "text": "chanson",
+    "role": "child"
+  },
+  {
     "id": "v-687a5f12cbbc15164d18",
     "text": "Écoute bien : « métro ». Touche l’image de métro.",
+    "role": "child"
+  },
+  {
+    "id": "v-687c4c6974b48269ea60",
+    "text": "Pense à ce que tu as observé dans la nature.",
     "role": "child"
   },
   {
@@ -7401,6 +8836,11 @@
   {
     "id": "v-68c2568f3b2c48666594",
     "text": "Écoute le début de « chaussure ». Quel mot commence par le même son ?",
+    "role": "child"
+  },
+  {
+    "id": "v-68ce91fa717ac974833e",
+    "text": "Quel nombre vient après 4, 9, 16, 25 ?",
     "role": "child"
   },
   {
@@ -7442,6 +8882,11 @@
   {
     "id": "v-691967c80b3e636cf6e6",
     "text": "Écoute bien : « nuage ». Touche l’image de nuage.",
+    "role": "child"
+  },
+  {
+    "id": "v-692a8df47014a1acb386",
+    "text": "Combien font 7 fois 5 ?",
     "role": "child"
   },
   {
@@ -7540,6 +8985,16 @@
     "spokenText": "Pompon montre la syllabe [[ʃa]]."
   },
   {
+    "id": "v-6a5329fca6a655b76be2",
+    "text": "Combien font 3 fois 5 ?",
+    "role": "child"
+  },
+  {
+    "id": "v-6a57bdc5aadd794dbfff",
+    "text": "57",
+    "role": "child"
+  },
+  {
     "id": "v-6a5c600904eb5a2f3e04",
     "text": "Écoute : « é ». Trouve toutes les images dont le mot commence par « é ».",
     "role": "child",
@@ -7551,8 +9006,18 @@
     "role": "child"
   },
   {
+    "id": "v-6aba2eee78375e04e818",
+    "text": "Papa prépare une bonne soupe.",
+    "role": "child"
+  },
+  {
     "id": "v-6ae5a285491d41ab15c8",
     "text": "parce qu’il a joué au ballon",
+    "role": "child"
+  },
+  {
+    "id": "v-6b0da83fdd40f306888e",
+    "text": "Calcul jusqu’à 20",
     "role": "child"
   },
   {
@@ -7583,6 +9048,11 @@
   {
     "id": "v-6bd2ec5c458827bce5cb",
     "text": "O",
+    "role": "child"
+  },
+  {
+    "id": "v-6bd3eabdea8fd09b9fa6",
+    "text": "Cherche le mot qui veut dire le contraire.",
     "role": "child"
   },
   {
@@ -7694,6 +9164,16 @@
     "role": "child"
   },
   {
+    "id": "v-6d742abe8c121636fad8",
+    "text": "Le nombre 67",
+    "role": "child"
+  },
+  {
+    "id": "v-6d8ff40db6ce61f30483",
+    "text": "Combien font 50 pour cent de 80 ?",
+    "role": "child"
+  },
+  {
     "id": "v-6d9404117caf6853e6f7",
     "text": "Quel mot commence comme « pantalon » ?",
     "role": "child"
@@ -7785,6 +9265,26 @@
     "role": "child"
   },
   {
+    "id": "v-6ec9140eeb68337ffd30",
+    "text": "Le nombre 52",
+    "role": "child"
+  },
+  {
+    "id": "v-6ed1f20505637dd3cf6e",
+    "text": "Oui, c’est le bon mot !",
+    "role": "child"
+  },
+  {
+    "id": "v-6edc8abc994ad33a616f",
+    "text": "CE2 8–9 ans",
+    "role": "child"
+  },
+  {
+    "id": "v-6ee639c4bf7823f4bb46",
+    "text": "Combien font 9 fois 6 ?",
+    "role": "child"
+  },
+  {
     "id": "v-6f0bb90a3b04b9eb9be6",
     "text": "Pompon a 1 bonbon. Combien en manque-t-il pour en avoir 5 ?",
     "role": "child"
@@ -7827,6 +9327,11 @@
     "role": "child"
   },
   {
+    "id": "v-6f66424e4def56c9a352",
+    "text": "Berne",
+    "role": "child"
+  },
+  {
     "id": "v-6f94bded009bb1d2f3cc",
     "text": "Trouve arbre.",
     "role": "child"
@@ -7844,6 +9349,11 @@
   {
     "id": "v-6fb51df2436cb02c3a95",
     "text": "Détective : retrouve lune.",
+    "role": "child"
+  },
+  {
+    "id": "v-6fbdffcadb41bfbe240c",
+    "text": "Combien font 7 + 8 ?",
     "role": "child"
   },
   {
@@ -7875,6 +9385,16 @@
   {
     "id": "v-701ef5be5372504941ab",
     "text": "Quel mot commence comme « fraise » ?",
+    "role": "child"
+  },
+  {
+    "id": "v-70252ec90d38e91ce1ad",
+    "text": "La Voie lactée",
+    "role": "child"
+  },
+  {
+    "id": "v-7052cff2778868d2a037",
+    "text": "Rome",
     "role": "child"
   },
   {
@@ -8098,6 +9618,11 @@
     "role": "child"
   },
   {
+    "id": "v-72fdb55eef1120a19880",
+    "text": "Quel nombre vient après 1, 8, 27 ?",
+    "role": "child"
+  },
+  {
     "id": "v-72fe27505abae5cd6a91",
     "text": "11",
     "role": "child"
@@ -8110,6 +9635,11 @@
   {
     "id": "v-7318772efa80ff847f66",
     "text": "Détective : retrouve arbre.",
+    "role": "child"
+  },
+  {
+    "id": "v-7354f9d5f69f1a213324",
+    "text": "Récite les jours de la semaine dans l’ordre.",
     "role": "child"
   },
   {
@@ -8166,6 +9696,11 @@
   {
     "id": "v-742d67e4474c5a6626f8",
     "text": "Quel groupe a le plus de fleurs ?",
+    "role": "child"
+  },
+  {
+    "id": "v-744a2f62467af5c1920d",
+    "text": "où",
     "role": "child"
   },
   {
@@ -8236,6 +9771,11 @@
     "role": "child"
   },
   {
+    "id": "v-7580facc25148b14e44b",
+    "text": "élèves",
+    "role": "child"
+  },
+  {
     "id": "v-75904796fe86aa21cc9e",
     "text": "Oui ! Il y a 1 fraises.",
     "role": "child"
@@ -8251,8 +9791,28 @@
     "role": "child"
   },
   {
+    "id": "v-75f9084ccd69ebf813d6",
+    "text": "maîtresse",
+    "role": "child"
+  },
+  {
     "id": "v-75fb56f801ec4a621ada",
     "text": "Quel mot commence comme « bateau » ?",
+    "role": "child"
+  },
+  {
+    "id": "v-76102be5385d8a1ab1e9",
+    "text": "Marseille",
+    "role": "child"
+  },
+  {
+    "id": "v-761381d6c9f02e0783af",
+    "text": "Combien font 3 + 8 ?",
+    "role": "child"
+  },
+  {
+    "id": "v-7616b9f65e3b8666dbee",
+    "text": "haut",
     "role": "child"
   },
   {
@@ -8260,6 +9820,11 @@
     "text": "cra",
     "role": "syllable",
     "spokenText": "[[kʁɛ]]"
+  },
+  {
+    "id": "v-7621ed6ea8fb01184fb9",
+    "text": "Combien font 5 + 7 ?",
+    "role": "child"
   },
   {
     "id": "v-76256cdee289d14bfcd0",
@@ -8280,6 +9845,11 @@
   {
     "id": "v-76373ccdd263c433ceee",
     "text": "Oui ! poussin est un animal.",
+    "role": "child"
+  },
+  {
+    "id": "v-7658e144d258d751a576",
+    "text": "Les feuilles tombent des arbres. Quelle saison est-ce ?",
     "role": "child"
   },
   {
@@ -8320,6 +9890,11 @@
     "role": "child"
   },
   {
+    "id": "v-76d325202d1f5c392811",
+    "text": "ciel",
+    "role": "child"
+  },
+  {
     "id": "v-76d46a0b1b026620ccfd",
     "text": "Écoute le mot « règle ». Quel groupe de lettres manque dans ce mot ?",
     "role": "child"
@@ -8356,8 +9931,23 @@
     "spokenText": "Oui. [[te]]. [[le]]. [[fɔn]]. trois syllabes."
   },
   {
+    "id": "v-77419583843ecf775a8c",
+    "text": "Genève",
+    "role": "child"
+  },
+  {
     "id": "v-774ec65febfb291fbc07",
     "text": "Prendre ses jambes à son cou",
+    "role": "child"
+  },
+  {
+    "id": "v-77568a8f1872fe8f6b44",
+    "text": "Il fait très chaud et on va à la plage. Quelle saison est-ce ?",
+    "role": "child"
+  },
+  {
+    "id": "v-77896e13178204fad037",
+    "text": "Repérer le nombre qui ne suit pas la même règle.",
     "role": "child"
   },
   {
@@ -8391,6 +9981,11 @@
     "role": "child"
   },
   {
+    "id": "v-77cdac4f779c8f54b48f",
+    "text": "Quel animal est un mammifère ?",
+    "role": "child"
+  },
+  {
     "id": "v-77d36a06774ed3c70950",
     "text": "8 voitures",
     "role": "child"
@@ -8403,6 +9998,11 @@
   {
     "id": "v-77ee866fa519450317f1",
     "text": "Ré",
+    "role": "child"
+  },
+  {
+    "id": "v-78004b42b1d888425bed",
+    "text": "doucement",
     "role": "child"
   },
   {
@@ -8451,6 +10051,11 @@
     "role": "child"
   },
   {
+    "id": "v-784b165efead47eb9677",
+    "text": "Combien font 54 plus 38 ?",
+    "role": "child"
+  },
+  {
     "id": "v-78520b5b38a29d1a08ba",
     "text": "Quel groupe a le moins de fraises ?",
     "role": "child"
@@ -8468,6 +10073,11 @@
   {
     "id": "v-7866554907830402e000",
     "text": "M",
+    "role": "child"
+  },
+  {
+    "id": "v-7878e9d9bd3b6bfa724f",
+    "text": "Combien font 9 fois 1 ?",
     "role": "child"
   },
   {
@@ -8501,6 +10111,11 @@
     "role": "child"
   },
   {
+    "id": "v-78f498cdf8e20db93fb6",
+    "text": "Madère",
+    "role": "child"
+  },
+  {
     "id": "v-78ff492826db94f75082",
     "text": "cartable",
     "role": "child"
@@ -8521,6 +10136,11 @@
     "role": "child"
   },
   {
+    "id": "v-792438dc50b9329f5719",
+    "text": "Combien font 3 fois 2 ?",
+    "role": "child"
+  },
+  {
     "id": "v-792c4d3fcaacb36f6df6",
     "text": "Écoute bien : « lune ». Touche l’image de lune.",
     "role": "child"
@@ -8530,6 +10150,16 @@
     "text": "po",
     "role": "syllable",
     "spokenText": "[[pɔ]]"
+  },
+  {
+    "id": "v-7965bbf7ef431086dd58",
+    "text": "Pompon entoure le bon nombre.",
+    "role": "child"
+  },
+  {
+    "id": "v-796a00d34c8cffb32a75",
+    "text": "Quel jour vient après dimanche ?",
+    "role": "child"
   },
   {
     "id": "v-798015a6e88bd4b97f69",
@@ -8624,6 +10254,11 @@
     "role": "child"
   },
   {
+    "id": "v-7a9ed5f99af61a4f1db4",
+    "text": "Le nombre 84",
+    "role": "child"
+  },
+  {
     "id": "v-7ab63e7edeb287c59635",
     "text": "gâ",
     "role": "syllable",
@@ -8696,8 +10331,18 @@
     "role": "child"
   },
   {
+    "id": "v-7b716929eb1abe9f5df2",
+    "text": "Le nombre 83",
+    "role": "child"
+  },
+  {
     "id": "v-7b7d502db81b05b38ca3",
     "text": "Do",
+    "role": "child"
+  },
+  {
+    "id": "v-7b7d9755d6df81ccff03",
+    "text": "jouent",
     "role": "child"
   },
   {
@@ -8726,16 +10371,31 @@
     "role": "child"
   },
   {
+    "id": "v-7bb93f13001afa534aeb",
+    "text": "Oui, c’est la bonne capitale !",
+    "role": "child"
+  },
+  {
     "id": "v-7bd5177f9cc66cd66171",
     "text": "Pompon entoure la réponse : 4 + 1 = 5.",
     "role": "child",
     "spokenText": "Pompon entoure la réponse : 4 plus 1 égale 5."
   },
   {
+    "id": "v-7bd6fba930e8fdce8094",
+    "text": "Petit ou grand ?",
+    "role": "child"
+  },
+  {
     "id": "v-7bdc8211c6d0ddca5777",
     "text": "Pas cette syllabe. Écoute le début : « mai ».",
     "role": "child",
     "spokenText": "Pas cette syllabe. Écoute le début : [[mɛ]]."
+  },
+  {
+    "id": "v-7bfece6cc80d71e6c80b",
+    "text": "Quelle planète est la plus éloignée du Soleil ?",
+    "role": "child"
   },
   {
     "id": "v-7c0f21c5b6a5644b84a6",
@@ -8753,10 +10413,20 @@
     "role": "child"
   },
   {
+    "id": "v-7c18c0da42117e85739c",
+    "text": "Le nombre 76",
+    "role": "child"
+  },
+  {
     "id": "v-7c2d76ba77c99d1e23e9",
     "text": "ri",
     "role": "syllable",
     "spokenText": "[[ʁi]]"
+  },
+  {
+    "id": "v-7c33700322c63e51ff82",
+    "text": "Combien font 24 plus 35 ?",
+    "role": "child"
   },
   {
     "id": "v-7c35e49fd8be99ab8ebf",
@@ -8809,8 +10479,18 @@
     "role": "child"
   },
   {
+    "id": "v-7cbbb2818fe62b4dd0a0",
+    "text": "Combien de planètes principales tournent autour du Soleil ?",
+    "role": "child"
+  },
+  {
     "id": "v-7cc85240e42e72ad1db8",
     "text": "Mes défis de classe",
+    "role": "child"
+  },
+  {
+    "id": "v-7cd6a8a2ba18be6799ac",
+    "text": "92",
     "role": "child"
   },
   {
@@ -8818,6 +10498,16 @@
     "text": "Pas cette syllabe. Écoute le début : « lé ».",
     "role": "child",
     "spokenText": "Pas cette syllabe. Écoute le début : [[le]]."
+  },
+  {
+    "id": "v-7ce506c0464ed0bc6162",
+    "text": "Combien font 3 fois 7 ?",
+    "role": "child"
+  },
+  {
+    "id": "v-7cf11205583b09f02c50",
+    "text": "Paris",
+    "role": "child"
   },
   {
     "id": "v-7d36f77e13b87a0d3865",
@@ -8842,6 +10532,11 @@
   {
     "id": "v-7da5fb6221fa5fcb615d",
     "text": "ballon de fête",
+    "role": "child"
+  },
+  {
+    "id": "v-7da8c9669cafb1169835",
+    "text": "Quel matériau est attiré par un aimant ?",
     "role": "child"
   },
   {
@@ -8887,6 +10582,11 @@
     "spokenText": "Pas cette syllabe. Écoute le début : [[la]]."
   },
   {
+    "id": "v-7e0b44080b18feba1ff6",
+    "text": "Quel jour vient après lundi ?",
+    "role": "child"
+  },
+  {
     "id": "v-7e251e74ced90e984f27",
     "text": "le ballon",
     "role": "child"
@@ -8898,6 +10598,11 @@
     "spokenText": "Pas cette syllabe. Écoute le début : [[fɔn]]."
   },
   {
+    "id": "v-7e4d4f94b9ff419958b5",
+    "text": "77",
+    "role": "child"
+  },
+  {
     "id": "v-7e63e78c42f056990c5e",
     "text": "Trouve voiture.",
     "role": "child"
@@ -8905,6 +10610,11 @@
   {
     "id": "v-7e730135f252bae80c38",
     "text": "Chuchoter tout doucement",
+    "role": "child"
+  },
+  {
+    "id": "v-7e741f24b87405ed701d",
+    "text": "De l’eau",
     "role": "child"
   },
   {
@@ -8925,6 +10635,16 @@
   {
     "id": "v-7ea8d0a9855d239ab08c",
     "text": "Frappe doucement dans tes mains en disant « anniversaire ».",
+    "role": "child"
+  },
+  {
+    "id": "v-7ec0f7464f4b0e8f3822",
+    "text": "Combien font 2 fois 9 ?",
+    "role": "child"
+  },
+  {
+    "id": "v-7ec1362ab0970b68cab7",
+    "text": "Combien font 6 fois 8 ?",
     "role": "child"
   },
   {
@@ -9035,6 +10755,11 @@
     "role": "child"
   },
   {
+    "id": "v-7fef8044bc34e3579106",
+    "text": "70",
+    "role": "child"
+  },
+  {
     "id": "v-7ffa9c1b1728a0233e11",
     "text": "Quel mot rime le mieux avec « rocher » ?",
     "role": "child"
@@ -9097,6 +10822,11 @@
   {
     "id": "v-80b18aa6cf57b7aa5098",
     "text": "Quel mot rime le mieux avec « poussin » ?",
+    "role": "child"
+  },
+  {
+    "id": "v-80be6c3a9dc2ea097672",
+    "text": "Combien font 6 + 7 ?",
     "role": "child"
   },
   {
@@ -9172,6 +10902,11 @@
     "role": "child"
   },
   {
+    "id": "v-81951532f83501f14161",
+    "text": "volent",
+    "role": "child"
+  },
+  {
     "id": "v-81aa1d0db2f60edd0e7f",
     "text": "Quel groupe a le plus de poussins ?",
     "role": "child"
@@ -9187,6 +10922,11 @@
     "role": "child"
   },
   {
+    "id": "v-8232b3e4ceaea1e57211",
+    "text": "doux",
+    "role": "child"
+  },
+  {
     "id": "v-827487fe4820aaf1e3a7",
     "text": "2 h",
     "role": "child"
@@ -9194,6 +10934,16 @@
   {
     "id": "v-827f8148c1fbd28fe6ec",
     "text": "Oui ! Il y a 8 poussins.",
+    "role": "child"
+  },
+  {
+    "id": "v-82835d9b2351cc286366",
+    "text": "Venise",
+    "role": "child"
+  },
+  {
+    "id": "v-828631500b1f9278ce27",
+    "text": "Zurich",
     "role": "child"
   },
   {
@@ -9239,6 +10989,11 @@
   {
     "id": "v-82cf210b21a9c29530df",
     "text": "Quel mot rime le mieux avec « boussole » ?",
+    "role": "child"
+  },
+  {
+    "id": "v-830c9eda3927723bb292",
+    "text": "Le nombre 87",
     "role": "child"
   },
   {
@@ -9288,6 +11043,11 @@
     "role": "child"
   },
   {
+    "id": "v-8369b2cf0e76608ee6ae",
+    "text": "Le nombre 86",
+    "role": "child"
+  },
+  {
     "id": "v-838b543495a0dff3aee9",
     "text": "la nuit",
     "role": "child"
@@ -9295,6 +11055,21 @@
   {
     "id": "v-83af45bce468b8dad807",
     "text": "bol",
+    "role": "child"
+  },
+  {
+    "id": "v-83b188398f823d34b45e",
+    "text": "91",
+    "role": "child"
+  },
+  {
+    "id": "v-83b57b198add02818c3c",
+    "text": "Quel nombre vient après 50, 45, 40, 35 ?",
+    "role": "child"
+  },
+  {
+    "id": "v-83c0ec07a35344782d08",
+    "text": "La truite",
     "role": "child"
   },
   {
@@ -9333,6 +11108,11 @@
     "role": "adult"
   },
   {
+    "id": "v-841dc365e400f0f40f45",
+    "text": "Quel nombre vient après 1, 3, 5, 7 ?",
+    "role": "child"
+  },
+  {
     "id": "v-84268f51125f23ad915f",
     "text": "Oui, c’est bien la couleur bleu !",
     "role": "child"
@@ -9357,6 +11137,11 @@
   {
     "id": "v-847a24ce6ef2fa29a7b4",
     "text": "Le Cahier magnifique",
+    "role": "child"
+  },
+  {
+    "id": "v-848a872485a1f3b3e474",
+    "text": "Le nombre 58",
     "role": "child"
   },
   {
@@ -9421,6 +11206,11 @@
     "spokenText": "[[tɑ̃]]"
   },
   {
+    "id": "v-85713614f36a4ad01bd0",
+    "text": "89",
+    "role": "child"
+  },
+  {
     "id": "v-8595141e83eafa06ffb4",
     "text": "12 h",
     "role": "child"
@@ -9441,6 +11231,11 @@
     "text": "four",
     "role": "syllable",
     "spokenText": "[[fuʁ]]"
+  },
+  {
+    "id": "v-85dfc6f590233127023d",
+    "text": "Je marche jusqu’à l’école.",
+    "role": "child"
   },
   {
     "id": "v-85dfde9845c344d96de8",
@@ -9553,6 +11348,11 @@
     "spokenText": "Pas cette syllabe. Écoute le début : [[ʁaf]]."
   },
   {
+    "id": "v-8736f6d80b2f55918aca",
+    "text": "La nuit tombe sur la forêt.",
+    "role": "child"
+  },
+  {
     "id": "v-875890059c8e1d4b837e",
     "text": "Pompon montre « trois ».",
     "role": "child"
@@ -9572,6 +11372,11 @@
     "text": "mar",
     "role": "syllable",
     "spokenText": "[[maʁ]]"
+  },
+  {
+    "id": "v-8772fcd094d2d82ed6ad",
+    "text": "Pompon entoure la bonne réponse.",
+    "role": "child"
   },
   {
     "id": "v-877951344aed92ae4c65",
@@ -9610,6 +11415,11 @@
     "role": "child"
   },
   {
+    "id": "v-87c44377e72f6717650f",
+    "text": "descendre",
+    "role": "child"
+  },
+  {
     "id": "v-87c465cf444413b3bc15",
     "text": "Détective : retrouve bateau.",
     "role": "child"
@@ -9617,6 +11427,11 @@
   {
     "id": "v-87c55c3825e9e7758c80",
     "text": "Oui ! ca - rotte : carotte.",
+    "role": "child"
+  },
+  {
+    "id": "v-87cf856517b063b5e469",
+    "text": "Combien font 7 fois 8 ?",
     "role": "child"
   },
   {
@@ -9641,8 +11456,18 @@
     "spokenText": "Pas cette syllabe. Écoute le début : [[fɑ̃]]."
   },
   {
+    "id": "v-882547c3f09680c2c7b5",
+    "text": "Combien font 4 fois 3 ?",
+    "role": "child"
+  },
+  {
     "id": "v-88329f513cef1b92aae2",
     "text": "Écoute le son « i » comme dans « lit ». Quel mot contient aussi ce son ?",
+    "role": "child"
+  },
+  {
+    "id": "v-887337549bd00d929aaf",
+    "text": "Combien font 6 + 6 ?",
     "role": "child"
   },
   {
@@ -9675,6 +11500,11 @@
     "text": "ca… ca.",
     "role": "child",
     "spokenText": "[[ka]]. [[ka]]."
+  },
+  {
+    "id": "v-88c6169dcfec2733e93e",
+    "text": "Je compte jusqu’à 3",
+    "role": "child"
   },
   {
     "id": "v-88d488060eef519c29dd",
@@ -9756,6 +11586,11 @@
     "role": "child"
   },
   {
+    "id": "v-89d4a86d34077e564c43",
+    "text": "Oui, c’est le bon jour !",
+    "role": "child"
+  },
+  {
     "id": "v-89dc1a4db2909813a852",
     "text": "croissant",
     "role": "child"
@@ -9791,6 +11626,11 @@
     "role": "child"
   },
   {
+    "id": "v-8a16d9fb3bd3ca0400da",
+    "text": "oiseaux",
+    "role": "child"
+  },
+  {
     "id": "v-8a1d7cd254bb56176328",
     "text": "La lettre c",
     "role": "child"
@@ -9798,6 +11638,11 @@
   {
     "id": "v-8a21f35001be783ba05a",
     "text": "7",
+    "role": "child"
+  },
+  {
+    "id": "v-8a2da5f16dba14d49c5e",
+    "text": "long",
     "role": "child"
   },
   {
@@ -9817,6 +11662,11 @@
     "role": "child"
   },
   {
+    "id": "v-8a43f992447adbadd81d",
+    "text": "Oui, c’est le bon nombre !",
+    "role": "child"
+  },
+  {
     "id": "v-8a48cb916abc99d787b8",
     "text": "Oui. or, di, na, teur. quatre syllabes.",
     "role": "child",
@@ -9830,6 +11680,11 @@
   {
     "id": "v-8a6c705e7b7bebfbfbe5",
     "text": "Quel mot rime le mieux avec « vache » ?",
+    "role": "child"
+  },
+  {
+    "id": "v-8a7fa9b3bddeb3432234",
+    "text": "Quel jour vient après samedi ?",
     "role": "child"
   },
   {
@@ -9850,6 +11705,11 @@
     "spokenText": "Écoute : [[bɔ̃]]. Trouve toutes les images dont le mot commence par [[bɔ̃]]."
   },
   {
+    "id": "v-8ab2fb084340296f6f98",
+    "text": "80",
+    "role": "child"
+  },
+  {
     "id": "v-8aba89cdb77d9a01be3b",
     "text": "Écoute bien : « zèbre ». Touche l’image de zèbre.",
     "role": "child"
@@ -9865,14 +11725,39 @@
     "role": "child"
   },
   {
+    "id": "v-8b2303344cbcb666428b",
+    "text": "Quel est le contraire de « léger » ?",
+    "role": "child"
+  },
+  {
     "id": "v-8b2734caa27d38dfa42d",
     "text": "hé… hé.",
     "role": "child",
     "spokenText": "[[e]]. [[e]]."
   },
   {
+    "id": "v-8b4c58a14f31a7d00cd2",
+    "text": "Combien font 2 fois 3 ?",
+    "role": "child"
+  },
+  {
+    "id": "v-8b61654481e6491ac97a",
+    "text": "Le nombre 69",
+    "role": "child"
+  },
+  {
+    "id": "v-8b620b0dd98a6d27e2bc",
+    "text": "Le nombre 60",
+    "role": "child"
+  },
+  {
     "id": "v-8b6b7d33c5d385bce205",
     "text": "Avoir le cœur sur la main",
+    "role": "child"
+  },
+  {
+    "id": "v-8b7753349692e3591682",
+    "text": "Combien font 80 moins 44 ?",
     "role": "child"
   },
   {
@@ -9969,6 +11854,11 @@
     "role": "child"
   },
   {
+    "id": "v-8caf6e8166d16290d3ee",
+    "text": "Ses",
+    "role": "child"
+  },
+  {
     "id": "v-8cbe4118ad364e793b1b",
     "text": "Oui. ba, nane. deux syllabes.",
     "role": "child",
@@ -10027,6 +11917,11 @@
     "role": "child"
   },
   {
+    "id": "v-8d4c6b27dab5c56fea8e",
+    "text": "Quelle est la capitale de l’Allemagne ?",
+    "role": "child"
+  },
+  {
     "id": "v-8d6aacc6cd2ae191f2cc",
     "text": "On découpe le mot : coc, ci, nelle.",
     "role": "child",
@@ -10081,6 +11976,11 @@
     "role": "child"
   },
   {
+    "id": "v-8dd44dcf7da728fdca40",
+    "text": "Barcelone",
+    "role": "child"
+  },
+  {
     "id": "v-8ddec396ab6d1254ad9a",
     "text": "Oui, c’est bien la couleur violet !",
     "role": "child"
@@ -10113,6 +12013,16 @@
     "spokenText": "Écoute : [[kɔk]]. Trouve toutes les images dont le mot commence par [[kɔk]]."
   },
   {
+    "id": "v-8e5b5e759f08df083fbd",
+    "text": "Combien font 50 pour cent de 100 ?",
+    "role": "child"
+  },
+  {
+    "id": "v-8e612df477f19c9a5087",
+    "text": "Quelle est la capitale de l’Italie ?",
+    "role": "child"
+  },
+  {
     "id": "v-8e633b000f8b6bde1399",
     "text": "Carte 38 face cachée",
     "role": "child"
@@ -10129,6 +12039,11 @@
     "spokenText": "Écoute : [[ka]]. Trouve toutes les images dont le mot commence par [[ka]]."
   },
   {
+    "id": "v-8e6e969d3911db73e309",
+    "text": "79",
+    "role": "child"
+  },
+  {
     "id": "v-8e84d9986c8be47d59be",
     "text": "Écoute bien : « chaussure ». Touche l’image de chaussure.",
     "role": "child"
@@ -10141,6 +12056,16 @@
   {
     "id": "v-8e9b4784042c35884498",
     "text": "Réécouter « ju »",
+    "role": "child"
+  },
+  {
+    "id": "v-8ea7ad6e765760b46244",
+    "text": "Galway",
+    "role": "child"
+  },
+  {
+    "id": "v-8eb16a0a1e4b00611d61",
+    "text": "Quel est le contraire de « monter » ?",
     "role": "child"
   },
   {
@@ -10231,6 +12156,11 @@
     "role": "child"
   },
   {
+    "id": "v-8fad9d5a120ad6fdd58a",
+    "text": "Les fleurs poussent et les oiseaux chantent. Quelle saison est-ce ?",
+    "role": "child"
+  },
+  {
     "id": "v-8fced74494043267d350",
     "text": "Trouve note de musique.",
     "role": "child"
@@ -10274,6 +12204,11 @@
     "spokenText": "[[fy]]. [[fy]]."
   },
   {
+    "id": "v-90457ce51e64b1f6550c",
+    "text": "Le dioxyde de carbone",
+    "role": "child"
+  },
+  {
     "id": "v-904e6d15cacd47876cca",
     "text": "tomate",
     "role": "child"
@@ -10281,6 +12216,11 @@
   {
     "id": "v-9054a3cdf2de9fa5c082",
     "text": "Pompon montre le bon groupe de lettres.",
+    "role": "child"
+  },
+  {
+    "id": "v-909e355a85835a520f07",
+    "text": "Quel est le contraire de « jour » ?",
     "role": "child"
   },
   {
@@ -10335,6 +12275,11 @@
     "role": "child"
   },
   {
+    "id": "v-91705a7343d1f2e4ba24",
+    "text": "Combien font 50 pour cent de 60 ?",
+    "role": "child"
+  },
+  {
     "id": "v-91719bc204ec69c88e9a",
     "text": "Pompon montre la syllabe « bon ».",
     "role": "child",
@@ -10369,6 +12314,16 @@
   {
     "id": "v-91e6144dab704c0218f8",
     "text": "le sapin",
+    "role": "child"
+  },
+  {
+    "id": "v-91f27e49249e91fb9844",
+    "text": "Quel nombre vient après 2, 5, 8, 11 ?",
+    "role": "child"
+  },
+  {
+    "id": "v-91f65d96d43403c80da0",
+    "text": "Le nombre 100",
     "role": "child"
   },
   {
@@ -10438,8 +12393,18 @@
     "role": "child"
   },
   {
+    "id": "v-92d6fe355e0f396e4dbe",
+    "text": "dessus",
+    "role": "child"
+  },
+  {
     "id": "v-92fb421cfe9c934b2801",
     "text": "On découpe le mot : té-lé-phone.",
+    "role": "child"
+  },
+  {
+    "id": "v-930cf4deb2e2c5ffea57",
+    "text": "Quel nombre vient après 1, 4, 9, 16, 25 ?",
     "role": "child"
   },
   {
@@ -10463,6 +12428,16 @@
     "role": "child"
   },
   {
+    "id": "v-9344714863a799dfd05d",
+    "text": "Quel est le contraire de « jeune » ?",
+    "role": "child"
+  },
+  {
+    "id": "v-9351cb0967af8d90f4b4",
+    "text": "Quel nombre vient après 20, 18, 16, 14 ?",
+    "role": "child"
+  },
+  {
     "id": "v-93601a822f8b70533179",
     "text": "mé… mé.",
     "role": "child",
@@ -10471,6 +12446,16 @@
   {
     "id": "v-93634e07ccda3bfe4184",
     "text": "Pompon montre écharpe.",
+    "role": "child"
+  },
+  {
+    "id": "v-9369154775601e0f2d88",
+    "text": "65",
+    "role": "child"
+  },
+  {
+    "id": "v-936e684857f0b4ec7946",
+    "text": "Les élèves écoutent la maîtresse.",
     "role": "child"
   },
   {
@@ -10494,8 +12479,23 @@
     "role": "child"
   },
   {
+    "id": "v-93a962c3bd09251a1e70",
+    "text": "45",
+    "role": "child"
+  },
+  {
+    "id": "v-93b09b46709a8528c123",
+    "text": "Le nombre 62",
+    "role": "child"
+  },
+  {
     "id": "v-93b58e2fbee2e6814176",
     "text": "Remets l’histoire dans l’ordre",
+    "role": "child"
+  },
+  {
+    "id": "v-93b7a26dfcaab3e1484b",
+    "text": "boulanger",
     "role": "child"
   },
   {
@@ -10619,6 +12619,11 @@
     "role": "child"
   },
   {
+    "id": "v-953774cebc9c7ccd5363",
+    "text": "Quelle est la capitale de l’Irlande ?",
+    "role": "child"
+  },
+  {
     "id": "v-95599cb47d9e778fde08",
     "text": "Oui ! mai - son : maison.",
     "role": "child"
@@ -10633,6 +12638,11 @@
     "text": "Écoute : « fu ». Trouve toutes les images dont le mot commence par « fu ».",
     "role": "child",
     "spokenText": "Écoute : [[fy]]. Trouve toutes les images dont le mot commence par [[fy]]."
+  },
+  {
+    "id": "v-95638c8e33e040243e44",
+    "text": "L’énergie hydraulique",
+    "role": "child"
   },
   {
     "id": "v-956b443ef0a1dd21e010",
@@ -10692,6 +12702,11 @@
     "spokenText": "[[vi]]"
   },
   {
+    "id": "v-95dc9e172e2b18e19dca",
+    "text": "74",
+    "role": "child"
+  },
+  {
     "id": "v-95e101601e5f7751834f",
     "text": "Trace la lettre M avec ton doigt.",
     "role": "child"
@@ -10728,6 +12743,11 @@
     "role": "child"
   },
   {
+    "id": "v-961d73ebd014dab337df",
+    "text": "Combien font 6 fois 10 ?",
+    "role": "child"
+  },
+  {
     "id": "v-961fad5a6a094faa8f10",
     "text": "On entend le son « an » à la fin de « éléphant ».",
     "role": "child"
@@ -10735,6 +12755,11 @@
   {
     "id": "v-962fac68e08a01731d5e",
     "text": "maison",
+    "role": "child"
+  },
+  {
+    "id": "v-963b63b21de8cb8b20df",
+    "text": "61",
     "role": "child"
   },
   {
@@ -10769,6 +12794,11 @@
     "spokenText": "Écoute : [[su]]. Touche l’image dont le mot commence par [[su]]."
   },
   {
+    "id": "v-96c50f4558c073faa08a",
+    "text": "est",
+    "role": "child"
+  },
+  {
     "id": "v-96c9b4660a938fb61727",
     "text": "Oui, c’est le groupe qui en a le moins : 2 poussins.",
     "role": "child"
@@ -10789,8 +12819,18 @@
     "role": "child"
   },
   {
+    "id": "v-96fc50a9e876eb11a274",
+    "text": "Jupiter",
+    "role": "child"
+  },
+  {
     "id": "v-9704ff8de369fb2ff0d2",
     "text": "Une graine est plantée",
+    "role": "child"
+  },
+  {
+    "id": "v-971005aa1d9344712e9f",
+    "text": "Combien font 2 fois 4 ?",
     "role": "child"
   },
   {
@@ -10906,6 +12946,11 @@
     "role": "child"
   },
   {
+    "id": "v-984bc06f8e8091c47e25",
+    "text": "Combien font 48 plus 29 ?",
+    "role": "child"
+  },
+  {
     "id": "v-9856d122c0206d44c261",
     "text": "Oui, c’est bien la couleur jaune !",
     "role": "child"
@@ -10915,6 +12960,11 @@
     "text": "Pompon entoure la réponse : 5 + 5 = 10.",
     "role": "child",
     "spokenText": "Pompon entoure la réponse : 5 plus 5 égale 10."
+  },
+  {
+    "id": "v-986901a996a615b7a275",
+    "text": "69",
+    "role": "child"
   },
   {
     "id": "v-9874a7576bf4ff4ddfbc",
@@ -10964,8 +13014,18 @@
     "role": "child"
   },
   {
+    "id": "v-9902217a1dc97ee2b1fd",
+    "text": "Combien font 5 fois 3 ?",
+    "role": "child"
+  },
+  {
     "id": "v-992274fa31f97cf7fff7",
     "text": "Frappe doucement dans tes mains en disant « chat ».",
+    "role": "child"
+  },
+  {
+    "id": "v-993163f039d3139c5767",
+    "text": "63",
     "role": "child"
   },
   {
@@ -10975,8 +13035,18 @@
     "spokenText": "Oui. [[ɑ̃]]. [[ni]]. [[vɛʁ]]. [[sɛʁ]]. quatre syllabes."
   },
   {
+    "id": "v-99457ba2e23f64ebf25b",
+    "text": "De la glace",
+    "role": "child"
+  },
+  {
     "id": "v-9950fe652118c30d399a",
     "text": "Pompon montre tomate.",
+    "role": "child"
+  },
+  {
+    "id": "v-9956fb803c3376524a6d",
+    "text": "Lis le mot et choisis la bonne image.",
     "role": "child"
   },
   {
@@ -11000,8 +13070,23 @@
     "role": "child"
   },
   {
+    "id": "v-99d3a5ada315a01be099",
+    "text": "La Terre tourne autour de quel astre ?",
+    "role": "child"
+  },
+  {
     "id": "v-99d62705644dec663847",
     "text": "Je ne connais pas",
+    "role": "child"
+  },
+  {
+    "id": "v-99e12a3f1c7f34977da9",
+    "text": "Le nombre 47",
+    "role": "child"
+  },
+  {
+    "id": "v-9a476b041fe471a39978",
+    "text": "Quel est le contraire de « rapide » ?",
     "role": "child"
   },
   {
@@ -11015,6 +13100,11 @@
     "role": "child"
   },
   {
+    "id": "v-9a6eb3dc8f704d3c2349",
+    "text": "Combien font 7 fois 4 ?",
+    "role": "child"
+  },
+  {
     "id": "v-9a7d7c905a000358bfb9",
     "text": "Écoute bien : « miroir ». Touche l’image de miroir.",
     "role": "child"
@@ -11025,8 +13115,18 @@
     "role": "child"
   },
   {
+    "id": "v-9a99da54c66315f9d12b",
+    "text": "Nous",
+    "role": "child"
+  },
+  {
     "id": "v-9ab86580feae58982ee8",
     "text": "La lettre F",
+    "role": "child"
+  },
+  {
+    "id": "v-9ada7020b9456e2b120b",
+    "text": "Combien font 52 moins 17 ?",
     "role": "child"
   },
   {
@@ -11042,6 +13142,16 @@
   {
     "id": "v-9b3b6e34e506a966b522",
     "text": "Rapproche les dents et fais vibrer ta voix : zzz.",
+    "role": "child"
+  },
+  {
+    "id": "v-9b4ae5db1db368a9736a",
+    "text": "vide",
+    "role": "child"
+  },
+  {
+    "id": "v-9b4b56173546c6a4bc96",
+    "text": "Combien font 9 fois 8 ?",
     "role": "child"
   },
   {
@@ -11061,6 +13171,11 @@
     "role": "child"
   },
   {
+    "id": "v-9bb5d18bbf56f4571332",
+    "text": "Pompon entoure le bon jour.",
+    "role": "child"
+  },
+  {
     "id": "v-9bccef382d822cdec102",
     "text": "On découpe le mot : pois-son.",
     "role": "child"
@@ -11068,6 +13183,11 @@
   {
     "id": "v-9bcfd619061232ab9ba7",
     "text": "Écoute bien : « couteau ». Touche l’image de couteau.",
+    "role": "child"
+  },
+  {
+    "id": "v-9be4bd7edf61609dd13d",
+    "text": "Quel est le contraire de « propre » ?",
     "role": "child"
   },
   {
@@ -11134,6 +13254,11 @@
     "role": "child"
   },
   {
+    "id": "v-9caf1da37c0458f7057d",
+    "text": "La fleur",
+    "role": "child"
+  },
+  {
     "id": "v-9cc74653b2bc5a909e20",
     "text": "Oui ! 2 + 3 = 5.",
     "role": "child",
@@ -11171,8 +13296,18 @@
     "role": "child"
   },
   {
+    "id": "v-9d4103e755bfd4813244",
+    "text": "62",
+    "role": "child"
+  },
+  {
     "id": "v-9d43371a9880fb7ad926",
     "text": "S’enfuir en courant très vite.",
+    "role": "child"
+  },
+  {
+    "id": "v-9d6e8a312c4f196cd536",
+    "text": "L’océan Atlantique",
     "role": "child"
   },
   {
@@ -11183,6 +13318,11 @@
   {
     "id": "v-9d75eead126a020393a5",
     "text": "Oui ! montagne est un élément de la nature.",
+    "role": "child"
+  },
+  {
+    "id": "v-9d8717a90fe4f487a5b5",
+    "text": "78",
     "role": "child"
   },
   {
@@ -11206,6 +13346,11 @@
     "text": "Pompon montre la syllabe « pin ».",
     "role": "child",
     "spokenText": "Pompon montre la syllabe [[pɛ̃]]."
+  },
+  {
+    "id": "v-9de04da4644203fa2fef",
+    "text": "Les enfants jouent dans la cour.",
+    "role": "child"
   },
   {
     "id": "v-9df8dc8428a4adc20538",
@@ -11235,6 +13380,16 @@
     "spokenText": "Écoute : [[ga]]. Touche l’image dont le mot commence par [[ga]]."
   },
   {
+    "id": "v-9e14d68761869a50a266",
+    "text": "Combien font 65 plus 27 ?",
+    "role": "child"
+  },
+  {
+    "id": "v-9e1bb55582f737981c61",
+    "text": "Combien font 3 fois 8 ?",
+    "role": "child"
+  },
+  {
     "id": "v-9e4894635f5c97700d49",
     "text": "2 ballons",
     "role": "child"
@@ -11262,6 +13417,11 @@
   {
     "id": "v-9ec384a143bfe3d6e059",
     "text": "Trouve la lettre majuscule qui correspond à « h ».",
+    "role": "child"
+  },
+  {
+    "id": "v-9edbdbf13ae93f6d9fee",
+    "text": "Quelle est la capitale de la Suisse ?",
     "role": "child"
   },
   {
@@ -11307,6 +13467,11 @@
     "spokenText": "[[tɔ]]"
   },
   {
+    "id": "v-9f6b03e70640295fce50",
+    "text": "Combien font 8 + 9 ?",
+    "role": "child"
+  },
+  {
     "id": "v-9f6b4bd7bc64c832da43",
     "text": "Écoute bien : « papillon ». Touche l’image de papillon.",
     "role": "child"
@@ -11321,6 +13486,11 @@
     "text": "hé",
     "role": "syllable",
     "spokenText": "[[e]]"
+  },
+  {
+    "id": "v-9fafffe3123990d9c73f",
+    "text": "Quel nombre vient après 2, 5, 10, 17, 26 ?",
+    "role": "child"
   },
   {
     "id": "v-9fbb9e3834fb8efb5726",
@@ -11340,6 +13510,11 @@
   {
     "id": "v-9fcfe6281eb5f867b19c",
     "text": "Oui ! Il pleut. Léa ouvre son parapluie. Elle arrive à l’école.",
+    "role": "child"
+  },
+  {
+    "id": "v-9fe08e9f41bad5907bc7",
+    "text": "Calculer les tables de 6, 7, 8 et 9.",
     "role": "child"
   },
   {
@@ -11365,6 +13540,11 @@
   {
     "id": "v-9ff94cf1b4dadebe6d46",
     "text": "Quel mot commence comme « règle » ?",
+    "role": "child"
+  },
+  {
+    "id": "v-9ffac3b453d90ca878d5",
+    "text": "Le nombre 71",
     "role": "child"
   },
   {
@@ -11396,6 +13576,16 @@
   {
     "id": "v-a0afe7bcf552843fca2d",
     "text": "Pompon montre sapin.",
+    "role": "child"
+  },
+  {
+    "id": "v-a0b3d3b0a09ba24eb2e3",
+    "text": "Combien font 28 plus 47 ?",
+    "role": "child"
+  },
+  {
+    "id": "v-a0cba346b69db754911f",
+    "text": "Je pense à un nombre. Je le multiplie par 3 et j’obtiens 21. Quel est ce nombre ?",
     "role": "child"
   },
   {
@@ -11511,6 +13701,16 @@
     "role": "child"
   },
   {
+    "id": "v-a20fb10eece726460e35",
+    "text": "L’océan Pacifique",
+    "role": "child"
+  },
+  {
+    "id": "v-a224ed50c0040edaaaab",
+    "text": "Huit",
+    "role": "child"
+  },
+  {
     "id": "v-a23643b20b4ca8b14b47",
     "text": "Écoute : « bis ». Touche l’image dont le mot commence par « bis ».",
     "role": "child",
@@ -11587,6 +13787,16 @@
     "role": "child"
   },
   {
+    "id": "v-a2d8c84480d1f0f9dd2e",
+    "text": "Porto",
+    "role": "child"
+  },
+  {
+    "id": "v-a2e5a773ce0360cdfe24",
+    "text": "dedans",
+    "role": "child"
+  },
+  {
     "id": "v-a2e8dc65c1ebb248a673",
     "text": "h",
     "role": "child"
@@ -11604,6 +13814,11 @@
   {
     "id": "v-a30f309a3593b8a5cc1d",
     "text": "16",
+    "role": "child"
+  },
+  {
+    "id": "v-a3221004686dd0b65379",
+    "text": "Combien font 56 plus 36 ?",
     "role": "child"
   },
   {
@@ -11632,6 +13847,11 @@
     "role": "child"
   },
   {
+    "id": "v-a3814dee42e74bb2b67f",
+    "text": "Combien font 7 fois 1 ?",
+    "role": "child"
+  },
+  {
     "id": "v-a3817012c8f91fd95356",
     "text": "Garder le secret, ne rien dire.",
     "role": "child"
@@ -11656,6 +13876,16 @@
     "text": "Oui. hi, po, po, tame. quatre syllabes.",
     "role": "child",
     "spokenText": "Oui. [[i]]. [[pɔ]]. [[pɔ]]. [[tam]]. quatre syllabes."
+  },
+  {
+    "id": "v-a3d254496d1ca71cf8da",
+    "text": "école",
+    "role": "child"
+  },
+  {
+    "id": "v-a3e0d67cdb0878ee6496",
+    "text": "Le nombre 63",
+    "role": "child"
   },
   {
     "id": "v-a4197b27812b174a32de",
@@ -11715,6 +13945,11 @@
     "role": "child"
   },
   {
+    "id": "v-a49c5b35f779a9997585",
+    "text": "48",
+    "role": "child"
+  },
+  {
     "id": "v-a4ab6f5f39d8f3ee7021",
     "text": "Oui ! éléphant est un animal.",
     "role": "child"
@@ -11744,6 +13979,11 @@
   {
     "id": "v-a4ef6aed94f50bcc4763",
     "text": "Un oiseau est posé sur la branche. Où est l’oiseau ?",
+    "role": "child"
+  },
+  {
+    "id": "v-a4f9cfa51e524e6a687d",
+    "text": "La feuille",
     "role": "child"
   },
   {
@@ -11819,6 +14059,11 @@
     "spokenText": "Écoute : [[ʒi]]. Trouve toutes les images dont le mot commence par [[ʒi]]."
   },
   {
+    "id": "v-a5fcdcd3074a225a28f6",
+    "text": "Le nombre 57",
+    "role": "child"
+  },
+  {
     "id": "v-a61191f63966400c0115",
     "text": "le rond bleu",
     "role": "child"
@@ -11860,14 +14105,34 @@
     "role": "child"
   },
   {
+    "id": "v-a668b033d76e8da68d65",
+    "text": "47",
+    "role": "child"
+  },
+  {
+    "id": "v-a696e4f116b2c0051097",
+    "text": "Les jours sont les plus longs et le soleil chauffe fort. Quelle saison est-ce ?",
+    "role": "child"
+  },
+  {
     "id": "v-a69f1a28433ba98781d9",
     "text": "Pompon montre la syllabe « mo ».",
     "role": "child",
     "spokenText": "Pompon montre la syllabe [[mɔ]]."
   },
   {
+    "id": "v-a6c976b8d983feb5d25d",
+    "text": "Quel nombre vient après 2, 4, 6, 8 ?",
+    "role": "child"
+  },
+  {
     "id": "v-a6d472ed947196cdaf09",
     "text": "25 h",
+    "role": "child"
+  },
+  {
+    "id": "v-a6dd459966698612c9ea",
+    "text": "Quelle est la capitale de l’Espagne ?",
     "role": "child"
   },
   {
@@ -11926,6 +14191,11 @@
     "role": "adult"
   },
   {
+    "id": "v-a7bb65c69f03120a3836",
+    "text": "Quel nombre vient après 1, 2, 4, 7, 11 ?",
+    "role": "child"
+  },
+  {
     "id": "v-a7bc4f23834857662b2e",
     "text": "Le nombre 1",
     "role": "child"
@@ -11943,6 +14213,11 @@
   {
     "id": "v-a7e71e6a1a9299df2bb9",
     "text": "Détective : retrouve ballon.",
+    "role": "child"
+  },
+  {
+    "id": "v-a7ea27c69dc6e5ca1464",
+    "text": "Je pense à un nombre. Je le triple et j’obtiens 27. Quel est ce nombre ?",
     "role": "child"
   },
   {
@@ -11977,6 +14252,11 @@
     "spokenText": "Écoute : [[ɛs]]. Trouve toutes les images dont le mot commence par [[ɛs]]."
   },
   {
+    "id": "v-a825acb5e9a9607489d4",
+    "text": "56",
+    "role": "child"
+  },
+  {
     "id": "v-a83078b6cbb2c662ad5f",
     "text": "Écoute le début de « salade ». Quel mot commence par le même son ?",
     "role": "child"
@@ -11986,6 +14266,11 @@
     "text": "Pas cette syllabe. Écoute le début : « pa ».",
     "role": "child",
     "spokenText": "Pas cette syllabe. Écoute le début : [[pa]]."
+  },
+  {
+    "id": "v-a85a8b36ee14336e4e01",
+    "text": "Maman lit une histoire.",
+    "role": "child"
   },
   {
     "id": "v-a86a7ac2cbed08390a70",
@@ -12000,6 +14285,11 @@
   {
     "id": "v-a8a62af3c92a89ce3d51",
     "text": "Des yeux plus gros qu’un ventre",
+    "role": "child"
+  },
+  {
+    "id": "v-a8bf24350740ff337b60",
+    "text": "Combien font 25 pour cent de 60 ?",
     "role": "child"
   },
   {
@@ -12033,8 +14323,18 @@
     "role": "child"
   },
   {
+    "id": "v-a975a91d6d10e1098dca",
+    "text": "Pourquoi faut-il économiser l’eau ?",
+    "role": "child"
+  },
+  {
     "id": "v-a98c461907352db58f21",
     "text": "Oui ! bougie est un objet de la maison.",
+    "role": "child"
+  },
+  {
+    "id": "v-a996d51c7c7cc48d1f06",
+    "text": "Suites logiques",
     "role": "child"
   },
   {
@@ -12042,6 +14342,16 @@
     "text": "Écoute : « cha ». Trouve toutes les images dont le mot commence par « cha ».",
     "role": "child",
     "spokenText": "Écoute : [[ʃa]]. Trouve toutes les images dont le mot commence par [[ʃa]]."
+  },
+  {
+    "id": "v-a9d2f95b32b3c134d9d7",
+    "text": "Combien font 4 + 9 ?",
+    "role": "child"
+  },
+  {
+    "id": "v-a9d3e23739c08d2b4895",
+    "text": "Les saisons",
+    "role": "child"
   },
   {
     "id": "v-a9decbb2c5b04dec7df2",
@@ -12090,6 +14400,11 @@
     "spokenText": "[[lɛj]]"
   },
   {
+    "id": "v-aa3d5dc0937a2dab34e1",
+    "text": "À porter les racines",
+    "role": "child"
+  },
+  {
     "id": "v-aa3e0cf29010e43f45b5",
     "text": "Le nombre 15",
     "role": "child"
@@ -12099,6 +14414,11 @@
     "text": "sa",
     "role": "syllable",
     "spokenText": "[[sa]]"
+  },
+  {
+    "id": "v-aa72415dcd65a214f122",
+    "text": "Mercure",
+    "role": "child"
   },
   {
     "id": "v-aa820ac4d00c6a492f39",
@@ -12121,8 +14441,18 @@
     "role": "child"
   },
   {
+    "id": "v-aab5745d6cfb4155e376",
+    "text": "Madrid",
+    "role": "child"
+  },
+  {
     "id": "v-aac24cf8ed31f8926c19",
     "text": "Oui ! brocoli est un aliment.",
+    "role": "child"
+  },
+  {
+    "id": "v-aac8cfed2423c31b0913",
+    "text": "Le nombre 53",
     "role": "child"
   },
   {
@@ -12157,8 +14487,23 @@
     "role": "child"
   },
   {
+    "id": "v-ab6d2cd1bfc2b67d32c9",
+    "text": "Quel animal vit dans l’eau ?",
+    "role": "child"
+  },
+  {
+    "id": "v-ab753bfbd080575e8376",
+    "text": "Combien font 2 + 8 ?",
+    "role": "child"
+  },
+  {
     "id": "v-ab78987f4b087fba3b72",
     "text": "La lettre e",
+    "role": "child"
+  },
+  {
+    "id": "v-ab860d1fbe21075398f2",
+    "text": "Quel nombre vient après 9, 18, 27, 36 ?",
     "role": "child"
   },
   {
@@ -12227,6 +14572,16 @@
     "role": "child"
   },
   {
+    "id": "v-ac70183b29a9ef034926",
+    "text": "Quel nombre vient après 6, 7, 8, 9 ?",
+    "role": "child"
+  },
+  {
+    "id": "v-ac7067e768e85dc8ea03",
+    "text": "À boire l’eau",
+    "role": "child"
+  },
+  {
     "id": "v-ac7b607dcb0bb050ffec",
     "text": "Oui, c’est bien la couleur vert !",
     "role": "child"
@@ -12262,6 +14617,21 @@
     "role": "child"
   },
   {
+    "id": "v-acfded9283cd09db9e3a",
+    "text": "sont",
+    "role": "child"
+  },
+  {
+    "id": "v-acfe353ba97ebabe8224",
+    "text": "L’aigle",
+    "role": "child"
+  },
+  {
+    "id": "v-ad20ce381ddc48bb1846",
+    "text": "chantons",
+    "role": "child"
+  },
+  {
     "id": "v-ad29a637c4638648f1c9",
     "text": "Quel mot commence comme « nuage » ?",
     "role": "child"
@@ -12283,6 +14653,21 @@
     "spokenText": "Écoute : [[ku]]. Touche l’image dont le mot commence par [[ku]]."
   },
   {
+    "id": "v-ad544d31e01403b3c50c",
+    "text": "Oui, c’est la bonne saison !",
+    "role": "child"
+  },
+  {
+    "id": "v-ad5ac877673cd8a300aa",
+    "text": "rangez",
+    "role": "child"
+  },
+  {
+    "id": "v-ad62e4ac542c84fb2c72",
+    "text": "là",
+    "role": "child"
+  },
+  {
     "id": "v-ad73ce4c03321e51a99e",
     "text": "Trouve cerf-volant.",
     "role": "child"
@@ -12296,6 +14681,11 @@
     "id": "v-ad836d79823362c82879",
     "text": "thermomètre. Un objet qui mesure la température. Si ce mot est nouveau pour toi, tu peux demander à un adulte de t’en parler.",
     "role": "adult"
+  },
+  {
+    "id": "v-ad83b084eda096a1d3d6",
+    "text": "Combien font 10 pour cent de 80 ?",
+    "role": "child"
   },
   {
     "id": "v-ad90711e2e75500e2c59",
@@ -12312,6 +14702,11 @@
     "text": "Pompon montre la syllabe « net ».",
     "role": "child",
     "spokenText": "Pompon montre la syllabe [[nɛ]]."
+  },
+  {
+    "id": "v-ad990127dfe04877729a",
+    "text": "Le nombre 73",
+    "role": "child"
   },
   {
     "id": "v-ada585c1517aa35d8abc",
@@ -12410,8 +14805,18 @@
     "role": "adult"
   },
   {
+    "id": "v-aec53864ee5f9c79fc73",
+    "text": "Combien font 6 fois 6 ?",
+    "role": "child"
+  },
+  {
     "id": "v-aec676e8cb3db9d73505",
     "text": "Avoir très très peur.",
+    "role": "child"
+  },
+  {
+    "id": "v-aecd3f152eb15f9713d7",
+    "text": "Combien font 5 fois 8 ?",
     "role": "child"
   },
   {
@@ -12511,6 +14916,11 @@
     "role": "child"
   },
   {
+    "id": "v-b025062322e589df0ae9",
+    "text": "De l’eau potable",
+    "role": "child"
+  },
+  {
     "id": "v-b031d48a29550e00b3f9",
     "text": "On découpe le mot : pa-pil-lon.",
     "role": "child"
@@ -12551,10 +14961,20 @@
     "role": "child"
   },
   {
+    "id": "v-b09912c9ef5a9949642f",
+    "text": "Sciences et environnement",
+    "role": "child"
+  },
+  {
     "id": "v-b0b82c0bc82591267987",
     "text": "bon",
     "role": "syllable",
     "spokenText": "[[bɔ̃]]"
+  },
+  {
+    "id": "v-b0bf80d727f43006c5e7",
+    "text": "67",
+    "role": "child"
   },
   {
     "id": "v-b0c00444779fe174aab2",
@@ -12592,8 +15012,18 @@
     "role": "child"
   },
   {
+    "id": "v-b1105e41c5bfc0bb4c9c",
+    "text": "Combien font 3 fois 10 ?",
+    "role": "child"
+  },
+  {
     "id": "v-b1210630caaaed2cc48a",
     "text": "Quel mot rime le mieux avec « fourchette » ?",
+    "role": "child"
+  },
+  {
+    "id": "v-b12de510acd969b387e6",
+    "text": "Le nombre 41",
     "role": "child"
   },
   {
@@ -12615,6 +15045,11 @@
   {
     "id": "v-b172f17646db2a25c848",
     "text": "Oui, c’est le groupe qui en a le plus : 5 voitures.",
+    "role": "child"
+  },
+  {
+    "id": "v-b1793765847cec8b8951",
+    "text": "sale",
     "role": "child"
   },
   {
@@ -12653,6 +15088,11 @@
     "role": "child"
   },
   {
+    "id": "v-b2060d75d3dfd329ee39",
+    "text": "Combien font 6 + 9 ?",
+    "role": "child"
+  },
+  {
     "id": "v-b20660765f027074f8d7",
     "text": "Détective : retrouve singe.",
     "role": "child"
@@ -12677,6 +15117,11 @@
   {
     "id": "v-b25971617da773e83016",
     "text": "dans l’eau",
+    "role": "child"
+  },
+  {
+    "id": "v-b26241960c3c6ba978c8",
+    "text": "sec",
     "role": "child"
   },
   {
@@ -12763,6 +15208,11 @@
     "role": "child"
   },
   {
+    "id": "v-b30196eb4ae40151ea49",
+    "text": "53",
+    "role": "child"
+  },
+  {
     "id": "v-b315acbf56be24794542",
     "text": "28 h",
     "role": "child"
@@ -12804,6 +15254,11 @@
     "spokenText": "[[ʃɑ̃]]"
   },
   {
+    "id": "v-b36aa080e8e89fc2511f",
+    "text": "Quelle planète est surnommée la planète rouge ?",
+    "role": "child"
+  },
+  {
     "id": "v-b36f6e258b6679a4edc0",
     "text": "Trouve les deux brosse à dents.",
     "role": "child"
@@ -12819,8 +15274,23 @@
     "role": "child"
   },
   {
+    "id": "v-b3ecaaa47f13fcd4db8e",
+    "text": "Quelle saison vient après le printemps ?",
+    "role": "child"
+  },
+  {
+    "id": "v-b3fde7cc88ba9bf3d5f0",
+    "text": "Découverte",
+    "role": "child"
+  },
+  {
     "id": "v-b407f8942e6d88c141aa",
     "text": "Oui ! coccinelle est un animal.",
+    "role": "child"
+  },
+  {
+    "id": "v-b4110b1a4af72ab91c1e",
+    "text": "99",
     "role": "child"
   },
   {
@@ -12892,6 +15362,11 @@
     "role": "adult"
   },
   {
+    "id": "v-b4a2a26d070d72d5a18a",
+    "text": "Quel nombre vient après 5, 10, 20, 40 ?",
+    "role": "child"
+  },
+  {
     "id": "v-b4b87102401c7b300c37",
     "text": "Oui, c’est la bonne image !",
     "role": "child"
@@ -12901,6 +15376,11 @@
     "text": "Oui ! 2 + 5 = 7.",
     "role": "child",
     "spokenText": "Oui ! 2 plus 5 égale 7."
+  },
+  {
+    "id": "v-b4e4b41eedcf72f06deb",
+    "text": "jeudi",
+    "role": "child"
   },
   {
     "id": "v-b4ea4fd863351d0d565c",
@@ -12924,6 +15404,11 @@
     "spokenText": "Pas cette syllabe. Écoute le début : [[ʁɔt]]."
   },
   {
+    "id": "v-b506727843002c388239",
+    "text": "Combien font 10 pour cent de 60 ?",
+    "role": "child"
+  },
+  {
     "id": "v-b520ba67cebe8a8fa383",
     "text": "Couleur bleu",
     "role": "child"
@@ -12931,6 +15416,11 @@
   {
     "id": "v-b52583ee631641bda8c6",
     "text": "Léa arrose les fleurs avec un arrosoir. Que fait Léa ?",
+    "role": "child"
+  },
+  {
+    "id": "v-b55b79f7f6d3b94e6fc6",
+    "text": "Le Soleil",
     "role": "child"
   },
   {
@@ -12979,6 +15469,11 @@
   {
     "id": "v-b5e46d3ba0a4a63d65b8",
     "text": "1 poissons",
+    "role": "child"
+  },
+  {
+    "id": "v-b5f858a38ca75ef55a35",
+    "text": "Combien font 8 + 8 ?",
     "role": "child"
   },
   {
@@ -13034,6 +15529,11 @@
     "spokenText": "On découpe le mot : [[sɔ]]. [[lɛj]]."
   },
   {
+    "id": "v-b6cb8799bf9fd1d22283",
+    "text": "Combien font 5 fois 7 ?",
+    "role": "child"
+  },
+  {
     "id": "v-b6d2e6b03b3f4e16c002",
     "text": "À l’école",
     "role": "child"
@@ -13052,6 +15552,11 @@
     "id": "v-b72c4b3414e099bfc9e3",
     "text": "poule. Un oiseau de la ferme qui pond des œufs. Si ce mot est nouveau pour toi, tu peux demander à un adulte de t’en parler.",
     "role": "adult"
+  },
+  {
+    "id": "v-b73653d6eecba4c5615b",
+    "text": "Combien font 2 fois 10 ?",
+    "role": "child"
   },
   {
     "id": "v-b7425d40374979bd3e7e",
@@ -13086,8 +15591,18 @@
     "role": "child"
   },
   {
+    "id": "v-b7a64792f8816fd6b7e7",
+    "text": "86",
+    "role": "child"
+  },
+  {
     "id": "v-b7b5ce5a86eecfac2a22",
     "text": "Pompon montre bonnet.",
+    "role": "child"
+  },
+  {
+    "id": "v-b7f4c1671b2647c1ed34",
+    "text": "heureux",
     "role": "child"
   },
   {
@@ -13103,6 +15618,16 @@
   {
     "id": "v-b80e9f0057b034ffca24",
     "text": "Détective : retrouve fleur.",
+    "role": "child"
+  },
+  {
+    "id": "v-b811e459c560af2870a5",
+    "text": "noir",
+    "role": "child"
+  },
+  {
+    "id": "v-b81e933c2adb92a89661",
+    "text": "Quelle saison vient avant l’hiver ?",
     "role": "child"
   },
   {
@@ -13152,6 +15677,11 @@
     "role": "child"
   },
   {
+    "id": "v-b8834aaa4ec8e0bed7c3",
+    "text": "Combien font 4 + 7 ?",
+    "role": "child"
+  },
+  {
     "id": "v-b895b4a1c560897807f9",
     "text": "25",
     "role": "child"
@@ -13180,6 +15710,11 @@
   {
     "id": "v-b8e7ee6e309c3df4cc9e",
     "text": "Pompon montre bonbon.",
+    "role": "child"
+  },
+  {
+    "id": "v-b8f36e2dec27dfe519c6",
+    "text": "son",
     "role": "child"
   },
   {
@@ -13224,6 +15759,11 @@
     "role": "child"
   },
   {
+    "id": "v-b97d8c597da51dc1e4d2",
+    "text": "Pompon entoure la bonne capitale.",
+    "role": "child"
+  },
+  {
     "id": "v-b9888aad1229bcfdecad",
     "text": "Écoute : « bro ». Touche l’image dont le mot commence par « bro ».",
     "role": "child",
@@ -13232,6 +15772,11 @@
   {
     "id": "v-b99e69bee36406e7b0c4",
     "text": "Détective : retrouve poisson.",
+    "role": "child"
+  },
+  {
+    "id": "v-b9c2534e6de44f6af448",
+    "text": "83",
     "role": "child"
   },
   {
@@ -13246,14 +15791,34 @@
     "role": "child"
   },
   {
+    "id": "v-ba4b91e45736012e4777",
+    "text": "Le nombre 70",
+    "role": "child"
+  },
+  {
+    "id": "v-ba599f732472914f928c",
+    "text": "Reconnaître les saisons grâce aux indices du quotidien.",
+    "role": "child"
+  },
+  {
     "id": "v-ba79103938b9f5b1406c",
     "text": "rite",
     "role": "syllable",
     "spokenText": "[[ʁit]]"
   },
   {
+    "id": "v-ba807067c230219e2bb8",
+    "text": "pauvre",
+    "role": "child"
+  },
+  {
     "id": "v-baa3c652edbb89e6a2e7",
     "text": "Parler d’une chose gênante sans s’en rendre compte.",
+    "role": "child"
+  },
+  {
+    "id": "v-bab6fa9969c6746d0806",
+    "text": "75",
     "role": "child"
   },
   {
@@ -13350,6 +15915,11 @@
     "role": "child"
   },
   {
+    "id": "v-bbeaff0d907cb243cf6f",
+    "text": "Oui, c’est bien le contraire !",
+    "role": "child"
+  },
+  {
     "id": "v-bbeb8a06a3dfd8242df2",
     "text": "Le nombre 27",
     "role": "child"
@@ -13387,6 +15957,11 @@
   {
     "id": "v-bc4806d921cb5c6c10da",
     "text": "tracteur",
+    "role": "child"
+  },
+  {
+    "id": "v-bc626b0bae39b7a3c987",
+    "text": "De la terre",
     "role": "child"
   },
   {
@@ -13431,6 +16006,11 @@
     "role": "child"
   },
   {
+    "id": "v-bca71b8349432e4817dc",
+    "text": "La glace",
+    "role": "child"
+  },
+  {
     "id": "v-bcc2f40d3443e523e694",
     "text": "Couleur violet",
     "role": "child"
@@ -13438,6 +16018,11 @@
   {
     "id": "v-bcd21725ad8a830a5d80",
     "text": "Oui ! fu - sée : fusée.",
+    "role": "child"
+  },
+  {
+    "id": "v-bd08fca86673d3a50394",
+    "text": "94",
     "role": "child"
   },
   {
@@ -13456,6 +16041,11 @@
     "role": "child"
   },
   {
+    "id": "v-bd4d8870124ff8471068",
+    "text": "Le fer",
+    "role": "child"
+  },
+  {
     "id": "v-bd5c68ad17a7b0f9b9cb",
     "text": "Pompon montre miroir.",
     "role": "child"
@@ -13463,6 +16053,11 @@
   {
     "id": "v-bd62128776d0600b83b1",
     "text": "Quel mot commence comme « melon » ?",
+    "role": "child"
+  },
+  {
+    "id": "v-bd66357d1553c8646e3a",
+    "text": "Combien font 6 fois 9 ?",
     "role": "child"
   },
   {
@@ -13481,6 +16076,11 @@
     "text": "so",
     "role": "syllable",
     "spokenText": "[[sɔ]]"
+  },
+  {
+    "id": "v-bddefb196f57147e674f",
+    "text": "Combien font 6 fois 4 ?",
+    "role": "child"
   },
   {
     "id": "v-bdebd4e2394b619fea7b",
@@ -13541,6 +16141,11 @@
     "role": "child"
   },
   {
+    "id": "v-bf17945dacb742e9f633",
+    "text": "Combien font 2 fois 8 ?",
+    "role": "child"
+  },
+  {
     "id": "v-bf259a302d429fb3cf42",
     "text": "8",
     "role": "child"
@@ -13597,6 +16202,11 @@
     "role": "child"
   },
   {
+    "id": "v-bfb99ba0b707710dc5d8",
+    "text": "Repérer le verbe conjugué dans une phrase simple.",
+    "role": "child"
+  },
+  {
     "id": "v-bfd202d3489b8cc0800e",
     "text": "Frappe doucement dans tes mains en disant « télévision ».",
     "role": "child"
@@ -13619,6 +16229,11 @@
     "spokenText": "Écoute : [[tɛʁ]]. Trouve toutes les images dont le mot commence par [[tɛʁ]]."
   },
   {
+    "id": "v-c02017de56fc1b47b627",
+    "text": "vendredi",
+    "role": "child"
+  },
+  {
     "id": "v-c058e2367151618ca852",
     "text": "Pompon montre pantalon.",
     "role": "child"
@@ -13630,8 +16245,18 @@
     "spokenText": "Oui ! 1 plus 1 égale 2."
   },
   {
+    "id": "v-c092b72b35b9914b8bc5",
+    "text": "Combien font 2 + 3 ?",
+    "role": "child"
+  },
+  {
     "id": "v-c0a5bbbcc09eaae465a2",
     "text": "Quel mot rime le mieux avec « renard » ?",
+    "role": "child"
+  },
+  {
+    "id": "v-c0b3aa3306c6e21fcc2f",
+    "text": "L’azote",
     "role": "child"
   },
   {
@@ -13656,6 +16281,11 @@
     "role": "child"
   },
   {
+    "id": "v-c103c1c4f3c14526a20a",
+    "text": "CP 6–7 ans",
+    "role": "child"
+  },
+  {
     "id": "v-c10ccf51ad9bbc5163a7",
     "text": "singe",
     "role": "child"
@@ -13670,6 +16300,11 @@
     "text": "Écoute : « pa ». Trouve toutes les images dont le mot commence par « pa ».",
     "role": "child",
     "spokenText": "Écoute : [[pa]]. Trouve toutes les images dont le mot commence par [[pa]]."
+  },
+  {
+    "id": "v-c164b9d8c6f19e769444",
+    "text": "La Loire",
+    "role": "child"
   },
   {
     "id": "v-c16d3f52efe2a4fde860",
@@ -13719,6 +16354,11 @@
     "spokenText": "Écoute : [[mɔ̃]]. Touche l’image dont le mot commence par [[mɔ̃]]."
   },
   {
+    "id": "v-c219930ae332ce50f2bd",
+    "text": "Quel nombre vient après 11, 22, 33, 44 ?",
+    "role": "child"
+  },
+  {
     "id": "v-c21de25ca015efd6779d",
     "text": "Oui ! gâ-teau : 2 syllabes.",
     "role": "child"
@@ -13745,6 +16385,11 @@
     "role": "child"
   },
   {
+    "id": "v-c2562c0e737cec0fe110",
+    "text": "Combien font 7 fois 6 ?",
+    "role": "child"
+  },
+  {
     "id": "v-c2566f32fa57e4b1e4c0",
     "text": "re… re.",
     "role": "child",
@@ -13757,6 +16402,11 @@
     "spokenText": "[[va]]. [[va]]."
   },
   {
+    "id": "v-c26b5f2f78f84f786fef",
+    "text": "Combien font 5 + 8 ?",
+    "role": "child"
+  },
+  {
     "id": "v-c28db1e8def98bcbb578",
     "text": "Que veut dire « Il pleut des cordes » ? Choisis la bonne image.",
     "role": "child"
@@ -13767,8 +16417,23 @@
     "role": "child"
   },
   {
+    "id": "v-c2a3f91c7c02207f74ba",
+    "text": "Combien font 4 fois 5 ?",
+    "role": "child"
+  },
+  {
+    "id": "v-c2abde8196b375370d4f",
+    "text": "Relis la table de multiplication.",
+    "role": "child"
+  },
+  {
     "id": "v-c2c6e54ae8074fbd8734",
     "text": "Écoute bien ce qu’elle prend.",
+    "role": "child"
+  },
+  {
+    "id": "v-c2ebd9cbb0c4bdea7d35",
+    "text": "mardi",
     "role": "child"
   },
   {
@@ -13797,10 +16462,20 @@
     "role": "adult"
   },
   {
+    "id": "v-c33f604a65e3cea84ca8",
+    "text": "Le nombre 77",
+    "role": "child"
+  },
+  {
     "id": "v-c348d05e6b9580794158",
     "text": "ju",
     "role": "syllable",
     "spokenText": "[[ʒy]]"
+  },
+  {
+    "id": "v-c36171f3477f945b0764",
+    "text": "Combien font 5 fois 10 ?",
+    "role": "child"
   },
   {
     "id": "v-c3721241adec7e4af030",
@@ -13821,6 +16496,16 @@
   {
     "id": "v-c3a2ab2ef7dcb15871ce",
     "text": "Où cet enfant va-t-il probablement ?",
+    "role": "child"
+  },
+  {
+    "id": "v-c3c568b59d6073e296c4",
+    "text": "Neptune",
+    "role": "child"
+  },
+  {
+    "id": "v-c3dcd92afc9900531800",
+    "text": "Comment s’appelle notre galaxie ?",
     "role": "child"
   },
   {
@@ -13882,6 +16567,11 @@
     "spokenText": "Oui. [[ga]]. [[to]]. deux syllabes."
   },
   {
+    "id": "v-c47f3a16af708161b6ca",
+    "text": "Quel astre est une étoile ?",
+    "role": "child"
+  },
+  {
     "id": "v-c4922f385879e09ca208",
     "text": "Écoute : « fo ». Trouve toutes les images dont le mot commence par « fo ».",
     "role": "child",
@@ -13892,6 +16582,11 @@
     "text": "phone",
     "role": "syllable",
     "spokenText": "[[fɔn]]"
+  },
+  {
+    "id": "v-c4aafbbaeedfd9c28442",
+    "text": "aboie",
+    "role": "child"
   },
   {
     "id": "v-c4ad6be6a682aea9e93b",
@@ -13967,6 +16662,21 @@
     "role": "child"
   },
   {
+    "id": "v-c53fc3454e96486d70b9",
+    "text": "jouets",
+    "role": "child"
+  },
+  {
+    "id": "v-c554bd4dd82c4e49728a",
+    "text": "Quel jour vient après jeudi ?",
+    "role": "child"
+  },
+  {
+    "id": "v-c559dc0eff87ac5651e5",
+    "text": "Fais l’opération inverse pour retrouver le nombre.",
+    "role": "child"
+  },
+  {
     "id": "v-c57bb58725aa4ff3b90a",
     "text": "Pompon montre planète.",
     "role": "child"
@@ -13978,8 +16688,18 @@
     "spokenText": "[[bʁɔ]]"
   },
   {
+    "id": "v-c59ebfdda75f68eeb919",
+    "text": "Quel nombre vient après 1, 3, 5, 7, 9 ?",
+    "role": "child"
+  },
+  {
     "id": "v-c5a5239adbfb307dc037",
     "text": "Combien y a-t-il de fleurs ?",
+    "role": "child"
+  },
+  {
+    "id": "v-c5a6320c8f95982067ec",
+    "text": "Combien font 2 + 5 ?",
     "role": "child"
   },
   {
@@ -14019,6 +16739,11 @@
     "role": "child"
   },
   {
+    "id": "v-c610235cc150188ef5db",
+    "text": "Combien font 3 fois 3 ?",
+    "role": "child"
+  },
+  {
     "id": "v-c612b7b46cf10bcdcd26",
     "text": "Oui ! Il y a 9 poissons.",
     "role": "child"
@@ -14027,6 +16752,16 @@
     "id": "v-c619d7cebdcf61fc0714",
     "text": "lapin. Un animal aux longues oreilles. Si ce mot est nouveau pour toi, tu peux demander à un adulte de t’en parler.",
     "role": "adult"
+  },
+  {
+    "id": "v-c631a38fe1321e6ce9a3",
+    "text": "100",
+    "role": "child"
+  },
+  {
+    "id": "v-c647d85f655ac0349033",
+    "text": "66",
+    "role": "child"
   },
   {
     "id": "v-c653349dcd62a58638b4",
@@ -14080,6 +16815,11 @@
     "role": "child"
   },
   {
+    "id": "v-c6cf3c2c3d82a076d979",
+    "text": "Quel nombre vient après 1, 2, 3, 4 ?",
+    "role": "child"
+  },
+  {
     "id": "v-c6d17561994aad2414b6",
     "text": "Jésus accueille les enfants. Des enfants viennent vers Jésus. Jésus les accueille avec tendresse et leur montre qu’ils ont de la valeur.",
     "role": "adult"
@@ -14092,6 +16832,11 @@
   {
     "id": "v-c6debdc5ab75b96b0fda",
     "text": "Oui, c’est le groupe qui en a le plus : 6 pommes.",
+    "role": "child"
+  },
+  {
+    "id": "v-c6e9688937647f6d7827",
+    "text": "Le nombre 93",
     "role": "child"
   },
   {
@@ -14122,8 +16867,18 @@
     "role": "child"
   },
   {
+    "id": "v-c7480c2488dcf9c20607",
+    "text": "73",
+    "role": "child"
+  },
+  {
     "id": "v-c74868ba928e65706da1",
     "text": "w",
+    "role": "child"
+  },
+  {
+    "id": "v-c7490321bee80a71d4af",
+    "text": "La Terre",
     "role": "child"
   },
   {
@@ -14157,6 +16912,11 @@
     "role": "child"
   },
   {
+    "id": "v-c7e3c5034e177b7c12da",
+    "text": "Quel nombre vient après 4, 7, 10, 13 ?",
+    "role": "child"
+  },
+  {
     "id": "v-c7e545eab22ae0a4aa46",
     "text": "Trouve rond vert.",
     "role": "child"
@@ -14164,6 +16924,11 @@
   {
     "id": "v-c7e554f5be4fc0da98c1",
     "text": "Écoute le début de « bouche ». Quel mot commence par le même son ?",
+    "role": "child"
+  },
+  {
+    "id": "v-c7e677b98053588a38c8",
+    "text": "De l’air pur",
     "role": "child"
   },
   {
@@ -14199,6 +16964,11 @@
   {
     "id": "v-c8600e7b1bfbb1c4fe9d",
     "text": "Quel groupe a le plus de fraises ?",
+    "role": "child"
+  },
+  {
+    "id": "v-c8680aed9ab2c27c8c22",
+    "text": "Combien font 2 fois 6 ?",
     "role": "child"
   },
   {
@@ -14267,6 +17037,11 @@
     "role": "child"
   },
   {
+    "id": "v-c98e3288480e64ce813d",
+    "text": "Combien font 2 + 4 ?",
+    "role": "child"
+  },
+  {
     "id": "v-c99795e34155e3020ef1",
     "text": "n",
     "role": "child"
@@ -14279,6 +17054,11 @@
   {
     "id": "v-c9a370262edd01c0e81c",
     "text": "pain",
+    "role": "child"
+  },
+  {
+    "id": "v-c9a8d7fd1d7dcd88a362",
+    "text": "prépare",
     "role": "child"
   },
   {
@@ -14370,6 +17150,11 @@
     "role": "child"
   },
   {
+    "id": "v-ca8690bb08cf6214f450",
+    "text": "dimanche",
+    "role": "child"
+  },
+  {
     "id": "v-ca8c59f89ce1a852c029",
     "text": "escargot. Un petit animal qui porte une coquille. Si ce mot est nouveau pour toi, tu peux demander à un adulte de t’en parler.",
     "role": "adult"
@@ -14384,6 +17169,11 @@
     "text": "ma… ma.",
     "role": "child",
     "spokenText": "[[ma]]. [[ma]]."
+  },
+  {
+    "id": "v-cac5b5accaa9f193bd9b",
+    "text": "Combien font 7 fois 3 ?",
+    "role": "child"
   },
   {
     "id": "v-cad76cbcd7b0f4246f1f",
@@ -14423,8 +17213,23 @@
     "role": "child"
   },
   {
+    "id": "v-cb526d94cebe3e2dee72",
+    "text": "vieux",
+    "role": "child"
+  },
+  {
     "id": "v-cb53276d798798cee957",
     "text": "Quel mot rime le mieux avec « papillon » ?",
+    "role": "child"
+  },
+  {
+    "id": "v-cb626c4cac760217ae47",
+    "text": "l’été",
+    "role": "child"
+  },
+  {
+    "id": "v-cb87b2926485fd3a1457",
+    "text": "Combien font 5 fois 4 ?",
     "role": "child"
   },
   {
@@ -14432,6 +17237,11 @@
     "text": "bo",
     "role": "syllable",
     "spokenText": "[[bɔ]]"
+  },
+  {
+    "id": "v-cb9ec73808a1de0b632b",
+    "text": "Le nombre 96",
+    "role": "child"
   },
   {
     "id": "v-cbae2a81e221d83aaf56",
@@ -14474,6 +17284,11 @@
   {
     "id": "v-cbdef95f120a0e433030",
     "text": "Oui ! Dans le panier, il y a trois carottes.",
+    "role": "child"
+  },
+  {
+    "id": "v-cc305e3234833b74e20d",
+    "text": "Combien font 8 fois 7 ?",
     "role": "child"
   },
   {
@@ -14534,8 +17349,18 @@
     "spokenText": "Écoute : [[pas]]. Trouve toutes les images dont le mot commence par [[pas]]."
   },
   {
+    "id": "v-cce0b04c3ff149c2fe9c",
+    "text": "Combien font 3 + 7 ?",
+    "role": "child"
+  },
+  {
     "id": "v-cce2606772b2e78fe2c8",
     "text": "Oui ! P s’écrit p en minuscule.",
+    "role": "child"
+  },
+  {
+    "id": "v-cd056269e544eebd8fae",
+    "text": "55",
     "role": "child"
   },
   {
@@ -14555,6 +17380,11 @@
     "role": "child"
   },
   {
+    "id": "v-cd335d5962f5b639108e",
+    "text": "Londres",
+    "role": "child"
+  },
+  {
     "id": "v-cd4f60030d06c7d4adc7",
     "text": "Oui ! croissant est un aliment.",
     "role": "child"
@@ -14562,6 +17392,16 @@
   {
     "id": "v-cd5ad0fac167a2731482",
     "text": "Oui ! table est un objet de la maison.",
+    "role": "child"
+  },
+  {
+    "id": "v-cd6e16473dcfe128db5c",
+    "text": "La Seine",
+    "role": "child"
+  },
+  {
+    "id": "v-cd898deb859cbdfbb13c",
+    "text": "écoutent",
     "role": "child"
   },
   {
@@ -14621,8 +17461,18 @@
     "spokenText": "Pas cette syllabe. Écoute le début : [[bo]]."
   },
   {
+    "id": "v-ce3ac0749cb36ddde963",
+    "text": "Pompon entoure l’image du mot.",
+    "role": "child"
+  },
+  {
     "id": "v-ce526e0332e3bb90b3a3",
     "text": "Le nombre 24",
+    "role": "child"
+  },
+  {
+    "id": "v-ce57da5da5110846d1f3",
+    "text": "Combien font 72 plus 19 ?",
     "role": "child"
   },
   {
@@ -14630,6 +17480,11 @@
     "text": "bou… bou.",
     "role": "child",
     "spokenText": "[[bu]]. [[bu]]."
+  },
+  {
+    "id": "v-ce67e7734c01bfa22770",
+    "text": "dort",
+    "role": "child"
   },
   {
     "id": "v-ce6b643b11481dadad9a",
@@ -14649,6 +17504,11 @@
   {
     "id": "v-ce73b479e6ea6dd83bc4",
     "text": "Écoute le mot « carotte ». Touche les syllabes dans l’ordre pour écrire le mot.",
+    "role": "child"
+  },
+  {
+    "id": "v-ce8373d11e0de8425a11",
+    "text": "Combien font 3 fois 1 ?",
     "role": "child"
   },
   {
@@ -14672,6 +17532,11 @@
     "role": "child"
   },
   {
+    "id": "v-ceefda8495fce508e983",
+    "text": "Je compte jusqu’à 6",
+    "role": "child"
+  },
+  {
     "id": "v-cef6ca4eed0caa7ecd25",
     "text": "Oui ! Il y a 1 ballons.",
     "role": "child"
@@ -14682,6 +17547,11 @@
     "role": "child"
   },
   {
+    "id": "v-cf3c8b21fcf773fed47c",
+    "text": "Combien font 57 plus 18 ?",
+    "role": "child"
+  },
+  {
     "id": "v-cf5050f0a1d9a5d47e1d",
     "text": "8 étoiles",
     "role": "child"
@@ -14689,6 +17559,11 @@
   {
     "id": "v-cf5a97eadf401461ff9a",
     "text": "Pompon montre coquillage.",
+    "role": "child"
+  },
+  {
+    "id": "v-cf77634866eb2cd523f8",
+    "text": "Combien font 5 fois 6 ?",
     "role": "child"
   },
   {
@@ -14712,6 +17587,11 @@
     "text": "Écoute : « cham ». Trouve toutes les images dont le mot commence par « cham ».",
     "role": "child",
     "spokenText": "Écoute : [[ʃɑ̃]]. Trouve toutes les images dont le mot commence par [[ʃɑ̃]]."
+  },
+  {
+    "id": "v-cfc3a072a2e7d75ca6dc",
+    "text": "nuit",
+    "role": "child"
   },
   {
     "id": "v-cfde07dd83d9ee9e52b5",
@@ -14765,6 +17645,11 @@
     "role": "child"
   },
   {
+    "id": "v-d03f0e5a4cee127ba4d2",
+    "text": "Combien font 100 moins 64 ?",
+    "role": "child"
+  },
+  {
     "id": "v-d0467d065474267153e7",
     "text": "Pompon entoure la réponse : 2 + 4 = 6.",
     "role": "child",
@@ -14783,6 +17668,11 @@
   {
     "id": "v-d083067d80158485c176",
     "text": "On découpe le mot : pa-ra-pluie.",
+    "role": "child"
+  },
+  {
+    "id": "v-d089366d92de08e07736",
+    "text": "Maths",
     "role": "child"
   },
   {
@@ -14864,6 +17754,11 @@
     "role": "child"
   },
   {
+    "id": "v-d1147d5e635924284c8b",
+    "text": "Munich",
+    "role": "child"
+  },
+  {
     "id": "v-d1288d8609ab04c95e4a",
     "text": "Que veut dire « Avoir du pain sur la planche » ? Choisis la bonne image.",
     "role": "child"
@@ -14875,6 +17770,11 @@
     "spokenText": "Pompon entoure la réponse : 1 plus 3 égale 4."
   },
   {
+    "id": "v-d1446d4e5558718a0894",
+    "text": "Six",
+    "role": "child"
+  },
+  {
     "id": "v-d15bc5c1da8f3faba6d6",
     "text": "Oui ! Il y a 10 pommes.",
     "role": "child"
@@ -14882,6 +17782,11 @@
   {
     "id": "v-d174c9cf5b421158dd1d",
     "text": "Quel mot commence comme « ordinateur » ?",
+    "role": "child"
+  },
+  {
+    "id": "v-d17fc3879fcf2e160de6",
+    "text": "lundi",
     "role": "child"
   },
   {
@@ -14908,6 +17813,11 @@
     "id": "v-d1b9f56503455c10284e",
     "text": "papillon. Un insecte qui a de grandes ailes colorées. Si ce mot est nouveau pour toi, tu peux demander à un adulte de t’en parler.",
     "role": "adult"
+  },
+  {
+    "id": "v-d1c52a4847a65ed6cc7d",
+    "text": "Combien font 7 fois 2 ?",
+    "role": "child"
   },
   {
     "id": "v-d1c618fa9ca5d6da9bd8",
@@ -14955,6 +17865,11 @@
     "text": "té",
     "role": "syllable",
     "spokenText": "[[te]]"
+  },
+  {
+    "id": "v-d26fbee33f878a6e88de",
+    "text": "fort",
+    "role": "child"
   },
   {
     "id": "v-d29d8955c4905d10ae31",
@@ -15009,6 +17924,11 @@
     "spokenText": "Pas cette syllabe. Écoute le début : [[ʁa]]."
   },
   {
+    "id": "v-d38d2dacec3fed1a3bc7",
+    "text": "Quel jour vient après vendredi ?",
+    "role": "child"
+  },
+  {
     "id": "v-d3977875da06f51b3095",
     "text": "Oui ! Il y a 4 fraises.",
     "role": "child"
@@ -15044,10 +17964,20 @@
     "role": "child"
   },
   {
+    "id": "v-d3c7149a02ed95e444d6",
+    "text": "Combien font 6 + 8 ?",
+    "role": "child"
+  },
+  {
     "id": "v-d3cdb3d465fd68f7d963",
     "text": "chat",
     "role": "syllable",
     "spokenText": "chat"
+  },
+  {
+    "id": "v-d3f9aa65ccf2e6aa40d4",
+    "text": "Le nombre 91",
+    "role": "child"
   },
   {
     "id": "v-d3fbda00a71940562005",
@@ -15084,6 +18014,11 @@
   {
     "id": "v-d4241a144f604b61f083",
     "text": "32",
+    "role": "child"
+  },
+  {
+    "id": "v-d42479580f2e1627cabc",
+    "text": "De la vapeur",
     "role": "child"
   },
   {
@@ -15154,6 +18089,11 @@
     "role": "child"
   },
   {
+    "id": "v-d4c91aa9ef296e37b42c",
+    "text": "Dans la phrase, quel mot est le verbe ?",
+    "role": "child"
+  },
+  {
     "id": "v-d4d282367017ac61cfc6",
     "text": "Écoute : « cham ». Touche l’image dont le mot commence par « cham ».",
     "role": "child",
@@ -15185,6 +18125,11 @@
     "role": "child"
   },
   {
+    "id": "v-d55d0871da973895def1",
+    "text": "Combien font 5 fois 2 ?",
+    "role": "child"
+  },
+  {
     "id": "v-d56af3136811fbab2d7a",
     "text": "Quel mot commence comme « fleur » ?",
     "role": "child"
@@ -15202,6 +18147,11 @@
   {
     "id": "v-d59ca61713dc11e9f462",
     "text": "Quel mot rime le mieux avec « crayon » ?",
+    "role": "child"
+  },
+  {
+    "id": "v-d5a4c0dbf8f02b9de80c",
+    "text": "C’est une ressource rare et précieuse",
     "role": "child"
   },
   {
@@ -15247,6 +18197,11 @@
     "role": "child"
   },
   {
+    "id": "v-d6257f6e40099c55cff6",
+    "text": "95",
+    "role": "child"
+  },
+  {
     "id": "v-d64238178a285a149fda",
     "text": "table",
     "role": "child"
@@ -15267,6 +18222,11 @@
     "role": "child"
   },
   {
+    "id": "v-d657fff0601c774bb683",
+    "text": "Ces",
+    "role": "child"
+  },
+  {
     "id": "v-d65833083982d99bf101",
     "text": "Trouve l’intrus : l’objet qui n’est pas comme les autres.",
     "role": "child"
@@ -15274,6 +18234,11 @@
   {
     "id": "v-d65cab7b959fafe1d326",
     "text": "m",
+    "role": "child"
+  },
+  {
+    "id": "v-d668127ae9ec53bc04e2",
+    "text": "Thessalonique",
     "role": "child"
   },
   {
@@ -15399,6 +18364,11 @@
     "role": "child"
   },
   {
+    "id": "v-d7f2c29f143d6990f2b5",
+    "text": "Là",
+    "role": "child"
+  },
+  {
     "id": "v-d7f36442b7720467b2a9",
     "text": "fourchette",
     "role": "child"
@@ -15441,6 +18411,11 @@
     "spokenText": "[[pu]]. [[pu]]."
   },
   {
+    "id": "v-d8974525063d1f250b00",
+    "text": "Anvers",
+    "role": "child"
+  },
+  {
     "id": "v-d8a0cc9795df9dbaca7a",
     "text": "Le Détective",
     "role": "child"
@@ -15463,6 +18438,11 @@
   {
     "id": "v-d970e90e3003d14c6c3d",
     "text": "pour se protéger de la pluie",
+    "role": "child"
+  },
+  {
+    "id": "v-d9763a0562a8a4b57541",
+    "text": "Capitales d’Europe",
     "role": "child"
   },
   {
@@ -15563,6 +18543,11 @@
     "role": "child"
   },
   {
+    "id": "v-da803f0c2e59b7a12a90",
+    "text": "Trouve l’intrus parmi ces nombres.",
+    "role": "child"
+  },
+  {
     "id": "v-da85aafc54a55a4727fc",
     "text": "Pompon montre la syllabe « to ».",
     "role": "child",
@@ -15578,6 +18563,16 @@
     "text": "fu",
     "role": "syllable",
     "spokenText": "[[fy]]"
+  },
+  {
+    "id": "v-da9f48d8fd17c272d97d",
+    "text": "froid",
+    "role": "child"
+  },
+  {
+    "id": "v-daacb21f3d7eeeba3c02",
+    "text": "Maman",
+    "role": "child"
   },
   {
     "id": "v-dab2de3ed9da67a190bf",
@@ -15688,8 +18683,18 @@
     "spokenText": "[[ta]]. [[ta]]."
   },
   {
+    "id": "v-dbee44b14a5b3f63d9be",
+    "text": "Cherche la moitié, le quart ou le dixième.",
+    "role": "child"
+  },
+  {
     "id": "v-dbf51d01dcbbcdb467e0",
     "text": "Pompon entoure le nombre qui continue la suite : 5.",
+    "role": "child"
+  },
+  {
+    "id": "v-dc055fa22e15eddcceb0",
+    "text": "L’oxygène",
     "role": "child"
   },
   {
@@ -15796,6 +18801,11 @@
     "role": "child"
   },
   {
+    "id": "v-dd3fd5f407b3f8b7052d",
+    "text": "Combien font 8 fois 3 ?",
+    "role": "child"
+  },
+  {
     "id": "v-dd4f7d3902487e7e112c",
     "text": "Pompon montre bougie.",
     "role": "child"
@@ -15892,6 +18902,16 @@
     "role": "child"
   },
   {
+    "id": "v-de3f824f23b342f243ec",
+    "text": "54",
+    "role": "child"
+  },
+  {
+    "id": "v-de426b6d6e8b634b83b3",
+    "text": "Quel animal pond des œufs ?",
+    "role": "child"
+  },
+  {
     "id": "v-de4ba31c733e3a0bc277",
     "text": "Regarde si les nombres avancent ou reculent.",
     "role": "child"
@@ -15904,6 +18924,11 @@
   {
     "id": "v-de580d7c092b0b4fb466",
     "text": "C’est un plat chaud.",
+    "role": "child"
+  },
+  {
+    "id": "v-de5c1d5b35f5771e7a54",
+    "text": "98",
     "role": "child"
   },
   {
@@ -15924,6 +18949,16 @@
   {
     "id": "v-de92d56d80ff3ccf70e8",
     "text": "Oui ! Il y a 9 fraises.",
+    "role": "child"
+  },
+  {
+    "id": "v-de95d2b39cc6454110b9",
+    "text": "lent",
+    "role": "child"
+  },
+  {
+    "id": "v-deefebb6b7db5e37684f",
+    "text": "Le requin",
     "role": "child"
   },
   {
@@ -15969,6 +19004,11 @@
   {
     "id": "v-df8fb037c3a77238247a",
     "text": "Trace la lettre K avec ton doigt.",
+    "role": "child"
+  },
+  {
+    "id": "v-df99efef1a262310f6af",
+    "text": "Quel jour vient après mercredi ?",
     "role": "child"
   },
   {
@@ -16027,6 +19067,11 @@
     "role": "child"
   },
   {
+    "id": "v-e0a70817dcb87de36db6",
+    "text": "tombe",
+    "role": "child"
+  },
+  {
     "id": "v-e0b0ce656541476f1dd3",
     "text": "Écoute : « hé ». Touche l’image dont le mot commence par « hé ».",
     "role": "child",
@@ -16064,6 +19109,11 @@
     "spokenText": "Écoute : [[tɑ̃]]. Touche l’image dont le mot commence par [[tɑ̃]]."
   },
   {
+    "id": "v-e136fdf87ce775899f86",
+    "text": "Combien font 4 fois 9 ?",
+    "role": "child"
+  },
+  {
     "id": "v-e15e978dd2aa516cfd34",
     "text": "On entend le son « on » à la fin de « poisson ».",
     "role": "child"
@@ -16076,6 +19126,16 @@
   {
     "id": "v-e174f400def1f7defcc4",
     "text": "Faire un froid de canard",
+    "role": "child"
+  },
+  {
+    "id": "v-e180099b13b38abf7b1a",
+    "text": "Combien font 25 pour cent de 40 ?",
+    "role": "child"
+  },
+  {
+    "id": "v-e1816b1ea0eebb3825d2",
+    "text": "Cork",
     "role": "child"
   },
   {
@@ -16140,6 +19200,11 @@
     "role": "child"
   },
   {
+    "id": "v-e2a4bcc7ccd602d87d0e",
+    "text": "Le système solaire",
+    "role": "child"
+  },
+  {
     "id": "v-e2abbcb4f724bb10b48a",
     "text": "Oui ! « Il pleut des cordes » veut dire : Il pleut très fort.",
     "role": "child"
@@ -16164,6 +19229,11 @@
     "text": "Écoute : « a ». Touche l’image dont le mot commence par « a ».",
     "role": "child",
     "spokenText": "Écoute : [[a]]. Touche l’image dont le mot commence par [[a]]."
+  },
+  {
+    "id": "v-e2caa92f73494782e48a",
+    "text": "Combien font 25 pour cent de 100 ?",
+    "role": "child"
   },
   {
     "id": "v-e2cea9288be3f51ab5ea",
@@ -16212,10 +19282,20 @@
     "role": "child"
   },
   {
+    "id": "v-e355a1a2085cfb077ee1",
+    "text": "À quoi servent les feuilles d’une plante ?",
+    "role": "child"
+  },
+  {
     "id": "v-e355b1d170897d429dda",
     "text": "Écoute : « gi ». Touche l’image dont le mot commence par « gi ».",
     "role": "child",
     "spokenText": "Écoute : [[ʒi]]. Touche l’image dont le mot commence par [[ʒi]]."
+  },
+  {
+    "id": "v-e35bc6775438898d4bbd",
+    "text": "Combien font 6 fois 1 ?",
+    "role": "child"
   },
   {
     "id": "v-e36674287a84dbbd3771",
@@ -16239,6 +19319,16 @@
     "role": "adult"
   },
   {
+    "id": "v-e388bc37eccf19020fac",
+    "text": "49",
+    "role": "child"
+  },
+  {
+    "id": "v-e38c3b7b8202e9d93d52",
+    "text": "Quel nombre vient après 2, 4, 8, 16 ?",
+    "role": "child"
+  },
+  {
     "id": "v-e3900dea1ebd28b13014",
     "text": "Pompon montre la syllabe « ci ».",
     "role": "child",
@@ -16250,10 +19340,20 @@
     "role": "child"
   },
   {
+    "id": "v-e3e21814c490ad7b3773",
+    "text": "L’ouïe",
+    "role": "child"
+  },
+  {
     "id": "v-e3ed3cf19dc96f45ae23",
     "text": "fo",
     "role": "syllable",
     "spokenText": "[[fɔ]]"
+  },
+  {
+    "id": "v-e3f00eb23bdfd5294033",
+    "text": "Le nombre 94",
+    "role": "child"
   },
   {
     "id": "v-e41adb763b50e5da5922",
@@ -16271,6 +19371,11 @@
     "role": "child"
   },
   {
+    "id": "v-e42506110c5270ef92a2",
+    "text": "Combien font 9 fois 5 ?",
+    "role": "child"
+  },
+  {
     "id": "v-e43398037d78f013043c",
     "text": "Du pain posé sur une planche",
     "role": "child"
@@ -16278,6 +19383,11 @@
   {
     "id": "v-e4705bfacdab7e3eac90",
     "text": "Quel mot rime le mieux avec « hibou » ?",
+    "role": "child"
+  },
+  {
+    "id": "v-e47df5a1a3003d0f6753",
+    "text": "Le cycle de l’eau",
     "role": "child"
   },
   {
@@ -16306,6 +19416,16 @@
     "role": "child"
   },
   {
+    "id": "v-e4f1d07fef5b791974d5",
+    "text": "Combien font 4 fois 1 ?",
+    "role": "child"
+  },
+  {
+    "id": "v-e4f3472293d23eba1e26",
+    "text": "Quel nombre vient après 5, 10, 15, 20 ?",
+    "role": "child"
+  },
+  {
     "id": "v-e4f9e54d9989a468c3e6",
     "text": "Cherche un objet de découverte.",
     "role": "child"
@@ -16324,6 +19444,11 @@
   {
     "id": "v-e50cb514838557236b48",
     "text": "Trouve les deux rond bleu.",
+    "role": "child"
+  },
+  {
+    "id": "v-e50d966c214131b7d3af",
+    "text": "Le chat",
     "role": "child"
   },
   {
@@ -16352,6 +19477,11 @@
     "role": "child"
   },
   {
+    "id": "v-e54f986dabb29383c031",
+    "text": "Andromède",
+    "role": "child"
+  },
+  {
     "id": "v-e55d4dce201fc5a58a92",
     "text": "Écoute bien : « gâteau ». Touche l’image de gâteau.",
     "role": "child"
@@ -16362,8 +19492,18 @@
     "role": "child"
   },
   {
+    "id": "v-e5762d4f5048e4f5fd16",
+    "text": "88",
+    "role": "child"
+  },
+  {
     "id": "v-e5786738a6d76428e2d7",
     "text": "Trouve les deux rond rouge.",
+    "role": "child"
+  },
+  {
+    "id": "v-e5a9b0e2e5088d544bd9",
+    "text": "La poule",
     "role": "child"
   },
   {
@@ -16377,8 +19517,23 @@
     "role": "child"
   },
   {
+    "id": "v-e5d06a0a13bf0d3c51ce",
+    "text": "Le nombre 75",
+    "role": "child"
+  },
+  {
     "id": "v-e5eb6c879fe16059eb3a",
     "text": "Combien de syllabes dans le mot « ordinateur » ?",
+    "role": "child"
+  },
+  {
+    "id": "v-e5f3a89d5bf814a91549",
+    "text": "Le chat dort sur le canapé.",
+    "role": "child"
+  },
+  {
+    "id": "v-e60e7f275fce41155dac",
+    "text": "Le nombre 50",
     "role": "child"
   },
   {
@@ -16417,6 +19572,11 @@
     "role": "child"
   },
   {
+    "id": "v-e684f441a1bbc9332749",
+    "text": "Combien font 4 fois 8 ?",
+    "role": "child"
+  },
+  {
     "id": "v-e68dcd7823be5bce1919",
     "text": "miroir",
     "role": "child"
@@ -16444,6 +19604,11 @@
   {
     "id": "v-e6b1f0acd48b3f4d5eeb",
     "text": "15 h",
+    "role": "child"
+  },
+  {
+    "id": "v-e6bca7f2861b63309e0a",
+    "text": "Suites de nombres",
     "role": "child"
   },
   {
@@ -16520,6 +19685,11 @@
     "role": "child"
   },
   {
+    "id": "v-e7a4de4e02a339d619b3",
+    "text": "Quelle est la capitale des Pays-Bas ?",
+    "role": "child"
+  },
+  {
     "id": "v-e7a9eafa2a738608c0a0",
     "text": "Trouve requin.",
     "role": "child"
@@ -16541,8 +19711,18 @@
     "role": "child"
   },
   {
+    "id": "v-e7cc6f2aeee42b089c78",
+    "text": "gros",
+    "role": "child"
+  },
+  {
     "id": "v-e7de04d97b3d5eb20c79",
     "text": "Écoute le début de « hibou ». Quel mot commence par le même son ?",
+    "role": "child"
+  },
+  {
+    "id": "v-e7f145b9ea9b2a1dd364",
+    "text": "la",
     "role": "child"
   },
   {
@@ -16601,6 +19781,11 @@
   {
     "id": "v-e8b06eaae222374e00d2",
     "text": "Oui, c’est le groupe qui en a le plus : 6 poussins.",
+    "role": "child"
+  },
+  {
+    "id": "v-e8b254123a9c08696fea",
+    "text": "Quelle est la capitale de la Grèce ?",
     "role": "child"
   },
   {
@@ -16670,6 +19855,11 @@
     "role": "child"
   },
   {
+    "id": "v-e9c435855563c4f6fa8e",
+    "text": "Combien font 8 fois 2 ?",
+    "role": "child"
+  },
+  {
     "id": "v-e9f88af9c6eb22d1b0c2",
     "text": "Remets les actions dans le bon ordre.",
     "role": "child"
@@ -16703,6 +19893,11 @@
   {
     "id": "v-ea53152f3b4517f686cd",
     "text": "Quel mot rime le mieux avec « lit » ?",
+    "role": "child"
+  },
+  {
+    "id": "v-ea567b2d71b00e753f41",
+    "text": "Le nombre 54",
     "role": "child"
   },
   {
@@ -16784,8 +19979,18 @@
     "role": "child"
   },
   {
+    "id": "v-eb49a16caddedf6ee773",
+    "text": "Choisis le bon mot pour compléter la phrase.",
+    "role": "child"
+  },
+  {
     "id": "v-eb582dff24e22bde0c87",
     "text": "courgette",
+    "role": "child"
+  },
+  {
+    "id": "v-eb6a905ee15f4de0258b",
+    "text": "Combien font 3 fois 9 ?",
     "role": "child"
   },
   {
@@ -16829,6 +20034,11 @@
     "role": "child"
   },
   {
+    "id": "v-ec00b39f753676a98c3a",
+    "text": "Combien font 4 fois 7 ?",
+    "role": "child"
+  },
+  {
     "id": "v-ec099b2a12b48a3d1754",
     "text": "Oui ! M s’écrit m en minuscule.",
     "role": "child"
@@ -16857,6 +20067,11 @@
   {
     "id": "v-eca73f779dde3de2bc8c",
     "text": "Trouve les deux rond vert.",
+    "role": "child"
+  },
+  {
+    "id": "v-ecaa51dc66d8843938dc",
+    "text": "Le nombre 65",
     "role": "child"
   },
   {
@@ -16896,6 +20111,11 @@
     "spokenText": "Écoute : [[tʁɔ]]. Touche l’image dont le mot commence par [[tʁɔ]]."
   },
   {
+    "id": "v-ed1eede354b6f458bdcb",
+    "text": "Oui, c’est bien le verbe !",
+    "role": "child"
+  },
+  {
     "id": "v-ed21d758a2489aed17a2",
     "text": "Écoute le début de « avion ». Quel mot commence par le même son ?",
     "role": "child"
@@ -16913,6 +20133,11 @@
   {
     "id": "v-ed403d66b0fd9c2d555c",
     "text": "Quel mot commence comme « coussin » ?",
+    "role": "child"
+  },
+  {
+    "id": "v-ed603364e44b0ae157b5",
+    "text": "Quel nombre vient après 100, 90, 80, 70 ?",
     "role": "child"
   },
   {
@@ -16935,6 +20160,11 @@
     "text": "Pompon entoure la réponse : 1 + 4 = 5.",
     "role": "child",
     "spokenText": "Pompon entoure la réponse : 1 plus 4 égale 5."
+  },
+  {
+    "id": "v-edbeab1b161b0d6f7389",
+    "text": "Tables de multiplication",
+    "role": "child"
   },
   {
     "id": "v-edd3c276fdc90fa0613f",
@@ -16973,6 +20203,16 @@
     "role": "child"
   },
   {
+    "id": "v-ee52c71a82015a5ea419",
+    "text": "facteur",
+    "role": "child"
+  },
+  {
+    "id": "v-ee64aec3f54e097dc17c",
+    "text": "Quel nombre vient après 6, 11, 17, 24, 32 ?",
+    "role": "child"
+  },
+  {
     "id": "v-ee6a5cdc99bf563c3c20",
     "text": "arbre. Une grande plante avec un tronc et des branches. Si ce mot est nouveau pour toi, tu peux demander à un adulte de t’en parler.",
     "role": "adult"
@@ -16987,6 +20227,11 @@
     "text": "Écoute : « trac ». Touche l’image dont le mot commence par « trac ».",
     "role": "child",
     "spokenText": "Écoute : [[tʁak]]. Touche l’image dont le mot commence par [[tʁak]]."
+  },
+  {
+    "id": "v-ee954c04113ee208f8fb",
+    "text": "Combien font 2 fois 1 ?",
+    "role": "child"
   },
   {
     "id": "v-ee9b618bdbe220a30d34",
@@ -17019,8 +20264,18 @@
     "role": "child"
   },
   {
+    "id": "v-ef0d10a132a9a9f2bfcf",
+    "text": "Je pense à un nombre. Je lui retire 4 et j’obtiens 9. Quel est ce nombre ?",
+    "role": "child"
+  },
+  {
     "id": "v-ef151913c067adca3339",
     "text": "Réécouter « va »",
+    "role": "child"
+  },
+  {
+    "id": "v-ef161c48f3c29b97e989",
+    "text": "Le chien",
     "role": "child"
   },
   {
@@ -17061,8 +20316,18 @@
     "spokenText": "Écoute : [[si]]. Trouve toutes les images dont le mot commence par [[si]]."
   },
   {
+    "id": "v-f02061767e59dda6a767",
+    "text": "Je pense à un nombre. Je le double et j’obtiens 18. Quel est ce nombre ?",
+    "role": "child"
+  },
+  {
     "id": "v-f04bbc0b8cc76d80bc0d",
     "text": "Quel mot commence comme « poule » ?",
+    "role": "child"
+  },
+  {
+    "id": "v-f04e265ff02c59ac79c8",
+    "text": "Du plastique",
     "role": "child"
   },
   {
@@ -17110,6 +20375,16 @@
     "text": "Écoute : « mou ». Touche l’image dont le mot commence par « mou ».",
     "role": "child",
     "spokenText": "Écoute : [[mu]]. Touche l’image dont le mot commence par [[mu]]."
+  },
+  {
+    "id": "v-f1415eccf34a2090d68d",
+    "text": "Combien font 3 fois 6 ?",
+    "role": "child"
+  },
+  {
+    "id": "v-f14d89b02d004de2cab4",
+    "text": "vend",
+    "role": "child"
   },
   {
     "id": "v-f188430756ede49bb9dc",
@@ -17182,6 +20457,11 @@
     "role": "child"
   },
   {
+    "id": "v-f20f5ff98f3908e22004",
+    "text": "68",
+    "role": "child"
+  },
+  {
     "id": "v-f21e35f5d24ffa89574a",
     "text": "Pourquoi met-elle ses lunettes ?",
     "role": "child"
@@ -17189,6 +20469,11 @@
   {
     "id": "v-f221873b97c28bc37b2a",
     "text": "On ne frappe pas la main ! Un coup de main, c’est aider quelqu’un.",
+    "role": "child"
+  },
+  {
+    "id": "v-f22f47088112bf1a5736",
+    "text": "Corinthe",
     "role": "child"
   },
   {
@@ -17218,8 +20503,18 @@
     "role": "child"
   },
   {
+    "id": "v-f29260a0c8003133ee3f",
+    "text": "CM2 10–11 ans",
+    "role": "child"
+  },
+  {
     "id": "v-f2a728b62bfc6d0356fb",
     "text": "Cherche le cercle.",
+    "role": "child"
+  },
+  {
+    "id": "v-f2ad45fd4bdee1fecccd",
+    "text": "À fabriquer sa nourriture",
     "role": "child"
   },
   {
@@ -17245,6 +20540,11 @@
   {
     "id": "v-f2de19f12f6573875bc7",
     "text": "Frappe doucement dans tes mains en disant « poisson ».",
+    "role": "child"
+  },
+  {
+    "id": "v-f2edbb0a84c439f8e158",
+    "text": "La baleine",
     "role": "child"
   },
   {
@@ -17281,6 +20581,11 @@
   {
     "id": "v-f3ce38ff6033f3cb2ae5",
     "text": "sur la voiture",
+    "role": "child"
+  },
+  {
+    "id": "v-f3d0f37bfeed79698c13",
+    "text": "Tu",
     "role": "child"
   },
   {
@@ -17321,8 +20626,18 @@
     "role": "adult"
   },
   {
+    "id": "v-f44d973399dc7f63bef0",
+    "text": "Les formes autour de moi",
+    "role": "child"
+  },
+  {
     "id": "v-f468cdaca77299987ad6",
     "text": "Pompon entoure le nombre qui continue la suite : 9.",
+    "role": "child"
+  },
+  {
+    "id": "v-f46d747b18e517631e4e",
+    "text": "Lisbonne",
     "role": "child"
   },
   {
@@ -17333,6 +20648,11 @@
   {
     "id": "v-f47a9d617fdaafd00557",
     "text": "Oui ! Il y a 9 poussins.",
+    "role": "child"
+  },
+  {
+    "id": "v-f49885ef296603ba1568",
+    "text": "Le verbe dans la phrase",
     "role": "child"
   },
   {
@@ -17389,8 +20709,23 @@
     "role": "child"
   },
   {
+    "id": "v-f5955f9d96884e8b9845",
+    "text": "Le lapin",
+    "role": "child"
+  },
+  {
+    "id": "v-f5a09ab5d2aa0c20cc4a",
+    "text": "Quel astre tourne autour de la Terre ?",
+    "role": "child"
+  },
+  {
     "id": "v-f5affed4210c1ddb8dc8",
     "text": "dans le ciel",
+    "role": "child"
+  },
+  {
+    "id": "v-f5b27d3e8baa32f92cff",
+    "text": "Le nombre 89",
     "role": "child"
   },
   {
@@ -17407,6 +20742,16 @@
   {
     "id": "v-f5d2754de1c567be686b",
     "text": "Trouve les deux livre.",
+    "role": "child"
+  },
+  {
+    "id": "v-f5d963ab1bd5b5b13393",
+    "text": "Le nombre 45",
+    "role": "child"
+  },
+  {
+    "id": "v-f5da63b16725150c374e",
+    "text": "Combien font 7 + 9 ?",
     "role": "child"
   },
   {
@@ -17443,6 +20788,11 @@
   {
     "id": "v-f647a253800b52c85b50",
     "text": "Réécouter « mou »",
+    "role": "child"
+  },
+  {
+    "id": "v-f651879ae16bb97039af",
+    "text": "Quel est le contraire de « devant » ?",
     "role": "child"
   },
   {
@@ -17512,6 +20862,11 @@
     "role": "child"
   },
   {
+    "id": "v-f758ecb2747d5a923625",
+    "text": "Combien font 8 fois 8 ?",
+    "role": "child"
+  },
+  {
     "id": "v-f784b254e9cdaf36d44e",
     "text": "On découpe le mot : é, lé, phant.",
     "role": "child",
@@ -17533,8 +20888,18 @@
     "role": "child"
   },
   {
+    "id": "v-f7da4c4bd7c7c5c7e21f",
+    "text": "à",
+    "role": "child"
+  },
+  {
     "id": "v-f7df42be3bf7c443556f",
     "text": "Cherche un objet d’école.",
+    "role": "child"
+  },
+  {
+    "id": "v-f7f1dd552431217b6fdd",
+    "text": "Combien font 81 moins 26 ?",
     "role": "child"
   },
   {
@@ -17570,8 +20935,18 @@
     "spokenText": "[[tɑ̃]]. [[tɑ̃]]."
   },
   {
+    "id": "v-f8519dcbfafd7d25a1db",
+    "text": "histoire",
+    "role": "child"
+  },
+  {
     "id": "v-f851e5e973792939d454",
     "text": "Oui ! lunettes est un vêtement.",
+    "role": "child"
+  },
+  {
+    "id": "v-f8526b9df8a2ab6ae8bb",
+    "text": "Que deviennent les déchets que l’on recycle ?",
     "role": "child"
   },
   {
@@ -17587,6 +20962,11 @@
   {
     "id": "v-f86ba31144828de9d5fb",
     "text": "Écoute bien : « courgette ». Touche l’image de courgette.",
+    "role": "child"
+  },
+  {
+    "id": "v-f8865044e92ca4d9eac7",
+    "text": "Dublin",
     "role": "child"
   },
   {
@@ -17613,6 +20993,11 @@
     "id": "v-f90e3a9da1ec3edd7cce",
     "text": "pantalon. Un vêtement qui couvre les jambes. Si ce mot est nouveau pour toi, tu peux demander à un adulte de t’en parler.",
     "role": "adult"
+  },
+  {
+    "id": "v-f913625faf042ab2502e",
+    "text": "De l’air",
+    "role": "child"
   },
   {
     "id": "v-f92566873d87f6e16bf8",
@@ -17647,6 +21032,11 @@
     "role": "child"
   },
   {
+    "id": "v-f9a52225cb0752f9a685",
+    "text": "Combien de pattes a une araignée ?",
+    "role": "child"
+  },
+  {
     "id": "v-f9ad4080870d9e939e35",
     "text": "Écoute le mot « soleil ». Touche les syllabes dans l’ordre pour écrire le mot.",
     "role": "child"
@@ -17664,6 +21054,11 @@
   {
     "id": "v-f9bc0ff773fa98ae0516",
     "text": "Quel mot commence comme « mouton » ?",
+    "role": "child"
+  },
+  {
+    "id": "v-f9d2da35071774dfdd4e",
+    "text": "Combien font 7 + 7 ?",
     "role": "child"
   },
   {
@@ -17688,6 +21083,16 @@
     "spokenText": "Pompon montre la syllabe [[bo]]."
   },
   {
+    "id": "v-f9efed6a127229493f45",
+    "text": "Le nombre 97",
+    "role": "child"
+  },
+  {
+    "id": "v-f9fb18aea1fa820a3326",
+    "text": "Je pense à un nombre. Je lui ajoute 15 et j’obtiens 40. Quel est ce nombre ?",
+    "role": "child"
+  },
+  {
     "id": "v-fa24c8d18feb525d1523",
     "text": "Pas cette syllabe. Écoute le début : « ba ».",
     "role": "child",
@@ -17696,6 +21101,11 @@
   {
     "id": "v-fa370688eb325dbce142",
     "text": "Oui ! pa-ra-pluie : 3 syllabes.",
+    "role": "child"
+  },
+  {
+    "id": "v-fa4e3e260f4ea02404e0",
+    "text": "Le nombre 79",
     "role": "child"
   },
   {
@@ -17711,6 +21121,21 @@
   {
     "id": "v-fa647a84498e4a29301d",
     "text": "Oui ! g s’écrit G en majuscule.",
+    "role": "child"
+  },
+  {
+    "id": "v-fa6dcbc9cc3bd12d7f37",
+    "text": "Combien font 8 fois 1 ?",
+    "role": "child"
+  },
+  {
+    "id": "v-fa71e000aa21f21c6e27",
+    "text": "Combien font 36 plus 27 ?",
+    "role": "child"
+  },
+  {
+    "id": "v-fa75c597ba85335a31f6",
+    "text": "Quel est le contraire de « chaud » ?",
     "role": "child"
   },
   {
@@ -17745,6 +21170,11 @@
     "role": "child"
   },
   {
+    "id": "v-fb74b679dc9f0b307e66",
+    "text": "Le nombre 78",
+    "role": "child"
+  },
+  {
     "id": "v-fb7a14376c3390463716",
     "text": "Pompon se lave les dents. Il enfile son pyjama. Il s’endort.",
     "role": "child"
@@ -17753,6 +21183,11 @@
     "id": "v-fba5a1601c835fed76a3",
     "text": "piano. Un instrument de musique avec des touches noires et blanches. Si ce mot est nouveau pour toi, tu peux demander à un adulte de t’en parler.",
     "role": "adult"
+  },
+  {
+    "id": "v-fbac1fa00a479f453016",
+    "text": "Le nombre 85",
+    "role": "child"
   },
   {
     "id": "v-fbace8bc6887442e94c0",
@@ -17764,6 +21199,11 @@
     "text": "Pas cette syllabe. Écoute le début : « pin ».",
     "role": "child",
     "spokenText": "Pas cette syllabe. Écoute le début : [[pɛ̃]]."
+  },
+  {
+    "id": "v-fbce25995edddee18ead",
+    "text": "En hiver, il neige et on porte un bonnet. Quelle saison est-ce ?",
+    "role": "child"
   },
   {
     "id": "v-fbd2bcdfdad489998cfa",
@@ -17802,6 +21242,11 @@
     "role": "child"
   },
   {
+    "id": "v-fc5eed252a8f77b6b7e7",
+    "text": "59",
+    "role": "child"
+  },
+  {
     "id": "v-fc6b11439e1fcc24b4fd",
     "text": "Oui ! « loup » devient « roue » : on a changé le premier son.",
     "role": "child"
@@ -17809,6 +21254,11 @@
   {
     "id": "v-fc8e2817d251772d98f9",
     "text": "19 h",
+    "role": "child"
+  },
+  {
+    "id": "v-fc8eba5f5e73ec75620a",
+    "text": "Logique",
     "role": "child"
   },
   {
@@ -17854,8 +21304,18 @@
     "role": "child"
   },
   {
+    "id": "v-fd66e53be6c71f644d76",
+    "text": "Le nombre 99",
+    "role": "child"
+  },
+  {
     "id": "v-fd7c12ef9e62afe5e8ef",
     "text": "Regarde ce qui doit arriver en premier.",
+    "role": "child"
+  },
+  {
+    "id": "v-fd7d3d7fba5af66f3673",
+    "text": "Combien font 6 fois 3 ?",
     "role": "child"
   },
   {
@@ -17902,6 +21362,11 @@
     "role": "child"
   },
   {
+    "id": "v-fded4ab8f7c4806e4e9a",
+    "text": "dragon",
+    "role": "child"
+  },
+  {
     "id": "v-fdf0aa6ab796be716d93",
     "text": "5 fraises",
     "role": "child"
@@ -17924,10 +21389,20 @@
     "spokenText": "[[fʁɔ]]. [[fʁɔ]]."
   },
   {
+    "id": "v-fe578cb028023f4686f6",
+    "text": "usé",
+    "role": "child"
+  },
+  {
     "id": "v-fe57ee0945a930999e65",
     "text": "Pompon montre la syllabe « fu ».",
     "role": "child",
     "spokenText": "Pompon montre la syllabe [[fy]]."
+  },
+  {
+    "id": "v-fe68450ea18bc00559f3",
+    "text": "petit",
+    "role": "child"
   },
   {
     "id": "v-fe713eef2916da894dc5",
@@ -17943,6 +21418,11 @@
   {
     "id": "v-fe7cafcbfb122af13f2a",
     "text": "Quel mot rime le mieux avec « table » ?",
+    "role": "child"
+  },
+  {
+    "id": "v-fe929c2c704cbfe91acb",
+    "text": "Quel nombre vient après 1, 3, 9, 27 ?",
     "role": "child"
   },
   {
@@ -18004,6 +21484,11 @@
     "role": "child"
   },
   {
+    "id": "v-ff5020fe4bfb88edd169",
+    "text": "Le nombre 88",
+    "role": "child"
+  },
+  {
     "id": "v-ff7356a2e767dc98f38e",
     "text": "moto",
     "role": "child"
@@ -18011,6 +21496,16 @@
   {
     "id": "v-ff8e3b9e81f982efbcd8",
     "text": "Pompon montre cahier.",
+    "role": "child"
+  },
+  {
+    "id": "v-ffb8bd6e1cc5e9b4fe67",
+    "text": "Combien font 9 + 9 ?",
+    "role": "child"
+  },
+  {
+    "id": "v-ffca87e97b0e6545668d",
+    "text": "Tu dessines un dragon.",
     "role": "child"
   },
   {

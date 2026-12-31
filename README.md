@@ -1,15 +1,16 @@
 # Pompon Aventure — dépôt public
 
-## Version courante — 31 décembre 2026 (audio préenregistré et hors connexion)
+## Version courante — 31 décembre 2026 (parcours PS → CM2, audio et hors connexion)
 
-Cette version, fusionnée dans `main`, intègre les priorités PA-AUD-01 à 05 : protection contre les écritures concurrentes, lexique corrigé, voix locale préenregistrée, préparation volontaire hors connexion et sauvegarde/restauration parentale vérifiée.
+Cette version, publiée sur `main`, intègre les priorités PA-AUD-01 à 05 et le **décloisonnement par progression** : 8 niveaux (PS, MS, GS, CP, CE1, CE2, CM1, CM2), 4 domaines (Maths, Langage, Logique, Découverte) et 37 activités. Les activités de la classe et des niveaux inférieurs sont ouvertes ; un niveau supérieur d’un domaine s’ouvre quand **toutes les activités du niveau précédent dans ce domaine ont au moins 1 étoile**.
 
-- **Voix préenregistrées Piper/Siwis** : 3 504 MP3 (52 932 669 octets, 8 597,6 secondes) et 21 effets/notes WAV, identiques dans `docs/audio`, `app/www/audio` et les assets Android. Aucune synthèse vocale dynamique ni API distante dans l'application ; aucun prénom réel n'est prononcé. Voix validées par le porteur du projet.
-- **Hors connexion** : pack volontaire vérifié par empreinte (3 531 ressources, 56 420 806 octets), service worker et manifeste PWA. L'accès Web à froid sans préparation n'est pas garanti.
-- **HTML courant** : 518 290 octets, SHA-256 `3779d80e109ec4fe916fd835a1460c7d281606a13b16fb369539fcf597d04515`, identique dans `app/www/index.html`, `docs/index.html` (publié) et `app/android/app/src/main/assets/public/index.html`.
-- **Tests** : 81/81 contrôles Chrome en local (104/104 avec les campagnes Firefox complémentaires) ; voir `QA_PA_AUD_01_05_20261231.md`.
+- **Parcours « Mon parcours »** : 37 activités (16 historiques + 21 nouvelles : « Les jours de la semaine » en GS et 4 activités par niveau de CP à CM2), 5 manches par activité. L’écran remplace les onglets PS/MS/GS par 4 domaines et un chemin de 8 niveaux ; les activités verrouillées affichent le niveau à terminer.
+- **Voix préenregistrées Piper/Siwis** : 4 203 MP3 (60 565 153 octets, 9 825,0 secondes ; dont 699 nouveaux clips pour le parcours et ses titres) et 21 effets/notes WAV, identiques dans `docs/audio`, `app/www/audio` et les assets Android. Aucune synthèse vocale dynamique ni API distante dans l'application ; aucun prénom réel n'est prononcé. Voix validées par le porteur du projet.
+- **Hors connexion** : pack volontaire vérifié par empreinte (4 230 ressources, 64 490 761 octets), service worker et manifeste PWA. L'accès Web à froid sans préparation n'est pas garanti.
+- **HTML courant** : 596 748 octets, SHA-256 `64a113308d7ada9349e64dd32584286da048582f07ef92b138ad7456ac1306fa`, identique dans `app/www/index.html`, `docs/index.html` (publié) et `app/android/app/src/main/assets/public/index.html`.
+- **Tests** : 86/86 contrôles Chrome en local (13 specs, dont la nouvelle spec 13 « Décloisonnement ») ; les campagnes Firefox complémentaires et la recette Android physique ne sont pas rejouées par ce lot.
 - **Documents** : `PA_AUDIO_PRE_ENREGISTRES.md`, `PA_AUD_01_05_STOCKAGE.md`, `PA-AUD-02-03-RAPPORT.md`, `PA-AUD-04_OFFLINE.md`, `QA_PA_AUD_01_05_20261231.md`, `LICENSE`, `PRIVACY.md`, `SECURITY.md`, `CREDITS.md`, `ARCHIVES.md`, `CHANGELOG.md`.
-- L'APK archivée du 10 décembre ne contient pas cette évolution. La recette Android physique, TalkBack et la compilation d'une nouvelle APK signée restent à faire.
+- L'APK archivée du 10 décembre ne contient pas cette évolution. La recette Android physique, TalkBack et la compilation d'une nouvelle APK signée restent à faire ; aucune APK n'a été compilée pour ce lot.
 
 Les sections datées ci-dessous sont historiques : les empreintes, états et tests qu'elles décrivent ne s'appliquent qu'aux versions correspondantes.
 

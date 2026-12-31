@@ -9,13 +9,9 @@ module.exports = {
   title: 'Démarrage : ouverture, profil, accueil, compatibilité',
   browser: true,
   async run(t, ctx, app) {
-    await t('Écran d’ouverture : 3 classes PS/MS/GS, MS présélectionnée, dialogue modal focalisé', async () => {
+    await t('Écran d’ouverture : 8 classes de la PS au CM2, MS présélectionnée, dialogue modal focalisé', async () => {
       const choices = await app.eval("[...document.querySelectorAll('[data-section-choice]')].map(b => ({ id: b.dataset.sectionChoice, pressed: b.getAttribute('aria-pressed') }))");
-      assert.deepEqual(choices, [
-        { id: 'ps', pressed: 'false' },
-        { id: 'ms', pressed: 'true' },
-        { id: 'gs', pressed: 'false' }
-      ]);
+      assert.deepEqual(choices, ['ps', 'ms', 'gs', 'cp', 'ce1', 'ce2', 'cm1', 'cm2'].map(id => ({ id, pressed: id === 'ms' ? 'true' : 'false' })));
       assert.equal(await app.eval("document.querySelector('.modal-card').getAttribute('role')"), 'dialog');
       assert.equal(await app.eval("document.querySelector('.modal-card').getAttribute('aria-modal')"), 'true');
       assert.equal(await app.eval('document.activeElement && document.activeElement.id'), 'setupName');
@@ -93,6 +89,19 @@ module.exports = {
       await app.click('#setupGo');
       await app.waitFor("!!document.querySelector('.worlds.v5')");
       assert.equal((await app.store()).profile.character, 'boy');
+    });
+
+    await t('Création d’un profil CM2 : classe et âge (11 ans) enregistrés', async () => {
+      await app.freshSetup();
+      await app.fill('#setupName', 'Mila');
+      await app.click('[data-section-choice=cm2]');
+      assert.equal(await app.eval("document.querySelector('[data-section-choice=cm2]').getAttribute('aria-pressed')"), 'true');
+      await app.click('#setupGo');
+      await app.waitFor("!!document.querySelector('.worlds.v5')");
+      const stored = await app.store();
+      assert.equal(stored.profile.section, 'cm2');
+      assert.equal(stored.profile.age, 11);
+      assert.match(await app.text('.section-pill'), /CM2/);
     });
   }
 };
