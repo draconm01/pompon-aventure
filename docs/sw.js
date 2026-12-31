@@ -1,6 +1,6 @@
 'use strict';
 // Generated from tools/pwa-sw-template.js and the exact local asset inventory.
-const POM_MANIFEST = {"schema":1,"version":"f704ee8edc2e0fee4a2a43d6a2dbe359e33fcaa79405e26e175646ad96bcf116","entries":[{"path":"icons/pompon-192.png","bytes":1932,"sha256":"1ddf99a674028ce5ecc4a884170762e4a337fa78adffbc2368eb7ee538cf6719"},{"path":"icons/pompon-512.png","bytes":5653,"sha256":"e7763b502de4f18cfa3d987ba1cd763e1060e97759f723de316c85bf9dbffa09"},{"path":"index.html","bytes":248998,"sha256":"dc5d17117a406463ebb415f09888d4045d9c97e2ef68364720ce969d105e1aa0"},{"path":"manifest.webmanifest","bytes":365,"sha256":"6ce06c1ed6bb6431948082d06747ba631f002c103d934e0106d87904437a7f5b"}]};
+const POM_MANIFEST = {"schema":1,"version":"ac232f825bd172bffe270830442e9159dbc3f60407a24f35e9fe2e0e5f941dee","entries":[{"path":"icons/pompon-192.png","bytes":1932,"sha256":"1ddf99a674028ce5ecc4a884170762e4a337fa78adffbc2368eb7ee538cf6719"},{"path":"icons/pompon-512.png","bytes":5653,"sha256":"e7763b502de4f18cfa3d987ba1cd763e1060e97759f723de316c85bf9dbffa09"},{"path":"index.html","bytes":249399,"sha256":"37864f2d6ee673286090b011af6c81f27e7c08020b9011804e6d8a215d389865"},{"path":"manifest.webmanifest","bytes":365,"sha256":"6ce06c1ed6bb6431948082d06747ba631f002c103d934e0106d87904437a7f5b"}]};
 const SCOPE = self.registration.scope;
 const SCOPE_URL = new URL(SCOPE);
 const PREFIX = 'pompon-aventure-offline:' + encodeURIComponent(SCOPE) + ':';

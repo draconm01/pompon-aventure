@@ -74,6 +74,7 @@ Après intégration des autres lots sur la copie candidate :
    versionné : python tools/appliquer-pwa.py docs/index.html. Le script est
    idempotent et recalcule les hashes des scripts inline. Les directives
    worker-src, child-src, manifest-src, media-src autorisent uniquement self.
+   img-src autorise self et data: pour un favicon embarqué explicite (pas de requête implicite /favicon.ico).
    La fusion audio peut ajouter ses propres règles strictes nécessaires.
 3. Exécuter python tools/preparer-pwa.py. Cette étape met à jour une unique
    métadonnée HTML pompon-offline-pack (nombre et volume réel du pack) avant

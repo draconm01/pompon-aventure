@@ -154,8 +154,8 @@ const vtag=code=>versions[code].manifest.version.slice(0,12);
    const registrations=await q.evaluate(()=>navigator.serviceWorker.getRegistrations().then(x=>x.length));assert.equal(registrations,0);await native.close();
    return {fileLabel:true,nativeLabelStub:true,nativeNotExecuted:true};
  });
- assert.equal(errors.length,0,errors.join('\n'));assert.equal(csp.length,0,csp.join('\n'));
  report.pageErrors=errors;report.cspViolations=csp;
+ assert.equal(errors.length,0,errors.join('\n'));assert.equal(csp.length,0,csp.join('\n'));report.hygiene='PASS';
 })().catch(e=>{report.fatal=String(e);process.exitCode=1;console.error(e);}).finally(async()=>{
  report.end=new Date().toISOString();report.counts={PASS:report.rows.filter(x=>x.status==='PASS').length,FAIL:report.rows.filter(x=>x.status==='FAIL').length};report.serverRequests=requests;save();console.log(JSON.stringify(report.counts));if(browser)await browser.close();server.close();const resolvedWork=path.resolve(work),allowedTemp=path.resolve(os.tmpdir())+path.sep;assert(resolvedWork.startsWith(allowedTemp)&&path.basename(resolvedWork).startsWith('pompon-pwa-qa-'),'Unexpected temporary path');fs.rmSync(resolvedWork,{recursive:true,force:true});
 });

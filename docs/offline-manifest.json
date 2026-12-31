@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": "f704ee8edc2e0fee4a2a43d6a2dbe359e33fcaa79405e26e175646ad96bcf116",
+  "version": "ac232f825bd172bffe270830442e9159dbc3f60407a24f35e9fe2e0e5f941dee",
   "entries": [
     {
       "path": "icons/pompon-192.png",
@@ -14,8 +14,8 @@
     },
     {
       "path": "index.html",
-      "bytes": 248998,
-      "sha256": "dc5d17117a406463ebb415f09888d4045d9c97e2ef68364720ce969d105e1aa0"
+      "bytes": 249399,
+      "sha256": "37864f2d6ee673286090b011af6c81f27e7c08020b9011804e6d8a215d389865"
     },
     {
       "path": "manifest.webmanifest",
