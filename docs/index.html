@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="fr"><head><meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-y0pA2pLqZLTX1PBH051y0D+vv0LO4nJWOsDIblTZE0Q=' 'sha256-bGsc4ChPJMWbdXirE62gi8D2hX5YnYzkp24y1RV1k7Y='; style-src 'unsafe-inline'; connect-src 'none'; base-uri 'none'; form-action 'none'; object-src 'none'"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#37b9bd"><title>Pompon Aventure V5 — Alpha 1.5.1 TEST</title><meta name="description" content="Pompon Aventure V5 : jeux éducatifs hors ligne pour la maternelle (petite, moyenne et grande section)."><style>:root{
+<html lang="fr"><head><meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-y0pA2pLqZLTX1PBH051y0D+vv0LO4nJWOsDIblTZE0Q=' 'sha256-dlXIXyoQZN73YlzO0A6xcHdN3nTG5beYZUz96Dpuw5A='; style-src 'unsafe-inline'; connect-src 'none'; base-uri 'none'; form-action 'none'; object-src 'none'"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#37b9bd"><title>Pompon Aventure V5 — Alpha 1.5.1 TEST</title><meta name="description" content="Pompon Aventure V5 : jeux éducatifs hors ligne pour la maternelle (petite, moyenne et grande section)."><style>:root{
   --ink:#263451;--muted:#65738f;--paper:#fffdf8;--cream:#fff3cb;--sky:#dff4ff;
   --turq:#37b9bd;--coral:#ff7c73;--honey:#f5c84b;--lilac:#b9a5ee;--green:#8bd49b;
   --edge:#e4c55e;--shadow:0 10px 28px rgba(38,52,81,.13);--radius:24px;
@@ -689,6 +689,7 @@ const defaults = {
 
 let storageFault = '';
 let storageReadBlocked = false;
+let storageWriter=false, storageRaw=null, storageRawKnown=false, releaseStorageWriter=null;
 function showStorageNotice() {
   const box=document.querySelector('#localStorageNotice');
   if(box){box.textContent=storageFault;box.hidden=!storageFault;}
@@ -793,7 +794,7 @@ function sanitizeState(parsed){
 function loadState() {
   let raw;
   const fresh=defaultsCopy();
-  try { raw=localStorage.getItem(KEY); }
+  try { raw=localStorage.getItem(KEY); storageRaw=raw; storageRawKnown=true; }
   catch {
     storageFault='Stockage local indisponible : la progression n’est pas enregistrée.';
     storageReadBlocked=true;
@@ -810,15 +811,32 @@ function loadState() {
     return fresh;
   }
 }
-function saveState(candidate) {
-  if(storageReadBlocked){showStorageNotice();return false;}
+function storageCanWrite(){
+  if(!storageWriter || !storageRawKnown){
+    storageFault="Écriture refusée : cet onglet ne détient pas le verrou de stockage. Recharge la page après avoir fermé l'autre onglet.";
+    showStorageNotice();return false;
+  }
+  try{
+    if(localStorage.getItem(KEY)!==storageRaw){
+      storageReadBlocked=true;
+      storageFault="Les données ont changé ailleurs. Aucune écriture n'a été effectuée. Recharge avant de continuer.";
+      showStorageNotice();return false;
+    }
+  }catch{storageFault="Stockage local indisponible. Aucune écriture confirmée.";showStorageNotice();return false;}
+  return true;
+}
+function saveState(candidate, recovery=false) {
+  if(!storageCanWrite())return false;
+  if(storageReadBlocked&&!recovery){showStorageNotice();return false;}
   if(candidate.settings.parentPin){
     storageFault='Le code parental doit d’abord être sécurisé. Ouvre l’espace parent avec ton code habituel ; les nouvelles données ne sont pas encore enregistrées.';
     showStorageNotice();
     return false;
   }
   try {
-    localStorage.setItem(KEY,JSON.stringify(candidate));
+    const raw=JSON.stringify(candidate);
+    localStorage.setItem(KEY,raw);
+    storageRaw=raw;storageReadBlocked=false;
     storageFault='';
     showStorageNotice();
     return true;
@@ -829,9 +847,10 @@ function saveState(candidate) {
   }
 }
 function resetState() {
+  if(!storageCanWrite())return null;
   try {
-    localStorage.removeItem(KEY);
-    localStorage.removeItem(KEY+':parent-attempts');
+    localStorage.removeItem(KEY);storageRaw=null;
+    try{localStorage.removeItem(KEY+':parent-attempts');}catch{}
   } catch {
     storageFault='Réinitialisation non confirmée : le stockage local est indisponible.';
     showStorageNotice();
@@ -855,7 +874,7 @@ try {const saved=JSON.parse(localStorage.getItem(gateLockKey)||'null');
 function saveGateAttempt(fail=false){
   if(!fail) gateAttempt={failures:0,until:0};
   else if(++gateAttempt.failures>=5) gateAttempt={failures:0,until:Date.now()+30000};
-  try{localStorage.setItem(gateLockKey,JSON.stringify(gateAttempt));}catch{}
+  if(storageWriter)try{localStorage.setItem(gateLockKey,JSON.stringify(gateAttempt));}catch{}
 }
 function gateWait(){
   return Math.max(0,Math.ceil((gateAttempt.until-Date.now())/1000));
@@ -899,7 +918,7 @@ async function migrateLegacyPin(){
 }
 
 const app = document.querySelector('#app');
-let state = loadState();
+let state = defaultsCopy();
 let screen = 'home';
 let game = null;
 let gameStartedAt = 0;
@@ -1324,6 +1343,7 @@ function scrollToTop(){try{window.scrollTo(0,0);document.documentElement.scrollT
 function go(next){stopVoice();clearTimeout(sessionTimer);sessionTimer=null;clearGameTimers();gameRunId++;queryAll('.modal[data-app-modal]').forEach(m=>{const release=m.__release;if(typeof release==='function')release();m.remove()});screen=next;game=null;render();scrollToTop();}
 
 function render(){
+  if(screen==='parent'){releaseSetupDialog();renderParent();return;}
   if(!state.profile.name){renderSetup();return;}
   if(screen==='home') renderHome();
   else if(screen==='mission') renderMission();
@@ -1342,11 +1362,12 @@ let setupRelease=null;
 function releaseSetupDialog(){if(typeof setupRelease==='function'){const release=setupRelease;setupRelease=null;release();}}
 function renderSetup(){
   releaseSetupDialog();
-  app.innerHTML=`<main class="modal"><div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="setupTitle">${mascot()}<div class="v5-kicker">Pompon Aventure V5</div><h2 id="setupTitle">Bienvenue dans l’aventure !</h2><p>Créons le profil de l’enfant. Pompon restera son guide dans toute l’application.</p><div class="form-grid"><label class="field">Prénom ou petit nom<input id="setupName" maxlength="20" autocomplete="off" placeholder="Prénom ou pseudo"></label></div><h3 style="margin-bottom:2px">Choisis ta classe</h3><p style="margin-top:0;color:var(--muted)">L’application te proposera des jeux adaptés à ta section.</p><div class="section-picker" role="group" aria-label="Niveau de classe">${Object.values(SECTIONS).map(s=>`<button type="button" class="section-choice${s.id==='ms'?' selected':''}" data-section-choice="${s.id}" aria-pressed="${s.id==='ms'}"><span class="face" aria-hidden="true">${s.emoji}</span><b>${s.pick}</b><small>${s.range}</small></button>`).join('')}</div><h3 style="margin-bottom:6px">Choisis ton personnage</h3><p style="margin-top:0;color:var(--muted)">Ce personnage représente l’enfant. Pompon reste la mascotte-guide.</p><div class="character-picker" role="group" aria-label="Choisir un personnage"><button type="button" class="character-choice selected" data-character="girl" aria-pressed="true"><span class="face" aria-hidden="true">👧</span>Fille</button><button type="button" class="character-choice" data-character="boy" aria-pressed="false"><span class="face" aria-hidden="true">👦</span>Garçon</button><button type="button" class="character-choice" data-character="girl-medium" aria-pressed="false"><span class="face" aria-hidden="true">👧🏽</span>Fille — teint mat</button><button type="button" class="character-choice" data-character="boy-medium" aria-pressed="false"><span class="face" aria-hidden="true">👦🏽</span>Garçon — teint mat</button></div><div class="toolbar"><button type="button" class="primary" id="setupGo">Commencer avec Pompon</button></div></div></main>`;
+  app.innerHTML=`<main class="modal"><div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="setupTitle">${mascot()}<div class="v5-kicker">Pompon Aventure V5</div><h2 id="setupTitle">Bienvenue dans l’aventure !</h2><p>Créons le profil de l’enfant. Pompon restera son guide dans toute l’application.</p><div class="form-grid"><label class="field">Pseudonyme (conseillé)<input id="setupName" maxlength="20" autocomplete="off" placeholder="Petit nom fictif"></label></div><h3 style="margin-bottom:2px">Choisis ta classe</h3><p style="margin-top:0;color:var(--muted)">L’application te proposera des jeux adaptés à ta section.</p><div class="section-picker" role="group" aria-label="Niveau de classe">${Object.values(SECTIONS).map(s=>`<button type="button" class="section-choice${s.id==='ms'?' selected':''}" data-section-choice="${s.id}" aria-pressed="${s.id==='ms'}"><span class="face" aria-hidden="true">${s.emoji}</span><b>${s.pick}</b><small>${s.range}</small></button>`).join('')}</div><h3 style="margin-bottom:6px">Choisis ton personnage</h3><p style="margin-top:0;color:var(--muted)">Ce personnage représente l’enfant. Pompon reste la mascotte-guide.</p><div class="character-picker" role="group" aria-label="Choisir un personnage"><button type="button" class="character-choice selected" data-character="girl" aria-pressed="true"><span class="face" aria-hidden="true">👧</span>Fille</button><button type="button" class="character-choice" data-character="boy" aria-pressed="false"><span class="face" aria-hidden="true">👦</span>Garçon</button><button type="button" class="character-choice" data-character="girl-medium" aria-pressed="false"><span class="face" aria-hidden="true">👧🏽</span>Fille — teint mat</button><button type="button" class="character-choice" data-character="boy-medium" aria-pressed="false"><span class="face" aria-hidden="true">👦🏽</span>Garçon — teint mat</button></div><div class="toolbar"><button type="button" class="primary" id="setupGo">Commencer avec Pompon</button><button type="button" class="secondary" id="setupRestore">Restaurer une sauvegarde (parent)</button></div></div></main>`;
   let selected='girl',selectedSection='ms';
   queryAll('[data-character]').forEach(b=>addListener(b, 'click', ()=>{selected=b.dataset.character;queryAll('[data-character]').forEach(x=>{const on=x===b;x.classList.toggle('selected',on);x.setAttribute('aria-pressed',String(on));});}));
   queryAll('[data-section-choice]').forEach(b=>addListener(b, 'click', ()=>{selectedSection=b.dataset.sectionChoice;queryAll('[data-section-choice]').forEach(x=>{const on=x===b;x.classList.toggle('selected',on);x.setAttribute('aria-pressed',String(on));});}));
   addListener(document.querySelector('#setupName'), 'keydown', e=>{if(e.key==='Enter'){e.preventDefault();document.querySelector('#setupGo').click();}});
+  addListener(document.querySelector('#setupRestore'),'click',openParentGate);
   addListener(document.querySelector('#setupGo'), 'click', ()=>{const n=document.querySelector('#setupName').value.trim(); if(!n){document.querySelector('#setupName').focus();return;} state.profile.name=n;state.profile.section=selectedSection;state.profile.age=SECTIONS[selectedSection].age;state.profile.character=selected;persist();releaseSetupDialog();render();});
   setupRelease=activateDialog(document.querySelector('.modal-card'),{initialFocus:document.querySelector('#setupName')});
 }
@@ -2294,9 +2315,9 @@ function openParentGate(){
 function renderParent(){
   const totalSeconds=state.sessions.reduce((n,s)=>n+(s.durationSeconds||0),0);const today=new Date().toISOString().slice(0,10);const todaySessions=state.sessions.filter(s=>s.date.slice(0,10)===today);const skills=[...new Set(state.sessions.map(s=>s.skill))];
   shell(`<section class="panel"><h2>👨‍👩‍👧 Espace parent</h2><div class="stats"><div class="stat"><span>Sessions</span><b>${state.sessions.length}</b></div><div class="stat"><span>Aujourd’hui</span><b>${todaySessions.length}</b></div><div class="stat"><span>Temps total</span><b>${formatDuration(totalSeconds)}</b></div><div class="stat"><span>Étoiles</span><b>${Object.values(state.stars).reduce((a,b)=>a+b,0)}</b></div></div></section>
-  <section class="panel"><h3>Profil & réglages</h3><div class="form-grid"><label class="field">Prénom<input id="pName" value="${esc(state.profile.name)}" maxlength="20"></label><label class="field">Personnage<select id="pCharacter"><option value="girl" ${state.profile.character==='girl'?'selected':''}>Fille</option><option value="boy" ${state.profile.character==='boy'?'selected':''}>Garçon</option><option value="girl-medium" ${state.profile.character==='girl-medium'?'selected':''}>Fille — teint mat</option><option value="boy-medium" ${state.profile.character==='boy-medium'?'selected':''}>Garçon — teint mat</option></select></label><label class="field">Classe<select id="pSection">${Object.values(SECTIONS).map(s=>`<option value="${s.id}" ${s.id===profileSection()?'selected':''}>${s.emoji} ${s.label} (${s.range})</option>`).join('')}</select></label><label class="field">Durée max. d’une session<select id="pTime">${[3,5,10,0].map(n=>`<option value="${n}" ${n===state.settings.maxSessionMinutes?'selected':''}>${n?`${n} minutes`:'Libre'}</option>`).join('')}</select></label><label class="field">Nouveau PIN parental<input id="pPin" type="password" inputmode="numeric" autocomplete="new-password" maxlength="6" placeholder="4 à 6 chiffres (facultatif)"><small>Conseillé pour protéger l’espace parent. Vide : ne rien changer.</small></label></div><label class="switch"><span><b>Mode concentration</b><br><small>Moins d’animations, séquences plus courtes.</small></span><input id="pFocus" type="checkbox" ${state.settings.focus?'checked':''}></label><label class="switch"><span><b>Voix et consignes</b><br><small>Pompon : profil enfantin • Narrateur : adulte doux.</small></span><input id="pVoice" type="checkbox" ${state.settings.voiceEnabled?'checked':''}></label><label class="switch"><span><b>Annoncer les boutons</b><br><small>Lit le nom du bouton sélectionné au clavier (sauf Réécouter et espace parent).</small></span><input id="pAnnounce" type="checkbox" ${state.settings.announceButtons?'checked':''}></label><label class="switch"><span><b>Effets sonores</b></span><input id="pEffects" type="checkbox" ${state.settings.effectsEnabled?'checked':''}></label><label class="switch"><span><b>Musique douce</b><br><small>Coupée automatiquement en mode concentration.</small></span><input id="pMusic" type="checkbox" ${state.settings.musicEnabled?'checked':''}></label><div class="audio-grid"><label class="field">Volume général<input id="pMasterVolume" type="range" min="0" max="1" step=".05" value="${state.settings.masterVolume}"></label><label class="field">Voix<input id="pVoiceVolume" type="range" min="0" max="1" step=".05" value="${state.settings.voiceVolume}"></label><label class="field">Effets<input id="pEffectsVolume" type="range" min="0" max="1" step=".05" value="${state.settings.effectsVolume}"></label><label class="field">Musique<input id="pMusicVolume" type="range" min="0" max=".5" step=".02" value="${state.settings.musicVolume}"></label></div><div class="voice-picker" id="voicePicker"></div><div class="panel" style="margin-top:14px;background:#f7fbff"><h4 style="margin-top:0">🔊 Diagnostic audio Android</h4><p id="audioDiagnosticText" class="audio-help" role="status" aria-live="polite">Diagnostic en attente…</p><div class="toolbar"><button type="button" class="secondary" id="testEffectAudio">♪ Tester les effets</button><button type="button" class="secondary" id="resumeAudio">↻ Réinitialiser l’audio</button></div><p class="audio-help">Dans le navigateur, Pompon choisit la voix française la plus naturelle (en ligne si disponible) puis se rabat sur une voix hors ligne. Sur Android, seules les voix françaises locales sont proposées. Le moteur peut signaler une lecture terminée sans confirmer qu’elle était audible. Les effets se testent séparément.</p></div><label class="switch"><span><b>Univers chrétien</b><br><small>Histoires facultatives, sans score religieux.</small></span><input id="pFaith" type="checkbox" ${state.settings.faith?'checked':''}></label><div class="toolbar"><button type="button" class="primary" id="saveParent">Enregistrer</button></div><p id="parentSaveStatus" role="status"></p></section>
+  <section class="panel"><h3>Profil & réglages</h3><div class="form-grid"><label class="field">Pseudonyme (conseillé)<input id="pName" value="${esc(state.profile.name)}" maxlength="20"></label><label class="field">Personnage<select id="pCharacter"><option value="girl" ${state.profile.character==='girl'?'selected':''}>Fille</option><option value="boy" ${state.profile.character==='boy'?'selected':''}>Garçon</option><option value="girl-medium" ${state.profile.character==='girl-medium'?'selected':''}>Fille — teint mat</option><option value="boy-medium" ${state.profile.character==='boy-medium'?'selected':''}>Garçon — teint mat</option></select></label><label class="field">Classe<select id="pSection">${Object.values(SECTIONS).map(s=>`<option value="${s.id}" ${s.id===profileSection()?'selected':''}>${s.emoji} ${s.label} (${s.range})</option>`).join('')}</select></label><label class="field">Durée max. d’une session<select id="pTime">${[3,5,10,0].map(n=>`<option value="${n}" ${n===state.settings.maxSessionMinutes?'selected':''}>${n?`${n} minutes`:'Libre'}</option>`).join('')}</select></label><label class="field">Nouveau PIN parental<input id="pPin" type="password" inputmode="numeric" autocomplete="new-password" maxlength="6" placeholder="4 à 6 chiffres (facultatif)"><small>Conseillé pour protéger l’espace parent. Vide : ne rien changer.</small></label></div><label class="switch"><span><b>Mode concentration</b><br><small>Moins d’animations, séquences plus courtes.</small></span><input id="pFocus" type="checkbox" ${state.settings.focus?'checked':''}></label><label class="switch"><span><b>Voix et consignes</b><br><small>Pompon : profil enfantin • Narrateur : adulte doux.</small></span><input id="pVoice" type="checkbox" ${state.settings.voiceEnabled?'checked':''}></label><label class="switch"><span><b>Annoncer les boutons</b><br><small>Lit le nom du bouton sélectionné au clavier (sauf Réécouter et espace parent).</small></span><input id="pAnnounce" type="checkbox" ${state.settings.announceButtons?'checked':''}></label><label class="switch"><span><b>Effets sonores</b></span><input id="pEffects" type="checkbox" ${state.settings.effectsEnabled?'checked':''}></label><label class="switch"><span><b>Musique douce</b><br><small>Coupée automatiquement en mode concentration.</small></span><input id="pMusic" type="checkbox" ${state.settings.musicEnabled?'checked':''}></label><div class="audio-grid"><label class="field">Volume général<input id="pMasterVolume" type="range" min="0" max="1" step=".05" value="${state.settings.masterVolume}"></label><label class="field">Voix<input id="pVoiceVolume" type="range" min="0" max="1" step=".05" value="${state.settings.voiceVolume}"></label><label class="field">Effets<input id="pEffectsVolume" type="range" min="0" max="1" step=".05" value="${state.settings.effectsVolume}"></label><label class="field">Musique<input id="pMusicVolume" type="range" min="0" max=".5" step=".02" value="${state.settings.musicVolume}"></label></div><div class="voice-picker" id="voicePicker"></div><div class="panel" style="margin-top:14px;background:#f7fbff"><h4 style="margin-top:0">🔊 Diagnostic audio Android</h4><p id="audioDiagnosticText" class="audio-help" role="status" aria-live="polite">Diagnostic en attente…</p><div class="toolbar"><button type="button" class="secondary" id="testEffectAudio">♪ Tester les effets</button><button type="button" class="secondary" id="resumeAudio">↻ Réinitialiser l’audio</button></div><p class="audio-help">Dans le navigateur, Pompon choisit la voix française la plus naturelle (en ligne si disponible) puis se rabat sur une voix hors ligne. Sur Android, seules les voix françaises locales sont proposées. Le moteur peut signaler une lecture terminée sans confirmer qu’elle était audible. Les effets se testent séparément.</p></div><label class="switch"><span><b>Univers chrétien</b><br><small>Histoires facultatives, sans score religieux.</small></span><input id="pFaith" type="checkbox" ${state.settings.faith?'checked':''}></label><div class="toolbar"><button type="button" class="primary" id="saveParent">Enregistrer</button></div><p id="parentSaveStatus" role="status"></p></section>
   <section class="panel"><h3>Progression par compétence</h3><div class="skills">${skills.length?skills.map(sk=>{const x=aggregateSkill(state.sessions,sk);return `<div class="skill-row"><span><b>${esc(sk)}</b><small style="display:block;color:var(--muted)">${x.correct}/${x.attempts} réponses</small></span><strong>${x.mastery}</strong></div>`}).join(''):'<p>Aucune session enregistrée pour le moment.</p>'}</div></section>
-  <section class="panel"><h3>Progression Attention & fonctions exécutives</h3><div class="skills">${[...cognitiveTypes].map(t=>{const m=masteryFor(t);return `<div class="skill-row"><span><b>${gameLabels[t]}</b><small style="display:block;color:var(--muted)">Deux réussites valident chaque niveau</small></span><strong>Niv. ${m.level}/20 ${m.champion?'🏆':m.successes?'⭐☆':'☆☆'}</strong></div>`}).join('')}</div><p class="world-note">Ce tableau décrit uniquement la progression dans les activités de l’application. Il ne constitue pas un diagnostic.</p></section><section class="panel"><h3>Données locales</h3><p>Les résultats restent sur cet appareil dans cette version.</p><div class="toolbar"><button type="button" class="danger" id="resetAll">Réinitialiser toutes les données</button></div></section>`);
+  <section class="panel"><h3>Progression Attention & fonctions exécutives</h3><div class="skills">${[...cognitiveTypes].map(t=>{const m=masteryFor(t);return `<div class="skill-row"><span><b>${gameLabels[t]}</b><small style="display:block;color:var(--muted)">Deux réussites valident chaque niveau</small></span><strong>Niv. ${m.level}/20 ${m.champion?'🏆':m.successes?'⭐☆':'☆☆'}</strong></div>`}).join('')}</div><p class="world-note">Ce tableau décrit uniquement la progression dans les activités de l’application. Il ne constitue pas un diagnostic.</p></section><section class="panel"><h3>Données locales</h3><p>Utilisez un pseudonyme, pas un nom complet. Le profil et les résultats sont conservés dans le stockage local du navigateur, sans chiffrement local ; un PIN limite l’accès des enfants, ce n’est pas un coffre sécurisé. D’autres pages de la même origine peuvent accéder au stockage ; une suppression des données du navigateur peut effacer la progression.</p><div class="panel"><h4>Sauvegarde et restauration</h4><p>Le fichier contient le profil, les réglages et la progression, mais jamais le PIN ni son empreinte. Le PIN local reste inchangé à la restauration ; sur un nouvel appareil, configurez un PIN ensuite. Choisissez le chiffrement si le fichier doit être conservé hors de cet appareil.</p><label class="switch"><span>Chiffrer la sauvegarde</span><input id="backupEncrypted" type="checkbox"></label><label class="field">Phrase secrète du fichier (12 caractères minimum pour créer une sauvegarde chiffrée)<input id="backupPass" type="password" autocomplete="off" maxlength="256"></label><label class="field">Confirmer la phrase de création<input id="backupConfirm" type="password" autocomplete="off" maxlength="256"></label><button class="secondary" type="button" id="backupExport">Télécharger une sauvegarde</button><label class="field">Fichier à restaurer<input type="file" id="backupFile" accept=".json,application/json"></label><button type="button" class="secondary" id="backupImport">Vérifier et restaurer</button><p id="backupStatus" role="status" aria-live="polite"></p></div><div class="toolbar"><button type="button" class="danger" id="resetAll">Réinitialiser toutes les données</button></div></section>`);
   const vp=document.querySelector('#voicePicker');if(vp){const opts=voiceOptions;vp.innerHTML=`<div class="form-grid"><label class="field">Voix de Pompon<select id="pChildVoice">${opts(state.settings.childVoiceId)}</select></label><label class="field">Voix du narrateur<select id="pAdultVoice">${opts(state.settings.adultVoiceId)}</select></label></div><div class="toolbar"><button type="button" class="secondary" id="testChildVoice">▶ Tester Pompon</button><button type="button" class="secondary" id="testAdultVoice">▶ Tester le narrateur</button></div><p class="audio-help">Si une seule voix française est installée, les profils restent différenciés par le débit et la hauteur.</p>`;addListener(document.querySelector('#testChildVoice'), 'click', ()=>{ensureAudio();const old=state.settings.childVoiceId;state.settings.childVoiceId=document.querySelector('#pChildVoice').value;speak('Coucou ! Je suis Pompon. On apprend ensemble ?','child');state.settings.childVoiceId=old});addListener(document.querySelector('#testAdultVoice'), 'click', ()=>{ensureAudio();const old=state.settings.adultVoiceId;state.settings.adultVoiceId=document.querySelector('#pAdultVoice').value;speak('Bienvenue. Je vais raconter cette histoire doucement, à ton rythme.','adult');state.settings.adultVoiceId=old});}
   const testEffect=document.querySelector('#testEffectAudio');if(testEffect)addListener(testEffect, 'click', ()=>{ensureAudio();fx('success');setTimeout(refreshAudioDiagnostics,350)});
   const resumeAudio=document.querySelector('#resumeAudio');if(resumeAudio)addListener(resumeAudio, 'click', ()=>{stopVoice();if(audioCtx && audioCtx.state!=='closed'){audioCtx.close().catch(()=>{});audioCtx=null}if(musicTimer)clearInterval(musicTimer);musicTimer=null;audioDiagnostics.lastError='';audioDiagnostics.lastVoiceError='';audioDiagnostics.lastVoiceName='';audioDiagnostics.lastVoiceStatus='Non testé';audioDiagnostics.lastEffectStatus='Non testé';ensureAudio();updateNativeVoiceList();setTimeout(refreshAudioDiagnostics,200)});
@@ -2336,17 +2357,149 @@ function renderParent(){
     }catch(e){if(err.isConnected)err.textContent=e.message||'Réglages non enregistrés.';}
     finally{button.disabled=false;}
   });
+  setupBackupControls();
   addListener(document.querySelector('#resetAll'), 'click', ()=>{if(confirm('Supprimer le profil, la progression et l’historique ?')){const clean=resetState();if(clean){stopVoice();saveGateAttempt();state=clean;screen='home';render();}}});
 }
 
-render();
-warmSpeech();
-showStorageNotice();
-if(window.pomponBootReady)window.pomponBootReady();
-if(state.settings.parentPin && !state.settings.parentPinHash) migrateLegacyPin().catch(()=>{
-  storageFault='Le code parental existant n’a pas pu être sécurisé. Mets à jour Android System WebView ; les nouvelles données ne sont pas enregistrées.';
-  showStorageNotice();
-});
+
+const BACKUP_KIND='pompon-aventure-backup', BACKUP_MAX=4*1024*1024, BACKUP_ROUNDS=310000;
+const utf8={encode:s=>new TextEncoder().encode(s)};
+function canonical(value){
+  if(Array.isArray(value))return '['+value.map(canonical).join(',')+']';
+  if(isRecord(value))return '{'+Object.keys(value).sort().map(k=>JSON.stringify(k)+':'+canonical(value[k])).join(',')+'}';
+  return JSON.stringify(value);
+}
+function backupPayload(candidate){
+  const copy=sanitizeState(candidate);
+  delete copy.settings.parentPin;delete copy.settings.parentPinHash;
+  return copy;
+}
+function validateBackupPayload(p){
+  if(!isRecord(p)||!isRecord(p.settings)||!isRecord(p.profile)||!Array.isArray(p.sessions)||!p.profile.name.trim())throw new Error('Profil ou sauvegarde incomplet.');
+  // Exact canonical round trip: no coercions, clipping, unknown fields or silently dropped sessions.
+  if(canonical(backupPayload(p))!==canonical(p))throw new Error('Données non conformes ou champs inconnus.');
+  const ids=new Set();
+  for(const session of p.sessions){
+    if(ids.has(session.id)||!Number.isFinite(Date.parse(session.date))||session.correct>session.attempts)throw new Error('Session invalide ou dupliquée.');
+    ids.add(session.id);
+  }
+  for(const map of [p.stars,p.mastery])for(const k of Object.keys(map))if(['__proto__','constructor','prototype'].includes(k))throw new Error('Clé non autorisée.');
+  return p;
+}
+async function backupDigest(p){return pinHex(await crypto.subtle.digest('SHA-256',utf8.encode(canonical(p))));}
+function bytesHex(s,len){
+  if(typeof s!=='string'||s.length!==len*2||!/^[0-9a-f]+$/.test(s))throw new Error('Structure chiffrée invalide.');
+  return new Uint8Array(s.match(/../g).map(x=>parseInt(x,16)));
+}
+function toB64(a){let b='';for(let i=0;i<a.length;i+=8192)b+=String.fromCharCode(...a.subarray(i,i+8192));return btoa(b);}
+function fromB64(s){
+  if(typeof s!=='string'||s.length>BACKUP_MAX||!/^[A-Za-z0-9+/]+={0,2}$/.test(s)||s.length%4!==0)throw new Error('Contenu chiffré invalide.');
+  return Uint8Array.from(atob(s),x=>x.charCodeAt(0));
+}
+async function backupKey(pass,salt){
+  const source=await crypto.subtle.importKey('raw',utf8.encode(pass),'PBKDF2',false,['deriveKey']);
+  return crypto.subtle.deriveKey({name:'PBKDF2',salt,iterations:BACKUP_ROUNDS,hash:'SHA-256'},source,{name:'AES-GCM',length:256},false,['encrypt','decrypt']);
+}
+function backupHeader(format){return {kind:BACKUP_KIND,version:1,format};}
+async function makeBackup(p,encrypted,pass){
+  if(!canSecurePin())throw new Error('Vérification cryptographique indisponible.');
+  validateBackupPayload(p);
+  const inner={payload:p,sha256:await backupDigest(p)};
+  if(!encrypted)return {...backupHeader('plain'),...inner};
+  if(pass.length<12)throw new Error('Phrase secrète de 12 caractères minimum.');
+  const salt=crypto.getRandomValues(new Uint8Array(16)),iv=crypto.getRandomValues(new Uint8Array(12));
+  const header={...backupHeader('aes-gcm'),kdf:'PBKDF2-SHA256',iterations:BACKUP_ROUNDS,salt:pinHex(salt),iv:pinHex(iv)};
+  const cipher=await crypto.subtle.encrypt({name:'AES-GCM',iv,additionalData:utf8.encode(canonical(header))},await backupKey(pass,salt),utf8.encode(JSON.stringify(inner)));
+  return {...header,ciphertext:toB64(new Uint8Array(cipher))};
+}
+function exactKeys(v,keys){if(!isRecord(v)||Object.keys(v).sort().join('|')!==keys.sort().join('|'))throw new Error('Format de sauvegarde inconnu.');}
+async function readBackup(raw,pass){
+  if(!canSecurePin())throw new Error('Vérification cryptographique indisponible.');
+  if(typeof raw!=='string'||raw.length>BACKUP_MAX)throw new Error('Fichier trop volumineux.');
+  const file=JSON.parse(raw);
+  if(!isRecord(file)||file.kind!==BACKUP_KIND||file.version!==1)throw new Error('Format ou version de sauvegarde incompatible.');
+  let inner;
+  if(file.format==='plain'){
+    exactKeys(file,['kind','version','format','payload','sha256']);inner={payload:file.payload,sha256:file.sha256};
+  }else if(file.format==='aes-gcm'){
+    exactKeys(file,['kind','version','format','kdf','iterations','salt','iv','ciphertext']);
+    if(file.kdf!=='PBKDF2-SHA256'||file.iterations!==BACKUP_ROUNDS||pass.length<12)throw new Error('Phrase secrète ou format de chiffrement invalide.');
+    const {ciphertext,...header}=file;
+    const salt=bytesHex(header.salt,16),iv=bytesHex(header.iv,12);
+    try{const plain=await crypto.subtle.decrypt({name:'AES-GCM',iv,additionalData:utf8.encode(canonical(header))},await backupKey(pass,salt),fromB64(ciphertext));inner=JSON.parse(new TextDecoder('utf-8',{fatal:true}).decode(plain));}
+    catch{throw new Error('Phrase secrète incorrecte ou fichier chiffré altéré.');}
+  }else throw new Error('Format de sauvegarde inconnu.');
+  exactKeys(inner,['payload','sha256']);
+  validateBackupPayload(inner.payload);
+  if(!/^[a-f0-9]{64}$/.test(inner.sha256)||await backupDigest(inner.payload)!==inner.sha256)throw new Error('Empreinte invalide : fichier altéré.');
+  return inner.payload;
+}
+function setupBackupControls(){
+  const output=document.getElementById('backupStatus'),file=document.getElementById('backupFile'),pass=document.getElementById('backupPass');
+  const exp=document.getElementById('backupExport'),imp=document.getElementById('backupImport');
+  let busy=false;
+  const task=async f=>{if(busy)return;busy=true;exp.disabled=imp.disabled=true;output.textContent='Vérification en cours…';try{await f();}catch(e){if(output.isConnected)output.textContent=e.message||'Opération refusée.';}finally{busy=false;exp.disabled=imp.disabled=false;pass.value='';const c=document.getElementById('backupConfirm');if(c)c.value='';}};
+  exp.addEventListener('click',()=>task(async()=>{
+    if(!storageCanWrite()||storageReadBlocked||!storageRaw)throw new Error('Aucune sauvegarde locale confirmée à exporter.');
+    const snapshot=storageRaw,raw=JSON.parse(snapshot);
+    if(Array.isArray(raw.sessions)&&raw.sessions.length>MAX_STORED_SESSIONS)throw new Error('Historique trop volumineux : aucune exportation tronquée. Conservez les données locales.');
+    if(raw.settings?.parentPin)throw new Error('Sécurisez d’abord le PIN parental historique.');
+    const encrypted=document.getElementById('backupEncrypted').checked,secret=pass.value;
+    if(encrypted&&secret!==document.getElementById('backupConfirm').value)throw new Error('Les deux phrases doivent correspondre.');
+    const content=await makeBackup(backupPayload(raw),encrypted,secret);
+    const json=JSON.stringify(content);if(json.length>BACKUP_MAX)throw new Error('Sauvegarde trop volumineuse.');
+    if(!output.isConnected||!storageCanWrite()||storageRaw!==snapshot)throw new Error('Le profil a changé : recommencez.');
+    const url=URL.createObjectURL(new Blob([json],{type:'application/json'})),a=document.createElement('a');
+    a.href=url;a.download='pompon-sauvegarde-'+new Date().toISOString().slice(0,10)+'.json';document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),2000);
+    output.textContent='Téléchargement demandé. Vérifiez le fichier dans vos téléchargements ; le navigateur ne confirme pas son écriture.';
+  }));
+  imp.addEventListener('click',()=>task(async()=>{
+    const chosen=file.files[0],snapshot=storageRaw;
+    if(!chosen||chosen.size>BACKUP_MAX)throw new Error('Choisissez un fichier JSON de sauvegarde de moins de 4 Mio.');
+    const payload=await readBackup(await chosen.text(),pass.value);
+    if(!output.isConnected||file.files[0]!==chosen||!storageCanWrite()||storageRaw!==snapshot)throw new Error('Le fichier ou le profil a changé : recommencez.');
+    if(!confirm('Remplacer le profil local par la sauvegarde « '+payload.profile.name+' » ('+payload.sessions.length+' séances) ? Le PIN local sera conservé.')){
+      output.textContent='Restauration annulée, aucune donnée modifiée.';return;
+    }
+    const candidate={...payload,settings:{...payload.settings,parentPin:state.settings.parentPin,parentPinHash:state.settings.parentPinHash}};
+    if(!saveState(candidate,true))throw new Error(storageFault||'Restauration non confirmée.');
+    state=candidate;screen='parent';render();
+    document.getElementById('backupStatus').textContent='Sauvegarde restaurée et enregistrée localement.';
+  }));
+}
+
+function storageBlockedScreen(message){
+  storageFault=message;showStorageNotice();
+  app.replaceChildren();
+  const panel=document.createElement('main');panel.className='panel';
+  const heading=document.createElement('h2');heading.textContent='Données locales protégées';
+  const detail=document.createElement('p');detail.textContent=message;
+  const retry=document.createElement('button');retry.type='button';retry.className='primary';retry.textContent='Recharger';retry.addEventListener('click',()=>location.reload());
+  panel.append(heading,detail,retry);app.appendChild(panel);
+  if(window.pomponBootReady)window.pomponBootReady();
+}
+function bootWithStorage(){
+  if(!navigator.locks || typeof navigator.locks.request!=='function'){
+    storageBlockedScreen("Ce navigateur ne permet pas de garantir une écriture exclusive. Aucune donnée n'est modifiée. Ouvrez Pompon dans un navigateur compatible sécurisé.");return;
+  }
+  navigator.locks.request(KEY+':writer',{mode:'exclusive',ifAvailable:true},async lock=>{
+    if(!lock){storageBlockedScreen("Pompon est déjà ouvert dans un autre onglet. Fermez l'autre onglet puis rechargez cette page pour retrouver la progression confirmée.");return;}
+    storageWriter=true;
+    try{state=loadState();
+    render();warmSpeech();showStorageNotice();
+    if(window.pomponBootReady)window.pomponBootReady();
+    if(state.settings.parentPin && !state.settings.parentPinHash) migrateLegacyPin().catch(()=>{
+      storageFault="Le code parental existant n'a pas pu être sécurisé. Les nouvelles données ne sont pas enregistrées.";showStorageNotice();
+    });
+    await new Promise(resolve=>{releaseStorageWriter=resolve;});}
+    finally{storageWriter=false;releaseStorageWriter=null;}
+  }).catch(()=>storageBlockedScreen("Verrou de stockage indisponible. Aucune écriture n'est autorisée."));
+}
+window.addEventListener('pagehide',()=>{storageWriter=false;if(releaseStorageWriter)releaseStorageWriter();});
+window.addEventListener('pageshow',e=>{if(e.persisted)location.reload();});
+window.addEventListener('storage',e=>{if(e.key===KEY && storageWriter && e.newValue!==storageRaw){storageReadBlocked=true;storageFault="Les données ont changé ailleurs. Recharge avant toute nouvelle écriture.";showStorageNotice();}});
+bootWithStorage();
+
 if (window.__POMPON_TEST__ === true) {
   window.__pompon = Object.freeze({
     get state() { return state; },
