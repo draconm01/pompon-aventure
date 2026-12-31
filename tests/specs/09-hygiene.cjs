@@ -33,7 +33,7 @@ module.exports = {
       assert.deepEqual(issues, [], 'Exceptions / erreurs console / CSP : ' + JSON.stringify(issues));
     });
 
-    await t('Aucune requête réseau hors document (fonctionne hors ligne)', async () => {
+    await t('Aucune requête externe ni ressource hors de la banque locale autorisée', async () => {
       const allowed = ctx.target.baseUrl ? new URL(ctx.target.baseUrl) : null;
       const unexpected = app.netRequests.filter(raw => {
         if (!allowed) return true;
@@ -42,6 +42,11 @@ module.exports = {
         if (url.origin !== allowed.origin) return true;
         if (url.pathname === allowed.pathname || url.pathname === allowed.pathname.replace(/\/?$/, '/') || url.pathname === allowed.pathname + 'index.html') return false;
         if (url.pathname === '/favicon.ico') return false;
+        const root = allowed.pathname.replace(/index\.html$/, '').replace(/\/?$/, '/');
+        if (!url.pathname.startsWith(root)) return true;
+        const asset = url.pathname.slice(root.length);
+        if (/^audio\/[A-Za-z0-9][A-Za-z0-9_-]{0,95}\.(mp3|wav)$/.test(asset)) return false;
+        if (/^(sw\.js|manifest\.webmanifest|offline-manifest\.json|icon\.svg|icons\/[A-Za-z0-9_-]+\.(svg|png))$/.test(asset)) return false;
         return true;
       });
       assert.deepEqual(unexpected, [], 'Requêtes réseau inattendues : ' + JSON.stringify(unexpected));

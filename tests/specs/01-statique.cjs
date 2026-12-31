@@ -59,6 +59,7 @@ module.exports = {
       }
       assert.deepEqual(directives['default-src'], ["'none'"]);
       assert.deepEqual(directives['connect-src'], ["'none'"]);
+      for (const directive of ['worker-src', 'child-src', 'manifest-src', 'media-src']) assert.deepEqual(directives[directive], ["'self'"], directive);
       assert.deepEqual(directives['base-uri'], ["'none'"]);
       assert.deepEqual(directives['form-action'], ["'none'"]);
       assert.deepEqual(directives['object-src'], ["'none'"]);
