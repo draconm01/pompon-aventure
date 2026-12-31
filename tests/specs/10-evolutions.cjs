@@ -478,6 +478,48 @@ module.exports = {
       await app.waitFor("!!document.querySelector('.worlds.v5')");
     });
 
+    await t('Charte de sobriété : accueil, Cahier, jeu de syllabes et sens propre sans blocs de texte superflus', async () => {
+      await app.reload();
+      await app.waitFor("!!document.querySelector('.worlds.v5')");
+      const home = JSON.parse(await app.eval(`JSON.stringify({
+        note: !!document.querySelector('.prototype-note'),
+        hero: [...document.querySelectorAll('.hero p')].map(p => p.textContent.trim()).filter(Boolean),
+        mission: (document.querySelector('.mission-banner p') || {}).textContent || '',
+        footer: (document.querySelector('.footer-note') || {}).textContent || ''
+      })`));
+      assert.equal(home.note, false, 'Plus de note de maquette sur l’accueil');
+      assert.equal(home.hero.some(t => /t’accompagne/.test(t)), false, 'Plus de paragraphe adulte dans le héros');
+      assert.ok(home.mission.trim().length <= 75, 'Mission courte (' + home.mission.trim().length + ' caractères)');
+      assert.ok(home.footer.trim().length <= 60, 'Pied de page sobre (' + home.footer.trim().length + ' caractères)');
+
+      await app.eval(`window.__voiceList = ${JSON.stringify(SOURCE_VOICES)}; ${STUB_SPEECH}; true`);
+      await app.eval('__pompon.startGame("letters"); true');
+      await app.waitFor("__pompon.screen === 'game' && __pompon.game && __pompon.game.type === 'letters' && !!__pompon.game.data");
+      assert.equal(await app.eval("document.querySelectorAll('.help-card, .adult-note').length"), 0, 'Jeu de syllabes sans bloc d’aide redondant');
+      assert.ok(await app.eval("[...document.querySelectorAll('.word-help')].every(b => b.textContent.trim().length <= 24)"), 'Aides de mots courtes');
+
+      await app.reload();
+      await app.waitFor("!!document.querySelector('.worlds.v5')");
+      await app.click('[data-world=cahier]');
+      await app.waitFor("__pompon.screen === 'cahier'");
+      await app.click('[data-chapter=sons]');
+      await app.waitFor("__pompon.screen === 'cahier_sons' && document.querySelectorAll('.learning-step').length === 6");
+      const sons = JSON.parse(await app.eval(`JSON.stringify({
+        intro: (document.querySelector('.chapter-hero p') || {}).textContent || '',
+        tip: (document.querySelector('.learning-tip') || {}).textContent || '',
+        steps: [...document.querySelectorAll('.learning-step small')].map(s => s.textContent.trim())
+      })`));
+      assert.ok(sons.intro.trim().length <= 55, 'Introduction du Cahier des sons courte');
+      assert.ok(sons.tip.trim().length <= 60, 'Conseil du Cahier des sons court');
+      assert.ok(sons.steps.every(t => t.length <= 48), 'Descriptions des étapes courtes');
+
+      await app.eval('__pompon.startGame("gs_expressions"); true');
+      await app.waitFor("__pompon.screen === 'game' && __pompon.game && __pompon.game.type === 'gs_expressions' && !!__pompon.game.data");
+      assert.equal(await app.eval("document.querySelectorAll('.help-card').length"), 0, 'Sens propre / figuré sans encart de légende');
+      await app.reload();
+      await app.waitFor("!!document.querySelector('.worlds.v5')");
+    });
+
     await t('Nettoyage : aucune globale de test parasite et fin de spec propre', async () => {
       const stored = await app.store();
       assert.equal(stored.profile.name, 'Lou');
