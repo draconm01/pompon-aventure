@@ -1,0 +1,12 @@
+[
+  { "id": "accueil", "text": "Bonjour ! Je suis Pompon. On part à l’aventure ensemble ?" },
+  { "id": "son-chat", "text": "Écoute bien : « chat ». Trouve l’image qui commence par le son « ch »." },
+  { "id": "graph-chat", "text": "Oui ! On écrit « chat »." },
+  { "id": "graph-consigne", "text": "Quel groupe de lettres manque dans ce mot ?" },
+  { "id": "syllabes-consigne", "text": "Écoute le mot « banane ». Touche les syllabes dans l’ordre." },
+  { "id": "syllabes-reussi", "text": "Oui ! ba, nane : banane." },
+  { "id": "phoneme-consigne", "text": "Change le premier son de « chat » par le son du début de « rue ». Quel mot obtient-on ?" },
+  { "id": "phoneme-reussi", "text": "Oui ! « chat » devient « rat »." },
+  { "id": "bravo", "text": "Bravo ! Tu as trouvé." },
+  { "id": "encouragement", "text": "Prends ton temps : on peut réessayer." }
+]

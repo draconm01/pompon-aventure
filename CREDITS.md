@@ -9,7 +9,7 @@ Ce document accompagne la visée commerciale de l'application (même si elle res
 
 ## Éléments fournis par l'appareil (non redistribués)
 - **Émojis** : affichés par les polices système de l'appareil (Segoe UI Emoji, Noto Color Emoji, Apple Color Emoji…). Aucun fichier de police n'est embarqué.
-- **Voix** : synthèse vocale du navigateur (`speechSynthesis`) ou moteur Android natif. Aucun enregistrement audio n'est embarqué ; les effets sonores sont générés par Web Audio.
+- **Voix** : synthèse vocale du navigateur (`speechSynthesis`) ou moteur Android natif. Aucun enregistrement audio n'est embarqué à ce jour ; les effets sonores sont générés par Web Audio. Une pré-génération avec Google Cloud Text-to-Speech (Chirp 3 HD) est préparée dans `VOICE-PILOT.md` : si elle est utilisée, les audios générés seront couverts par les conditions Google Cloud (usage dans l'application autorisé, pas d'entraînement de modèle concurrent) et mentionnés ici (voix, date, conditions archivées).
 - **Polices de texte** : polices système uniquement, aucune ressource externe chargée.
 
 ## Points à vérifier avant exploitation commerciale

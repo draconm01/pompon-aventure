@@ -48,8 +48,11 @@
 
 - [ ] Création du profil : PS, MS ou GS sélectionnée, prénom, personnage ; le message d'accueil correspond à la classe.
 - [ ] « Mes défis de classe » : 3 onglets PS/MS/GS, 5 jeux par section, étoiles affichées après une partie.
-- [ ] Clairière (13 activités), Atelier de Musique, Cahier (6 étapes), Académie (30 étapes), Mission du jour : chaque écran s'ouvre et revient correctement.
+- [ ] Clairière (13 activités), Atelier de Musique, Cahier (8 étapes), Académie (30 étapes), Mission du jour : chaque écran s'ouvre et revient correctement.
 - [ ] « L’Atelier des mots » (Cahier → Les sons et les mots) : les 4 ateliers s’enchaînent (son, groupe de lettres, syllabes à assembler, phonème à changer) ; la consigne est comprise, les syllabes se touchent dans l’ordre, les indices et le rouge/son d’erreur fonctionnent, et « Bravo ! » s’affiche à la fin.
+- [ ] « Écoute et comprends » : la phrase et la question sont bien lues, les 3 options sont distinctes, une mauvaise réponse explique et la bonne réponse est lue.
+- [ ] « Familles de mots » : la consigne (« Trouve un animal », « Trouve un vêtement »…) est claire, les mots proposés appartiennent à des familles différentes et le retour explique la famille.
+- [ ] Voix Google (plus tard) : les 10 phrases de `tools/google-tts-pilot.mjs` sont écoutées sur téléphone et comparées à la voix du navigateur avant toute intégration ; la clé API n'est jamais présente dans le HTML.
 - [ ] Espace parent : changement de classe, code parental facultatif (4 à 6 chiffres), réinitialisation de la progression, réglage du temps de session.
 - [ ] Ancien profil (créé avant l'ajout des classes) : la classe est déduite de l'âge sans perte de progression.
 

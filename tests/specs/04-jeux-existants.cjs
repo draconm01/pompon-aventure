@@ -58,12 +58,12 @@ module.exports = {
       await app.backFromGame('musicworld');
     });
 
-    await t('Cahier : 6 étapes, jeux de sons accessibles, Retour vers cahier_sons', async () => {
+    await t('Cahier : 8 étapes, jeux de sons accessibles, Retour vers cahier_sons', async () => {
       await app.goHome();
       await app.click('[data-world=cahier]');
       await app.waitFor("__pompon.screen === 'cahier'");
       await app.click('[data-chapter=sons]');
-      await app.waitFor("__pompon.screen === 'cahier_sons' && document.querySelectorAll('.learning-step').length === 6");
+      await app.waitFor("__pompon.screen === 'cahier_sons' && document.querySelectorAll('.learning-step').length === 8");
       await app.click('[data-game=first_sound]');
       await app.waitFor("__pompon.screen === 'game' && !!__pompon.game && !!__pompon.game.data && document.querySelectorAll('[data-word]').length >= 2");
       await app.backFromGame('cahier_sons');

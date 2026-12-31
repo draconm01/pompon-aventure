@@ -503,7 +503,7 @@ module.exports = {
       await app.click('[data-world=cahier]');
       await app.waitFor("__pompon.screen === 'cahier'");
       await app.click('[data-chapter=sons]');
-      await app.waitFor("__pompon.screen === 'cahier_sons' && document.querySelectorAll('.learning-step').length === 6");
+      await app.waitFor("__pompon.screen === 'cahier_sons' && document.querySelectorAll('.learning-step').length === 8");
       const sons = JSON.parse(await app.eval(`JSON.stringify({
         intro: (document.querySelector('.chapter-hero p') || {}).textContent || '',
         tip: (document.querySelector('.learning-tip') || {}).textContent || '',
@@ -516,6 +516,48 @@ module.exports = {
       await app.eval('__pompon.startGame("gs_expressions"); true');
       await app.waitFor("__pompon.screen === 'game' && __pompon.game && __pompon.game.type === 'gs_expressions' && !!__pompon.game.data");
       assert.equal(await app.eval("document.querySelectorAll('.help-card').length"), 0, 'Sens propre / figuré sans encart de légende');
+      await app.reload();
+      await app.waitFor("!!document.querySelector('.worlds.v5')");
+    });
+
+    await t('Compréhension orale et familles de mots : deux nouveaux jeux joués en entier', async () => {
+      await app.reload();
+      await app.waitFor("!!document.querySelector('.worlds.v5')");
+      await app.eval(`window.__voiceList = ${JSON.stringify(SOURCE_VOICES)}; ${STUB_SPEECH}; true`);
+      const data = JSON.parse(await app.eval('JSON.stringify({ comp: __pompon.data.COMPREHENSION_ROUNDS, cats: __pompon.data.CATEGORY_LABELS, words: __pompon.data.wordBank.map(w => ({ label: w.label, category: w.category })) })'));
+      assert.ok(data.comp.length >= 10, 'Banque de compréhension (' + data.comp.length + ')');
+      for (const item of data.comp) {
+        assert.equal(item.choices.length, 3, '3 choix de compréhension pour « ' + item.text + ' »');
+        assert.equal(item.choices.filter(c => c.label === item.answer).length, 1, 'Une seule bonne réponse pour « ' + item.text + ' »');
+        assert.ok(item.text.length <= 70 && item.question.length <= 55, 'Phrases courtes pour « ' + item.text + ' »');
+      }
+      for (const [key, cat] of Object.entries(data.cats)) {
+        assert.ok(data.words.filter(w => w.category === key).length >= 3, 'Assez de mots pour la famille ' + key);
+        assert.ok(cat.prompt.length <= 45 && cat.answer.length <= 35, 'Libellé court pour ' + key);
+      }
+
+      for (const [type, skill] of [['comprehension', 'compréhension'], ['categories', 'vocabulaire']]) {
+        await app.eval(`__pompon.startGame("${type}"); true`);
+        for (let i = 0; i < 4; i++) {
+          await app.waitFor(`__pompon.screen === 'game' && __pompon.game && __pompon.game.type === '${type}' && __pompon.game.round === ${i} && !!__pompon.game.data`);
+          assert.equal(await app.eval("document.querySelectorAll('[data-atelier]').length"), 3, '3 choix pour ' + type + ' manche ' + i);
+          const correct = await app.eval('__pompon.game.data.correct');
+          await app.click(`[data-atelier="${correct}"]`);
+          await app.waitFor(`(__pompon.game && __pompon.game.round === ${i + 1} && !!__pompon.game.data) || !!document.querySelector('.modal[data-app-modal]')`);
+        }
+        await app.waitFor("!!document.querySelector('.modal[data-app-modal]') && /Bravo/.test(document.getElementById('resultModalTitle').textContent)");
+        const session = JSON.parse(await app.eval('JSON.stringify(__pompon.state.sessions[__pompon.state.sessions.length - 1])'));
+        assert.equal(session.game, type);
+        assert.equal(session.skill, skill);
+        assert.equal(session.correct, 4, '4 manches réussies pour ' + type);
+        assert.equal(session.attempts, 4, '4 tentatives pour ' + type);
+        assert.equal(session.stars, 3);
+        await app.click('.modal[data-app-modal] .primary');
+        await app.waitFor("!document.querySelector('.modal')");
+        await app.reload();
+        await app.waitFor("!!document.querySelector('.worlds.v5')");
+        await app.eval(`window.__voiceList = ${JSON.stringify(SOURCE_VOICES)}; ${STUB_SPEECH}; true`);
+      }
       await app.reload();
       await app.waitFor("!!document.querySelector('.worlds.v5')");
     });
