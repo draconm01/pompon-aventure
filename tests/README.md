@@ -1,5 +1,19 @@
 # Batterie de tests — Pompon Aventure
 
+## Recette du lot PA-AUD-01 à 05 (31 décembre)
+
+La batterie historique Chrome CDP (12 specs, 81 contrôles) est maintenue : `node tests/run.cjs --url docs/index.html`. Les contrôles 07 et 10 tiennent compte de la restauration et de l'information hors connexion, sans supprimer les vérifications de focus ni le contrôle des textes statiques. Les specs 11 et 12 vérifient le catalogue déterministe et les empreintes des trois banques audio.
+
+Les campagnes complémentaires utilisent Firefox via Playwright (dépendance de recette séparée, non embarquée) :
+- `node tests/pa-aud-storage-firefox.cjs` : 8 groupes de sauvegarde, chiffrement, restauration, concurrence et migration.
+- `node tests/pwa-real-corpus-firefox.cjs docs <dossier-rapport>` : 5 groupes sur la banque réelle ; définir POMPON_EXPECT_MP3=3504, POMPON_EXPECT_WAV=21.
+- `node tests/pwa-offline-firefox.cjs <dossier-rapport>` : 10 scénarios de cycle PWA A/B/C et hygiène. La campagne utilise des profils temporaires isolés, des fixtures de version et données fictives.
+
+Pour les scripts Firefox, fournir Playwright installé localement via PLAYWRIGHT_MODULE ou NODE_PATH, et PLAYWRIGHT_BROWSERS_PATH si nécessaire. Les deux moteurs couvrent des suites différentes : pas de double exécution systématique. Aucun workflow GitHub Actions.
+
+La source actuelle est `docs/index.html`. Après une modification des fichiers runtime, recalculer la CSP via `tools/appliquer-pwa.py`, régénérer le corpus et les clips si nécessaire, puis `tools/sync-recorded-audio.py <dossier-clips-validés>` pour mettre à jour le manifeste PWA et les trois arbres. Ne pas modifier les manifestes historiques.
+
+
 Tests de recette automatisés, **sans aucune dépendance npm** : Node.js (≥ 18) pilote Chrome ou Edge en mode headless via le protocole DevTools (CDP), avec `fetch` et `node:assert` intégrés.
 
 Le HTML testé par défaut est `app/www/index.html`. Chaque spec lance un navigateur neuf et un profil temporaire isolé : aucun état résiduel entre deux specs.

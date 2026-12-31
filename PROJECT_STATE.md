@@ -1,4 +1,19 @@
 # État de reprise — 27 décembre 2026
+
+## Version courante du 31 décembre 2026 — fusion de la branche de qualification PA-AUD-01 à 05
+
+Base publique `4431ce11ccfe98357617508f5aadeabd9d5a7603`, branche `fix/pa-priorites-01-05` fusionnée dans `main` le 31 décembre 2026 (voix Piper/Siwis validées par le porteur). L'audit et la banque audio sont intégrés dans les trois arbres de ressources ; les corrections documentaires de l'audit (dépôt public, licence, confidentialité, sécurité, archives) sont conservées. Les versions antérieures et l'APK historique demeurent inchangées.
+
+- HTML : SHA-256 `61be09eaf0b07fe740f4286dfc89c7f11f9bb6b945cdc33052438504b3e2c4b0`.
+- Manifeste de production audio : SHA-256 `a593757628b016c2e81ac3be6e7b6693d52cdde4b463ee315b7fc9611615e42c`, 3 504 MP3 + 21 WAV locaux.
+- Manifeste PWA : SHA-256 `8bea2e95f422f209f736ff26310065a9852486297e549c2fc703c3b18a484de9`, version `49a2038d8e4c1b8b34e39b594031b183055019e230b2d3221d943df74f6cf055`, 3 531 ressources.
+- Service worker SHA-256 `6f4c25685cf5a2d902a28e56faab337b254204768090b7b17e908fae92edf379`.
+- Les données du navigateur restent locales ; la sauvegarde chiffrée est facultative, sans PIN exporté. Les anciens formats sont conservés sans remise à zéro silencieuse.
+- Le pilote Google de l'historique est supersédé par le catalogue Piper/Siwis préenregistré. Aucun moteur de synthèse vocale dynamique n'est utilisé à l'exécution.
+- Qualification : 104/104 contrôles/groupes automatisés, rapport QA_PA_AUD_01_05_20261231.md. Aucun GO Android natif, APK nouvelle ou validation linguistique humaine n'est déduit des tests Web.
+
+Les sections suivantes conservent l'historique du projet.
+
 Le dépôt est initialisé à partir de la dernière archive de sources identifiée : POMPON_ALPHA1_5_1_QA_TABLETTE_SOURCES_PREUVES.zip du 20 décembre. Son SHA-256 est 8a522913a73e8c96a196a705a8044fd10ef78930ce5d91bed5d55010a2642940. 93 fichiers source et preuve sont extraits sans modification ; les 89 empreintes de SHA256.txt concordent. Les trois documents annexes et le manifeste lui-même sont également préservés et inclus au manifeste d'import.
 - Alpha 1.5.1 QA (10/12) : 34/34 contrôles Chromium sur le HTML embarqué attestés par le rapport historique, APK debug compilée et vérifiée ; Android physique non qualifié sur cette version.
 - Lot tablette (20/12) : 12/12 statiques + analyse ES2020 et 16/16 contrôles Chrome PC attestés ; le HTML candidat est identique dans www et assets Android. Tablette physique, WebView/APK, audio audible, TalkBack, texte 200 % et rotation Android native non exécutés.
@@ -160,3 +175,10 @@ Rapports d'origine : Pompon_Alpha1_5_1_Rapport_correctifs.md, RAPPORT_POMPON_TAB
 - **Documentation corrigée** : README (titre public, état courant en tête, ancienne empreinte du 29 décembre marquée historique, 76 contrôles au lieu de 70) ; `PROJECT_STATE.md` (accents restaurés dans la section suite 2, qui contenait 162 caractères de mojibake).
 - **Hygiène Git** : `.gitattributes` remplace `* -text` global par `* text=auto eol=lf` pour les textes et `binary` pour zip/apk/pdf/png/jar, avec `*.bat` en CRLF et `*.sh` en LF ; `.gitignore` et `tests/lib/app.cjs` normalisés en LF. Aucun changement du HTML de l'application (toujours 240 389 octets, SHA-256 c3a83ca10395ba20b95d92ddb48d2e6b9c1741ce61dcdf64109d893a53745fef, copies identiques).
 - **Vérifications** : audit des secrets sur tous les fichiers suivis et l'historique (aucune clé ; seule occurrence `AIza` = expression régulière de test dans `tests/specs/01-statique.cjs`), batterie locale 76/76, site publié inchangé. Aucune protection de branche ni workflow GitHub Actions (choix assumé) ; archives binaires conservées telles quelles.
+
+## Fusion finale de la branche audio dans main — 31 décembre 2026 (suite 18)
+
+- **Fusion** : `fix/pa-priorites-01-05` (`1dce5bc`) fusionnée dans `main` avec résolution des conflits documentaires (`.gitattributes`, `CREDITS.md`, `NEXT_STEPS.md`) ; `README.md`, `PROJECT_STATE.md` et `VOICE-PILOT.md` harmonisés. Les documents d'audit publics (`LICENSE`, `PRIVACY.md`, `SECURITY.md`, `CHANGELOG.md`, `ARCHIVES.md`) sont conservés.
+- **Voix validées** : le porteur du projet valide la banque Piper/Siwis ; `CREDITS.md` et `PRIVACY.md` décrivent les audios locaux préenregistrés (aucune synthèse dynamique, aucun Google TTS à l'exécution). `VOICE-PILOT.md` reste marqué historique/inactif.
+- **Vérifications** : 81/81 contrôles Chrome dans le dépôt fusionné ; les copies `docs/index.html` et Android restent identiques (SHA-256 `61be09eaf0b07fe740f4286dfc89c7f11f9bb6b945cdc33052438504b3e2c4b0`, 518 275 octets).
+- **Après fusion** : la publication GitHub Pages sert désormais la version avec audios et PWA ; recette Android physique, TalkBack et nouvelle APK signée restent à faire. Le texte du présent paragraphe est ajouté après la fusion ; le commit de fusion reste `1dce5bc` + merge.

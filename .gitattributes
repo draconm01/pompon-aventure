@@ -5,5 +5,7 @@
 *.pdf binary
 *.png binary
 *.jar binary
+*.mp3 binary
+*.wav binary
 *.bat text eol=crlf
 *.sh text eol=lf

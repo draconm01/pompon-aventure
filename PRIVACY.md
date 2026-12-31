@@ -11,10 +11,11 @@ L'application Pompon Aventure fonctionne dans le navigateur et **ne collecte auc
 - Ces données ne sont envoyées à personne. Elles peuvent être effacées par l'utilisateur en vidant les données du site ou depuis l'espace parent lorsque l'option est disponible.
 
 ## Voix et contenus
-- La synthèse vocale utilise le moteur du navigateur ou de l'appareil (`speechSynthesis` / moteur Android) ; aucune voix enregistrée n'est embarquée à ce jour.
-- Les effets sonores sont générés localement par Web Audio.
+- Les voix sont des fichiers audio **locaux préenregistrés** (3 504 MP3 Piper/Siwis et 21 WAV d'effets/notes) servis avec l'application ; aucune synthèse vocale dynamique, aucun appel à Google Cloud TTS et aucune API vocale distante ne sont effectués à l'exécution.
+- Les effets sonores et notes sont des fichiers WAV locaux.
 - Aucune ressource externe (police, image, script, iframe) n'est chargée par l'application.
-- Option future : si des audios fixes pré-générés avec Google Cloud Text-to-Speech sont intégrés (voir `VOICE-PILOT.md`), ils seront stockés dans l'application et lus hors ligne ; aucune donnée d'enfant ne serait envoyée à Google.
+- Le pack hors connexion est téléchargé uniquement après action volontaire de l'utilisateur (bouton « Préparer hors connexion ») ; aucune donnée d'enfant n'est envoyée lors de cette préparation.
+- Le pilote Google Cloud TTS de `VOICE-PILOT.md` est historique et inactif ; aucune clé n'est embarquée.
 
 ## Hébergement
 La version publiée est servie par **GitHub Pages** à l'adresse `https://draconm01.github.io/pompon-aventure/`. Comme tout hébergement, GitHub peut traiter des journaux techniques (adresse IP, date, user-agent) selon sa propre politique de confidentialité ; l'application n'a pas accès à ces journaux.

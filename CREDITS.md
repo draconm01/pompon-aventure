@@ -7,10 +7,17 @@ Ce document accompagne la visée commerciale de l'application. Le dépôt GitHub
 - Aucune illustration, photo, carte, règle, liste de mots ou maquette d'un jeu commercial tiers n'est embarquée ou reproduite.
 - Les jeux du commerce (conscience phonologique, syllabes colorées, familles de sons) n'ont inspiré que des principes pédagogiques généraux ; ni leurs marques, ni leurs noms, ni leur habillage ne sont utilisés.
 
+## Voix préenregistrées (Piper/Siwis)
+- Les 3 504 MP3 de consignes, mots et syllabes et les 21 WAV d'effets/notes sont des fichiers locaux produits avant livraison ; l'application ne fait plus appel à `speechSynthesis`, au moteur Android TTS ni à une API vocale distante.
+- Moteur de production hors produit : Piper TTS 1.9.3 (GPL-3.0-or-later, exécuté localement, aucun binaire ni modèle embarqué) ; modèle français `fr_FR-siwis-medium`, révision `cf910fb59f1d79ab3b625a63993a108751c6c25d` (version réentraînée sur Hi-Fi TTS, lecteur 92, et SIWIS, licences CC BY 4.0).
+- Attribution : voix synthétique Piper/Siwis ; corpus Hi-Fi TTS (E. Bakhturina, V. Lavrukhin, B. Ginsburg, Y. Zhang, 2021, CC BY 4.0) et SIWIS French Speech Synthesis Database (J. Yamagishi, P.-E. Honnet, P. Garner, A. Lazaridis, 2017, DOI 10.7488/ds/1705, CC BY 4.0). Détail complet dans `PA_AUDIO_PRE_ENREGISTRES.md`.
+- Les audios sont synthétiques et ne représentent pas la voix d'une personne réelle. La validation d'écoute a été faite par le porteur du projet (31 décembre 2026) ; une vérification orthophonique indépendante reste recommandée avant commercialisation.
+- Le pilote Google Cloud Text-to-Speech (`tools/google-tts-pilot.mjs`, `VOICE-PILOT.md`) reste une alternative non active ; aucune clé Google n'est présente dans le dépôt.
+
 ## Éléments fournis par l'appareil (non redistribués)
 - **Émojis** : affichés par les polices système de l'appareil (Segoe UI Emoji, Noto Color Emoji, Apple Color Emoji…). Aucun fichier de police n'est embarqué.
-- **Voix** : synthèse vocale du navigateur (`speechSynthesis`) ou moteur Android natif. Aucun enregistrement audio n'est embarqué à ce jour ; les effets sonores sont générés par Web Audio. Une pré-génération avec Google Cloud Text-to-Speech (Chirp 3 HD) est préparée dans `VOICE-PILOT.md` : si elle est utilisée, les audios générés seront couverts par les conditions Google Cloud (usage dans l'application autorisé, pas d'entraînement de modèle concurrent) et mentionnés ici (voix, date, conditions archivées).
 - **Polices de texte** : polices système uniquement, aucune ressource externe chargée.
+- **Effets sonores** : produits localement (WAV) et chargés comme ressources de l'application.
 
 ## Points à vérifier avant exploitation commerciale
 - **Marque** : vérifier la disponibilité de « Pompon Aventure » (et des noms d'activités) auprès de l'INPI / de l'EUIPO, puis déposer si nécessaire.

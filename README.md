@@ -1,12 +1,20 @@
 # Pompon Aventure — dépôt public
 
-Initialisation du 27 décembre 2026 à partir des archives identifiées dans la Bibliothèque. Projet éducatif V5, Alpha 1.5.1 QA, paquet Android fr.pompon.aventure.qa, versionCode 106 pour la référence du 10 décembre. **Ce dépôt est une sauvegarde de travail, pas une livraison de production.**
+## Version courante — 31 décembre 2026 (audio préenregistré et hors connexion)
 
-## État courant (31 décembre 2026)
-- **HTML courant** : 240 389 octets, SHA-256 c3a83ca10395ba20b95d92ddb48d2e6b9c1741ce61dcdf64109d893a53745fef, identique dans `app/www/index.html`, `docs/index.html` (publié) et `app/android/app/src/main/assets/public/index.html`.
-- **Site publié** : https://draconm01.github.io/pompon-aventure/ (GitHub Pages, branche main, dossier /docs, sans GitHub Actions).
-- **Tests** : 76/76 en local et 76/76 sur l'URL publiée (Node + Chrome headless, sans dépendance npm).
-- **Historique détaillé** : `PROJECT_STATE.md` ; résumé par date : `CHANGELOG.md` ; archives : `ARCHIVES.md`.
+Cette version, fusionnée dans `main`, intègre les priorités PA-AUD-01 à 05 : protection contre les écritures concurrentes, lexique corrigé, voix locale préenregistrée, préparation volontaire hors connexion et sauvegarde/restauration parentale vérifiée.
+
+- **Voix préenregistrées Piper/Siwis** : 3 504 MP3 (52 932 669 octets, 8 597,6 secondes) et 21 effets/notes WAV, identiques dans `docs/audio`, `app/www/audio` et les assets Android. Aucune synthèse vocale dynamique ni API distante dans l'application ; aucun prénom réel n'est prononcé. Voix validées par le porteur du projet.
+- **Hors connexion** : pack volontaire vérifié par empreinte (3 531 ressources, 56 420 791 octets), service worker et manifeste PWA. L'accès Web à froid sans préparation n'est pas garanti.
+- **HTML courant** : 518 275 octets, SHA-256 `61be09eaf0b07fe740f4286dfc89c7f11f9bb6b945cdc33052438504b3e2c4b0`, identique dans `app/www/index.html`, `docs/index.html` (publié) et `app/android/app/src/main/assets/public/index.html`.
+- **Tests** : 81/81 contrôles Chrome en local (104/104 avec les campagnes Firefox complémentaires) ; voir `QA_PA_AUD_01_05_20261231.md`.
+- **Documents** : `PA_AUDIO_PRE_ENREGISTRES.md`, `PA_AUD_01_05_STOCKAGE.md`, `PA-AUD-02-03-RAPPORT.md`, `PA-AUD-04_OFFLINE.md`, `QA_PA_AUD_01_05_20261231.md`, `LICENSE`, `PRIVACY.md`, `SECURITY.md`, `CREDITS.md`, `ARCHIVES.md`, `CHANGELOG.md`.
+- L'APK archivée du 10 décembre ne contient pas cette évolution. La recette Android physique, TalkBack et la compilation d'une nouvelle APK signée restent à faire.
+
+Les sections datées ci-dessous sont historiques : les empreintes, états et tests qu'elles décrivent ne s'appliquent qu'aux versions correspondantes.
+
+
+Initialisation du 27 décembre 2026 à partir des archives identifiées dans la Bibliothèque. Projet éducatif V5, Alpha 1.5.1 QA, paquet Android fr.pompon.aventure.qa, versionCode 106 pour la référence du 10 décembre. **Ce dépôt public est une sauvegarde de travail et un site de test, pas une livraison de production. Ne jamais y déposer de données personnelles d'enfants, de sauvegardes réelles, de clés ou d'identifiants.**
 
 ## Références distinctes
 
@@ -20,7 +28,7 @@ Consulter PROJECT_STATE.md, NEXT_STEPS.md, CHANGELOG.md, ARCHIVES.md, REPRODUCTI
 
 ## Mise à jour du 29 décembre 2026
 
-- **Historique du 29 décembre 2026 (défis de classe PS/MS/GS)** : SHA-256 c1fa7e9f5251dfdac3cccefa67bdf9c61339e8f88cf5cd8299d18d4f67f52e01. Cette empreinte a évolué depuis ; voir « HTML courant » en fin de document. Les manifestes d'import (SHA256.txt, IMPORT_MANIFEST.sha256) gardent volontairement les empreintes du 27 décembre (référence tablette).
+- **Historique du 29 décembre 2026 (défis de classe PS/MS/GS)** : SHA-256 c1fa7e9f5251dfdac3cccefa67bdf9c61339e8f88cf5cd8299d18d4f67f52e01. Cette empreinte a évolué depuis ; voir « Version courante » en tête de document. Les manifestes d'import (SHA256.txt, IMPORT_MANIFEST.sha256) gardent volontairement les empreintes du 27 décembre (référence tablette).
 - **Site publié** : https://draconm01.github.io/pompon-aventure/ (GitHub Pages, branche main, dossier /docs, sans GitHub Actions).
 - **Aucune nouvelle APK** : l'artefact conservé reste celui du 10 décembre (référence HTML 608c7c25…). Voir PROJECT_STATE.md, section « Évolution du 29 décembre 2026 ».
 
@@ -39,7 +47,7 @@ Consulter PROJECT_STATE.md, NEXT_STEPS.md, CHANGELOG.md, ARCHIVES.md, REPRODUCTI
 - **Voix Google** : outils de pré-génération `tools/google-tts-pilot.mjs` (Chirp 3 HD, clé uniquement en variable d'environnement, `--dry-run` validé) et `VOICE-PILOT.md` ; aucune clé n'étant présente, la génération reste à lancer par le titulaire du compte Cloud. Voir PROJECT_STATE.md, section « Évolution du 31 décembre 2026 (suite 14) ».
 - **Fluidité** : retour automatique en haut de page à chaque navigation, démarrage de jeu et nouvelle manche (correction du défilement conservé) ; suppression du flou d’arrière-plan `backdrop-filter` sur les modales. Voir PROJECT_STATE.md, section « Évolution du 31 décembre 2026 (suite 15) ».
 - **Lot mémoire, attention, compréhension** : deux nouvelles activités dans la Clairière (« Cherche et compte » : dénombrer une cible parmi des intrus ; « La liste de Pompon » : mémoire auditive, retrouver 2 à 4 mots entendus) et une nouvelle étape du Cahier des sons (« Remets l’histoire dans l’ordre », 8 récits de 3 images) ; compréhension orale étendue à 16 textes, dont des questions « pourquoi ». Voir PROJECT_STATE.md, section « Évolution du 31 décembre 2026 (suite 16) ».
-- **HTML courant** : 240 389 octets, SHA-256 c3a83ca10395ba20b95d92ddb48d2e6b9c1741ce61dcdf64109d893a53745fef, identique dans app/www/index.html, docs/index.html (publié) et app/android/app/src/main/assets/public/index.html. CSP mise à jour (hashes dans PROJECT_STATE.md).
+- **HTML à cette étape (historique)** : 240 389 octets, SHA-256 c3a83ca10395ba20b95d92ddb48d2e6b9c1741ce61dcdf64109d893a53745fef, identique dans app/www/index.html, docs/index.html (publié) et app/android/app/src/main/assets/public/index.html. CSP mise à jour (hashes dans PROJECT_STATE.md).
 - **Contrôles** : 76/76 en local le 31 décembre (headless, hors ligne) et vérification contre l'URL publiée (`node tests/run.cjs --url https://draconm01.github.io/pompon-aventure/`) après mise en ligne. Aucune APK compilée ; voir PROJECT_STATE.md, section « Évolution du 31 décembre 2026 (suite 16) ».
 
 ## Gouvernance et documents

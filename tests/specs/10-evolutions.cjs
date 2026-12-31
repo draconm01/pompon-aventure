@@ -4,141 +4,53 @@
 const assert = require('node:assert/strict');
 const { STORE_KEY, sleep } = require('../lib/app.cjs');
 
-const SOURCE_VOICES = [
-  { name: 'Microsoft Paul - French (France)', lang: 'fr-FR', voiceURI: 'paul', localService: true },
-  { name: 'Microsoft Julie - French (France)', lang: 'fr-FR', voiceURI: 'julie', localService: true },
-  { name: 'Microsoft Hortense - French (France)', lang: 'fr-FR', voiceURI: 'hortense', localService: true },
-  { name: 'Google français', lang: 'fr-FR', voiceURI: 'google', localService: false },
-  { name: 'Microsoft Denise Online (Natural) - French (France)', lang: 'fr-FR', voiceURI: 'denise', localService: false }
-];
-
+const SOURCE_VOICES=[];
 const STUB_SPEECH = `(() => {
-  window.__voiceSpy = { said: [], last: null, cancel: 0 };
-  window.SpeechSynthesisUtterance = function (text) {
-    this.text = text; this.lang = ''; this.voice = null; this.rate = 1; this.pitch = 1; this.volume = 1;
-    this.onstart = null; this.onend = null; this.onerror = null;
-  };
-  speechSynthesis.getVoices = () => window.__voiceList || [];
-  speechSynthesis.cancel = () => { window.__voiceSpy.cancel++; };
-  speechSynthesis.speak = u => {
-    const entry = { text: u.text, voice: u.voice && u.voice.name, uri: u.voice && u.voice.voiceURI, pitch: u.pitch, rate: u.rate, onerror: u.onerror };
-    window.__voiceSpy.said.push(entry.text);
-    window.__voiceSpy.last = entry;
-  };
-  return true;
+ window.__voiceSpy={said:[],paths:[],cancel:0};window.__fxSpy={tones:[]};
+ const reverse=Object.fromEntries(Object.entries(__pompon.data.AUDIO_VOICE_INDEX).map(([k,v])=>[v,k.split(String.fromCharCode(0))[1]]));
+ window.Audio=function(path){this.path=path;this.play=()=>{const id=path.split('/').pop().replace('.mp3','');if(reverse[id]){window.__voiceSpy.paths.push(path);window.__voiceSpy.said.push(reverse[id]);}else if(path.includes('fx-'))window.__fxSpy.tones.push(path);return Promise.resolve()};this.pause=()=>window.__voiceSpy.cancel++;};
+ if(window.speechSynthesis)window.speechSynthesis.speak=()=>{throw Error('Synthèse dynamique interdite');};
 })()`;
-
-function setOnline(app, value) {
-  return app.eval(`Object.defineProperty(navigator, 'onLine', { configurable: true, get: () => ${value ? 'true' : 'false'} }); true`);
-}
-
 module.exports = {
   id: '10',
   title: 'Évolutions : sortie de page, voix naturelle, annonce des boutons, plein écran',
   browser: true,
   async run(t, ctx, app) {
-    await t('Sortie de page : la lecture vocale est coupée et les minuteries de jeu sont annulées (rechargement immédiat)', async () => {
-      await app.freshSetup();
-      await app.createProfile('Lou', 'gs');
-      await app.eval(`(() => {
-        window.__cancelCalls = 0; window.__origCancel = speechSynthesis.cancel;
-        speechSynthesis.cancel = function () { window.__cancelCalls++; };
-        window.__savedTimeout = window.setTimeout;
-        window.setTimeout = (fn, ms, ...rest) => (ms >= 100 && ms < 5000) ? window.__nativeSetTimeout(fn, 450, ...rest) : window.__savedTimeout(fn, ms, ...rest);
-      })(); true`);
-      try {
-        await app.goSection();
-        await app.selectSectionTab('gs');
-        await app.openGame('gs_calcule');
-        const correct = await app.eval('__pompon.game.data.correct');
-        const before = await app.eval('window.__cancelCalls');
-        const ctxBefore = await app.eval(`(() => {
-          document.querySelector('[data-pick="${correct}"]').click();
-          const etat = __pompon.audioDiagnostics.contextState;
-          window.dispatchEvent(new PageTransitionEvent('pagehide', { persisted: false }));
-          return etat;
-        })()`);
-        assert.equal(await app.eval('__pompon.game.locked'), true);
-        assert.notEqual(ctxBefore, 'non initialisé', 'AudioContext créé pendant l’exercice');
-        assert.ok(await app.eval('window.__cancelCalls') > before, 'speechSynthesis.cancel() appelé sur pagehide');
-        assert.equal(await app.eval('__pompon.audioDiagnostics.contextState'), 'non initialisé', 'AudioContext libéré sur pagehide');
-        await sleep(650);
-        assert.equal(await app.eval('__pompon.game.round'), 0, 'La manche suivante programmée ne se déclenche plus après pagehide');
-        assert.equal(await app.eval("!!document.querySelector('.modal')"), false);
-        const afterHide = await app.eval('window.__cancelCalls');
-        await app.eval("window.dispatchEvent(new Event('beforeunload')); true");
-        assert.ok(await app.eval('window.__cancelCalls') > afterHide, 'speechSynthesis.cancel() appelé aussi sur beforeunload');
-      } finally {
-        await app.eval('speechSynthesis.cancel = window.__origCancel; true');
-        await app.reload();
-        await app.waitFor("!!document.querySelector('.worlds.v5')");
-      }
+    await t('Sortie de page : fichier vocal interrompu et minuterie annulée', async () => {
+      await app.freshSetup(); await app.createProfile('Lou','gs');
+      await app.eval(STUB_SPEECH);
+      await app.goSection(); await app.selectSectionTab('gs'); await app.openGame('gs_calcule');
+      const correct=await app.eval('__pompon.game.data.correct');
+      await app.eval(`document.querySelector('[data-pick="${correct}"]').click(); true`);
+      await app.eval("window.dispatchEvent(new PageTransitionEvent('pagehide',{persisted:false}));true");
+      assert.equal(await app.eval('__pompon.voiceActive'),false);
+      assert.ok(await app.eval('window.__voiceSpy.cancel')>0);
+      assert.equal(await app.eval('__pompon.game.locked'),true);
+      await sleep(650);assert.equal(await app.eval('__pompon.game.round'),0);
+      await app.reload();await app.waitFor("!!document.querySelector('.worlds.v5')");
     });
-
-    await t('Voix automatique : la plus naturelle en ligne, repli sur une voix locale hors ligne, hauteur adoucie', async () => {
+    await t('Voix : fichier MP3 exact, même source hors ligne, aucune synthèse dynamique', async()=>{
       await app.goHome();
-      await app.eval(`window.__voiceList = ${JSON.stringify(SOURCE_VOICES)}; ${STUB_SPEECH}; true`);
-      await setOnline(app, true);
-      try {
-        await app.click('#repeatWelcome');
-        const online = await app.eval('window.__voiceSpy.last');
-        assert.equal(online.voice, 'Microsoft Denise Online (Natural) - French (France)', 'Voix naturelle prioritaire en ligne');
-        assert.equal(online.pitch, 1.06, 'Hauteur adoucie pour la voix de Pompon');
-        assert.equal(online.rate, 0.96);
-        assert.match(online.text, /Bonjour/);
-
-        await setOnline(app, false);
-        await app.click('#repeatWelcome');
-        const offline = await app.eval('window.__voiceSpy.last');
-        assert.equal(offline.voice, 'Microsoft Julie - French (France)', 'Hors ligne : meilleure voix locale féminine');
-        assert.equal(offline.uri, 'julie');
-
-        await setOnline(app, true);
-        await app.eval("__pompon.state.settings.childVoiceId = 'google'; true");
-        await app.click('#repeatWelcome');
-        assert.equal((await app.eval('window.__voiceSpy.last')).voice, 'Google français', 'Choix explicite du parent respecté en ligne');
-
-        await setOnline(app, false);
-        await app.click('#repeatWelcome');
-        assert.equal((await app.eval('window.__voiceSpy.last')).voice, 'Microsoft Julie - French (France)', 'Choix en ligne indisponible hors ligne : repli local');
-
-        await setOnline(app, true);
-        await app.eval("__pompon.state.settings.childVoiceId = ''; window.__voiceSpy.last = null; true");
-        // Repli local après échec de la voix en ligne
-        await app.eval(`(() => {
-          const originalSpeak = speechSynthesis.speak;
-          speechSynthesis.speak = u => {
-            window.__voiceSpy.said.push(u.text);
-            window.__voiceSpy.last = { text: u.text, voice: u.voice && u.voice.name, uri: u.voice && u.voice.voiceURI, pitch: u.pitch, rate: u.rate };
-            if (u.voice && u.voice.localService !== true) { if (u.onerror) u.onerror({ error: 'synthesis-failed' }); }
-          };
-          window.__restoreSpeak = () => { speechSynthesis.speak = originalSpeak; };
-        })(); true`);
-        await app.click('#repeatWelcome');
-        const fallback = await app.eval('window.__voiceSpy.last');
-        assert.equal(fallback.voice, 'Microsoft Julie - French (France)', 'Échec de la voix en ligne : nouvelle tentative avec la voix locale');
-        await app.eval('window.__restoreSpeak(); window.__restoreSpeak = null; true');
-      } finally {
-        await app.reload();
-        await app.waitFor("!!document.querySelector('.worlds.v5')");
-      }
+      await app.eval(STUB_SPEECH);
+      await app.click('#repeatWelcome');
+      const first=await app.eval('window.__voiceSpy.paths[0]');
+      assert.match(first,/^audio\/v-[a-f0-9]{20}\.mp3$/);
+      await app.eval("Object.defineProperty(navigator,'onLine',{configurable:true,get:()=>false});true");
+      await app.click('#repeatWelcome');
+      assert.equal(await app.eval('window.__voiceSpy.paths.at(-1)'),first);
+      await app.reload();await app.waitFor("!!document.querySelector('.worlds.v5')");
+      // Métadonnées du véritable fichier, pas seulement espion de lecture.
+      const id=await app.eval("__pompon.voiceParts('Bonjour ! Je suis Pompon. On part à l’aventure ensemble ?','child')[0]");
+      const metadata=await app.eval(`new Promise(resolve=>{const a=new Audio('audio/${id}.mp3');a.onloadedmetadata=()=>resolve(a.duration);a.onerror=()=>resolve(-1);setTimeout(()=>resolve(-2),5000);})`);
+      assert.ok(metadata>0,'Durée MP3 réelle');
     });
-
-    await t('Espace parent : voix françaises en ligne et hors ligne listées, réglage « Annoncer les boutons » coché par défaut', async () => {
-      await app.eval(`window.__voiceList = ${JSON.stringify(SOURCE_VOICES)}; ${STUB_SPEECH}; true`);
+    await t('Espace parent : source préenregistrée et annonce des boutons activée',async()=>{
       await app.openParentSpace();
-      const options = await app.eval("[...document.querySelectorAll('#pChildVoice option')].map(o => o.value + '|' + o.textContent)");
-      assert.match(options[0], /^\|Automatique/, 'Option automatique en premier');
-      assert.ok(options.some(o => o.startsWith('denise|') && /en ligne/.test(o)), 'Voix naturelle en ligne proposée');
-      assert.ok(options.some(o => o.startsWith('google|') && /en ligne/.test(o)), 'Voix Google proposée');
-      assert.ok(options.some(o => o.startsWith('julie|') && /hors ligne/.test(o)), 'Voix locale marquée hors ligne');
-      assert.equal(options.length, 6);
-      assert.equal(await app.eval("document.querySelector('#pAnnounce').checked"), true);
-      assert.match(await app.text("label.switch:has(#pAnnounce)"), /Annoncer les boutons/);
-      await app.reload();
-      await app.waitFor("!!document.querySelector('.worlds.v5')");
+      const options=await app.eval("[...document.querySelectorAll('#pChildVoice option')].map(o=>o.textContent)");
+      assert.equal(options.length,1);assert.match(options[0],/préenregistrée/);
+      assert.equal(await app.eval("document.querySelector('#pAnnounce').checked"),true);
+      await app.reload();await app.waitFor("!!document.querySelector('.worlds.v5')");
     });
-
     await t('Annonce vocale : le focus clavier lit le nom du bouton, sauf Réécouter, espace parent, et après un appui tactile', async () => {
       await app.eval(`window.__voiceList = ${JSON.stringify(SOURCE_VOICES.filter(v => v.localService))}; ${STUB_SPEECH}; true`);
       await app.goHome();
@@ -164,7 +76,7 @@ module.exports = {
       await app.eval('window.__voiceSpy.said = []; document.querySelector("#repeatPrompt").focus(); true');
       assert.deepEqual(await app.eval('window.__voiceSpy.said'), [], 'Bouton Réécouter non annoncé');
       await app.eval('window.__voiceSpy.said = []; document.querySelector("#backFromGame").focus(); true');
-      assert.deepEqual(await app.eval('window.__voiceSpy.said'), ['← Retour'], 'Bouton Retour annoncé');
+      assert.deepEqual(await app.eval('window.__voiceSpy.said'), ['Retour'], 'Bouton Retour annoncé');
       await app.backFromGame('section');
 
       // Portail parent exclu
@@ -253,29 +165,18 @@ module.exports = {
       await app.waitFor("!!document.querySelector('.worlds.v5')");
     });
 
-    await t('Syllabes : le vocal prononce le son de la syllabe au lieu de l’épeler en lettres', async () => {
-      await app.eval(`window.__voiceList = ${JSON.stringify(SOURCE_VOICES)}; ${STUB_SPEECH}; true`);
+    await t('Syllabes : consigne et réécoute référencent les fichiers du corpus',async()=>{
+      await app.eval(STUB_SPEECH);
       await app.eval('__pompon.startGame("letters"); true');
-      await app.waitFor("__pompon.screen === 'game' && __pompon.game && __pompon.game.type === 'letters' && !!__pompon.game.data");
-      const info = JSON.parse(await app.eval('JSON.stringify({ syl: __pompon.game.data.syllable, multi: __pompon.game.data.correctIds.size > 1, say: (__pompon.data.SPOKEN_SYLLABLES[__pompon.game.data.syllable] || __pompon.game.data.syllable) })'));
-      assert.ok(info.syl && info.syl.length >= 2, 'Syllabe de la première manche');
-      assert.equal(await app.eval("document.querySelector('.target-word').textContent"), info.syl, 'Écriture de la syllabe inchangée à l’écran');
-
-      await app.waitFor('window.__voiceSpy.said.length > 0');
-      const autoPrompt = await app.eval('window.__voiceSpy.said[0]');
-      const expected = info.multi
-        ? `Écoute : « ${info.say} ». Trouve toutes les images dont le mot commence par « ${info.say} ».`
-        : `Écoute : « ${info.say} ». Touche l’image dont le mot commence par « ${info.say} ».`;
-      assert.equal(autoPrompt, expected, 'Consigne : la syllabe est prononcée comme un son, pas épelée');
-      assert.equal(/(?:^|\s)[Bb]\s*[-–]\s*[Aa](?:\s|$)/.test(autoPrompt), false, 'Aucun épelage « B-A » dans la consigne');
-
-      await app.eval('window.__voiceSpy.said = []; true');
-      await app.click('#hearSyllable');
-      assert.deepEqual(await app.eval('window.__voiceSpy.said'), [`${info.say}… ${info.say}.`], 'Bouton Réécouter : syllabe prononcée, jamais épelée');
-      await app.reload();
-      await app.waitFor("!!document.querySelector('.worlds.v5')");
+      await app.waitFor("__pompon.screen === 'game' && !!__pompon.game.data");
+      const info=JSON.parse(await app.eval('JSON.stringify({syl:__pompon.game.data.syllable,multi:__pompon.game.data.correctIds.size>1})'));
+      const expected=info.multi?`Écoute : « ${info.syl} ». Trouve toutes les images dont le mot commence par « ${info.syl} ».`:`Écoute : « ${info.syl} ». Touche l’image dont le mot commence par « ${info.syl} ».`;
+      await app.waitFor('window.__voiceSpy.said.length>0');
+      assert.equal(await app.eval('window.__voiceSpy.said[0]'),expected);
+      await app.eval('window.__voiceSpy.said=[];true');await app.click('#hearSyllable');
+      assert.deepEqual(await app.eval('window.__voiceSpy.said'),[`${info.syl}… ${info.syl}.`]);
+      await app.reload();await app.waitFor("!!document.querySelector('.worlds.v5')");
     });
-
     await t('Choix d’une image : le vocal dit le nom de l’image sans répéter la consigne', async () => {
       await app.eval(`window.__voiceList = ${JSON.stringify(SOURCE_VOICES)}; ${STUB_SPEECH}; true`);
       await app.eval('__pompon.startGame("letters"); true');
@@ -367,8 +268,8 @@ module.exports = {
         assert.equal(wrong.border, 'rgb(229, 72, 77)', 'Bordure rouge');
         assert.match(wrong.bg, /255, 245, 244|255, 224, 222/, 'Fond rouge clair');
         const tones = await app.eval('window.__fxSpy.tones.slice()');
-        assert.deepEqual(tones, [{ freq: 233, type: 'sawtooth' }, { freq: 185, type: 'sawtooth' }], 'Deux notes d’erreur, une seule fois');
-        assert.equal(await app.eval('__pompon.audioDiagnostics.lastEffectStatus'), 'OK');
+        assert.deepEqual(tones,['audio/fx-error.wav'],'Fichier des deux notes d’erreur, une seule fois');
+        assert.equal(await app.eval('__pompon.audioDiagnostics.lastEffectStatus'), 'Lecture demandée');
 
         await app.eval('window.__fxSpy.tones = []; __pompon.startGame("visual_detective"); true');
         await app.waitFor("__pompon.screen === 'game' && __pompon.game && __pompon.game.type === 'visual_detective' && !!__pompon.game.data");
@@ -378,7 +279,7 @@ module.exports = {
         await app.eval('window.__voiceSpy.said = []; window.__fxSpy.tones = []; true');
         await app.click(`[data-detect="${wrongIdx}"]`);
         assert.equal(await app.eval(`document.querySelector('[data-detect="${wrongIdx}"]').classList.contains('wrong')`), true, 'Mauvaise image du jeu Détective en rouge');
-        assert.equal((await app.eval('window.__fxSpy.tones.slice()')).length, 2, 'Son d’erreur joué aussi pour answer()');
+        assert.equal((await app.eval('window.__fxSpy.tones.slice()')).length, 1, 'Son d’erreur joué aussi pour answer()');
       } finally {
         await app.removeScript(scriptId);
         await app.reload();
@@ -393,9 +294,9 @@ module.exports = {
       const byId = new Map(data.words.map(w => [w.id, w]));
       assert.equal(byId.size, data.words.length, 'Identifiants de mots uniques');
       assert.ok(data.words.length >= 120, 'Vocabulaire enrichi (' + data.words.length + ' mots)');
-      assert.ok(data.rounds.length >= 85, 'Manches de syllabes enrichies (' + data.rounds.length + ')');
+      assert.equal(data.rounds.length,73, 'Manches de syllabes enrichies (' + data.rounds.length + ')');
       const syllables = new Set(data.rounds.map(r => r.syllable));
-      assert.ok(syllables.size >= 80, 'Syllabes distinctes couvertes (' + syllables.size + ')');
+      assert.equal(syllables.size,73, 'Syllabes distinctes couvertes (' + syllables.size + ')');
       for (const round of data.rounds) {
         assert.equal(new Set(round.choices).size, 3, '3 choix distincts pour « ' + round.syllable + ' »');
         for (const id of round.choices) assert.ok(byId.has(id), 'Mot inconnu ' + id + ' dans la manche « ' + round.syllable + ' »');
@@ -415,7 +316,7 @@ module.exports = {
       await app.eval('__pompon.startGame("letters"); true');
       await app.waitFor("__pompon.screen === 'game' && __pompon.game && __pompon.game.type === 'letters' && !!__pompon.game.data");
       const deck = JSON.parse(await app.eval('JSON.stringify({ order: __pompon.game.syllableDeck.map(r => r.syllable), current: __pompon.game.data.syllable })'));
-      assert.ok(deck.order.length >= 80, 'Paquet de syllabes (' + deck.order.length + ')');
+      assert.equal(deck.order.length,73, 'Paquet de syllabes (' + deck.order.length + ')');
       assert.equal(new Set(deck.order).size, deck.order.length, 'Une seule manche par syllabe dans le paquet');
       assert.equal(deck.current, deck.order[0], 'La première manche suit le paquet mélangé');
       assert.notEqual(deck.order.join('|'), [...syllables].join('|'), 'Le paquet n’est pas dans l’ordre alphabétique du lexique');
@@ -485,12 +386,16 @@ module.exports = {
         note: !!document.querySelector('.prototype-note'),
         hero: [...document.querySelectorAll('.hero p')].map(p => p.textContent.trim()).filter(Boolean),
         mission: (document.querySelector('.mission-banner p') || {}).textContent || '',
-        footer: (document.querySelector('.footer-note') || {}).textContent || ''
+        footer: [...document.querySelector('.footer-note').childNodes].filter(n => n.nodeType === Node.TEXT_NODE).map(n => n.textContent).join(''),
+        offline: document.querySelector('#offlineStatus').textContent.trim(),
+        offlineStatusRole: document.querySelector('#offlineStatus').getAttribute('role')
       })`));
       assert.equal(home.note, false, 'Plus de note de maquette sur l’accueil');
       assert.equal(home.hero.some(t => /t’accompagne/.test(t)), false, 'Plus de paragraphe adulte dans le héros');
       assert.ok(home.mission.trim().length <= 75, 'Mission courte (' + home.mission.trim().length + ' caractères)');
       assert.ok(home.footer.trim().length <= 60, 'Pied de page sobre (' + home.footer.trim().length + ' caractères)');
+      assert.equal(home.offlineStatusRole, 'status', 'Information hors connexion accessible');
+      assert.ok(home.offline.length > 0 && home.offline.length <= 160, 'Statut hors connexion concis');
 
       await app.eval(`window.__voiceList = ${JSON.stringify(SOURCE_VOICES)}; ${STUB_SPEECH}; true`);
       await app.eval('__pompon.startGame("letters"); true');

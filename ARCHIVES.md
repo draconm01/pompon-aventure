@@ -7,7 +7,8 @@ Ce dépôt public conserve des archives destinées à la traçabilité. **Elles 
 - `docs/index.html` : copie publiée par GitHub Pages (identique octet pour octet).
 - `app/android/app/src/main/assets/public/index.html` : copie pour les assets Android (identique octet pour octet).
 - Hash, taille et lignes courants : voir la dernière section de `PROJECT_STATE.md` et le README.
-- Tests : `node tests/run.cjs` (76 contrôles au 31 décembre 2026).
+- Audio : 3 504 MP3 et 21 WAV dans `docs/audio`, `app/www/audio` et les assets Android (identiques).
+- Tests : `node tests/run.cjs` (81 contrôles Chrome au 31 décembre 2026 ; 104/104 avec les campagnes Firefox complémentaires).
 
 ## Références historiques (ne pas modifier)
 | Élément | Rôle |

@@ -1,5 +1,8 @@
 # Pilote voix naturelles Google — mode d'emploi
 
+> **Historique, supersédé le 31/12/2026.** Le candidat PA-AUD-01 à 05 utilise des fichiers Piper/Siwis préenregistrés. Ne pas activer ce pilote Google ni réintroduire un repli vers une synthèse dynamique. Voir PA_AUDIO_PRE_ENREGISTRES.md.
+
+
 Objectif : tester 10 phrases clés avec une voix **Google Cloud Text-to-Speech** (Chirp 3: HD) **avant** toute intégration dans l'application.
 
 ## Pourquoi un pilote hors ligne

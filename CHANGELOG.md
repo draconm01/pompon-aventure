@@ -3,6 +3,7 @@
 Format court, par date. Le détail technique et les chiffres sont dans `PROJECT_STATE.md`.
 
 ## 31 décembre 2026
+- **Audio préenregistré et hors connexion (fusion de `fix/pa-priorites-01-05`)** : 3 504 MP3 Piper/Siwis + 21 WAV locaux, PWA/service worker et pack hors connexion vérifié (3 531 ressources, 56,4 Mo), verrou d'écriture entre onglets, sauvegarde/restauration parentale (claire ou AES-GCM), lexique corrigé ; 81/81 contrôles Chrome, 104/104 avec Firefox. Voix validées par le porteur.
 - **Mémoire, attention, compréhension** : deux jeux dans la Clairière (« Cherche et compte », « La liste de Pompon ») ; étape 9 du Cahier des sons (« Remets l'histoire dans l'ordre ») ; compréhension orale portée à 16 textes (questions « pourquoi », phrases à deux propositions).
 - **Fluidité** : retour en haut de page à chaque navigation, démarrage de jeu et nouvelle manche ; suppression du flou `backdrop-filter` sur les modales.
 - **Sobriété** : accueil et écrans enfant allégés (plus de note de maquette, blocs d'aide redondants retirés, textes courts).
