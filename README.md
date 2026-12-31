@@ -1,6 +1,6 @@
 # Pompon Aventure — dépôt de continuité privé
 
-Initialisation du 27 décembre 2026 à partir des archives identifiées dans la Bibliothèque. Projet éducatif V5, Alpha 1.5.1 QA, paquet Android fr.pompon.aventure.qa, versionCode 106 pour la référence du 10 décembre. **Ce dépôt est une sauvegarde de travail, pas une livraison de production.**
+Initialisation du 27 décembre 2026 à partir des archives identifiées dans la Bibliothèque. Projet éducatif V5, Alpha 1.5.1 QA, paquet Android fr.pompon.aventure.qa, versionCode 106 pour la référence du 10 décembre. **Ce dépôt public est une sauvegarde de travail et un site de test, pas une livraison de production. Ne jamais y déposer de données personnelles d'enfants, de sauvegardes réelles, de clés ou d'identifiants.**
 
 ## Références distinctes
 

@@ -24,7 +24,9 @@ async function upload(p,bytes,accept=true){
  finally{p.off('dialog',handler);}
 }
 (async()=>{
- const server=http.createServer((q,r)=>{r.writeHead(200,{'Content-Type':'text/html; charset=utf-8'});r.end(HTML);});
+ const docs=path.resolve(__dirname,'../docs');
+ const mime={'.html':'text/html; charset=utf-8','.js':'application/javascript; charset=utf-8','.json':'application/json','.webmanifest':'application/manifest+json','.png':'image/png','.mp3':'audio/mpeg','.wav':'audio/wav'};
+ const server=http.createServer((q,r)=>{const u=new URL(q.url,'http://127.0.0.1'); const f=path.resolve(docs,u.pathname.slice(1)||'index.html');if(!f.startsWith(docs+path.sep)||!fs.existsSync(f)||!fs.statSync(f).isFile()){r.writeHead(404);r.end();return;}r.writeHead(200,{'Content-Type':mime[path.extname(f)]||'application/octet-stream','Cache-Control':'no-store'});r.end(fs.readFileSync(f));});
  await new Promise(resolve=>server.listen(0,'127.0.0.1',resolve));
  const url='http://127.0.0.1:'+server.address().port+'/';
  const browser=await firefox.launch({headless:true});

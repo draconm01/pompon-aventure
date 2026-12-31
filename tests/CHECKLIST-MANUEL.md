@@ -62,4 +62,4 @@
 ## 5. Hors connexion et APK
 
 - [ ] Mode avion / hors ligne : l'application se charge depuis GitHub Pages si déjà en cache, ou depuis le fichier local, et tous les jeux fonctionnent.
-- [ ] Version APK Android : **non compilée dans cette évolution** (aucune compilation sans demande explicite) ; à retester (voix native `PomponVoice`, WebView, stockage) si une APK est produite ultérieurement.
+- [ ] Version APK Android : **non compilée dans cette évolution** (aucune compilation sans demande explicite) ; à retester (lecture des fichiers audio préenregistrés hors ligne, WebView, stockage et verrou Web Locks) si une APK est produite ultérieurement.

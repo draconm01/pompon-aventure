@@ -55,21 +55,28 @@ def main():
     for i,entry in enumerate(corpus,1):
         key=entry["id"]; spoken=entry.get("spokenText",entry["text"])
         target=args.out/(key+".mp3")
-        signature=digest(json.dumps({"text":spoken,"model":MODEL_SHA,"speed":1.12,"volume":0.88},ensure_ascii=False,sort_keys=True).encode())
+        speed=1.55 if entry.get("role")=="syllable" else 1.12
+        signature=digest(json.dumps({"text":spoken,"model":MODEL_SHA,"speed":speed,"volume":0.88},ensure_ascii=False,sort_keys=True).encode())
         cached=old.get(key)
         if cached and cached.get("inputSha256")==signature and target.is_file() and digest(target.read_bytes())==cached.get("sha256"):
             result=dict(cached); result["text"]=entry["text"]; result["role"]=entry.get("role","voice")
             clips.append(result); continue
         wav=io.BytesIO()
-        with wave.open(wav,"wb") as w: voice.synthesize_wav(spoken,w,syn_config=config)
+        clip_config=config if speed==1.12 else SynthesisConfig(length_scale=speed,volume=0.88,noise_scale=0.5,noise_w_scale=0.333,sentence_silence=0.20)
+        with wave.open(wav,"wb") as w: voice.synthesize_wav(spoken,w,syn_config=clip_config)
         payload=wav.getvalue()
         with wave.open(io.BytesIO(payload),"rb") as w:
             assert w.getnchannels()==1 and w.getsampwidth()==2,key
             duration=w.getnframes()/w.getframerate()
             samples=array("h",w.readframes(w.getnframes()))
-        assert duration>=0.10 and duration<=180 and len(samples)>0,(key,duration)
+        speech_duration=duration
+        assert speech_duration>=0.055 and speech_duration<=180 and len(samples)>0,(key,speech_duration)
         rms=math.sqrt(sum(v*v for v in samples)/len(samples))
         assert rms>100 and max(map(abs,samples))<32768,(key,rms)
+        if duration<0.20:
+            pad=round(22050*(0.20-duration)/2)
+            samples=array("h",[0])*pad+samples+array("h",[0])*pad
+            duration=len(samples)/22050
         tmp=args.out/(key+".tmp.mp3")
         encoder=lameenc.Encoder()
         encoder.set_bit_rate(48)
@@ -84,7 +91,7 @@ def main():
         tmp.write_bytes(encoded)
         tmp.replace(target)
         data=target.read_bytes()
-        result={"id":key,"text":entry["text"],"spokenText":spoken,"role":entry.get("role","voice"),"file":target.name,"inputSha256":signature,"sha256":digest(data),"bytes":len(data),"durationSec":round(duration,3),"rms":round(rms,1)}
+        result={"id":key,"text":entry["text"],"spokenText":spoken,"role":entry.get("role","voice"),"file":target.name,"inputSha256":signature,"sha256":digest(data),"bytes":len(data),"durationSec":round(duration,3),"speechDurationSec":round(speech_duration,3),"rms":round(rms,1)}
         clips.append(result)
         if i%20==0 or i==len(corpus):
             save_checkpoint(list({**old,**{c["id"]:c for c in clips}}.values()))

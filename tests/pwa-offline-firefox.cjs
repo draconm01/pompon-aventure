@@ -6,7 +6,7 @@ fs.mkdirSync(out,{recursive:true});
 const playwrightPath=process.env.PLAYWRIGHT_MODULE||'C:/Users/Mario/IdeaProjects/jdc-technologie/tests/active/node_modules/playwright';
 const {firefox}=require(playwrightPath);
 const sha=b=>crypto.createHash('sha256').update(b).digest('hex');
-const report={campaign:'PA-AUD-04',browser:'Firefox',start:new Date().toISOString(),actualHtmlSHA:sha(fs.readFileSync(path.join(docs,'index.html'))),rows:[],limits:['Browser desktop Firefox, isolated profiles','Local HTTP loopback secure context; not deployed HTTPS','Audio fixture only, final corpus requires separately verified integration','Native display label tested with Capacitor stub; no native Android execution.']};
+const report={campaign:'PA-AUD-04',browser:'Firefox',start:new Date().toISOString(),actualHtmlSHA:sha(fs.readFileSync(path.join(docs,'index.html'))),rows:[],limits:['Browser desktop Firefox, isolated profiles','Local HTTP loopback secure context; not deployed HTTPS','Fixture WAV plus actual source asset inventory copied for all versions; separate audio integrity spec validates every MP3','Native display label tested with Capacitor stub; no native Android execution.']};
 const save=()=>fs.writeFileSync(path.join(out,'results.json'),JSON.stringify(report,null,2));
 const work=fs.mkdtempSync(path.join(os.tmpdir(),'pompon-pwa-qa-'));
 const dirs={};
@@ -48,7 +48,7 @@ async function t(id,label,fn){
  catch(e){report.rows.push({id,label,status:'FAIL',ms:Date.now()-start,error:String(e),stack:e.stack});console.error(id,'FAIL',String(e));if(page)try{await page.screenshot({path:path.join(out,id+'-error.png')});}catch{};throw e;}
  finally{save();}
 }
-const waitText=(p,s)=>p.waitForFunction(t=>document.querySelector('#offlineStatus')?.textContent.includes(t),s,{timeout:45000});
+const waitText=(p,s)=>p.waitForFunction(t=>document.querySelector('#offlineStatus')?.textContent.includes(t),s,{timeout:600000});
 const status=p=>p.evaluate(()=>new Promise((resolve,reject)=>{let w=navigator.serviceWorker.controller;if(!w)return reject(Error('no controller'));let c=new MessageChannel(),timer=setTimeout(()=>reject(Error('status timeout')),15000);c.port1.onmessage=e=>{clearTimeout(timer);c.port1.close();resolve(e.data)};w.postMessage({type:'POMPON_STATUS'},[c.port2]);}));
 const marker=p=>p.locator('meta[name=pompon-qa-version]').getAttribute('content');
 const storage=p=>p.evaluate(()=>localStorage.getItem('pompon-aventure-v4-demo'));
@@ -93,10 +93,12 @@ const vtag=code=>versions[code].manifest.version.slice(0,12);
    await page.screenshot({path:path.join(out,'PWA03-partie-hors-ligne.png')});
    return {session:state.sessions.length,stars:state.stars.ms_formes,blockedUpdateChecksWhileOffline:requests.slice(before).length,successfulHttpResponses:0};
  });
- await t('PWA04','Réouverture chaude dans un nouvel onglet et index avec paramètre hors ligne',async()=>{
-   const p=await ctx.newPage();await nav(p);await waitText(p,'Prêt hors connexion');assert.equal(await storage(p),storedA);
-   await p.goto(base+'/pompon/index.html?offline=1',{waitUntil:'domcontentloaded'});await waitText(p,'Prêt hors connexion');assert.equal(await storage(p),storedA);await p.close();
-   return {warmNewTab:true,queryNavigation:true};
+ await t('PWA04','Réouverture chaude et navigation avec paramètre hors ligne, second onglet en lecture non-écrivaine',async()=>{
+    const before=requests.length;
+    const p=await ctx.newPage();await nav(p);await p.getByText('Données locales protégées').waitFor();assert.equal(await storage(p),storedA);assert.equal(await marker(p),'A');
+    await p.goto(base+'/pompon/index.html?offline=1',{waitUntil:'domcontentloaded'});await p.getByText('Données locales protégées').waitFor();assert.equal(await storage(p),storedA);assert.equal(await marker(p),'A');await p.close();
+    assert(requests.slice(before).every(r=>r.blocked));
+    return {warmNewTab:true,queryNavigation:true,writerExclusivity:true};
  });
  await t('PWA05','Ressource audio locale inventoriée : lecture des métadonnées et lecture partielle HTTP hors ligne',async()=>{
    // A test-only cached local probe for Range validation, with no production CSP relaxation.

@@ -20,7 +20,13 @@ module.exports = {
   browser: false,
   async run(t, ctx) {
     await t('HTML autonome : aucune ressource ni URL externe', () => {
-      const html = ctx.targetHtml();
+      const raw = ctx.targetHtml();
+      const icons = [...raw.matchAll(/<link rel="icon" type="image\/svg\+xml" href="data:image\/svg\+xml,([^"]+)">/g)];
+      assert.equal(icons.length,1,'Favicon local explicite attendu');
+      const svg=decodeURIComponent(icons[0][1]);
+      assert.match(svg,/^<svg xmlns='http:\/\/www\.w3\.org\/2000\/svg'/);
+      assert.doesNotMatch(svg,/<script|<image|<foreignObject|\shref=|\son\w+=/i);
+      const html = raw.replace(icons[0][0],'');
       const forbidden = [
         [/<link\b/i, '<link>'],
         [/<script\b[^>]*\bsrc\s*=/i, '<script src>'],
@@ -64,6 +70,7 @@ module.exports = {
       assert.deepEqual(directives['form-action'], ["'none'"]);
       assert.deepEqual(directives['object-src'], ["'none'"]);
       assert.deepEqual(directives['style-src'], ["'unsafe-inline'"]);
+      assert.deepEqual(directives['img-src'], ["'self'", "data:"]);
       const scriptSrc = directives['script-src'] || [];
       assert.equal(scriptSrc.includes("'unsafe-inline'"), false, 'script-src ne doit pas autoriser unsafe-inline');
       assert.equal(scriptSrc.includes("'unsafe-eval'"), false, 'script-src ne doit pas autoriser unsafe-eval');
