@@ -112,3 +112,46 @@ contrôler le volume et l'estimation de quota, et vérifier la disponibilité et
 la lecture de tous les audios locaux. Le déploiement HTTPS réel et la recette
 Android doivent être menés séparément avant une diffusion définitive.
 
+
+### Résultat de la qualification isolée, 31/12/2026
+
+Firefox 159.0, PC_LUMIERE, 14:01:40.733Z–14:02:17.613Z.
+Candidat HTML :
+37864f2d6ee673286090b011af6c81f27e7c08020b9011804e6d8a215d389865.
+Service worker version :
+ac232f825bd172bffe270830442e9159dbc3f60407a24f35e9fe2e0e5f941dee.
+Service worker SHA-256 :
+4514c98fb207c541191c3ada3b9d30fd4421e056bcc5262d30e6ce8038a7f3fe.
+
+**10/10 PASS et contrôle hygiène PASS : aucune exception JS ni violation CSP.**
+
+| ID | Résultat et preuve |
+|---|---|
+| PWA01 | Premier accès froid réellement inaccessible sans réseau (attendu). |
+| PWA02 | Choix volontaire avant téléchargement ; pack de fixture 7/7, 263914 octets ; aucune demande sw.js avant choix. |
+| PWA03 | Recharge et partie hors réseau : 5 manches, 3 étoiles, 1 session persistée. 0 réponse HTTP pendant coupure ; le navigateur a tenté 10 vérifications de maintenance bloquées. |
+| PWA04 | Nouvelle ouverture chaude et index avec paramètre hors ligne, données intactes. |
+| PWA05 | WAV fixture 0,4 s ; média chargé depuis cache, Range 206 bytes 0–43/6444, 416 pour plage invalide. |
+| PWA06 | Version B prête mais en attente ; WAV inchangé réutilisé sans requête serveur ; état préservé. |
+| PWA07 | Fermeture de tous les anciens onglets : activation B, cache ancien supprimé, cache autre projet conservé, progression identique ; B rechargé hors réseau. |
+| PWA08 | Version C modifiée puis corrompue après empreinte : installation rejetée, ancien cache B intact et utilisable hors réseau. |
+| PWA09 | Suppression d'une ressource cache : préparation affichée incomplète ; réparation après reconnexion, 7/7. |
+| PWA10 | Libellés fichier HTML local et Capacitor simulé distincts ; aucune inscription SW native. Android réel non exécuté. |
+
+Rapport brut final : tests/rapports/pwa-offline-hygiene/results.json,
+SHA-256 2e32b893628a29fd6b0fcc56421f3638b2620ed4e10433ba196b084259bf8316.
+Cinq captures représentatives conservées dans le même dossier.
+Les sorties précédentes sont conservées séparément : PWA03 test initial
+confondait tentative de maintenance et réponse HTTP ; le harnais exige
+désormais une coupure physique des réponses HTTP. PWA05 a été amélioré avec
+une page Range de fixture uniquement. PWA08 attend la fin de toutes les
+tentatives d'installation concurrentes. Le premier passage volontaire avait
+10 groupes PASS mais deux violations CSP du favicon automatique Firefox ;
+un correctif explicite de favicon embarqué a été appliqué puis requalifié.
+
+Ce verdict couvre l'implémentation isolée et les fixtures. Il ne prouve pas
+le téléchargement du corpus réel ni ses tailles/quotas/temps sur téléphone.
+La version intégrée avec tous les fichiers MP3 et WAV devra être régénérée,
+puis contrôlée sur ses propres empreintes. L'exécution Android physique reste
+distincte.
+
