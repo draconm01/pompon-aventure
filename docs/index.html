@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="fr"><head><meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-y0pA2pLqZLTX1PBH051y0D+vv0LO4nJWOsDIblTZE0Q=' 'sha256-dlXIXyoQZN73YlzO0A6xcHdN3nTG5beYZUz96Dpuw5A='; style-src 'unsafe-inline'; connect-src 'none'; base-uri 'none'; form-action 'none'; object-src 'none'"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#37b9bd"><title>Pompon Aventure V5 — Alpha 1.5.1 TEST</title><meta name="description" content="Pompon Aventure V5 : jeux éducatifs hors ligne pour la maternelle (petite, moyenne et grande section)."><style>:root{
+<html lang="fr"><head><meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-y0pA2pLqZLTX1PBH051y0D+vv0LO4nJWOsDIblTZE0Q=' 'sha256-Y5kHiHSQQPMbmnv/8ntXA6VJ5KHDGzuQivhU6zyKx24='; style-src 'unsafe-inline'; connect-src 'none'; base-uri 'none'; form-action 'none'; object-src 'none'; worker-src 'self'; child-src 'self'; manifest-src 'self'; media-src 'self'"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#37b9bd"><title>Pompon Aventure V5 — Alpha 1.5.1 TEST</title><meta name="description" content="Pompon Aventure V5 : jeux éducatifs hors ligne pour la maternelle (petite, moyenne et grande section)."><style>:root{
   --ink:#263451;--muted:#65738f;--paper:#fffdf8;--cream:#fff3cb;--sky:#dff4ff;
   --turq:#37b9bd;--coral:#ff7c73;--honey:#f5c84b;--lilac:#b9a5ee;--green:#8bd49b;
   --edge:#e4c55e;--shadow:0 10px 28px rgba(38,52,81,.13);--radius:24px;
@@ -327,6 +327,7 @@ body{
 .syllable-slot.filled{border-style:solid;border-color:#63c578;background:#edfff0}
 .syllable-tiles .syllable-tile{min-height:72px;font-size:26px;letter-spacing:.02em}
 @media(prefers-reduced-motion:reduce){.world-card:hover,.choice:hover,.compare-option:hover,.primary:hover,.secondary:hover,.danger:hover,.activity:hover,.icon-btn:hover,.section-tab:hover,.section-choice:hover,.character-choice:hover,.learning-step:hover,.step:hover,.chapter-card:hover{transform:none}}
+#offlineRetry{margin:8px;display:inline-block}#offlineRetry[hidden]{display:none!important}
 </style></head><body><noscript><p class="boot-notice">Pompon Aventure a besoin de JavaScript pour fonctionner. Active JavaScript dans ton navigateur puis recharge la page.</p></noscript><div id="localStorageNotice" class="storage-notice" role="status" hidden></div><div id="app"><p class="boot-notice">Chargement de Pompon…</p></div><script>(function () {
   var loaded = false;
   window.pomponBootReady = function () { loaded = true; };
@@ -871,6 +872,169 @@ async function migrateLegacyPin(){
   return false;
 }
 
+/* PA-AUD-04: offline availability; cached assets are versioned separately from progress. */
+const offlineUi={label:'Hors connexion : vérification en cours.',retry:false,button:'Réessayer le cache',registration:null,serial:0,initialized:false,progress:null};
+function offlineNative(){
+  try{
+    const c=window.Capacitor;
+    return !!(c&&((typeof c.isNativePlatform==='function'&&c.isNativePlatform())||
+      (typeof c.getPlatform==='function'&&c.getPlatform()!=='web')||
+      (c.platform&&c.platform!=='web')));
+  }catch(e){return false;}
+}
+function offlinePack(){
+  const m=document.querySelector('meta[name="pompon-offline-pack"]');
+  const a=m&&/^(\d+):(\d+)$/.exec(m.content);
+  return a?{total:Number(a[1]),bytes:Number(a[2])}:null;
+}
+function offlineMo(bytes){return (bytes/1000000).toFixed(1).replace('.',',')+' Mo';}
+function offlinePrepareMessage(){
+  const pack=offlinePack();
+  return 'Hors connexion non préparé. '+(pack?'Pack : '+pack.total+' ressources (~'+offlineMo(pack.bytes)+'). ':'')+'Prépare-le une fois, avec Internet.';
+}
+function expectedOfflineWorker(worker){
+  try{return !!worker&&worker.scriptURL===new URL('./sw.js',location.href).href;}catch(e){return false;}
+}
+function offlineBadge(){
+  const target=document.querySelector('#offlineStatus');
+  if(target)target.textContent=offlineUi.label;
+  const retry=document.querySelector('#offlineRetry');
+  if(retry){retry.hidden=!offlineUi.retry;retry.textContent=offlineUi.button;retry.onclick=retryOffline;}
+}
+function offlineLabel(text,retry=false,button='Réessayer le cache'){
+  offlineUi.label=text;offlineUi.retry=retry;offlineUi.button=button;offlineBadge();
+}
+function preparationLabel(){
+  const p=offlineUi.progress,pack=offlinePack();
+  const amount=p?(p.available+'/'+p.total+' ressources, '+offlineMo(p.bytes)+' / '+offlineMo(p.totalBytes)):
+    (pack?(pack.total+' ressources, ~'+offlineMo(pack.bytes)):'inventaire en cours');
+  return 'Préparation hors connexion : '+amount+'. Laisse Pompon ouvert.';
+}
+function workerStatus(worker,type='POMPON_STATUS',timeout=15000){
+  return new Promise((resolve,reject)=>{
+    if(!expectedOfflineWorker(worker)){reject(new Error('Service worker absent'));return;}
+    const ch=new MessageChannel();
+    const timer=setTimeout(()=>{ch.port1.close();reject(new Error('Délai de vérification dépassé'));},timeout);
+    ch.port1.onmessage=(event)=>{
+      clearTimeout(timer);ch.port1.close();
+      const d=event.data;
+      if(d&&d.type==='POMPON_STATUS_RESULT'&&typeof d.version==='string'&&typeof d.ready==='boolean'&&Number.isInteger(d.total)&&Number.isInteger(d.available))resolve(d);
+      else reject(new Error('Réponse de cache invalide'));
+    };
+    try{worker.postMessage({type},[ch.port2]);}catch(e){clearTimeout(timer);ch.port1.close();reject(e);}
+  });
+}
+async function inspectOffline(){
+  const serial=++offlineUi.serial;
+  const reg=offlineUi.registration;
+  const worker=navigator.serviceWorker.controller;
+  if(!expectedOfflineWorker(worker)){
+    if(reg&&(reg.installing||reg.waiting||reg.active)){
+      offlineLabel(preparationLabel());
+    }else{
+      offlineUi.progress=null;
+      offlineLabel(offlinePrepareMessage(),true,'Préparer hors connexion');
+    }
+    return;
+  }
+  try{
+    const status=await workerStatus(worker);
+    if(serial!==offlineUi.serial)return;
+    const tag=status.version.slice(0,12);
+    let next=null;
+    if(reg&&reg.waiting){
+      try{next=await workerStatus(reg.waiting);}catch(e){/* The current cache remains unaffected. */}
+    }
+    if(serial!==offlineUi.serial)return;
+    const nextNote=next&&next.ready?' Mise à jour v. '+next.version.slice(0,12)+' prête : ferme tous les onglets Pompon, puis rouvre-le.':'';
+    if(!status.ready){
+      offlineLabel('Cache incomplet ('+status.available+'/'+status.total+') : hors connexion non garanti. Reconnecte-toi puis réessaie.'+nextNote,true);
+      return;
+    }
+    let label='Prêt hors connexion sur ce navigateur (v. '+tag+').'+nextNote;
+    if(reg&&reg.installing){
+      label+=' Mise à jour en préparation. '+preparationLabel();
+    }else{offlineUi.progress=null;}
+    offlineLabel(label);
+  }catch(e){
+    if(serial===offlineUi.serial)offlineLabel('Disponibilité hors connexion non confirmée. Reconnecte-toi puis réessaie.',true);
+  }
+}
+function watchOfflineRegistration(reg){
+  offlineUi.registration=reg;
+  const watch=(w)=>{
+    if(!w)return;
+    w.addEventListener('statechange',()=>inspectOffline());
+  };
+  watch(reg.installing);watch(reg.waiting);
+  reg.addEventListener('updatefound',()=>{offlineUi.progress=null;watch(reg.installing);inspectOffline();});
+}
+async function retryOffline(){
+  offlineLabel('Vérification du cache en cours.');
+  try{
+    const worker=navigator.serviceWorker.controller;
+    if(expectedOfflineWorker(worker)){
+      await workerStatus(worker,'POMPON_REPAIR',600000);
+    }else{
+      const pack=offlinePack();
+      if(pack&&navigator.storage&&typeof navigator.storage.estimate==='function'){
+        try{
+          const q=await navigator.storage.estimate();
+          if(Number.isFinite(q.quota)&&Number.isFinite(q.usage)&&q.quota-q.usage<pack.bytes){
+            offlineLabel('Espace disponible insuffisant selon le navigateur pour le pack (~'+offlineMo(pack.bytes)+'). Libère de l’espace, puis réessaie.',true,'Préparer hors connexion');
+            return;
+          }
+        }catch(e){/* Actual cache writes still enforce quota and never falsely confirm. */}
+      }
+      offlineLabel(preparationLabel());
+      if(offlineUi.registration)await offlineUi.registration.update();
+      else await registerOffline();
+    }
+    await inspectOffline();
+  }catch(e){offlineLabel('Cache hors connexion non confirmé. Reconnecte-toi puis réessaie.',true);}
+}
+async function registerOffline(){
+  const reg=await navigator.serviceWorker.register('./sw.js',{scope:'./',updateViaCache:'none'});
+  watchOfflineRegistration(reg);
+  await inspectOffline();
+}
+function initOffline(){
+  if(offlineUi.initialized)return;
+  offlineUi.initialized=true;
+  if(offlineNative()){
+    offlineLabel('Application installée : contenu local de cette APK (pas de cache Web).');return;
+  }
+  if(location.protocol==='file:'){
+    offlineLabel('Fichier HTML local : hors connexion. Audios locaux séparés, lecture selon le navigateur.');return;
+  }
+  if(!window.isSecureContext||!('serviceWorker' in navigator)){
+    offlineLabel('Hors connexion Web non préparé : HTTPS et service worker compatibles nécessaires.');return;
+  }
+  const link=document.createElement('link');
+  link.rel='manifest';link.href='./manifest.webmanifest';document.head.appendChild(link);
+  navigator.serviceWorker.addEventListener('controllerchange',()=>inspectOffline());
+  navigator.serviceWorker.addEventListener('message',event=>{
+    const d=event.data;
+    if(!expectedOfflineWorker(event.source)||!d||d.type!=='POMPON_PROGRESS'||!Number.isInteger(d.available)||!Number.isInteger(d.total)||
+        !Number.isFinite(d.bytes)||!Number.isFinite(d.totalBytes))return;
+    offlineUi.progress=d;
+    if(expectedOfflineWorker(navigator.serviceWorker.controller))inspectOffline();
+    else offlineLabel(preparationLabel());
+  });
+  window.addEventListener('online',()=>inspectOffline());
+  window.addEventListener('offline',()=>inspectOffline());
+  window.addEventListener('pageshow',()=>inspectOffline());
+  document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='visible')inspectOffline();});
+  // No large download until the adult explicitly chooses preparation.
+  navigator.serviceWorker.getRegistration().then(reg=>{
+    if(reg&&reg.scope===new URL('./',location.href).href&&
+       [reg.active,reg.waiting,reg.installing].some(expectedOfflineWorker)){
+      watchOfflineRegistration(reg);return inspectOffline();
+    }
+    offlineLabel(offlinePrepareMessage(),true,'Préparer hors connexion');
+  }).catch(()=>offlineLabel(offlinePrepareMessage(),true,'Préparer hors connexion'));
+}
+
 const app = document.querySelector('#app');
 let state = defaultsCopy();
 let screen = 'home';
@@ -1116,7 +1280,8 @@ function shell(content){
   const soundOn=state.settings.masterVolume>0;
   const audioIcon=soundOn?'🔊':'🔇';
   const audioLabel=soundOn?'Couper le son':'Rétablir le son';
-  app.innerHTML=`<main class="app-shell"><header class="topbar"><button type="button" class="icon-btn" id="homeBtn" aria-label="Accueil">🏠</button><div class="brand"><span class="brand-mark" aria-hidden="true">P</span> Pompon Aventure V5</div><div class="top-actions"><button type="button" class="icon-btn" id="fullscreenBtn" aria-label="Passer en plein écran" aria-pressed="false">⛶</button><button type="button" class="icon-btn" id="audioBtn" aria-label="${audioLabel}">${audioIcon}</button><button type="button" class="icon-btn" id="parentBtn" aria-label="Espace parent">⚙️</button></div></header>${content}<div class="footer-note">Sans publicité • Hors connexion • V5 Alpha 1.5.1 TEST</div></main>`;
+  app.innerHTML=`<main class="app-shell"><header class="topbar"><button type="button" class="icon-btn" id="homeBtn" aria-label="Accueil">🏠</button><div class="brand"><span class="brand-mark" aria-hidden="true">P</span> Pompon Aventure V5</div><div class="top-actions"><button type="button" class="icon-btn" id="fullscreenBtn" aria-label="Passer en plein écran" aria-pressed="false">⛶</button><button type="button" class="icon-btn" id="audioBtn" aria-label="${audioLabel}">${audioIcon}</button><button type="button" class="icon-btn" id="parentBtn" aria-label="Espace parent">⚙️</button></div></header>${content}<div class="footer-note">Sans publicité • <span id="offlineStatus" role="status">Vérification hors connexion.</span> • V5 Alpha 1.5.1 TEST <button type="button" class="secondary" id="offlineRetry" hidden>Réessayer le cache</button></div></main>`;
+  offlineBadge();
   addListener(document.querySelector('#homeBtn'), 'click', ()=>{ensureAudio();fx('tap');go('home')});
   addListener(document.querySelector('#parentBtn'), 'click', ()=>{ensureAudio();fx('tap');openParentGate()});
   addListener(document.querySelector('#audioBtn'), 'click', ()=>{ensureAudio();state.settings.masterVolume=state.settings.masterVolume>0?0:.9;persist();syncMusic();render()});
@@ -1146,7 +1311,8 @@ let setupRelease=null;
 function releaseSetupDialog(){if(typeof setupRelease==='function'){const release=setupRelease;setupRelease=null;release();}}
 function renderSetup(){
   releaseSetupDialog();
-  app.innerHTML=`<main class="modal"><div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="setupTitle">${mascot()}<div class="v5-kicker">Pompon Aventure V5</div><h2 id="setupTitle">Bienvenue dans l’aventure !</h2><p>Créons le profil de l’enfant. Pompon restera son guide dans toute l’application.</p><div class="form-grid"><label class="field">Pseudonyme (conseillé)<input id="setupName" maxlength="20" autocomplete="off" placeholder="Petit nom fictif"></label></div><h3 style="margin-bottom:2px">Choisis ta classe</h3><p style="margin-top:0;color:var(--muted)">L’application te proposera des jeux adaptés à ta section.</p><div class="section-picker" role="group" aria-label="Niveau de classe">${Object.values(SECTIONS).map(s=>`<button type="button" class="section-choice${s.id==='ms'?' selected':''}" data-section-choice="${s.id}" aria-pressed="${s.id==='ms'}"><span class="face" aria-hidden="true">${s.emoji}</span><b>${s.pick}</b><small>${s.range}</small></button>`).join('')}</div><h3 style="margin-bottom:6px">Choisis ton personnage</h3><p style="margin-top:0;color:var(--muted)">Ce personnage représente l’enfant. Pompon reste la mascotte-guide.</p><div class="character-picker" role="group" aria-label="Choisir un personnage"><button type="button" class="character-choice selected" data-character="girl" aria-pressed="true"><span class="face" aria-hidden="true">👧</span>Fille</button><button type="button" class="character-choice" data-character="boy" aria-pressed="false"><span class="face" aria-hidden="true">👦</span>Garçon</button><button type="button" class="character-choice" data-character="girl-medium" aria-pressed="false"><span class="face" aria-hidden="true">👧🏽</span>Fille — teint mat</button><button type="button" class="character-choice" data-character="boy-medium" aria-pressed="false"><span class="face" aria-hidden="true">👦🏽</span>Garçon — teint mat</button></div><div class="toolbar"><button type="button" class="primary" id="setupGo">Commencer avec Pompon</button><button type="button" class="secondary" id="setupRestore">Restaurer une sauvegarde (parent)</button></div></div></main>`;
+  app.innerHTML=`<main class="modal"><div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="setupTitle">${mascot()}<div class="v5-kicker">Pompon Aventure V5</div><h2 id="setupTitle">Bienvenue dans l’aventure !</h2><p>Créons le profil de l’enfant. Pompon restera son guide dans toute l’application.</p><div class="form-grid"><label class="field">Pseudonyme (conseillé)<input id="setupName" maxlength="20" autocomplete="off" placeholder="Petit nom fictif"></label></div><h3 style="margin-bottom:2px">Choisis ta classe</h3><p style="margin-top:0;color:var(--muted)">L’application te proposera des jeux adaptés à ta section.</p><div class="section-picker" role="group" aria-label="Niveau de classe">${Object.values(SECTIONS).map(s=>`<button type="button" class="section-choice${s.id==='ms'?' selected':''}" data-section-choice="${s.id}" aria-pressed="${s.id==='ms'}"><span class="face" aria-hidden="true">${s.emoji}</span><b>${s.pick}</b><small>${s.range}</small></button>`).join('')}</div><h3 style="margin-bottom:6px">Choisis ton personnage</h3><p style="margin-top:0;color:var(--muted)">Ce personnage représente l’enfant. Pompon reste la mascotte-guide.</p><div class="character-picker" role="group" aria-label="Choisir un personnage"><button type="button" class="character-choice selected" data-character="girl" aria-pressed="true"><span class="face" aria-hidden="true">👧</span>Fille</button><button type="button" class="character-choice" data-character="boy" aria-pressed="false"><span class="face" aria-hidden="true">👦</span>Garçon</button><button type="button" class="character-choice" data-character="girl-medium" aria-pressed="false"><span class="face" aria-hidden="true">👧🏽</span>Fille — teint mat</button><button type="button" class="character-choice" data-character="boy-medium" aria-pressed="false"><span class="face" aria-hidden="true">👦🏽</span>Garçon — teint mat</button></div><div class="toolbar"><button type="button" class="primary" id="setupGo">Commencer avec Pompon</button><button type="button" class="secondary" id="setupRestore">Restaurer une sauvegarde (parent)</button></div><p class="world-note" id="offlineSetupNote"><span id="offlineStatus" role="status">Vérification hors connexion.</span> <button type="button" class="secondary" id="offlineRetry" hidden>Réessayer le cache</button></p></div></main>`;
+  offlineBadge();
   let selected='girl',selectedSection='ms';
   queryAll('[data-character]').forEach(b=>addListener(b, 'click', ()=>{selected=b.dataset.character;queryAll('[data-character]').forEach(x=>{const on=x===b;x.classList.toggle('selected',on);x.setAttribute('aria-pressed',String(on));});}));
   queryAll('[data-section-choice]').forEach(b=>addListener(b, 'click', ()=>{selectedSection=b.dataset.sectionChoice;queryAll('[data-section-choice]').forEach(x=>{const on=x===b;x.classList.toggle('selected',on);x.setAttribute('aria-pressed',String(on));});}));
@@ -2271,6 +2437,7 @@ function bootWithStorage(){
     storageWriter=true;
     try{state=loadState();
     render();warmSpeech();showStorageNotice();
+    initOffline();
     if(window.pomponBootReady)window.pomponBootReady();
     if(state.settings.parentPin && !state.settings.parentPinHash) migrateLegacyPin().catch(()=>{
       storageFault="Le code parental existant n'a pas pu être sécurisé. Les nouvelles données ne sont pas enregistrées.";showStorageNotice();
