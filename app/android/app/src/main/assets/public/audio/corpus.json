@@ -727,6 +727,11 @@
     "role": "adult"
   },
   {
+    "id": "v-08c68385e6a1c96cb880",
+    "text": "Bravo ! Tu as gagné !",
+    "role": "child"
+  },
+  {
     "id": "v-08c90f89b2b03ad18d36",
     "text": "Écoute : « cour ». Touche l’image dont le mot commence par « cour ».",
     "role": "child",

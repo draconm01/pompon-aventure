@@ -34,7 +34,7 @@ L’espace parent permet de télécharger une sauvegarde du profil et de la prog
 
 ## 5. Voix, sons et ressources locales
 
-- Les voix sont des fichiers audio **locaux préenregistrés** : 4 339 MP3 Piper/Siwis et 22 WAV d’effets, de notes et de bruit de fond doux (`noise-doux.wav`), servis avec l’Application.
+- Les voix sont des fichiers audio **locaux préenregistrés** : 4 340 MP3 Piper/Siwis et 22 WAV d’effets, de notes et de bruit de fond doux (`noise-doux.wav`), servis avec l’Application.
 - Aucune synthèse vocale dynamique, aucun appel à Google Cloud Text-to-Speech et aucune API vocale distante ne sont effectués à l’exécution. Aucune clé vocale n’est embarquée.
 - Les effets sonores, notes et le bruit de fond sont des fichiers WAV locaux générés localement.
 - Aucune ressource externe (police, image, script, iframe, publicité) n’est chargée par l’Application.

@@ -3,6 +3,7 @@
 Format court, par date. Le détail technique et les chiffres sont dans `PROJECT_STATE.md`.
 
 ## 1er janvier 2027
+- **Audio sans coupure et Bravo de victoire** : les transitions attendent la fin de la parole (index des durées audio embarqué) et la fin de partie dit « Bravo ! Tu as gagné ! » avant la modale ; 4 340 MP3 + 22 WAV, 4 368 ressources hors connexion, 101/101 contrôles Chrome.
 - **Changer de classe** : bouton visible sur l’accueil ouvrant le portail parent, puis l’espace parent pour modifier la classe ou le pseudonyme sans perdre la progression.
 - **Clairière de l’Attention (19 activités)** : Chasse aux différences, Écoute dans le bruit (bruit de fond local `noise-doux.wav`), Où était chaque objet ?, Simon des sons.
 - **Cahier des sons (13 étapes)** : La petite histoire, Devine qui, où, pourquoi, Je lis et je comprends (CP/CE1), Consignes à étapes.

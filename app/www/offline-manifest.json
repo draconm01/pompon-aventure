@@ -1,16 +1,16 @@
 {
   "schema": 1,
-  "version": "b46e2a168d18a56850ee2f9fd09b2078b3b7de53ece3f78772dc0f68a791f31d",
+  "version": "29038b40315b3471d3bac45d9210692af2e0db5dd161c3bb6ecd94c70d75358b",
   "entries": [
     {
       "path": "audio/audio-build-manifest.json",
-      "bytes": 2172402,
-      "sha256": "429d0b7cbcf706d627e0daba74d02da079216190ee09a6be95d6aeeb3d7fd42a"
+      "bytes": 2172883,
+      "sha256": "16a6defac1b2708712fe16f5269da12d83771ba4438db4386b57fd63882e74f4"
     },
     {
       "path": "audio/corpus.json",
-      "bytes": 530550,
-      "sha256": "bd50774d3096a8ce22c4d3fa39cb4aa2383b9981c6159080a2beb0ed989f74ca"
+      "bytes": 530653,
+      "sha256": "ba27a88219b8209e4863fc29e747ee993bddd35b534479c3c5a93d8442e985c1"
     },
     {
       "path": "audio/fx-calm.wav",
@@ -831,6 +831,11 @@
       "path": "audio/v-08c1618225724071b80e.mp3",
       "bytes": 50224,
       "sha256": "08cf4ba8506497be36a445c1e34920febd805aef12da8d0cff698ef541ae7a43"
+    },
+    {
+      "path": "audio/v-08c68385e6a1c96cb880.mp3",
+      "bytes": 13479,
+      "sha256": "ab7b1ee4b8f9295eb03c8ea8b348c1a837690a1581ff2a6a78cac7bb784da971"
     },
     {
       "path": "audio/v-08c90f89b2b03ad18d36.mp3",
@@ -21829,8 +21834,8 @@
     },
     {
       "path": "index.html",
-      "bytes": 632416,
-      "sha256": "acaa7e277de2c90a46ae42c8ae18a1e4ddb7a2379770252b7c31212f50eebb79"
+      "bytes": 767792,
+      "sha256": "44b3212c3f80378227b9c4760c45adc7011b9b7c2ba42f0086344ba2488a5fc9"
     },
     {
       "path": "manifest.webmanifest",

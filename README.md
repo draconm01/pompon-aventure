@@ -1,17 +1,18 @@
 # Pompon Aventure — dépôt public
 
-## Version courante — 1er janvier 2027 (changement de classe, attention, mémoire, compréhension)
+## Version courante — 1er janvier 2027 (audio sans coupure, Bravo de victoire, changement de classe et activités)
 
 Cette version, publiée sur `main`, complète le parcours PS → CM2 avec un accès visible au changement de classe et huit nouvelles activités.
 
+- **Audio sans coupure et Bravo de victoire** : chaque écran attend la fin du clip de feedback avant de passer à la suite (durées audio embarquées dans le HTML) ; à la fin d’une partie, le jeu dit « Bravo ! Tu as gagné ! » puis affiche la modale de résultat. Voir `tests/specs/15-audio-attente.cjs`.
 - **Changer de classe** : un bouton « Changer de classe » sur l’accueil ouvre le portail parent (multiplication ou code parental), puis l’espace parent permet de changer la classe ou le pseudonyme sans perdre la progression.
 - **Clairière de l’Attention — 19 activités (4 nouvelles)** : « Chasse aux différences » (repérer l’image modifiée), « Écoute dans le bruit » (reconnaître un mot avec un bruit de fond local `noise-doux.wav`), « Où était chaque objet ? » (grille mémoire 2 × 3), « Simon des sons » (reproduire une suite de notes dans l’ordre).
 - **Cahier des sons — 13 étapes (4 nouvelles)** : « La petite histoire » (histoire courte et question), « Devine qui, où, pourquoi » (devinettes), « Je lis et je comprends » (texte affiché et question, CP/CE1), « Consignes à étapes » (suivre 2 ou 3 consignes dans l’ordre).
 - **Parcours PS → CM2** : 8 niveaux, 4 domaines (Maths, Langage, Logique, Découverte) et 37 activités ; un niveau supérieur d’un domaine s’ouvre quand toutes les activités du niveau précédent dans ce domaine ont au moins 1 étoile.
 - **Écriture corrigée (PA-ECR-01, commit `e616758`)** : validation géométrique des lettres I, L, T et A ; `tests/writing-geometry.cjs` exécute 47 contrôles et un test d’intégration du score.
-- **Voix préenregistrées Piper/Siwis** : 4 339 MP3 (62 413 335 octets, 10 124,4 secondes ; +136 clips pour ce lot) et 22 WAV (dont `noise-doux.wav`, 192 044 octets), identiques dans `docs/audio`, `app/www/audio` et les assets Android. Aucune synthèse vocale dynamique ni API distante dans l'application ; aucun prénom réel n'est prononcé.
-- **Hors connexion** : pack volontaire vérifié par empreinte (4 367 ressources, 66 649 468 octets), service worker et manifeste PWA. L'accès Web à froid sans préparation n'est pas garanti.
-- **HTML courant** : 632 416 octets, SHA-256 `acaa7e277de2c90a46ae42c8ae18a1e4ddb7a2379770252b7c31212f50eebb79`, identique dans `app/www/index.html`, `docs/index.html` (publié) et `app/android/app/src/main/assets/public/index.html`.
+- **Voix préenregistrées Piper/Siwis** : 4 340 MP3 (62 426 814 octets, 10 126,6 secondes ; +137 clips pour ce lot) et 22 WAV (dont `noise-doux.wav`, 192 044 octets), identiques dans `docs/audio`, `app/www/audio` et les assets Android. Aucune synthèse vocale dynamique ni API distante dans l'application ; aucun prénom réel n'est prononcé.
+- **Hors connexion** : pack volontaire vérifié par empreinte (4 368 ressources, 66 798 907 octets), service worker et manifeste PWA. L'accès Web à froid sans préparation n'est pas garanti.
+- **HTML courant** : 767 792 octets, SHA-256 `44b3212c3f80378227b9c4760c45adc7011b9b7c2ba42f0086344ba2488a5fc9`, identique dans `app/www/index.html`, `docs/index.html` (publié) et `app/android/app/src/main/assets/public/index.html`.
 - **Tests** : 98/98 contrôles Chrome en local et 98/98 sur l’URL publiée (14 specs, dont la spec 14 « Nouveautés ») et 47 contrôles géométriques + intégration de l'écriture ; campagnes Firefox complémentaires : 8/8 stockage, 5/5 corpus PWA réel, 10/10 cycle PWA hors ligne. Recette Android physique non rejouée.
 - **Documents juridiques (modèles à compléter et à faire valider)** : `MENTIONS-LEGALES.md`, `CGU.md`, `CGV.md` (future offre payante) et `PRIVACY.md`. Les champs entre crochets (identité, adresse, e-mail, statut professionnel, prix, prestataire de paiement, médiateur) restent à renseigner avant toute publication commerciale ; voir aussi `LICENSE`, `SECURITY.md` et `CREDITS.md`.
 - **Documents techniques** : `PA_AUDIO_PRE_ENREGISTRES.md`, `PA_AUD_01_05_STOCKAGE.md`, `PA-AUD-02-03-RAPPORT.md`, `PA-AUD-04_OFFLINE.md`, `QA_PA_AUD_01_05_20261231.md`, `ARCHIVES.md`, `CHANGELOG.md`.

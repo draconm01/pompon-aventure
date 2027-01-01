@@ -9,7 +9,8 @@ Le dépôt est **public** et le reste. L'application courante est `app/www/index
 - **Décloisonnement par progression** : 8 niveaux de la PS au CM2, 4 domaines (Maths, Langage, Logique, Découverte), 37 activités (« Mon parcours »), règle d'ouverture par étoiles confirmée par le porteur.
 - **Écriture corrigée (PA-ECR-01, commit `e616758`)** : validation géométrique des tracés I, L, T, A et test `tests/writing-geometry.cjs` (47 contrôles + intégration).
 - **Changer de classe et lot attention/mémoire/compréhension (1er janvier 2027)** : bouton « Changer de classe » sur l'accueil ; 4 activités Clairière (Chasse aux différences, Écoute dans le bruit, Où était chaque objet ?, Simon des sons) et 4 étapes du Cahier des sons (La petite histoire, Devine qui, où, pourquoi, Je lis et je comprends, Consignes à étapes). 4 339 MP3 + 22 WAV ; 4 367 ressources hors connexion.
-- **Recette du lot** : 98/98 contrôles Chrome en local et 98/98 sur l'URL publiée (14 specs), 47 contrôles géométriques, Firefox 8/8 stockage, 5/5 corpus PWA réel, 10/10 cycle PWA hors ligne ; accès mobile Tailscale vérifié sur la spec 14.
+- **Audio sans coupure et Bravo de victoire (1er janvier 2027)** : les transitions attendent la fin du clip de feedback ; la fin de partie dit « Bravo ! Tu as gagné ! » avant la modale. 4 340 MP3 + 22 WAV, 4 368 ressources hors connexion.
+- **Recette du lot** : 101/101 contrôles Chrome en local et 101/101 sur l'URL publiée (15 specs), 47 contrôles géométriques, Firefox 8/8 stockage, 5/5 corpus PWA réel, 10/10 cycle PWA hors ligne ; accès mobile Tailscale vérifié sur la spec 14.
 
 ## Priorités en cours
 1. **Recette Android physique** : démarrer sur un appareil, vérifier écriture et persistance, audio audible hors ligne (dont le bruit de fond de « Écoute dans le bruit »), WebView, rotation native, arrière-plan, tablette ; TalkBack et texte 200 %.
