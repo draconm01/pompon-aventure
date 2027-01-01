@@ -7,7 +7,7 @@
 - **Audio** : 4 340 MP3 (62 426 814 octets, 10 126,6 secondes ; +1 clip, 13 479 octets) et 22 WAV. Manifeste audio SHA-256 `16a6defac1b2708712fe16f5269da12d83771ba4438db4386b57fd63882e74f4` ; corpus SHA-256 `ba27a88219b8209e4863fc29e747ee993bddd35b534479c3c5a93d8442e985c1`. `tools/sync-recorded-audio.py` évite de recopier les fichiers identiques (synchronisation plus rapide, vérification conservée).
 - **PWA** : `offline-manifest.json` SHA-256 `6d498e6a77db685b434aa6269c8e992b2379d2d9487d89310a9d25473936e3cf`, version `29038b40315b3471d3bac45d9210692af2e0db5dd161c3bb6ecd94c70d75358b`, 4 368 ressources, 66 798 907 octets ; `sw.js` SHA-256 `5ec9b4c143f82e912741637930efe2f3854e0ad41230ec30562a124f722c6023`.
 - **HTML courant** : 767 792 octets, SHA-256 `44b3212c3f80378227b9c4760c45adc7011b9b7c2ba42f0086344ba2488a5fc9`, trois copies identiques, fins de ligne LF, CSP recalculée.
-- **Tests** : **101/101** contrôles Chrome en local (15 specs, dont la spec 15 « Audio : attente de fin de parole et Bravo de victoire ») + 47 contrôles géométriques de l’écriture. Campagnes Firefox : 8/8 stockage, 5/5 corpus PWA réel (4 340 MP3, 22 WAV), 10/10 cycle PWA hors ligne. Aucune APK compilée.
+- **Tests** : **101/101** contrôles Chrome en local et **101/101** sur l’URL publiée (15 specs, dont la spec 15 « Audio : attente de fin de parole et Bravo de victoire ») + 47 contrôles géométriques de l’écriture. Campagnes Firefox : 8/8 stockage, 5/5 corpus PWA réel (4 340 MP3, 22 WAV), 10/10 cycle PWA hors ligne. Aucune APK compilée.
 
 ## Documents juridiques — 1er janvier 2027 (suite 22, historique)
 
