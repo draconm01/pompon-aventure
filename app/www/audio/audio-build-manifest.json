@@ -5,7 +5,7 @@
   "modelRevision": "cf910fb59f1d79ab3b625a63993a108751c6c25d",
   "modelSha256": "b1d946fd68d0347155fa59bce0a018924abbef3c1561181db45ca463d83963ef",
   "configSha256": "df814aa3dfedd00510a07144442cc0a220ff21e43d03c3b078444fc0be68fc37",
-  "corpusSha256": "ba27a88219b8209e4863fc29e747ee993bddd35b534479c3c5a93d8442e985c1",
+  "corpusSha256": "3c7274b70d509ce78587eb186bf55caa9f5b7fe7839cab833dc0a4a7a2a9a14c",
   "encoding": "MP3 mono 22050 Hz 48 kb/s",
   "clips": [
     {
@@ -24615,6 +24615,19 @@
       "rms": 3941.3
     },
     {
+      "id": "v-72a337c7b44bc83c31be",
+      "text": "Tu veux recommencer ou quitter ?",
+      "spokenText": "Tu veux recommencer ou quitter ?",
+      "role": "child",
+      "file": "v-72a337c7b44bc83c31be.mp3",
+      "inputSha256": "1d720efdb8c792297d5744198b9c7a6d47c7a1a649660b442232973da7d3e8f6",
+      "sha256": "cfdff6871da51cc18b8057c9c0c763dfd903ba31300bee7572dbe0f098069b50",
+      "bytes": 13479,
+      "durationSec": 2.171,
+      "speechDurationSec": 2.171,
+      "rms": 5443.9
+    },
+    {
       "id": "v-72a3910f7fb1dafbca9c",
       "text": "Pompon montre brique.",
       "spokenText": "Pompon montre brique.",
@@ -38822,6 +38835,19 @@
       "durationSec": 2.928,
       "speechDurationSec": 2.928,
       "rms": 4381.0
+    },
+    {
+      "id": "v-b103a8d9f3fcb1d87d4d",
+      "text": "Recommencer",
+      "spokenText": "Recommencer",
+      "role": "child",
+      "file": "v-b103a8d9f3fcb1d87d4d.mp3",
+      "inputSha256": "1aaae8bdd76d2f13822579d7fec6160e1123d33c38b02bc93b082dc9cd9c6a94",
+      "sha256": "0b90e8b24d0a027394bcba0a0bce9f521d2728258618deb4c56bed72d23311db",
+      "bytes": 7836,
+      "durationSec": 1.242,
+      "speechDurationSec": 1.242,
+      "rms": 3866.6
     },
     {
       "id": "v-b1105e41c5bfc0bb4c9c",

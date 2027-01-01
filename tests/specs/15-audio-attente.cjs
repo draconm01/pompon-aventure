@@ -58,10 +58,19 @@ module.exports = {
       await app.eval(`__pompon.data.AUDIO_DURATION_INDEX[${JSON.stringify(info.id)}] = 4; true`);
       await app.eval(`document.querySelector('[data-pick="${info.correct}"]').click(); true`);
       assert.equal(await app.eval('__pompon.speechBusy'), true, 'La parole de réussite est en cours');
-      await sleep(120);
-      assert.equal(await app.eval('__pompon.game.round'), 0, 'La manche ne doit pas avancer pendant la parole');
-      assert.equal(await app.eval('__pompon.speechBusy'), true, 'La parole n’est pas encore finie');
-      await app.waitFor('__pompon.game && __pompon.game.round === 1', { timeout: 9000 });
+      // Observe en continu : la manche ne doit jamais avancer tant que la parole est en cours.
+      const advance = JSON.parse(await app.eval(`new Promise(resolve => {
+        const started = performance.now();
+        const tick = () => {
+          if (__pompon.game && __pompon.game.round >= 1) return resolve(JSON.stringify({ advanced: true, early: __pompon.speechBusy, round: __pompon.game.round }));
+          if (performance.now() - started > 8500) return resolve(JSON.stringify({ advanced: false, busy: __pompon.speechBusy, round: __pompon.game && __pompon.game.round }));
+          setTimeout(tick, 8);
+        };
+        tick();
+      })`));
+      assert.equal(advance.advanced, true, 'La manche suivante finit par s’ouvrir : ' + JSON.stringify(advance));
+      assert.equal(advance.early, false, 'La manche n’a pas avancé pendant que la parole était encore en cours');
+      assert.equal(advance.round, 1);
       assert.equal(await app.eval('__pompon.game.locked'), false, 'La manche suivante est prête');
     });
 
@@ -87,7 +96,9 @@ module.exports = {
       assert.equal(state.modal, false, 'La modale attend la fin du Bravo');
       await app.waitFor("!!document.querySelector('.modal .primary')", { timeout: 9000 });
       assert.match(await app.text('.modal'), /Bravo/);
-      await app.click('.modal .primary');
+      assert.deepEqual(await app.eval("[...document.querySelectorAll('.modal [data-modal-action]')].map(b => b.textContent.trim())"), ['Recommencer', 'Quitter']);
+      await app.waitFor("window.__said.includes('Tu veux recommencer ou quitter ?')", { timeout: 9000 });
+      await app.click('.modal [data-modal-action="1"]');
       await app.waitFor("!document.querySelector('.modal')");
     });
   }

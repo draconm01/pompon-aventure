@@ -23,7 +23,7 @@ module.exports = {
       assert.equal(session.correct, correct, 'bonnes réponses pour ' + type);
       assert.equal(session.attempts, attempts, 'tentatives pour ' + type);
       assert.ok(session.stars >= 1 && session.stars <= 3, 'étoiles pour ' + type);
-      await app.click('.modal .primary');
+      await app.click('.modal [data-modal-action="1"]');
       await app.waitFor("!document.querySelector('.modal')");
     };
     const playAtelier = async (type, skill, opts = {}) => {

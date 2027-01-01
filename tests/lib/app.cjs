@@ -444,7 +444,7 @@ class App {
     const storedStars = await this.eval(`(JSON.parse(localStorage.getItem(${q(STORE_KEY)}) || '{}').stars || {})[${q(id)}] || 0`);
     assert.equal(storedStars, stars, 'étoiles persistées pour ' + id);
     if (keepModal) return { id, stars, skill: last.skill, tries, attempts: last.attempts, modalOpen: true };
-    await this.click('.modal button');
+    await this.click('.modal [data-modal-action="1"]');
     await this.waitFor("__pompon.screen === 'section' && !!document.querySelector('.section-activity')");
     return { id, stars, skill: last.skill, tries, attempts: last.attempts };
   }

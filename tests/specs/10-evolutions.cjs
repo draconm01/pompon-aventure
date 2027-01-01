@@ -373,7 +373,7 @@ module.exports = {
       assert.equal(session.correct, 4, '4 ateliers réussis');
       assert.equal(session.attempts, 4, 'Une tentative par atelier sans erreur');
       assert.equal(session.stars, 3);
-      await app.click('.modal[data-app-modal] .primary');
+      await app.click('.modal[data-app-modal] [data-modal-action="1"]');
       await app.waitFor("!document.querySelector('.modal')");
       await app.reload();
       await app.waitFor("!!document.querySelector('.worlds.v5')");
@@ -457,7 +457,7 @@ module.exports = {
         assert.equal(session.correct, 4, '4 manches réussies pour ' + type);
         assert.equal(session.attempts, 4, '4 tentatives pour ' + type);
         assert.equal(session.stars, 3);
-        await app.click('.modal[data-app-modal] .primary');
+        await app.click('.modal[data-app-modal] [data-modal-action="1"]');
         await app.waitFor("!document.querySelector('.modal')");
         await app.reload();
         await app.waitFor("!!document.querySelector('.worlds.v5')");
@@ -505,7 +505,7 @@ module.exports = {
         assert.equal(session.correct, expectedCorrect, 'Bonnes réponses pour ' + type);
         assert.equal(session.attempts, expectedCorrect, 'Tentatives pour ' + type);
         assert.equal(session.stars, 3);
-        await app.click('.modal[data-app-modal] .primary');
+        await app.click('.modal[data-app-modal] [data-modal-action="1"]');
         await app.waitFor("!document.querySelector('.modal')");
         await app.reload();
         await app.waitFor("!!document.querySelector('.worlds.v5')");

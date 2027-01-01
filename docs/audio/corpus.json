@@ -9883,6 +9883,11 @@
     "role": "child"
   },
   {
+    "id": "v-72a337c7b44bc83c31be",
+    "text": "Tu veux recommencer ou quitter ?",
+    "role": "child"
+  },
+  {
     "id": "v-72a3910f7fb1dafbca9c",
     "text": "Pompon montre brique.",
     "role": "child"
@@ -15469,6 +15474,11 @@
   {
     "id": "v-b1003811747027ec98c7",
     "text": "Oui ! fleur est un élément de la nature.",
+    "role": "child"
+  },
+  {
+    "id": "v-b103a8d9f3fcb1d87d4d",
+    "text": "Recommencer",
     "role": "child"
   },
   {

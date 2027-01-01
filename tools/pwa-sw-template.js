@@ -21,9 +21,18 @@ async function verified(entry,response){
   return bytes.byteLength===entry.bytes&&toHex(await crypto.subtle.digest('SHA-256',bytes))===entry.sha256;
 }
 async function fetchVerified(entry){
-  const res=await fetch(entry.url,{cache:'no-store',credentials:'same-origin',redirect:'error'});
-  if(!await verified(entry,res))throw new Error('Ressource indisponible ou non conforme: '+entry.path);
-  return res;
+  let lastError=null;
+  for(let attempt=0;attempt<2;attempt++){
+    const controller=typeof AbortController==='function'?new AbortController():null;
+    const timer=controller?setTimeout(()=>controller.abort(),20000):null;
+    try{
+      const res=await fetch(entry.url,{cache:'no-store',credentials:'same-origin',redirect:'error',signal:controller?controller.signal:undefined});
+      if(!await verified(entry,res))throw new Error('Ressource indisponible ou non conforme: '+entry.path);
+      return res;
+    }catch(error){lastError=error;}
+    finally{if(timer)clearTimeout(timer);}
+  }
+  throw lastError;
 }
 async function cacheStatus(cache){
   const media=await caches.open(MEDIA_CACHE);

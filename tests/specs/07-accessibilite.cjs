@@ -88,7 +88,7 @@ module.exports = {
       await app.backFromGame('section');
     });
 
-    await t('Modale de résultat : dialogue titré, focus sur Continuer, Échap ferme et revient aux défis', async () => {
+    await t('Modale de résultat : dialogue titré, focus sur Recommencer, Échap quitte et revient au parcours', async () => {
       await app.selectDomainTab('decouverte');
       const result = await app.playSectionGame('ps_couleurs', { keepModal: true });
       assert.equal(result.stars, 3);
@@ -96,7 +96,9 @@ module.exports = {
       assert.equal(await app.eval("document.querySelector('.modal[data-app-modal] .modal-card').getAttribute('aria-modal')"), 'true');
       assert.match(await app.eval("document.getElementById(document.querySelector('.modal[data-app-modal] .modal-card').getAttribute('aria-labelledby')).textContent"), /Bravo/);
       assert.equal(await app.eval("getComputedStyle(document.getElementById('resultModalTitle')).textAlign"), 'center', 'Titre « Bravo » centré dans la modale de résultat');
-      assert.equal((await app.activeElement()).text, 'Continuer');
+      assert.equal((await app.activeElement()).text, 'Recommencer');
+      assert.deepEqual(await app.eval("[...document.querySelectorAll('.modal [data-modal-action]')].map(b => b.textContent.trim())"), ['Recommencer', 'Quitter']);
+      assert.ok(await app.eval("document.getElementById(document.querySelector('.modal[data-app-modal] .modal-card').getAttribute('aria-describedby')).textContent.length > 10"), 'Description de la modale référencée');
       assert.deepEqual(await app.unnamedButtons(), [], 'Modale de résultat');
       await app.pressEscape();
       await app.waitFor("!document.querySelector('.modal') && __pompon.screen === 'section' && !!document.querySelector('.section-activity')");

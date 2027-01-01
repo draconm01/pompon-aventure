@@ -45,7 +45,7 @@ module.exports = {
       assert.equal(last.correct, 6, '3 manches × 2 cibles trouvées au niveau 1');
       assert.equal(last.attempts, 6);
       assert.equal(last.stars, 3, 'Aucune erreur : 3 étoiles');
-      await app.click('.modal button');
+      await app.click('.modal [data-modal-action="1"]');
       await app.waitFor("__pompon.screen === 'clairiere'");
     });
 
