@@ -3,6 +3,7 @@
 Format court, par date. Le détail technique et les chiffres sont dans `PROJECT_STATE.md`.
 
 ## 1er janvier 2027
+- **Documentation harmonisée** : `ARCHIVES.md` (application courante), `SECURITY.md`, `REPRODUCTION.md` (procédure actuelle et section historique), `tests/CHECKLIST-MANUEL.md` (parcours PS → CM2, PWA, modale Recommencer / Quitter), `tests/README.md`, `PA_AUDIO_PRE_ENREGISTRES.md` et bandeaux de contexte sur les rapports PA-AUD datés ; README, PROJECT_STATE, CREDITS, PRIVACY et NEXT_STEPS alignés sur le lot du 1er janvier 2027.
 - **Modale de fin de partie** : « Bravo ! Tu as gagné ! » puis « Tu veux recommencer ou quitter ? » avec boutons Recommencer (focus initial) et Quitter ; Échap quitte ; `aria-describedby` et `aria-atomic`.
 - **Qualité, sobriété et performance** : durées audio compactes (HTML -115 050 octets, -15,0 %), jetons de design, animation de modale conditionnée à `prefers-reduced-motion`, délai de 20 s et nouvelle tentative par ressource dans le service worker, test de charge `tests/charge.cjs` (20 parties sans voix + 5 avec voix, 0 erreur, heap +168 Ko après GC, DOM prêt en ~263 ms). 4 342 MP3 + 22 WAV, 4 370 ressources hors connexion, 104/104 contrôles Chrome.
 - **Audio sans coupure et Bravo de victoire** : les transitions attendent la fin de la parole (index des durées audio embarqué) et la fin de partie dit « Bravo ! Tu as gagné ! » avant la modale ; 4 340 MP3 + 22 WAV, 4 368 ressources hors connexion, 101/101 contrôles Chrome.

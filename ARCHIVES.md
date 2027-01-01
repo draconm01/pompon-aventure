@@ -7,8 +7,10 @@ Ce dépôt public conserve des archives destinées à la traçabilité. **Elles 
 - `docs/index.html` : copie publiée par GitHub Pages (identique octet pour octet).
 - `app/android/app/src/main/assets/public/index.html` : copie pour les assets Android (identique octet pour octet).
 - Hash, taille et lignes courants : voir la dernière section de `PROJECT_STATE.md` et le README.
-- Audio : 3 504 MP3 et 21 WAV dans `docs/audio`, `app/www/audio` et les assets Android (identiques).
-- Tests : `node tests/run.cjs` (81 contrôles Chrome au 31 décembre 2026 ; 104/104 avec les campagnes Firefox complémentaires).
+- HTML courant : 652 742 octets, SHA-256 `9d0aa57f862d4f4036bbec54e0a251b8aff21f3103462628ac198a9dded97a0e` (1er janvier 2027).
+- Audio : 4 342 MP3 et 22 WAV dans `docs/audio`, `app/www/audio` et les assets Android (identiques).
+- Hors connexion : 4 370 ressources, 66 706 336 octets (service worker et manifeste PWA).
+- Tests : `node tests/run.cjs` (104/104 contrôles Chrome, 16 specs, en local et sur l’URL publiée) ; `node tests/writing-geometry.cjs` (47 contrôles géométriques + intégration) ; `node tests/charge.cjs` (test de charge). Campagnes Firefox complémentaires : voir README/PROJECT_STATE pour l’état exact du dernier run.
 
 ## Références historiques (ne pas modifier)
 | Élément | Rôle |

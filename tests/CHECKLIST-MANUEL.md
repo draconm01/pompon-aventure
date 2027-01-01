@@ -1,65 +1,63 @@
-# Checklist de recette manuelle — Pompon Aventure V5 Alpha 1.5.1
+# Checklist de recette manuelle — Pompon Aventure V5
 
-À dérouler sur un appareil réel après la batterie automatique (`node tests/run.cjs`), car ces points ne sont pas automatisables en headless.
+Dernière mise à jour : 1er janvier 2027 — version publiée : 16 specs, 104 contrôles Chrome, 47 contrôles géométriques, test de charge `tests/charge.cjs`.
 
-## 1. Audio et voix
+À dérouler sur un appareil réel après la batterie automatique (`node tests/run.cjs`), car ces points ne sont pas automatisables en headless. Cocher chaque point sur téléphone (portrait/paysage) et tablette.
 
-- [ ] Le son démarre après le premier appui (Toucher pour activer si le navigateur l'exige), sans coupure ni grésillement.
-- [ ] Chaque consigne est lue à voix haute en français ; la voix est compréhensible et pas trop rapide.
-- [ ] Dans l'espace parent, le diagnostic audio indique une voix disponible ; le bouton « Tester la voix » lit bien « Bonjour, je suis Pompon, ton guide. ».
-- [ ] Le test d'effet produit un son ; le test musique joue un court air.
-- [ ] Les boutons « Couper le son » / « Rétablir le son » (en-tête) coupent et rétablissent immédiatement les lectures en cours.
-- [ ] Sur mobile Android (Chrome), la voix système française est utilisée même si l'appareil est hors ligne (voix installée dans les paramètres Android).
-- [ ] Sans voix française installée, le message d'aide s'affiche sans bloquer les activités.
-- [ ] Sur une mauvaise réponse (choix d'image, Détective, défi de classe, défi de sections…), un son d'erreur distinct est entendu et l'image touchée devient rouge (bordure et fond) au lieu d'être grisée ; la marque rouge disparaît au bon choix ou à l'essai suivant.
-- [ ] Sur Android Chrome, à l'arrivée sur un jeu (ex. Sons & syllabes), la consigne vocale démarre rapidement, sans les ~7 s d'attente constatées avant le préchauffage vocal ; les lectures suivantes et « Réécouter » restent normales.
-- [ ] Les activités restent utilisables sans aucun son (activités visuelles, retour par écrit).
-- [ ] Défi GS « Sens propre, sens figuré » : l’expression est lue à voix haute, les 3 options sont lisibles (emoji + texte) sur téléphone et tablette, le bon sens (figuré) est validé, le sens propre littéral est refusé avec le son d’erreur et l’explication est lue à la réussite.
-- [ ] Jeu de syllabes (Sons & syllabes) : plusieurs parties de suite ne commencent plus toujours par « ba » ; les 4 manches d’une partie portent sur 4 syllabes différentes et les syllabes sont bien prononcées (pas d’épellation).
+## 1. Audio, voix et fins de partie
 
-## 2. Lecteur d'écran (TalkBack / VoiceOver) et clavier
+- [ ] Le son démarre après le premier appui (bouton « Couper le son » / « Rétablir le son »), sans coupure ni grésillement.
+- [ ] Chaque consigne est lue en français par une voix préenregistrée Piper/Siwis, sans dépendre d’une voix système, de `speechSynthesis` ni d’Internet.
+- [ ] Dans l’espace parent, le diagnostic audio indique les fichiers locaux préenregistrés ; les boutons de test voix/effet/musique fonctionnent.
+- [ ] Après une bonne réponse, l’application attend la fin du clip (« Oui, c’est le bon résultat ! », etc.) avant d’afficher la manche suivante ; aucun mot n’est coupé.
+- [ ] Après une erreur, le son d’erreur et le rouge sur la mauvaise réponse sont perceptibles ; le retour texte reste lisible.
+- [ ] À la fin d’une partie : le jeu dit « Bravo ! Tu as gagné ! », puis la modale apparaît et une voix demande « Tu veux recommencer ou quitter ? ».
+- [ ] La modale de fin affiche **Recommencer** (focus initial) et **Quitter** ; Recommencer relance le même jeu sans créer de session supplémentaire ; Quitter revient au parcours (ou à l’Académie) ; Échap quitte aussi.
+- [ ] Les modales de pause de session et de réglages parent conservent le bouton « Continuer » et Échap les ferme correctement.
+- [ ] « Écoute dans le bruit » : le mot cible est compréhensible malgré le bruit de fond doux (`noise-doux.wav`), le bouton « Réécouter » relance le bruit et le mot.
+- [ ] « Simon des sons » : la suite de notes est audible, les boutons Note 1 à Note 4 réagissent, une erreur rejoue la suite.
+- [ ] Les activités restent utilisables sans aucun son (voix coupée ou volume à zéro) : l’application n’attend pas un audio inexistant.
 
-- [ ] TalkBack annonce le titre de l'écran d'ouverture, le champ prénom et les boutons de classe (PS / MS / GS) avec leur état sélectionné.
-- [ ] Tab / Maj+Tab restent piégés dans l'écran d'ouverture, le portail parent, la modale de résultat et la pause de session.
-- [ ] Échap ferme le portail parent, la modale de résultat et la pause de session, et rend le focus au bouton d'origine ; Échap ne quitte pas une partie en cours.
-- [ ] Dans un jeu, TalkBack lit la consigne, les choix (couleur, nombre, image), la barre de progression et le retour (Bravo / Presque).
+## 2. Lecteur d’écran (TalkBack / VoiceOver) et clavier
+
+- [ ] TalkBack annonce le titre de l’ouverture, le champ prénom, les **8 classes (PS à CM2)** et leur état sélectionné.
+- [ ] Tab / Maj+Tab restent piégés dans l’ouverture, le portail parent, les modales de résultat, de pause et de réglages.
+- [ ] Échap ferme le portail parent, les modales de résultat/pause/réglages et restaure le focus ; Échap ne quitte pas une partie en cours.
+- [ ] Dans la modale de résultat, TalkBack lit le titre, le bilan (réussites, durée, séance enregistrée) et les deux boutons.
+- [ ] Dans un jeu, TalkBack lit la consigne, les choix (couleur, nombre, image, texte), la barre de progression et le retour (Bravo / Presque).
 - [ ] Le focus clavier est visible (contour bleu) sur tous les boutons, champs et onglets.
-- [ ] La navigation clavier seule permet de créer un profil, ouvrir un jeu, répondre et revenir.
-- [ ] L'espace parent est accessible au lecteur d'écran (champs étiquetés, code PIN masqué).
-- [ ] Réglage « Annoncer les boutons » coché (par défaut) : au clavier ou au lecteur d'écran, le nom du bouton sélectionné est lu ; « Réécouter », le portail parent et l'espace parent ne sont pas annoncés.
-- [ ] Réglage « Annoncer les boutons » décoché dans l'espace parent : plus aucune annonce de bouton.
-- [ ] Voix automatique : voix féminine française la plus naturelle disponible (en ligne si possible) ; en mode avion, repli sur une voix locale française sans blocage.
-- [ ] Bouton plein écran en haut à droite : nom accessible et état `aria-pressed` ; en cas de refus du plein écran natif, repli immersif (titre et pied de page masqués).
-- [ ] Activité « Sons & syllabes » : la consigne et le bouton « Réécouter » prononcent la syllabe comme un son (« ba »), sans épeler « b-a » ; l'écrit affiché reste la syllabe en minuscules.
-- [ ] Choix d'une image (Sons & syllabes, Premier son) : la voix dit le nom de l'image touchée (« banane », « vélo »…) sans relire la consigne ; le retour écrit et les indices restent affichés ; les manches de syllabes proposent bien 3 images.
+- [ ] La navigation clavier seule permet de créer un profil, ouvrir un jeu, répondre, recommencer ou quitter.
+- [ ] L’espace parent est accessible au lecteur d’écran (champs étiquetés, code PIN masqué, sauvegardes).
+- [ ] Réglage « Annoncer les boutons » coché : le nom du bouton sélectionné est lu au clavier, sauf « Réécouter », le portail parent et l’espace parent.
+- [ ] Réglage « Annoncer les boutons » décoché : plus aucune annonce de bouton.
+- [ ] Le bouton « Changer de classe » sur l’accueil est nommé et ouvre le portail parent.
+- [ ] « Mouvement réduit » activé : l’animation d’entrée des modales est désactivée ; les activités restent stables.
+- [ ] Zoom texte 200 % : aucune information essentielle coupée, pas de défilement horizontal.
 
-## 3. Tablette et téléphone réels
+## 3. Appareils, PWA et hors connexion
 
-- [ ] Téléphone portrait (360×800 env.) : aucun débordement horizontal, boutons faciles à toucher.
+- [ ] Téléphone portrait (360 × 800 env.) : aucun débordement horizontal, boutons faciles à toucher (≥ 44 px).
 - [ ] Téléphone paysage et tablette portrait/paysage : grille des univers 1 / 2 / 3 colonnes, textes lisibles.
-- [ ] Rotation de l'écran en cours de jeu : la manche reste jouable, la progression n'est pas perdue.
-- [ ] Zoom texte 200 % (réglage accessibilité Android / zoom navigateur) : aucune information essentielle coupée, pas de défilement horizontal.
-- [ ] Mouvement réduit activé (Android ou navigateur) : les animations sont atténuées.
-- [ ] Durée de vérrouillage d'une session (3, 5 ou 10 min) : la pause « Petite pause » s'affiche et « Continuer » ramène à l'accueil.
+- [ ] Rotation de l’écran en cours de jeu : la manche reste jouable, la progression n’est pas perdue.
+- [ ] Durée de session (3, 5 ou 10 min) : la pause « Petite pause » s’affiche et « Continuer » ramène à l’accueil.
 - [ ] Progression conservée après fermeture complète du navigateur puis réouverture.
-- [ ] Actualiser la page en plein exercice (avec voix et musique actives) : le rechargement est rapide, sans lecture vocale fantôme ni minuteur résiduel ; l'application revient à l'accueil.
+- [ ] Actualiser la page en plein exercice (voix et musique actives) : rechargement rapide, sans lecture vocale fantôme ni minuteur résiduel.
+- [ ] Préparation volontaire hors connexion : le bouton « Préparer hors connexion » indique la progression puis « Prêt hors connexion » ; le pack annoncé est de 4 370 ressources (66 706 336 octets).
+- [ ] Mode avion : l’application, les jeux et les audios fonctionnent après préparation ; un téléchargement interrompu est signalé et peut être repris par « Réessayer le cache ».
+- [ ] Fichier HTML local ouvert sans serveur : l’application fonctionne, le message « Fichier HTML local » s’affiche et aucun cache PWA n’est promis.
+- [ ] Après mise à jour du service worker, un onglet ouvert reste sur l’ancienne version jusqu’à son remplacement ; aucune donnée locale n’est perdue.
+- [ ] Le dépôt reste public sans secret ; les modèles juridiques ne sont pas présentés comme validés dans l’interface.
 
-## 4. Contenus et parcours enfant
+## 4. Parcours enfant et contenus
 
-- [ ] Création du profil : PS, MS ou GS sélectionnée, prénom, personnage ; le message d'accueil correspond à la classe.
-- [ ] « Mes défis de classe » : 3 onglets PS/MS/GS, 5 jeux par section, étoiles affichées après une partie.
-- [ ] Clairière (15 activités), Atelier de Musique, Cahier (9 étapes), Académie (30 étapes), Mission du jour : chaque écran s'ouvre et revient correctement.
-- [ ] « L’Atelier des mots » (Cahier → Les sons et les mots) : les 4 ateliers s’enchaînent (son, groupe de lettres, syllabes à assembler, phonème à changer) ; la consigne est comprise, les syllabes se touchent dans l’ordre, les indices et le rouge/son d’erreur fonctionnent, et « Bravo ! » s’affiche à la fin.
-- [ ] « Écoute et comprends » : la phrase et la question sont bien lues, les 3 options sont distinctes, une mauvaise réponse explique et la bonne réponse est lue.
-- [ ] « Familles de mots » : la consigne (« Trouve un animal », « Trouve un vêtement »…) est claire, les mots proposés appartiennent à des familles différentes et le retour explique la famille.
-- [ ] Voix Google (plus tard) : les 10 phrases de `tools/google-tts-pilot.mjs` sont écoutées sur téléphone et comparées à la voix du navigateur avant toute intégration ; la clé API n'est jamais présente dans le HTML.
-- [ ] « Cherche et compte » : les objets sont bien distincts, la consigne nomme la cible, compter jusqu’à 6 reste lisible sur téléphone, le rouge/son d’erreur fonctionne.
-- [ ] « La liste de Pompon » : la liste est bien lue sans être affichée, « Réécouter la liste » fonctionne, l’enfant peut sélectionner plusieurs images et une erreur est signalée sans bloquer.
-- [ ] « Remets l’histoire dans l’ordre » : l’histoire est lue en entier, les 3 images se placent dans l’ordre par clic, une erreur est expliquée et la validation finale est lue.
-- [ ] Espace parent : changement de classe, code parental facultatif (4 à 6 chiffres), réinitialisation de la progression, réglage du temps de session.
-- [ ] Ancien profil (créé avant l'ajout des classes) : la classe est déduite de l'âge sans perte de progression.
-
-## 5. Hors connexion et APK
-
-- [ ] Mode avion / hors ligne : l'application se charge depuis GitHub Pages si déjà en cache, ou depuis le fichier local, et tous les jeux fonctionnent.
-- [ ] Version APK Android : **non compilée dans cette évolution** (aucune compilation sans demande explicite) ; à retester (lecture des fichiers audio préenregistrés hors ligne, WebView, stockage et verrou Web Locks) si une APK est produite ultérieurement.
+- [ ] Création du profil : 8 classes (PS, MS, GS, CP, CE1, CE2, CM1, CM2), prénom, personnage ; l’âge associé et le message d’accueil correspondent à la classe.
+- [ ] « Mon parcours » : 4 onglets de domaines (Maths, Langage, Logique, Découverte) et un chemin de 8 niveaux.
+- [ ] Activités de la classe et des niveaux inférieurs ouvertes ; un niveau supérieur d’un domaine s’ouvre lorsque toutes les activités du niveau précédent dans ce domaine ont au moins 1 étoile.
+- [ ] Exemple : en GS, CP Maths s’ouvre après `gs_calcule` + `gs_suite` ; CE1 Maths ne s’ouvre qu’après le CP Maths.
+- [ ] Les 37 activités du parcours se terminent par la modale « Bravo ! » et enregistrent une séance et des étoiles.
+- [ ] Clairière de l’Attention : 19 activités, dont Chasse aux différences, Écoute dans le bruit, Où était chaque objet ? et Simon des sons.
+- [ ] Cahier des sons : 13 étapes, dont La petite histoire, Devine qui, où, pourquoi, Je lis et je comprends et Consignes à étapes.
+- [ ] Écriture : les lettres I, L, T, A guident le tracé ; un gribouillage, un trait manquant ou une répétition excessive est refusé ; un tracé correct est validé une seule fois.
+- [ ] Espace parent : changement de classe, pseudonyme, code parental facultatif (4 à 6 chiffres), sauvegarde claire ou chiffrée, restauration, réinitialisation de la progression, temps de session.
+- [ ] Ancien profil sans classe : la classe est déduite de l’âge sans perte de progression.
+- [ ] Version Android native : **aucune nouvelle APK compilée pour ce lot** ; si une APK est produite plus tard, retester l’audio local hors ligne, WebView, le verrou Web Locks et le stockage.

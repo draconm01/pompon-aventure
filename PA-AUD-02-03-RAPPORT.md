@@ -1,5 +1,7 @@
 # PA-AUD-02 / PA-AUD-03 — correctifs pédagogiques et audio préenregistré
 
+> Rapport historique du 31 décembre 2026 : les chiffres et empreintes ci-dessous sont ceux du lot PA-AUD-01 à 05. Pour l’état courant (1er janvier 2027), voir `README.md` et `PROJECT_STATE.md`.
+
 Référence de départ : 4431ce11ccfe98357617508f5aadeabd9d5a7603 (copie de travail locale isolée). Aucun push ni qualification Android.
 
 ## Lexique

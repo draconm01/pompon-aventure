@@ -1,5 +1,7 @@
 # Banque audio préenregistrée de Pompon Aventure
 
+> **Note de suivi (1er janvier 2027)** : ce document décrit la constitution initiale de la banque (lot PA-AUD-03). L’état courant est de **4 342 MP3** (62 448 129 octets, 10 130,0 secondes) et **22 WAV** (dont `noise-doux.wav`), soit 4 370 ressources hors connexion ; voir `README.md` et `PROJECT_STATE.md`. La chaîne outillée actuelle est : `node tools/build-audio-corpus.cjs` → `python tools/build-recorded-audio.py --model … --corpus docs/audio/corpus.json --out <production>` → `node tools/inject-audio-index.cjs docs/index.html` (index audio + durées compactes) → `python tools/sync-recorded-audio.py <production>` (vérification, pack PWA, trois arbres).
+
 Cette nouvelle banque est produite **avant** la livraison. Le jeu ne doit plus appeler
 un moteur de synthèse vocale, Android TextToSpeech ni une API de synthèse distante.
 Les consignes, réponses et segments variables sont des fichiers MP3 locaux ; les sons

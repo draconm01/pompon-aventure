@@ -1,4 +1,27 @@
-# Reproduction des contrôles Pompon Alpha 1.5.1 QA
+# Reproduction et vérification — Pompon Aventure
+
+## État courant (1er janvier 2027)
+
+L’application courante est le HTML autonome `app/www/index.html`, copié à l’identique octet pour octet dans `docs/index.html` (publié sur GitHub Pages) et `app/android/app/src/main/assets/public/index.html`. Le HTML publié fait 652 742 octets (SHA-256 `9d0aa57f862d4f4036bbec54e0a251b8aff21f3103462628ac198a9dded97a0e`). Il n’est plus produit par `tools/assemble.py` ni par les scripts historiques ci-dessous.
+
+### Vérifier le HTML et les tests
+1. Node.js (≥ 18) et Chrome/Edge installés ; aucune dépendance npm n’est requise pour la suite principale.
+2. `node tests/run.cjs` : 104 contrôles Chrome (16 specs), HTML local ; ajouter `--url https://draconm01.github.io/pompon-aventure/` pour tester l’URL publiée. Options : `--only 01,16`, `--headed`, `--real-timers`, `--no-report`.
+3. `node tests/writing-geometry.cjs` : 47 contrôles géométriques et test d’intégration du score d’écriture.
+4. `node tests/charge.cjs` : test de charge (par défaut 20 parties sans voix + 5 avec voix) ; rapport `tests/rapports/charge.json`.
+5. Campagnes Firefox complémentaires (Playwright local non embarqué, via `PLAYWRIGHT_MODULE` ou `NODE_PATH`) : `node tests/pa-aud-storage-firefox.cjs`, `node tests/pwa-real-corpus-firefox.cjs docs <dossier>`, `node tests/pwa-offline-firefox.cjs <dossier>`. Voir `tests/README.md` et l’état du dernier run dans `README.md`.
+
+### Modifier le HTML, les audios et le pack PWA
+1. Modifier le HTML (source de référence `app/www/index.html`, ou la copie de travail), puis recalculer la CSP avec `python tools/appliquer-pwa.py <fichier>`.
+2. Si le corpus audio change : `node tools/build-audio-corpus.cjs`, régénérer les MP3 avec le modèle Piper/Siwis épinglé (`tools/build-recorded-audio.py`), puis `node tools/inject-audio-index.cjs docs/index.html` pour réinjecter `AUDIO_VOICE_INDEX` et les durées compactes `AUDIO_DURATION_PACKED` / `AUDIO_DURATION_INDEX`.
+3. `python tools/sync-recorded-audio.py <dossier-production>` vérifie chaque clip, copie les médias, régénère `sw.js` et `offline-manifest.json` via `tools/preparer-pwa.py`, puis synchronise `docs/`, `app/www/` et les assets Android. Pour un changement HTML seul, `python tools/preparer-pwa.py docs` puis copie de `docs/` vers `app/www` et Android (ou relance de `sync-recorded-audio.py`).
+4. Vérifier l’identité octet pour octet des trois copies (`index.html`, `sw.js`, `offline-manifest.json`, `manifest.webmanifest`, `audio/`, `icons/`), les fins de ligne LF et `git diff --check`.
+5. Relancer les tests, mettre à jour `README.md`, `PROJECT_STATE.md`, `CHANGELOG.md`, `NEXT_STEPS.md` et les documents concernés, puis commit/push et vérification du SHA publié.
+
+Aucune APK n’est compilée sans demande explicite. Les modèles juridiques `MENTIONS-LEGALES.md`, `CGU.md`, `CGV.md` et `PRIVACY.md` restent à compléter et à faire valider avant commercialisation.
+
+## Sections historiques — Alpha 1.5.1 QA (27 décembre 2026)
+
 
 Le dossier app/www contient le HTML autonome. tools/alpha14.html est l’entrée inchangée et les petits fichiers JavaScript de tools constituent le correctif, assemblé avec Python 3 :
 

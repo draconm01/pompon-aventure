@@ -1,5 +1,7 @@
 # PA-AUD-04 — Disponibilité Web hors connexion
 
+> Rapport historique du 31 décembre 2026 : les chiffres et empreintes ci-dessous sont ceux du lot PA-AUD-01 à 05. Pour l’état courant (1er janvier 2027), voir `README.md` et `PROJECT_STATE.md`.
+
 ## Correction d'échelle du cache et qualification du corpus intégral
 
 Sur le premier service worker intégré, le scénario de migration PWA06 dépassait 600 secondes d'attente (661,217 s au total). Les 5 premiers scénarios passaient. La nouvelle architecture conserve les médias immuables sous une clé combinant URL et SHA-256, isolée par scope Pompon ; les données et le cache de présentation demeurent distincts. Un média identique n'est pas recopié lors d'une mise à jour ; un nouveau média est téléchargé et vérifié avant disponibilité. L'ancienne version reste utilisable jusqu'à la fermeture des onglets contrôlés et l'activation. Seule l'activation réussie peut retirer les clés obsolètes, sans suppression du cache d'un autre projet. Chaque média est contrôlé à la lecture ; une corruption est refusée, l'entrée retirée, puis la réparation hors connexion est signalée et possible après reconnexion. L'indicateur « prêt » confirme la présence des ressources et leur vérification à l'écriture ; il n'est pas un audit continu de l'intégralité des octets du stockage.

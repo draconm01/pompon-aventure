@@ -1,5 +1,7 @@
 # Pompon — PA-AUD-01 / PA-AUD-05 : stockage, concurrence et sauvegardes
 
+> Rapport historique du 31 décembre 2026 : les chiffres et empreintes ci-dessous sont ceux du lot PA-AUD-01 à 05. Pour l’état courant (1er janvier 2027), voir `README.md` et `PROJECT_STATE.md`.
+
 Base 4431ce11ccfe98357617508f5aadeabd9d5a7603 ; correction limitée à docs/index.html. Les deux autres copies HTML doivent être synchronisées par l'intégrateur avec recalcul des empreintes CSP après assemblage.
 
 ## Contrat de stockage
