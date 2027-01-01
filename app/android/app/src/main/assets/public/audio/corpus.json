@@ -335,6 +335,11 @@
     "role": "adult"
   },
   {
+    "id": "v-04b059a844376e2b7311",
+    "text": "le nuage",
+    "role": "child"
+  },
+  {
     "id": "v-04b3680c064abf4553eb",
     "text": "nelle",
     "role": "syllable",
@@ -562,6 +567,11 @@
   {
     "id": "v-07402fd0b73bd62aac36",
     "text": "39 h",
+    "role": "child"
+  },
+  {
+    "id": "v-0748161bd6f1a290f4aa",
+    "text": "la maison",
     "role": "child"
   },
   {
@@ -877,6 +887,11 @@
     "role": "child"
   },
   {
+    "id": "v-0a3cef74de34f7f2540a",
+    "text": "On réécoute les sons.",
+    "role": "child"
+  },
+  {
     "id": "v-0a57b9a1a55edb3fa337",
     "text": "Oui ! lion est un animal.",
     "role": "child"
@@ -939,6 +954,11 @@
   {
     "id": "v-0af86fd806ce16765c98",
     "text": "Combien font 84 moins 29 ?",
+    "role": "child"
+  },
+  {
+    "id": "v-0b09e0b2c35b83444b66",
+    "text": "la fusée",
     "role": "child"
   },
   {
@@ -1216,6 +1236,11 @@
     "role": "child"
   },
   {
+    "id": "v-0e958eb5b7b43c69d57f",
+    "text": "Trouve l’image qui a changé à droite.",
+    "role": "child"
+  },
+  {
     "id": "v-0ea15c4686848a492110",
     "text": "Oui ! « Avoir la tête dans les nuages » veut dire : Rêver, penser ailleurs.",
     "role": "child"
@@ -1391,6 +1416,11 @@
   {
     "id": "v-102e128a1d8a2a527e59",
     "text": "Trouve mouton.",
+    "role": "child"
+  },
+  {
+    "id": "v-10339cc65df633213255",
+    "text": "Une pomme",
     "role": "child"
   },
   {
@@ -1702,8 +1732,18 @@
     "role": "child"
   },
   {
+    "id": "v-13f9e357b571b47e25e3",
+    "text": "Léo a un vélo rouge. Il roule dans le parc.",
+    "role": "child"
+  },
+  {
     "id": "v-140eb2846a6d469cba71",
     "text": "coccinelle",
+    "role": "child"
+  },
+  {
+    "id": "v-1415cd234156b15fb28a",
+    "text": "À l’école, Zoé a oublié son crayon. Son ami Léo lui prête le sien. Zoé peut finir son dessin. Que fait Léo ?",
     "role": "child"
   },
   {
@@ -1976,6 +2016,11 @@
     "role": "child"
   },
   {
+    "id": "v-178cb0333752303ec520",
+    "text": "Bravo, tu as suivi toutes les consignes !",
+    "role": "child"
+  },
+  {
     "id": "v-1796b016ee9ca221f731",
     "text": "Trouve sucette.",
     "role": "child"
@@ -2039,6 +2084,11 @@
   {
     "id": "v-1861ce81faa91df48727",
     "text": "Oui ! champignon est un aliment.",
+    "role": "child"
+  },
+  {
+    "id": "v-18658343ca6e841df3dc",
+    "text": "Il prête son crayon",
     "role": "child"
   },
   {
@@ -2186,6 +2236,11 @@
     "role": "child"
   },
   {
+    "id": "v-1a679e0f6b1792f548fa",
+    "text": "Il donne de l’eau à la graine.",
+    "role": "child"
+  },
+  {
     "id": "v-1a7880abb50e5af6f50a",
     "text": "Oui ! savon est un objet de la maison.",
     "role": "child"
@@ -2218,6 +2273,11 @@
   {
     "id": "v-1abd05ce7a2cf69685da",
     "text": "leurs",
+    "role": "child"
+  },
+  {
+    "id": "v-1ac4d688ef46f3df16a6",
+    "text": "Je roule sur la route et j’ai quatre roues. Qui suis-je ?",
     "role": "child"
   },
   {
@@ -2376,6 +2436,11 @@
     "role": "child"
   },
   {
+    "id": "v-1ca5825a54abbd2f4bb7",
+    "text": "Touche la maison, puis l’arbre, puis la voiture.",
+    "role": "child"
+  },
+  {
     "id": "v-1ca8c458afd294bb939c",
     "text": "chaise. Un siège sur lequel on s’assoit. Si ce mot est nouveau pour toi, tu peux demander à un adulte de t’en parler.",
     "role": "adult"
@@ -2391,8 +2456,18 @@
     "role": "child"
   },
   {
+    "id": "v-1ce11a059a3f49fee94c",
+    "text": "Écoute les sons.",
+    "role": "child"
+  },
+  {
     "id": "v-1ceda8c52b1e1aa780bf",
     "text": "il neige",
+    "role": "child"
+  },
+  {
+    "id": "v-1cf1267f38cff7f5cdc3",
+    "text": "le sable",
     "role": "child"
   },
   {
@@ -2418,6 +2493,11 @@
   {
     "id": "v-1d1ab1c6777a981c6a50",
     "text": "Quel mot commence comme « lune » ?",
+    "role": "child"
+  },
+  {
+    "id": "v-1d22ca275b98f3a52a69",
+    "text": "Dans le panier",
     "role": "child"
   },
   {
@@ -2829,6 +2909,11 @@
     "role": "child"
   },
   {
+    "id": "v-21eb1a5d6c9968cf4254",
+    "text": "Je dors dans un terrier et j’ai de longues oreilles. Qui suis-je ?",
+    "role": "child"
+  },
+  {
     "id": "v-22103802096446c030cf",
     "text": "Pompon entoure la réponse : 4 + 3 = 7.",
     "role": "child",
@@ -2850,6 +2935,11 @@
     "role": "child"
   },
   {
+    "id": "v-2244f64519963c01e0dc",
+    "text": "Touche la fleur, puis le poisson.",
+    "role": "child"
+  },
+  {
     "id": "v-22692fb40a7a3380bfc9",
     "text": "Pompon montre « douche ».",
     "role": "child"
@@ -2862,6 +2952,11 @@
   {
     "id": "v-2285aa2f2169f4c19d1c",
     "text": "16 h",
+    "role": "child"
+  },
+  {
+    "id": "v-228bacc8d10b0789dd66",
+    "text": "Une carotte",
     "role": "child"
   },
   {
@@ -3030,6 +3125,11 @@
     "id": "v-2487b99a0f5fd35ab2a9",
     "text": "livre. Un objet avec des pages à lire ou regarder. Si ce mot est nouveau pour toi, tu peux demander à un adulte de t’en parler.",
     "role": "adult"
+  },
+  {
+    "id": "v-249d0b26f8fff274de7e",
+    "text": "le chapeau",
+    "role": "child"
   },
   {
     "id": "v-24a1101661d3408c834e",
@@ -3222,6 +3322,11 @@
     "role": "child"
   },
   {
+    "id": "v-2659334e153f91ae56a1",
+    "text": "Case 1",
+    "role": "child"
+  },
+  {
     "id": "v-265cf364a92196b634b3",
     "text": "pomme",
     "role": "child"
@@ -3363,6 +3468,11 @@
     "role": "child"
   },
   {
+    "id": "v-2885ce94ea870674e083",
+    "text": "Le chien de Léa court dans le parc. Il voit un écureuil et grimpe sur un banc. Où grimpe le chien ?",
+    "role": "child"
+  },
+  {
     "id": "v-2893a9a33c1fa2d11422",
     "text": "Écoute bien : « bonnet ». Touche l’image de bonnet.",
     "role": "child"
@@ -3485,6 +3595,11 @@
     "text": "Écoute : « fro ». Touche l’image dont le mot commence par « fro ».",
     "role": "child",
     "spokenText": "Écoute : [[fʁɔ]]. Touche l’image dont le mot commence par [[fʁɔ]]."
+  },
+  {
+    "id": "v-29e54dfbb77971fe1e25",
+    "text": "Écoute dans le bruit",
+    "role": "child"
   },
   {
     "id": "v-29e5c58d8c9e46f74b18",
@@ -3689,6 +3804,11 @@
   {
     "id": "v-2beedbaa1d7f12442e3f",
     "text": "C’est possible dans certains cas. Cherche la réponse qui utilise le plus d’indices.",
+    "role": "child"
+  },
+  {
+    "id": "v-2c0bd74aec576e4884e9",
+    "text": "Je sers à lire et j’ai des pages. Qui suis-je ?",
     "role": "child"
   },
   {
@@ -3948,6 +4068,11 @@
     "spokenText": "[[kɔk]]. [[kɔk]]."
   },
   {
+    "id": "v-2ef0537db8d2f8e60bee",
+    "text": "Case 6",
+    "role": "child"
+  },
+  {
     "id": "v-2ef9b2cdec442d1b071f",
     "text": "Quel est le contraire de « ouvert » ?",
     "role": "child"
@@ -3995,6 +4120,11 @@
   {
     "id": "v-2f66705557b607ac8cb1",
     "text": "Trouve les deux singe.",
+    "role": "child"
+  },
+  {
+    "id": "v-2f71822a202e8f68f8b1",
+    "text": "Case 5",
     "role": "child"
   },
   {
@@ -4073,6 +4203,11 @@
   {
     "id": "v-30767d91fb9e0742dd2d",
     "text": "Trouve la couleur jaune.",
+    "role": "child"
+  },
+  {
+    "id": "v-307d673a84d6a4532b50",
+    "text": "Je brille dans le ciel pendant la journée. Qui suis-je ?",
     "role": "child"
   },
   {
@@ -4158,6 +4293,11 @@
     "text": "Pompon montre la syllabe « la ».",
     "role": "child",
     "spokenText": "Pompon montre la syllabe [[la]]."
+  },
+  {
+    "id": "v-312d26b93a671e8c3e55",
+    "text": "Il pleut. Tom prend son parapluie. Il marche jusqu’à la boulangerie. Pourquoi Tom prend-il son parapluie ?",
+    "role": "child"
   },
   {
     "id": "v-31477796c6c0b78fcb02",
@@ -4265,6 +4405,11 @@
   {
     "id": "v-32c0574d2d22f8e2f5d6",
     "text": "Carte 9 face cachée",
+    "role": "child"
+  },
+  {
+    "id": "v-32cd68bb536d8778b55c",
+    "text": "Il mange une pomme.",
     "role": "child"
   },
   {
@@ -4522,6 +4667,11 @@
     "role": "child"
   },
   {
+    "id": "v-35698ba2a56a8f6568e0",
+    "text": "Relis le texte doucement.",
+    "role": "child"
+  },
+  {
     "id": "v-356c7df12aa43a7913a2",
     "text": "Écoute le début de « valise ». Quel mot commence par le même son ?",
     "role": "child"
@@ -4774,6 +4924,11 @@
   {
     "id": "v-382916f35ba2796e8e43",
     "text": "La lettre X",
+    "role": "child"
+  },
+  {
+    "id": "v-3846c558f2c710c8745c",
+    "text": "Touche le ballon, puis la cuillère, puis la casquette.",
     "role": "child"
   },
   {
@@ -5551,6 +5706,11 @@
     "spokenText": "Oui ! 1 plus 5 égale 6."
   },
   {
+    "id": "v-4103e1739209ef96d232",
+    "text": "Où était la voiture ?",
+    "role": "child"
+  },
+  {
     "id": "v-410ec51ed3887bd92bef",
     "text": "La lettre P",
     "role": "child"
@@ -5681,6 +5841,11 @@
   {
     "id": "v-42442830179a1c8760a9",
     "text": "dans l’arbre",
+    "role": "child"
+  },
+  {
+    "id": "v-425a40895ae9e046f9e6",
+    "text": "Une soupe",
     "role": "child"
   },
   {
@@ -5926,6 +6091,11 @@
     "spokenText": "On découpe le mot : [[pa]]. [[pi]]. [[jɔ̃]]."
   },
   {
+    "id": "v-45ea842d012e94d585da",
+    "text": "En vélo",
+    "role": "child"
+  },
+  {
     "id": "v-45f1636a3209dd34198d",
     "text": "Réécouter « bo »",
     "role": "child"
@@ -6021,6 +6191,11 @@
   {
     "id": "v-4755cce428e36be2be3e",
     "text": "Détective : retrouve livre rouge.",
+    "role": "child"
+  },
+  {
+    "id": "v-4765e56eb000573c7be8",
+    "text": "Il part en voiture",
     "role": "child"
   },
   {
@@ -6124,6 +6299,11 @@
   {
     "id": "v-48651cee928cfced9481",
     "text": "Édimbourg",
+    "role": "child"
+  },
+  {
+    "id": "v-486754970929a1ae590c",
+    "text": "Chasse aux différences",
     "role": "child"
   },
   {
@@ -6365,9 +6545,19 @@
     "role": "child"
   },
   {
+    "id": "v-4b46af5ad36fb017f724",
+    "text": "Touche le parapluie, puis les chaussettes, puis le livre.",
+    "role": "child"
+  },
+  {
     "id": "v-4b4b72cf2d039141e02c",
     "text": "toupie. Un jouet qui tourne sur lui-même. Si ce mot est nouveau pour toi, tu peux demander à un adulte de t’en parler.",
     "role": "adult"
+  },
+  {
+    "id": "v-4b591de3ee9e7eed003e",
+    "text": "la tomate",
+    "role": "child"
   },
   {
     "id": "v-4b70218db22b321872b1",
@@ -6407,6 +6597,11 @@
   {
     "id": "v-4bb20b3526255d22e8e5",
     "text": "Pompon montre « pour se protéger du soleil ».",
+    "role": "child"
+  },
+  {
+    "id": "v-4bbb18e9dab48564b756",
+    "text": "la pluie",
     "role": "child"
   },
   {
@@ -6815,6 +7010,11 @@
     "role": "child"
   },
   {
+    "id": "v-4ffa5f4bc6157e3d0b8e",
+    "text": "Il joue au ballon.",
+    "role": "child"
+  },
+  {
     "id": "v-50001af893744683d048",
     "text": "la trompette",
     "role": "child"
@@ -6878,6 +7078,11 @@
   {
     "id": "v-507fe615792ea1f23f67",
     "text": "34 h",
+    "role": "child"
+  },
+  {
+    "id": "v-50883ddcde5fc9901b2d",
+    "text": "Touche le poisson, puis le ballon de fête, puis la banane.",
     "role": "child"
   },
   {
@@ -6974,6 +7179,11 @@
   {
     "id": "v-5175a50e095ddba46cf1",
     "text": "T",
+    "role": "child"
+  },
+  {
+    "id": "v-5193130bd99797a5f89e",
+    "text": "Case 2",
     "role": "child"
   },
   {
@@ -7100,8 +7310,18 @@
     "role": "child"
   },
   {
+    "id": "v-541ea83819fb6c00cc7c",
+    "text": "Parce qu’il fait beau",
+    "role": "child"
+  },
+  {
     "id": "v-54595f4a3512a58664ef",
     "text": "Le nombre 55",
+    "role": "child"
+  },
+  {
+    "id": "v-545e1435a09f84371fad",
+    "text": "Dans le parc",
     "role": "child"
   },
   {
@@ -7181,6 +7401,11 @@
     "role": "adult"
   },
   {
+    "id": "v-55235ab77b5858de2da2",
+    "text": "la lune",
+    "role": "child"
+  },
+  {
     "id": "v-552c3bf8796e7539f0f8",
     "text": "Frotter",
     "role": "child"
@@ -7195,6 +7420,11 @@
     "text": "Pas cette syllabe. Écoute le début : « teau ».",
     "role": "child",
     "spokenText": "Pas cette syllabe. Écoute le début : [[to]]."
+  },
+  {
+    "id": "v-554660aaf88bea52d7f1",
+    "text": "Le boulanger prépare du pain. Les clients arrivent à sept heures.",
+    "role": "child"
   },
   {
     "id": "v-5551c2fc801455ea2569",
@@ -7335,6 +7565,11 @@
     "role": "child"
   },
   {
+    "id": "v-56a5168b9e3385e0dd66",
+    "text": "Note 2",
+    "role": "child"
+  },
+  {
     "id": "v-56bafed12b6d1ebee16f",
     "text": "Pense à ce que tu as appris sur la Terre et le vivant.",
     "role": "child"
@@ -7413,6 +7648,11 @@
   {
     "id": "v-5776702a964c5f6307c3",
     "text": "Écoute le mot « éléphant ». Touche les syllabes dans l’ordre pour écrire le mot.",
+    "role": "child"
+  },
+  {
+    "id": "v-579eba5e358fd63b5d72",
+    "text": "Je tombe du ciel en petits flocons blancs. Qui suis-je ?",
     "role": "child"
   },
   {
@@ -7501,6 +7741,11 @@
   {
     "id": "v-58c15f67b8dc9f42578b",
     "text": "Pompon montre piano.",
+    "role": "child"
+  },
+  {
+    "id": "v-58d4c47f6314764f84b2",
+    "text": "Que mange Mila ?",
     "role": "child"
   },
   {
@@ -7666,6 +7911,11 @@
     "role": "child"
   },
   {
+    "id": "v-5a90f9e76d09550b07bf",
+    "text": "Après le repas, Sam range son assiette. Il se lave les dents. Puis il va se coucher. Que fait Sam juste après le repas ?",
+    "role": "child"
+  },
+  {
     "id": "v-5a9b068a84db9206788c",
     "text": "Écoute bien : « tambour ». Touche l’image de tambour.",
     "role": "child"
@@ -7715,6 +7965,11 @@
   {
     "id": "v-5b51ff9072e961985a65",
     "text": "Cherche le triangle.",
+    "role": "child"
+  },
+  {
+    "id": "v-5b61dd42ecdd248c1c69",
+    "text": "Devine qui, où, pourquoi",
     "role": "child"
   },
   {
@@ -8111,6 +8366,11 @@
   {
     "id": "v-60067d0e8644d40beba3",
     "text": "parapluie",
+    "role": "child"
+  },
+  {
+    "id": "v-6014af615f2f6d326d7f",
+    "text": "Écoute tous les indices.",
     "role": "child"
   },
   {
@@ -8671,6 +8931,11 @@
     "role": "child"
   },
   {
+    "id": "v-663246440bcbb5c83876",
+    "text": "À pied",
+    "role": "child"
+  },
+  {
     "id": "v-66390d9db44e5f0f34d8",
     "text": "Détective : retrouve tournesol.",
     "role": "child"
@@ -8678,6 +8943,11 @@
   {
     "id": "v-6677deb77a55f734e4f6",
     "text": "Oui ! citron est un aliment.",
+    "role": "child"
+  },
+  {
+    "id": "v-669906adc54dc48bc454",
+    "text": "Qui prépare le pain ?",
     "role": "child"
   },
   {
@@ -8936,6 +9206,11 @@
     "role": "child"
   },
   {
+    "id": "v-69abb3fbc3b650bf86a7",
+    "text": "En bus",
+    "role": "child"
+  },
+  {
     "id": "v-69b323cda4a50436735f",
     "text": "Écoute bien le nombre.",
     "role": "child"
@@ -9006,8 +9281,18 @@
     "role": "child"
   },
   {
+    "id": "v-6a8ed517fb807aac71ae",
+    "text": "Je suis jaune et les singes m’adorent. Qui suis-je ?",
+    "role": "child"
+  },
+  {
     "id": "v-6aba2eee78375e04e818",
     "text": "Papa prépare une bonne soupe.",
+    "role": "child"
+  },
+  {
+    "id": "v-6adb29261f92038a416f",
+    "text": "Sur la chaise",
     "role": "child"
   },
   {
@@ -9033,6 +9318,11 @@
   {
     "id": "v-6b824e2e459a12eca157",
     "text": "Trouve les deux note de musique.",
+    "role": "child"
+  },
+  {
+    "id": "v-6b9c65ce2008abb3a7e6",
+    "text": "Où était chaque objet ?",
     "role": "child"
   },
   {
@@ -9064,6 +9354,11 @@
   {
     "id": "v-6c01dde6fc3e0d40a48f",
     "text": "Quel mot rime le mieux avec « tortue » ?",
+    "role": "child"
+  },
+  {
+    "id": "v-6c1196f0b7ee953ccbdc",
+    "text": "Où était le chat ?",
     "role": "child"
   },
   {
@@ -9746,6 +10041,11 @@
     "spokenText": "Écoute : [[pja]]. Trouve toutes les images dont le mot commence par [[pja]]."
   },
   {
+    "id": "v-74ff570e5791064d2c82",
+    "text": "Il fait beau",
+    "role": "child"
+  },
+  {
     "id": "v-75041ed89563a9772e1e",
     "text": "La lettre S",
     "role": "child"
@@ -9763,6 +10063,11 @@
   {
     "id": "v-753f5b21288bd3c2885e",
     "text": "Oui ! Un oiseau chante sur la branche. Un chat grimpe dans l’arbre. L’oiseau s’envole.",
+    "role": "child"
+  },
+  {
+    "id": "v-75479971c46ceb8a8d6a",
+    "text": "Sur un banc",
     "role": "child"
   },
   {
@@ -9848,6 +10153,11 @@
     "role": "child"
   },
   {
+    "id": "v-763f1308154795eda542",
+    "text": "Touche la voiture, puis le chat, puis l’étoile.",
+    "role": "child"
+  },
+  {
     "id": "v-7658e144d258d751a576",
     "text": "Les feuilles tombent des arbres. Quelle saison est-ce ?",
     "role": "child"
@@ -9902,6 +10212,11 @@
   {
     "id": "v-76df44871739f60674b2",
     "text": "Activer le son",
+    "role": "child"
+  },
+  {
+    "id": "v-76f14bdbdc67b2b84908",
+    "text": "Après l’école, Tom se lave les mains. Puis il goûte.",
     "role": "child"
   },
   {
@@ -10987,6 +11302,11 @@
     "role": "child"
   },
   {
+    "id": "v-82c31de43a4eb4ab81fd",
+    "text": "le soleil",
+    "role": "child"
+  },
+  {
     "id": "v-82cf210b21a9c29530df",
     "text": "Quel mot rime le mieux avec « boussole » ?",
     "role": "child"
@@ -11307,6 +11627,11 @@
   {
     "id": "v-86847cdabeb6d7d2b36e",
     "text": "Le nombre 25",
+    "role": "child"
+  },
+  {
+    "id": "v-86ae4672ac3bf1fe65ae",
+    "text": "Une pizza",
     "role": "child"
   },
   {
@@ -11736,6 +12061,11 @@
     "spokenText": "[[e]]. [[e]]."
   },
   {
+    "id": "v-8b49e57fde61f8b27ab9",
+    "text": "Oui, tu as bien compris l’histoire !",
+    "role": "child"
+  },
+  {
     "id": "v-8b4c58a14f31a7d00cd2",
     "text": "Combien font 2 fois 3 ?",
     "role": "child"
@@ -11773,6 +12103,11 @@
   {
     "id": "v-8b9e3d8415630689b910",
     "text": "Regarde le feu avant d’agir.",
+    "role": "child"
+  },
+  {
+    "id": "v-8bafde1e92d09d831dd9",
+    "text": "Consignes à étapes",
     "role": "child"
   },
   {
@@ -11854,6 +12189,11 @@
     "role": "child"
   },
   {
+    "id": "v-8c8f29dcb964954fb6fd",
+    "text": "Trois",
+    "role": "child"
+  },
+  {
     "id": "v-8caf6e8166d16290d3ee",
     "text": "Ses",
     "role": "child"
@@ -11897,6 +12237,11 @@
     "role": "child"
   },
   {
+    "id": "v-8d1adeb57bf88a01e9cf",
+    "text": "Sous le lit",
+    "role": "child"
+  },
+  {
     "id": "v-8d2f2254b4ea4afec2d3",
     "text": "Oui ! Il y a 6 poissons.",
     "role": "child"
@@ -11926,6 +12271,11 @@
     "text": "On découpe le mot : coc, ci, nelle.",
     "role": "child",
     "spokenText": "On découpe le mot : [[kɔk]]. [[si]]. [[nɛl]]."
+  },
+  {
+    "id": "v-8d6cf09339af411b363e",
+    "text": "Dans la maison",
+    "role": "child"
   },
   {
     "id": "v-8d71061ca065b28c7d3f",
@@ -11968,6 +12318,11 @@
   {
     "id": "v-8dad7d7542016ad9f0c6",
     "text": "rond bleu",
+    "role": "child"
+  },
+  {
+    "id": "v-8db93c06449e1a621c17",
+    "text": "Note 1",
     "role": "child"
   },
   {
@@ -12317,6 +12672,11 @@
     "role": "child"
   },
   {
+    "id": "v-91edd24f5bec531addb3",
+    "text": "Touche le chat, puis le poisson, puis le ballon de fête.",
+    "role": "child"
+  },
+  {
     "id": "v-91f27e49249e91fb9844",
     "text": "Quel nombre vient après 2, 5, 8, 11 ?",
     "role": "child"
@@ -12349,6 +12709,11 @@
   {
     "id": "v-922dbfa96acbf316f6b9",
     "text": "Pompon montre camion.",
+    "role": "child"
+  },
+  {
+    "id": "v-9245c3bdc22aaa178f11",
+    "text": "À toi ! Reproduis-les dans l’ordre.",
     "role": "child"
   },
   {
@@ -12433,6 +12798,11 @@
     "role": "child"
   },
   {
+    "id": "v-9347ed77bbd721d998ef",
+    "text": "la neige",
+    "role": "child"
+  },
+  {
     "id": "v-9351cb0967af8d90f4b4",
     "text": "Quel nombre vient après 20, 18, 16, 14 ?",
     "role": "child"
@@ -12481,6 +12851,11 @@
   {
     "id": "v-93a962c3bd09251a1e70",
     "text": "45",
+    "role": "child"
+  },
+  {
+    "id": "v-93ad6402de4a265e9c49",
+    "text": "Où était la pomme ?",
     "role": "child"
   },
   {
@@ -12559,6 +12934,11 @@
     "text": "Écoute : « co ». Touche l’image dont le mot commence par « co ».",
     "role": "child",
     "spokenText": "Écoute : [[kɔ]]. Touche l’image dont le mot commence par [[kɔ]]."
+  },
+  {
+    "id": "v-94a2869f0c02522c80d9",
+    "text": "Papa prend le bus pour aller au travail. Il lit son journal.",
+    "role": "child"
   },
   {
     "id": "v-94a4adf72aba242d8c19",
@@ -12702,6 +13082,11 @@
     "spokenText": "[[vi]]"
   },
   {
+    "id": "v-95dba689a3c539df99f3",
+    "text": "Comment Papa va-t-il au travail ?",
+    "role": "child"
+  },
+  {
     "id": "v-95dc9e172e2b18e19dca",
     "text": "74",
     "role": "child"
@@ -12709,6 +13094,11 @@
   {
     "id": "v-95e101601e5f7751834f",
     "text": "Trace la lettre M avec ton doigt.",
+    "role": "child"
+  },
+  {
+    "id": "v-95eafb26540e637eb40c",
+    "text": "Changer de classe",
     "role": "child"
   },
   {
@@ -12967,6 +13357,11 @@
     "role": "child"
   },
   {
+    "id": "v-986b1ebb8f59b83c0d5f",
+    "text": "Regarde bien où sont les objets.",
+    "role": "child"
+  },
+  {
     "id": "v-9874a7576bf4ff4ddfbc",
     "text": "Pompon montre trottinette.",
     "role": "child"
@@ -13000,6 +13395,11 @@
   {
     "id": "v-98c1444799bc7362af0a",
     "text": "Oui, c’est le groupe qui en a le plus : 5 poussins.",
+    "role": "child"
+  },
+  {
+    "id": "v-98e921fdbf54843f5519",
+    "text": "Il va au lit",
     "role": "child"
   },
   {
@@ -13285,6 +13685,11 @@
     "role": "child"
   },
   {
+    "id": "v-9ce3ff01eeeef1756462",
+    "text": "Oui, tu as bien compris le texte !",
+    "role": "child"
+  },
+  {
     "id": "v-9d03a8036a08f4b37d6c",
     "text": "Écoute : « car ». Trouve toutes les images dont le mot commence par « car ».",
     "role": "child",
@@ -13458,6 +13863,11 @@
   {
     "id": "v-9f3227fb6537480a8e6a",
     "text": "La lettre j",
+    "role": "child"
+  },
+  {
+    "id": "v-9f3ba41e1fcaa5b50149",
+    "text": "Il range son assiette",
     "role": "child"
   },
   {
@@ -13646,6 +14056,11 @@
     "role": "child"
   },
   {
+    "id": "v-a145fd4b5a26b0b39605",
+    "text": "Je donne de l’ombre et j’ai des feuilles. Qui suis-je ?",
+    "role": "child"
+  },
+  {
     "id": "v-a153959f3332aaa25a62",
     "text": "Trouve train.",
     "role": "child"
@@ -13724,6 +14139,11 @@
   {
     "id": "v-a2434a4fe759c1829e69",
     "text": "fusée",
+    "role": "child"
+  },
+  {
+    "id": "v-a253c7480a1bc26c37d0",
+    "text": "Sur le canapé",
     "role": "child"
   },
   {
@@ -14121,6 +14541,11 @@
     "spokenText": "Pompon montre la syllabe [[mɔ]]."
   },
   {
+    "id": "v-a6a1faadecbac8958442",
+    "text": "Ce matin, le jardin est blanc. Mia met ses gants et son bonnet. Elle fait un bonhomme de neige. Quel temps fait-il ?",
+    "role": "child"
+  },
+  {
     "id": "v-a6c976b8d983feb5d25d",
     "text": "Quel nombre vient après 2, 4, 6, 8 ?",
     "role": "child"
@@ -14218,6 +14643,11 @@
   {
     "id": "v-a7ea27c69dc6e5ca1464",
     "text": "Je pense à un nombre. Je le triple et j’obtiens 27. Quel est ce nombre ?",
+    "role": "child"
+  },
+  {
+    "id": "v-a7f7a0655d751a51c8aa",
+    "text": "Où était le livre ?",
     "role": "child"
   },
   {
@@ -14323,6 +14753,11 @@
     "role": "child"
   },
   {
+    "id": "v-a970eec97f3aa60e69ee",
+    "text": "Pourquoi les enfants mettent-ils des gants ?",
+    "role": "child"
+  },
+  {
     "id": "v-a975a91d6d10e1098dca",
     "text": "Pourquoi faut-il économiser l’eau ?",
     "role": "child"
@@ -14351,6 +14786,11 @@
   {
     "id": "v-a9d3e23739c08d2b4895",
     "text": "Les saisons",
+    "role": "child"
+  },
+  {
+    "id": "v-a9d67129b8719f218689",
+    "text": "Pompon montre la bonne réponse.",
     "role": "child"
   },
   {
@@ -14512,6 +14952,11 @@
     "role": "child"
   },
   {
+    "id": "v-abc0212662f8f6aa0bab",
+    "text": "Note 4",
+    "role": "child"
+  },
+  {
     "id": "v-abc3cbbd3e4fb0537518",
     "text": "Carte 21 face cachée",
     "role": "child"
@@ -14547,6 +14992,11 @@
     "role": "child"
   },
   {
+    "id": "v-ac25bf3b001d27b3a112",
+    "text": "Deux",
+    "role": "child"
+  },
+  {
     "id": "v-ac2efcdbef2d0943fffe",
     "text": "Quel mot rime le mieux avec « pantalon » ?",
     "role": "child"
@@ -14579,6 +15029,11 @@
   {
     "id": "v-ac7067e768e85dc8ea03",
     "text": "À boire l’eau",
+    "role": "child"
+  },
+  {
+    "id": "v-ac727430291a2931bc6d",
+    "text": "Touche la carotte, puis la pomme.",
     "role": "child"
   },
   {
@@ -15048,6 +15503,11 @@
     "role": "child"
   },
   {
+    "id": "v-b177aacf40952a1b9b0c",
+    "text": "Touche le nounours, puis la voiture.",
+    "role": "child"
+  },
+  {
     "id": "v-b1793765847cec8b8951",
     "text": "sale",
     "role": "child"
@@ -15223,6 +15683,11 @@
     "role": "child"
   },
   {
+    "id": "v-b31e5fbaf88c873d6efa",
+    "text": "Lila cherche son chat. Elle regarde sous le lit. Le chat dort dans le panier. Où est le chat ?",
+    "role": "child"
+  },
+  {
     "id": "v-b328057d5b4c178b6ee5",
     "text": "Oui ! chocolat est un aliment.",
     "role": "child"
@@ -15337,8 +15802,18 @@
     "role": "child"
   },
   {
+    "id": "v-b47987e01e8928ffb744",
+    "text": "Où roule Léo ?",
+    "role": "child"
+  },
+  {
     "id": "v-b47b23936891f5210dd2",
     "text": "Trouve les deux papillon.",
+    "role": "child"
+  },
+  {
+    "id": "v-b47b6d7f5676116031b4",
+    "text": "Sur la table",
     "role": "child"
   },
   {
@@ -15482,6 +15957,11 @@
     "role": "child"
   },
   {
+    "id": "v-b6154d99d2590d7e4418",
+    "text": "Case 3",
+    "role": "child"
+  },
+  {
     "id": "v-b6379147f6e183b6d9af",
     "text": "Léa arrose les fleurs. Le soleil brille. Les fleurs poussent.",
     "role": "child"
@@ -15556,6 +16036,11 @@
   {
     "id": "v-b73653d6eecba4c5615b",
     "text": "Combien font 2 fois 10 ?",
+    "role": "child"
+  },
+  {
+    "id": "v-b7386eb4209d5a8c81d0",
+    "text": "Je nage dans l’eau et j’ai des écailles. Qui suis-je ?",
     "role": "child"
   },
   {
@@ -15751,6 +16236,11 @@
   {
     "id": "v-b94b28f183e703b3fd3e",
     "text": "Pompon se lave les dents",
+    "role": "child"
+  },
+  {
+    "id": "v-b962f1a4296b116b474b",
+    "text": "Où était la fleur ?",
     "role": "child"
   },
   {
@@ -15950,6 +16440,11 @@
     "role": "child"
   },
   {
+    "id": "v-bc331fd59c612d65fbd8",
+    "text": "Case 4",
+    "role": "child"
+  },
+  {
     "id": "v-bc3f9f55d7855e95db3a",
     "text": "Oui ! « chat » devient « rat » : on a changé le premier son.",
     "role": "child"
@@ -16003,6 +16498,11 @@
   {
     "id": "v-bc92f4cd0b807a96cfee",
     "text": "Écoute le début de « radio ». Quel mot commence par le même son ?",
+    "role": "child"
+  },
+  {
+    "id": "v-bc98ff22fadd8d9ab67f",
+    "text": "Cinq",
     "role": "child"
   },
   {
@@ -16097,6 +16597,11 @@
     "text": "Oui ! 5 + 5 = 10.",
     "role": "child",
     "spokenText": "Oui ! 5 plus 5 égale 10."
+  },
+  {
+    "id": "v-be4c8c2c3b2eb7df660a",
+    "text": "Lina plante trois graines. Elle les arrose chaque jour.",
+    "role": "child"
   },
   {
     "id": "v-be6744218281f2526db6",
@@ -16231,6 +16736,11 @@
   {
     "id": "v-c02017de56fc1b47b627",
     "text": "vendredi",
+    "role": "child"
+  },
+  {
+    "id": "v-c02447e77ed1ca37914d",
+    "text": "Il va se coucher",
     "role": "child"
   },
   {
@@ -16718,6 +17228,11 @@
     "role": "child"
   },
   {
+    "id": "v-c5eed765cfcf844809ea",
+    "text": "Le facteur",
+    "role": "child"
+  },
+  {
     "id": "v-c5fa6309f2623649f9c6",
     "text": "Quel mot commence comme « éléphant » ?",
     "role": "child"
@@ -16810,6 +17325,11 @@
     "role": "child"
   },
   {
+    "id": "v-c6a59788a4eaa826704a",
+    "text": "Il neige dans la cour. Les enfants mettent leurs gants.",
+    "role": "child"
+  },
+  {
     "id": "v-c6a72466d804c4f77b6f",
     "text": "Oui, c’est le groupe qui en a le plus : 4 fraises.",
     "role": "child"
@@ -16869,6 +17389,11 @@
   {
     "id": "v-c7480c2488dcf9c20607",
     "text": "73",
+    "role": "child"
+  },
+  {
+    "id": "v-c748235876a7c3e74581",
+    "text": "Bravo, tu as reproduit les sons !",
     "role": "child"
   },
   {
@@ -17385,6 +17910,11 @@
     "role": "child"
   },
   {
+    "id": "v-cd49699f11e7638c8670",
+    "text": "Touche la pomme, puis le livre, puis la fleur.",
+    "role": "child"
+  },
+  {
     "id": "v-cd4f60030d06c7d4adc7",
     "text": "Oui ! croissant est un aliment.",
     "role": "child"
@@ -17422,6 +17952,11 @@
   {
     "id": "v-cdd63bb593011bea596f",
     "text": "Ferme bien tes lèvres et fais durer le son : mmm.",
+    "role": "child"
+  },
+  {
+    "id": "v-ce0ca6d386ed35c12753",
+    "text": "Un gâteau",
     "role": "child"
   },
   {
@@ -17542,6 +18077,11 @@
     "role": "child"
   },
   {
+    "id": "v-cef987b44c589f5520e8",
+    "text": "Que fait Tom avant de goûter ?",
+    "role": "child"
+  },
+  {
     "id": "v-cf16f32d80379ba90e74",
     "text": "Écoute le mot « arrosoir ».",
     "role": "child"
@@ -17605,6 +18145,11 @@
     "role": "child"
   },
   {
+    "id": "v-d003ef86f212bd62e238",
+    "text": "Où était le ballon ?",
+    "role": "child"
+  },
+  {
     "id": "v-d0065df47ee5a5f8396e",
     "text": "Trouve les deux étoile brillante.",
     "role": "child"
@@ -17642,6 +18187,11 @@
   {
     "id": "v-d030ed4f463cd7b05b91",
     "text": "On découpe le mot : la-pin.",
+    "role": "child"
+  },
+  {
+    "id": "v-d031248c3a2033fa60e2",
+    "text": "le canard",
     "role": "child"
   },
   {
@@ -17790,6 +18340,11 @@
     "role": "child"
   },
   {
+    "id": "v-d184c52dbe3ca4a9f101",
+    "text": "Parce qu’il fait chaud",
+    "role": "child"
+  },
+  {
     "id": "v-d199e7c68561167d9233",
     "text": "9 ballons",
     "role": "child"
@@ -17828,6 +18383,11 @@
   {
     "id": "v-d1c65e40b40aee6ecd40",
     "text": "coussin",
+    "role": "child"
+  },
+  {
+    "id": "v-d1d422480ef985c7e662",
+    "text": "Écoute le mot dans le bruit.",
     "role": "child"
   },
   {
@@ -17916,6 +18476,11 @@
     "id": "v-d326b52c945e85c1ded2",
     "text": "savon. Un produit pour se laver. Si ce mot est nouveau pour toi, tu peux demander à un adulte de t’en parler.",
     "role": "adult"
+  },
+  {
+    "id": "v-d33a6bfc8ae346a6a792",
+    "text": "La petite histoire",
+    "role": "child"
   },
   {
     "id": "v-d3842f22bc247fd69f95",
@@ -18395,6 +18960,11 @@
     "role": "child"
   },
   {
+    "id": "v-d86019a96fd8fb6e29a9",
+    "text": "Le chat de Zoé dort sur le canapé. Il rêve de poisson.",
+    "role": "child"
+  },
+  {
     "id": "v-d86db5565d9301d6c78c",
     "text": "Oui ! a s’écrit A en majuscule.",
     "role": "child"
@@ -18423,6 +18993,11 @@
   {
     "id": "v-d8a3ad4e6686ae80f970",
     "text": "Moyenne section 4–5 ans",
+    "role": "child"
+  },
+  {
+    "id": "v-d8aa9c014f9bb45762b0",
+    "text": "Papa prépare une soupe. Il ajoute des carottes et des pommes de terre. Toute la famille mange ensemble. Qu’est-ce que papa prépare ?",
     "role": "child"
   },
   {
@@ -18504,6 +19079,11 @@
   {
     "id": "v-d9dc7e28ff945d6e73c3",
     "text": "Trace la lettre C avec ton doigt.",
+    "role": "child"
+  },
+  {
+    "id": "v-d9e0c421ddcf4f3c92d7",
+    "text": "Mila mange une pomme. Elle donne le trognon au compost.",
     "role": "child"
   },
   {
@@ -18674,6 +19254,11 @@
   {
     "id": "v-dbd19585891bcd8a29e4",
     "text": "6 pommes",
+    "role": "child"
+  },
+  {
+    "id": "v-dbd8f7bd70b38da3e545",
+    "text": "Il lit un livre",
     "role": "child"
   },
   {
@@ -18947,6 +19532,11 @@
     "role": "child"
   },
   {
+    "id": "v-de8e5bb7029ffd7d416c",
+    "text": "Il se lave les mains",
+    "role": "child"
+  },
+  {
     "id": "v-de92d56d80ff3ccf70e8",
     "text": "Oui ! Il y a 9 fraises.",
     "role": "child"
@@ -18954,6 +19544,11 @@
   {
     "id": "v-de95d2b39cc6454110b9",
     "text": "lent",
+    "role": "child"
+  },
+  {
+    "id": "v-dee8317a2ae013676af1",
+    "text": "l’ours",
     "role": "child"
   },
   {
@@ -18989,6 +19584,11 @@
   {
     "id": "v-df564ab36f7bd073c46f",
     "text": "Trouve brosse à dents.",
+    "role": "child"
+  },
+  {
+    "id": "v-df779ca4fdbc7bcf2978",
+    "text": "Le maître",
     "role": "child"
   },
   {
@@ -19044,6 +19644,11 @@
   {
     "id": "v-e0783efd81538048b9ae",
     "text": "Pompon montre valise.",
+    "role": "child"
+  },
+  {
+    "id": "v-e083cb4d977db9e25580",
+    "text": "Parce qu’il neige",
     "role": "child"
   },
   {
@@ -19242,6 +19847,11 @@
     "spokenText": "[[bʁɔ]]. [[bʁɔ]]."
   },
   {
+    "id": "v-e2e7107985e3f0fd9f66",
+    "text": "Simon des sons",
+    "role": "child"
+  },
+  {
     "id": "v-e2f9a72f6e228c8ece54",
     "text": "Réécouter « fro »",
     "role": "child"
@@ -19264,6 +19874,11 @@
   {
     "id": "v-e31504a894b752a3693e",
     "text": "Détective : retrouve chaussettes.",
+    "role": "child"
+  },
+  {
+    "id": "v-e323ddedb079306032da",
+    "text": "Je fais miaou et j’ai des moustaches. Qui suis-je ?",
     "role": "child"
   },
   {
@@ -19333,6 +19948,11 @@
     "text": "Pompon montre la syllabe « ci ».",
     "role": "child",
     "spokenText": "Pompon montre la syllabe [[si]]."
+  },
+  {
+    "id": "v-e3971a599645110f656b",
+    "text": "Dans le jardin",
+    "role": "child"
   },
   {
     "id": "v-e3ab040f4cf9ca2d7f49",
@@ -19426,6 +20046,11 @@
     "role": "child"
   },
   {
+    "id": "v-e4f9e0f5aa7647949c5c",
+    "text": "Il met ses chaussures",
+    "role": "child"
+  },
+  {
     "id": "v-e4f9e54d9989a468c3e6",
     "text": "Cherche un objet de découverte.",
     "role": "child"
@@ -19479,6 +20104,11 @@
   {
     "id": "v-e54f986dabb29383c031",
     "text": "Andromède",
+    "role": "child"
+  },
+  {
+    "id": "v-e5523c426872579d5d77",
+    "text": "Dans un arbre",
     "role": "child"
   },
   {
@@ -19672,6 +20302,11 @@
   {
     "id": "v-e77b391dcb04d8be089d",
     "text": "Quel mot commence comme « banane » ?",
+    "role": "child"
+  },
+  {
+    "id": "v-e785b917fdcda8f2af23",
+    "text": "Dans une voiture",
     "role": "child"
   },
   {
@@ -20141,6 +20776,11 @@
     "role": "child"
   },
   {
+    "id": "v-ed91d655a08c610c1267",
+    "text": "Note 3",
+    "role": "child"
+  },
+  {
     "id": "v-ed96b62acf8c829d6215",
     "text": "Une fleur pousse",
     "role": "child"
@@ -20200,6 +20840,11 @@
   {
     "id": "v-ee3f2cd9d06b190a210b",
     "text": "Oui ! main est une partie du corps.",
+    "role": "child"
+  },
+  {
+    "id": "v-ee4e7dd3c36e3daad822",
+    "text": "Nino plante une graine. Chaque matin, il lui donne un peu d’eau. Une semaine plus tard, une petite fleur pousse. Que fait Nino chaque matin ?",
     "role": "child"
   },
   {
@@ -20356,8 +21001,18 @@
     "role": "child"
   },
   {
+    "id": "v-f085dfe7920943181ebf",
+    "text": "Je lis et je comprends",
+    "role": "child"
+  },
+  {
     "id": "v-f0888c1114206b9cbab4",
     "text": "Avoir un chat dans la gorge",
+    "role": "child"
+  },
+  {
+    "id": "v-f09ad435840528e75800",
+    "text": "Je suis rond et je rebondis quand on me lance. Qui suis-je ?",
     "role": "child"
   },
   {
@@ -20375,6 +21030,11 @@
     "text": "Écoute : « mou ». Touche l’image dont le mot commence par « mou ».",
     "role": "child",
     "spokenText": "Écoute : [[mu]]. Touche l’image dont le mot commence par [[mu]]."
+  },
+  {
+    "id": "v-f13b520c03cd7598955b",
+    "text": "Écoute l’histoire jusqu’au bout.",
+    "role": "child"
   },
   {
     "id": "v-f1415eccf34a2090d68d",
@@ -20409,6 +21069,11 @@
   {
     "id": "v-f1c057db323b0ff52aea",
     "text": "Pompon met son manteau car il fait froid.",
+    "role": "child"
+  },
+  {
+    "id": "v-f1c23ae1f3f8188be5e6",
+    "text": "Parce qu’il pleut",
     "role": "child"
   },
   {
@@ -20556,6 +21221,11 @@
   {
     "id": "v-f3371abb64e72e7a5558",
     "text": "2",
+    "role": "child"
+  },
+  {
+    "id": "v-f34a6d51fe02ce355a5d",
+    "text": "Le boulanger",
     "role": "child"
   },
   {
@@ -21367,6 +22037,11 @@
     "role": "child"
   },
   {
+    "id": "v-fdeeb3d2a0571d9f87a2",
+    "text": "Il se lave les dents",
+    "role": "child"
+  },
+  {
     "id": "v-fdf0aa6ab796be716d93",
     "text": "5 fraises",
     "role": "child"
@@ -21387,6 +22062,11 @@
     "text": "fro… fro.",
     "role": "child",
     "spokenText": "[[fʁɔ]]. [[fʁɔ]]."
+  },
+  {
+    "id": "v-fe41f38aa162e464d655",
+    "text": "Combien de graines Lina a-t-elle plantées ?",
+    "role": "child"
   },
   {
     "id": "v-fe578cb028023f4686f6",

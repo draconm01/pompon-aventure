@@ -9,15 +9,15 @@ module.exports = {
   title: 'Univers existants : Clairière, Musique, Cahier, Académie',
   browser: true,
   async run(t, ctx, app) {
-    await t('Clairière : 15 activités, jeu existant accessible, Retour fonctionnel', async () => {
+    await t('Clairière : 19 activités, jeu existant accessible, Retour fonctionnel', async () => {
       await app.freshSetup();
       await app.createProfile('Lou', 'ms');
       await app.click('[data-world=clairiere]');
-      await app.waitFor("__pompon.screen === 'clairiere' && document.querySelectorAll('.activity').length === 15");
+      await app.waitFor("__pompon.screen === 'clairiere' && document.querySelectorAll('.activity').length === 19");
       await app.click('[data-game=attention_find]');
       await app.waitFor("__pompon.screen === 'game' && !!__pompon.game && !!__pompon.game.data && document.querySelectorAll('[data-af]').length > 0");
       await app.backFromGame('clairiere');
-      assert.equal(await app.eval("document.querySelectorAll('.activity').length"), 15);
+      assert.equal(await app.eval("document.querySelectorAll('.activity').length"), 19);
     });
 
     await t('Jeu existant « Trouve-moi » (attention_find) joué en entier : session enregistrée', async () => {
@@ -58,12 +58,12 @@ module.exports = {
       await app.backFromGame('musicworld');
     });
 
-    await t('Cahier : 9 étapes, jeux de sons accessibles, Retour vers cahier_sons', async () => {
+    await t('Cahier : 13 étapes, jeux de sons accessibles, Retour vers cahier_sons', async () => {
       await app.goHome();
       await app.click('[data-world=cahier]');
       await app.waitFor("__pompon.screen === 'cahier'");
       await app.click('[data-chapter=sons]');
-      await app.waitFor("__pompon.screen === 'cahier_sons' && document.querySelectorAll('.learning-step').length === 9");
+      await app.waitFor("__pompon.screen === 'cahier_sons' && document.querySelectorAll('.learning-step').length === 13");
       await app.click('[data-game=first_sound]');
       await app.waitFor("__pompon.screen === 'game' && !!__pompon.game && !!__pompon.game.data && document.querySelectorAll('[data-word]').length >= 2");
       await app.backFromGame('cahier_sons');

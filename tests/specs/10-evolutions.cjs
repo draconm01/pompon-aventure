@@ -408,7 +408,7 @@ module.exports = {
       await app.click('[data-world=cahier]');
       await app.waitFor("__pompon.screen === 'cahier'");
       await app.click('[data-chapter=sons]');
-      await app.waitFor("__pompon.screen === 'cahier_sons' && document.querySelectorAll('.learning-step').length === 9");
+      await app.waitFor("__pompon.screen === 'cahier_sons' && document.querySelectorAll('.learning-step').length === 13");
       const sons = JSON.parse(await app.eval(`JSON.stringify({
         intro: (document.querySelector('.chapter-hero p') || {}).textContent || '',
         tip: (document.querySelector('.learning-tip') || {}).textContent || '',

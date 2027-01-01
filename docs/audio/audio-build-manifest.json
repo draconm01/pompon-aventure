@@ -5,7 +5,7 @@
   "modelRevision": "cf910fb59f1d79ab3b625a63993a108751c6c25d",
   "modelSha256": "b1d946fd68d0347155fa59bce0a018924abbef3c1561181db45ca463d83963ef",
   "configSha256": "df814aa3dfedd00510a07144442cc0a220ff21e43d03c3b078444fc0be68fc37",
-  "corpusSha256": "722f87f6a2ca1e6bd1ebe61d09b7fd56544c6d1784f212b0ba2c249accedbc5c",
+  "corpusSha256": "bd50774d3096a8ce22c4d3fa39cb4aa2383b9981c6159080a2beb0ed989f74ca",
   "encoding": "MP3 mono 22050 Hz 48 kb/s",
   "clips": [
     {
@@ -801,6 +801,19 @@
       "rms": 5158.4
     },
     {
+      "id": "v-04b059a844376e2b7311",
+      "text": "le nuage",
+      "spokenText": "le nuage",
+      "role": "child",
+      "file": "v-04b059a844376e2b7311.mp3",
+      "inputSha256": "eebfbb248dc6e48da02eb774803d1f4b56005df2c4b2d92a38a6a9873970d839",
+      "sha256": "d06fb63887dc853d19dc1d277ca6e1a19fac312a914fc280a8110beb5ceaeb8a",
+      "bytes": 7366,
+      "durationSec": 1.161,
+      "speechDurationSec": 1.161,
+      "rms": 5374.4
+    },
+    {
       "id": "v-04b3680c064abf4553eb",
       "text": "nelle",
       "spokenText": "[[nɛl]]",
@@ -1348,6 +1361,19 @@
       "bytes": 8689,
       "durationSec": 1.335,
       "rms": 4960.4
+    },
+    {
+      "id": "v-0748161bd6f1a290f4aa",
+      "text": "la maison",
+      "spokenText": "la maison",
+      "role": "child",
+      "file": "v-0748161bd6f1a290f4aa.mp3",
+      "inputSha256": "154a2499d44a42e72b47dd85d39e4e3c2cde1e5925a08cb8ad1f7666eb259489",
+      "sha256": "32627deac85c955061a938e32d5a97351374cd0b9b2163c100944ea1700033d5",
+      "bytes": 6112,
+      "durationSec": 0.952,
+      "speechDurationSec": 0.952,
+      "rms": 4508.3
     },
     {
       "id": "v-07512a2ad02bf729bbef",
@@ -2093,6 +2119,19 @@
       "rms": 4607.7
     },
     {
+      "id": "v-0a3cef74de34f7f2540a",
+      "text": "On réécoute les sons.",
+      "spokenText": "On réécoute les sons.",
+      "role": "child",
+      "file": "v-0a3cef74de34f7f2540a.mp3",
+      "inputSha256": "9491bc2c563b105e149843fd3b4cdae3513f70320cf3458b0dd19aba8c661568",
+      "sha256": "841c0e5166a9607bb8d511dd9e7a92b9c7a24cd7c8c74ad940ecd33e45dc0823",
+      "bytes": 8620,
+      "durationSec": 1.382,
+      "speechDurationSec": 1.382,
+      "rms": 5177.8
+    },
+    {
       "id": "v-0a57b9a1a55edb3fa337",
       "text": "Oui ! lion est un animal.",
       "spokenText": "Oui ! lion est un animal.",
@@ -2248,6 +2287,19 @@
       "durationSec": 2.368,
       "speechDurationSec": 2.368,
       "rms": 5262.8
+    },
+    {
+      "id": "v-0b09e0b2c35b83444b66",
+      "text": "la fusée",
+      "spokenText": "la fusée",
+      "role": "child",
+      "file": "v-0b09e0b2c35b83444b66.mp3",
+      "inputSha256": "99e0f9583a9b9ba586aac06dae46eecfb6ebae948ebc2d21655a07b3ac7f2f3f",
+      "sha256": "7a1d961122718c4c1c729df92d9c82ad009f120de23c812537ca655eaa75045c",
+      "bytes": 6583,
+      "durationSec": 1.045,
+      "speechDurationSec": 1.045,
+      "rms": 4531.8
     },
     {
       "id": "v-0b1256cf47f1b4fee317",
@@ -2913,6 +2965,19 @@
       "rms": 4719.2
     },
     {
+      "id": "v-0e958eb5b7b43c69d57f",
+      "text": "Trouve l’image qui a changé à droite.",
+      "spokenText": "Trouve l’image qui a changé à droite.",
+      "role": "child",
+      "file": "v-0e958eb5b7b43c69d57f.mp3",
+      "inputSha256": "31629c21e67dbbe856a7319fc766d8924bd714a11d3bb699511c7a0b91f294c1",
+      "sha256": "77832cd3c54a3bede149fdfe4302fc6da003e7aef8d53bb8f0ecbe818af5b6c8",
+      "bytes": 12695,
+      "durationSec": 2.055,
+      "speechDurationSec": 2.055,
+      "rms": 5756.3
+    },
+    {
       "id": "v-0ea15c4686848a492110",
       "text": "Oui ! « Avoir la tête dans les nuages » veut dire : Rêver, penser ailleurs.",
       "spokenText": "Oui ! « Avoir la tête dans les nuages » veut dire : Rêver, penser ailleurs.",
@@ -3338,6 +3403,19 @@
       "bytes": 7053,
       "durationSec": 1.115,
       "rms": 5274.1
+    },
+    {
+      "id": "v-10339cc65df633213255",
+      "text": "Une pomme",
+      "spokenText": "Une pomme",
+      "role": "child",
+      "file": "v-10339cc65df633213255.mp3",
+      "inputSha256": "7d83491110ca58106625c0949bc75243086c1ddab4e22e2116d46d63a98386dc",
+      "sha256": "d3d326dcf91c08961194afb4e2a4d17194492b3fe96255afffe1e85de58b68c0",
+      "bytes": 6583,
+      "durationSec": 1.045,
+      "speechDurationSec": 1.045,
+      "rms": 4658.2
     },
     {
       "id": "v-1036c5544bab808625a5",
@@ -4083,6 +4161,19 @@
       "rms": 5879.9
     },
     {
+      "id": "v-13f9e357b571b47e25e3",
+      "text": "Léo a un vélo rouge. Il roule dans le parc.",
+      "spokenText": "Léo a un vélo rouge. Il roule dans le parc.",
+      "role": "child",
+      "file": "v-13f9e357b571b47e25e3.mp3",
+      "inputSha256": "573d8148a6cfd2d63e15ef4a62cac897fc1d159581026b2949e5e1bf92ff9f85",
+      "sha256": "9b321bb5979949f109f7abc19750253027c2cf128afed99414bc7bd9e069f1cd",
+      "bytes": 24137,
+      "durationSec": 3.962,
+      "speechDurationSec": 3.962,
+      "rms": 6375.1
+    },
+    {
       "id": "v-140eb2846a6d469cba71",
       "text": "coccinelle",
       "spokenText": "coccinelle",
@@ -4093,6 +4184,19 @@
       "bytes": 6896,
       "durationSec": 1.08,
       "rms": 4989.1
+    },
+    {
+      "id": "v-1415cd234156b15fb28a",
+      "text": "À l’école, Zoé a oublié son crayon. Son ami Léo lui prête le sien. Zoé peut finir son dessin. Que fait Léo ?",
+      "spokenText": "À l’école, Zoé a oublié son crayon. Son ami Léo lui prête le sien. Zoé peut finir son dessin. Que fait Léo ?",
+      "role": "child",
+      "file": "v-1415cd234156b15fb28a.mp3",
+      "inputSha256": "e6e73239730447e980546d79867e3f982b140e630ac02c7d3563cd35f9fb38e8",
+      "sha256": "16a5dbf5973a18665edd4aea3af23de7c292f5da1772cda0ff6569906cc92f5b",
+      "bytes": 50939,
+      "durationSec": 8.425,
+      "speechDurationSec": 8.425,
+      "rms": 5213.3
     },
     {
       "id": "v-143554309068c62f3c98",
@@ -4738,6 +4842,19 @@
       "rms": 5807.6
     },
     {
+      "id": "v-178cb0333752303ec520",
+      "text": "Bravo, tu as suivi toutes les consignes !",
+      "spokenText": "Bravo, tu as suivi toutes les consignes !",
+      "role": "child",
+      "file": "v-178cb0333752303ec520.mp3",
+      "inputSha256": "7f4f60369202fe59248dec687671be8ddbebc6a5a8aa5d5092903e73925a9103",
+      "sha256": "1c081a4da8ce03d8485e30dd3294bb6a048a19f09487bc30c8bd51c55f945ef3",
+      "bytes": 18808,
+      "durationSec": 3.077,
+      "speechDurationSec": 3.077,
+      "rms": 3484.5
+    },
+    {
       "id": "v-1796b016ee9ca221f731",
       "text": "Trouve sucette.",
       "spokenText": "Trouve sucette.",
@@ -4894,6 +5011,19 @@
       "bytes": 17554,
       "durationSec": 2.859,
       "rms": 5808.1
+    },
+    {
+      "id": "v-18658343ca6e841df3dc",
+      "text": "Il prête son crayon",
+      "spokenText": "Il prête son crayon",
+      "role": "child",
+      "file": "v-18658343ca6e841df3dc.mp3",
+      "inputSha256": "976bd2bb8ff2cd231ee44f007a2ee250a26e1d270d4eaefc6af09c071fe3a774",
+      "sha256": "8aa5c30aac738981a851a84d55c358818f5328cc2e47c541662d76a2103df0b8",
+      "bytes": 9561,
+      "durationSec": 1.533,
+      "speechDurationSec": 1.533,
+      "rms": 4383.7
     },
     {
       "id": "v-186b0125d23d27d2bdf3",
@@ -5242,6 +5372,19 @@
       "rms": 4735.2
     },
     {
+      "id": "v-1a679e0f6b1792f548fa",
+      "text": "Il donne de l’eau à la graine.",
+      "spokenText": "Il donne de l’eau à la graine.",
+      "role": "child",
+      "file": "v-1a679e0f6b1792f548fa.mp3",
+      "inputSha256": "3431ee75b5419d61c47a25a9db29cdaa9c41cd451eb463c34208285a1e778c8c",
+      "sha256": "99edbf0a036a3573b11aa28a7fda9e05e9c3c129ce3911a26bca10b0f44e2cd3",
+      "bytes": 12852,
+      "durationSec": 2.09,
+      "speechDurationSec": 2.09,
+      "rms": 4944.7
+    },
+    {
       "id": "v-1a7880abb50e5af6f50a",
       "text": "Oui ! savon est un objet de la maison.",
       "spokenText": "Oui ! savon est un objet de la maison.",
@@ -5326,6 +5469,19 @@
       "durationSec": 0.766,
       "speechDurationSec": 0.766,
       "rms": 6163.1
+    },
+    {
+      "id": "v-1ac4d688ef46f3df16a6",
+      "text": "Je roule sur la route et j’ai quatre roues. Qui suis-je ?",
+      "spokenText": "Je roule sur la route et j’ai quatre roues. Qui suis-je ?",
+      "role": "child",
+      "file": "v-1ac4d688ef46f3df16a6.mp3",
+      "inputSha256": "e6e15ca5d4353e421ca68dd5e8e40e8bb0cf08212c83f387d2c6a842d5f85104",
+      "sha256": "be58818fc3a9958ac9675c7188f92a0d19b988baf3fd3edf8eeda2407a1cef8b",
+      "bytes": 24764,
+      "durationSec": 4.055,
+      "speechDurationSec": 4.055,
+      "rms": 4781.5
     },
     {
       "id": "v-1ace2350256adb837d78",
@@ -5700,6 +5856,19 @@
       "rms": 4653.9
     },
     {
+      "id": "v-1ca5825a54abbd2f4bb7",
+      "text": "Touche la maison, puis l’arbre, puis la voiture.",
+      "spokenText": "Touche la maison, puis l’arbre, puis la voiture.",
+      "role": "child",
+      "file": "v-1ca5825a54abbd2f4bb7.mp3",
+      "inputSha256": "e745bfb92c11efdf6d330bce4e510d3a15d71b11360b53c882c4b59cef9381cf",
+      "sha256": "b9eb5d7847c9c1cf93abbbe5ffff4faf8afd007bf0f18d9e19a643f8a17d5795",
+      "bytes": 20062,
+      "durationSec": 3.274,
+      "speechDurationSec": 3.274,
+      "rms": 3247.0
+    },
+    {
       "id": "v-1ca8c458afd294bb939c",
       "text": "chaise. Un siège sur lequel on s’assoit. Si ce mot est nouveau pour toi, tu peux demander à un adulte de t’en parler.",
       "spokenText": "chaise. Un siège sur lequel on s’assoit. Si ce mot est nouveau pour toi, tu peux demander à un adulte de t’en parler.",
@@ -5736,6 +5905,19 @@
       "rms": 5688.9
     },
     {
+      "id": "v-1ce11a059a3f49fee94c",
+      "text": "Écoute les sons.",
+      "spokenText": "Écoute les sons.",
+      "role": "child",
+      "file": "v-1ce11a059a3f49fee94c.mp3",
+      "inputSha256": "4c4462ce9b0d9a55da393c56405c53732d5e7b031cc680b5b1a701d5e47b5f58",
+      "sha256": "33f8795b243dac114982452c0e7b5a2e4f319c1dbd1e48445a1f250369e011d8",
+      "bytes": 7366,
+      "durationSec": 1.173,
+      "speechDurationSec": 1.173,
+      "rms": 4789.4
+    },
+    {
       "id": "v-1ceda8c52b1e1aa780bf",
       "text": "il neige",
       "spokenText": "il neige",
@@ -5746,6 +5928,19 @@
       "bytes": 6896,
       "durationSec": 1.08,
       "rms": 6139.5
+    },
+    {
+      "id": "v-1cf1267f38cff7f5cdc3",
+      "text": "le sable",
+      "spokenText": "le sable",
+      "role": "child",
+      "file": "v-1cf1267f38cff7f5cdc3.mp3",
+      "inputSha256": "1d4e91fb23eaf20e1b1c21c80e80a16a41c664d8f2c7aef8ef15f903f8dcb458",
+      "sha256": "31ee22ac592c01b94e1f294584e0cb2e526cb92e9689ba9d91ca42409dea6b7f",
+      "bytes": 7210,
+      "durationSec": 1.138,
+      "speechDurationSec": 1.138,
+      "rms": 4365.5
     },
     {
       "id": "v-1cf518d1d6894ce85c35",
@@ -5808,6 +6003,19 @@
       "bytes": 12382,
       "durationSec": 2.009,
       "rms": 7133.5
+    },
+    {
+      "id": "v-1d22ca275b98f3a52a69",
+      "text": "Dans le panier",
+      "spokenText": "Dans le panier",
+      "role": "child",
+      "file": "v-1d22ca275b98f3a52a69.mp3",
+      "inputSha256": "fc68b04c9548a0832bdb1247c1119d7a9998842af860201a80f161738a924ab5",
+      "sha256": "55549309e09252b143d27ea76fb85d5b57166d4a184624a4c6a4fbc0af032547",
+      "bytes": 6583,
+      "durationSec": 1.045,
+      "speechDurationSec": 1.045,
+      "rms": 5592.1
     },
     {
       "id": "v-1d39c86b65b44f3a13fb",
@@ -6781,6 +6989,19 @@
       "rms": 4179.6
     },
     {
+      "id": "v-21eb1a5d6c9968cf4254",
+      "text": "Je dors dans un terrier et j’ai de longues oreilles. Qui suis-je ?",
+      "spokenText": "Je dors dans un terrier et j’ai de longues oreilles. Qui suis-je ?",
+      "role": "child",
+      "file": "v-21eb1a5d6c9968cf4254.mp3",
+      "inputSha256": "7542968f60905460f0a7d0c0129658d9a53bc304b1282109303e6bb8ed475d8a",
+      "sha256": "d1988467a97713e57968cfda6af7c6c2301c9e1d8ec45bf30f428024ca17fa64",
+      "bytes": 25704,
+      "durationSec": 4.217,
+      "speechDurationSec": 4.217,
+      "rms": 4719.1
+    },
+    {
       "id": "v-22103802096446c030cf",
       "text": "Pompon entoure la réponse : 4 + 3 = 7.",
       "spokenText": "Pompon entoure la réponse : 4 plus 3 égale 7.",
@@ -6831,6 +7052,19 @@
       "rms": 4189.3
     },
     {
+      "id": "v-2244f64519963c01e0dc",
+      "text": "Touche la fleur, puis le poisson.",
+      "spokenText": "Touche la fleur, puis le poisson.",
+      "role": "child",
+      "file": "v-2244f64519963c01e0dc.mp3",
+      "inputSha256": "c2bc6fd5f078ab11820e738db6682b3ebcdc938085b17da4cd3909bbc3a67c6a",
+      "sha256": "941cdce1af2f7277f6b17ca6fb666deebf821068b0c7954ca393f77d7e162e48",
+      "bytes": 14419,
+      "durationSec": 2.334,
+      "speechDurationSec": 2.334,
+      "rms": 4374.9
+    },
+    {
       "id": "v-22692fb40a7a3380bfc9",
       "text": "Pompon montre « douche ».",
       "spokenText": "Pompon montre « douche ».",
@@ -6865,6 +7099,19 @@
       "bytes": 7366,
       "durationSec": 1.161,
       "rms": 4959.3
+    },
+    {
+      "id": "v-228bacc8d10b0789dd66",
+      "text": "Une carotte",
+      "spokenText": "Une carotte",
+      "role": "child",
+      "file": "v-228bacc8d10b0789dd66.mp3",
+      "inputSha256": "04336b5fcfc39e34a9cc3dec45a8b8788dff6da39c5a66831dde9bfafa47fd72",
+      "sha256": "9ffbceaa248b09f6bf12360e8ea4f4b7f59c39a329dfe40c76ba95ab1418e95d",
+      "bytes": 7836,
+      "durationSec": 1.254,
+      "speechDurationSec": 1.254,
+      "rms": 4499.6
     },
     {
       "id": "v-229946921278d017a768",
@@ -7271,6 +7518,19 @@
       "bytes": 53916,
       "durationSec": 8.91,
       "rms": 4836.9
+    },
+    {
+      "id": "v-249d0b26f8fff274de7e",
+      "text": "le chapeau",
+      "spokenText": "le chapeau",
+      "role": "child",
+      "file": "v-249d0b26f8fff274de7e.mp3",
+      "inputSha256": "9caf22da46ba7cb732538e6a3e2aa49038178cfb9fa1925d53e168b13c2e47fe",
+      "sha256": "6ed4d5f221861d7ef8150b609a90b062babc9754ce1f6bc6d5619636e9878c68",
+      "bytes": 7053,
+      "durationSec": 1.115,
+      "speechDurationSec": 1.115,
+      "rms": 4507.0
     },
     {
       "id": "v-24a1101661d3408c834e",
@@ -7733,6 +7993,19 @@
       "rms": 6407.7
     },
     {
+      "id": "v-2659334e153f91ae56a1",
+      "text": "Case 1",
+      "spokenText": "Case 1",
+      "role": "child",
+      "file": "v-2659334e153f91ae56a1.mp3",
+      "inputSha256": "2cba0a149097cbb46df2ba43e13c47b5e6cc72c6d7068ca6bb5275d825bdef7d",
+      "sha256": "99a3aa08f33acef3c387bd94bbaa5cb29a6ecd18ecbb3bc088f3304206e1f73b",
+      "bytes": 5799,
+      "durationSec": 0.894,
+      "speechDurationSec": 0.894,
+      "rms": 4943.5
+    },
+    {
       "id": "v-265cf364a92196b634b3",
       "text": "pomme",
       "spokenText": "pomme",
@@ -8076,6 +8349,19 @@
       "rms": 5172.2
     },
     {
+      "id": "v-2885ce94ea870674e083",
+      "text": "Le chien de Léa court dans le parc. Il voit un écureuil et grimpe sur un banc. Où grimpe le chien ?",
+      "spokenText": "Le chien de Léa court dans le parc. Il voit un écureuil et grimpe sur un banc. Où grimpe le chien ?",
+      "role": "child",
+      "file": "v-2885ce94ea870674e083.mp3",
+      "inputSha256": "fc663436aedefa1c3c1c11892113128abba0e38b02ade399140cc685e7e821ba",
+      "sha256": "206a279a87f65f84e7bb33863465bea64ca139b9f3985d795a4a3fc1c4ac5da2",
+      "bytes": 40751,
+      "durationSec": 6.716,
+      "speechDurationSec": 6.716,
+      "rms": 5438.0
+    },
+    {
       "id": "v-2893a9a33c1fa2d11422",
       "text": "Écoute bien : « bonnet ». Touche l’image de bonnet.",
       "spokenText": "Écoute bien : « bonnet ». Touche l’image de bonnet.",
@@ -8376,6 +8662,19 @@
       "durationSec": 4.063,
       "speechDurationSec": 4.063,
       "rms": 4678.5
+    },
+    {
+      "id": "v-29e54dfbb77971fe1e25",
+      "text": "Écoute dans le bruit",
+      "spokenText": "Écoute dans le bruit",
+      "role": "child",
+      "file": "v-29e54dfbb77971fe1e25.mp3",
+      "inputSha256": "e8d0b00294836216ef86e4159e8be0b8efcfe9ad679519a13cb311fa94a52e89",
+      "sha256": "99161a3220b591e0d32e104b611cb5c6d8c3775d1559e5de2a87bc2b61da1923",
+      "bytes": 8934,
+      "durationSec": 1.428,
+      "speechDurationSec": 1.428,
+      "rms": 4495.3
     },
     {
       "id": "v-29e5c58d8c9e46f74b18",
@@ -8896,6 +9195,19 @@
       "durationSec": 5.065,
       "speechDurationSec": 5.065,
       "rms": 4603.1
+    },
+    {
+      "id": "v-2c0bd74aec576e4884e9",
+      "text": "Je sers à lire et j’ai des pages. Qui suis-je ?",
+      "spokenText": "Je sers à lire et j’ai des pages. Qui suis-je ?",
+      "role": "child",
+      "file": "v-2c0bd74aec576e4884e9.mp3",
+      "inputSha256": "f77da4473aaf4fbca507c79845c7c617d26edb56d594f8acb8eafabe6c0ceae9",
+      "sha256": "9f710fa2aacfa893cf9cfe4815cec85427f666521a8ae10c743fd399dec8b5f1",
+      "bytes": 23823,
+      "durationSec": 3.904,
+      "speechDurationSec": 3.904,
+      "rms": 5256.3
     },
     {
       "id": "v-2c222e147b20a6fda7e3",
@@ -9548,6 +9860,19 @@
       "rms": 4083.1
     },
     {
+      "id": "v-2ef0537db8d2f8e60bee",
+      "text": "Case 6",
+      "spokenText": "Case 6",
+      "role": "child",
+      "file": "v-2ef0537db8d2f8e60bee.mp3",
+      "inputSha256": "527d4cfd1b7fd00a7b306ae55baedf600c0163aac1c1dac2c93484bd9aaca7e9",
+      "sha256": "c1ad730d00721f1cbe88d36749588a159adbe9e4fdebb394c340b58f3c2bbe4d",
+      "bytes": 7366,
+      "durationSec": 1.161,
+      "speechDurationSec": 1.161,
+      "rms": 4038.2
+    },
+    {
       "id": "v-2ef9b2cdec442d1b071f",
       "text": "Quel est le contraire de « ouvert » ?",
       "spokenText": "Quel est le contraire de « ouvert » ?",
@@ -9676,6 +10001,19 @@
       "durationSec": 1.556,
       "speechDurationSec": 1.556,
       "rms": 5844.8
+    },
+    {
+      "id": "v-2f71822a202e8f68f8b1",
+      "text": "Case 5",
+      "spokenText": "Case 5",
+      "role": "child",
+      "file": "v-2f71822a202e8f68f8b1.mp3",
+      "inputSha256": "b43de222c54beec7c665586a50b091249f04f0b77d7a277c0fd0f9f6c1e24c87",
+      "sha256": "089c9492598209d1a0cd9138c0dbe07bbb0760a608651b5b39d02e57b567b31a",
+      "bytes": 7366,
+      "durationSec": 1.161,
+      "speechDurationSec": 1.161,
+      "rms": 3933.4
     },
     {
       "id": "v-2f7cb761189737b26221",
@@ -9871,6 +10209,19 @@
       "durationSec": 1.695,
       "speechDurationSec": 1.695,
       "rms": 4618.0
+    },
+    {
+      "id": "v-307d673a84d6a4532b50",
+      "text": "Je brille dans le ciel pendant la journée. Qui suis-je ?",
+      "spokenText": "Je brille dans le ciel pendant la journée. Qui suis-je ?",
+      "role": "child",
+      "file": "v-307d673a84d6a4532b50.mp3",
+      "inputSha256": "983639f5bbca16acd11d8d2363c9eb300cce9ced3020a9fb0bec4d0592ea917a",
+      "sha256": "6d4c50b598c464546055ba5e609856bbfd907bcda6bdb1c9ac09e065343fd2ab",
+      "bytes": 21472,
+      "durationSec": 3.509,
+      "speechDurationSec": 3.509,
+      "rms": 4268.2
     },
     {
       "id": "v-308d12062b3d7c7a5ac6",
@@ -10079,6 +10430,19 @@
       "durationSec": 1.753,
       "speechDurationSec": 1.753,
       "rms": 5979.5
+    },
+    {
+      "id": "v-312d26b93a671e8c3e55",
+      "text": "Il pleut. Tom prend son parapluie. Il marche jusqu’à la boulangerie. Pourquoi Tom prend-il son parapluie ?",
+      "spokenText": "Il pleut. Tom prend son parapluie. Il marche jusqu’à la boulangerie. Pourquoi Tom prend-il son parapluie ?",
+      "role": "child",
+      "file": "v-312d26b93a671e8c3e55.mp3",
+      "inputSha256": "152f13891d7bf2747e8e2a7d51f66625e305a23feae4cd7d5dde8ab2a083717c",
+      "sha256": "a164706708c0e567d63c3ef1b9dc94549bb840a074aa5e223ce107a1726f7435",
+      "bytes": 45139,
+      "durationSec": 7.45,
+      "speechDurationSec": 7.45,
+      "rms": 4602.2
     },
     {
       "id": "v-31477796c6c0b78fcb02",
@@ -10352,6 +10716,19 @@
       "durationSec": 1.695,
       "speechDurationSec": 1.695,
       "rms": 4475.9
+    },
+    {
+      "id": "v-32cd68bb536d8778b55c",
+      "text": "Il mange une pomme.",
+      "spokenText": "Il mange une pomme.",
+      "role": "child",
+      "file": "v-32cd68bb536d8778b55c.mp3",
+      "inputSha256": "60def5fdc61d4cf55f2f182e2c30e85c8aa1127895052af60647a13668e9722b",
+      "sha256": "052766526c99a8869a40b1d0590375c1beee7357458f68adfefc913023b27612",
+      "bytes": 9247,
+      "durationSec": 1.474,
+      "speechDurationSec": 1.474,
+      "rms": 6030.6
     },
     {
       "id": "v-32d0a21d8671bd5b1198",
@@ -11004,6 +11381,19 @@
       "rms": 5462.4
     },
     {
+      "id": "v-35698ba2a56a8f6568e0",
+      "text": "Relis le texte doucement.",
+      "spokenText": "Relis le texte doucement.",
+      "role": "child",
+      "file": "v-35698ba2a56a8f6568e0.mp3",
+      "inputSha256": "6166b7d361e34f5090aaf0e963a850cf43441d4aa559d42cb6aea7b6a368a8ce",
+      "sha256": "2504be1df375bc183b760943a6024cb6bec6734b165bcb247167752c5067c804",
+      "bytes": 13322,
+      "durationSec": 2.148,
+      "speechDurationSec": 2.148,
+      "rms": 4476.6
+    },
+    {
       "id": "v-356c7df12aa43a7913a2",
       "text": "Écoute le début de « valise ». Quel mot commence par le même son ?",
       "spokenText": "Écoute le début de « valise ». Quel mot commence par le même son ?",
@@ -11639,6 +12029,19 @@
       "durationSec": 1.347,
       "speechDurationSec": 1.347,
       "rms": 3667.7
+    },
+    {
+      "id": "v-3846c558f2c710c8745c",
+      "text": "Touche le ballon, puis la cuillère, puis la casquette.",
+      "spokenText": "Touche le ballon, puis la cuillère, puis la casquette.",
+      "role": "child",
+      "file": "v-3846c558f2c710c8745c.mp3",
+      "inputSha256": "c4ec193eecce92079f56c5f5cb7567720acdb1fdc883df0e52c133db85431c76",
+      "sha256": "df393ef9f4d0052cb0ccf5f66489c63a0060ac71027da461f95faca23c5b725a",
+      "bytes": 20375,
+      "durationSec": 3.32,
+      "speechDurationSec": 3.32,
+      "rms": 3917.9
     },
     {
       "id": "v-385cf3252887f600d676",
@@ -13591,6 +13994,19 @@
       "rms": 4293.1
     },
     {
+      "id": "v-4103e1739209ef96d232",
+      "text": "Où était la voiture ?",
+      "spokenText": "Où était la voiture ?",
+      "role": "child",
+      "file": "v-4103e1739209ef96d232.mp3",
+      "inputSha256": "8c138b7d05b6b98ae576da8d80cec40e85e82e7037eed795bd84a53f5044fa4e",
+      "sha256": "db3506f9bb3b92a0660a926df0990184484301c0704bc34ed153e74336246ca2",
+      "bytes": 8777,
+      "durationSec": 1.405,
+      "speechDurationSec": 1.405,
+      "rms": 5800.7
+    },
+    {
       "id": "v-410ec51ed3887bd92bef",
       "text": "La lettre P",
       "spokenText": "La lettre P",
@@ -13927,6 +14343,19 @@
       "durationSec": 1.091,
       "speechDurationSec": 1.091,
       "rms": 3851.8
+    },
+    {
+      "id": "v-425a40895ae9e046f9e6",
+      "text": "Une soupe",
+      "spokenText": "Une soupe",
+      "role": "child",
+      "file": "v-425a40895ae9e046f9e6.mp3",
+      "inputSha256": "a1b17977014686c5db2ae2746f01b613c4d16b26e3467f5987d911e011e42afe",
+      "sha256": "eb5dd7eb50b1a64f0c07b8c3eb0e6071cc8886e04b8fc232686c47291430c3d4",
+      "bytes": 5485,
+      "durationSec": 0.859,
+      "speechDurationSec": 0.859,
+      "rms": 5772.6
     },
     {
       "id": "v-426cd6e9b86c0397620e",
@@ -14540,6 +14969,19 @@
       "rms": 4865.1
     },
     {
+      "id": "v-45ea842d012e94d585da",
+      "text": "En vélo",
+      "spokenText": "En vélo",
+      "role": "child",
+      "file": "v-45ea842d012e94d585da.mp3",
+      "inputSha256": "bc7b01b7c044bc2f5826e680efdc38ea33b1c005b7faf6f6f00f0a6f9943d4d9",
+      "sha256": "4a6f49c468de239dacf94690d780dc09fc18b297701bbd4d815f34dda26b33fc",
+      "bytes": 6112,
+      "durationSec": 0.952,
+      "speechDurationSec": 0.952,
+      "rms": 5431.0
+    },
+    {
       "id": "v-45f1636a3209dd34198d",
       "text": "Réécouter « bo »",
       "spokenText": "Réécouter « bo »",
@@ -14785,6 +15227,19 @@
       "durationSec": 2.914,
       "speechDurationSec": 2.914,
       "rms": 5312.4
+    },
+    {
+      "id": "v-4765e56eb000573c7be8",
+      "text": "Il part en voiture",
+      "spokenText": "Il part en voiture",
+      "role": "child",
+      "file": "v-4765e56eb000573c7be8.mp3",
+      "inputSha256": "e9bcbddeb5dc4b8574bf1569526e6819d48f6c9e1e48ea06a2064aa396cad045",
+      "sha256": "fb442a13c93741c753622347b231293a3bbb3698eb21b4876902258b70e37dc9",
+      "bytes": 9247,
+      "durationSec": 1.486,
+      "speechDurationSec": 1.486,
+      "rms": 3948.8
     },
     {
       "id": "v-4766738fc58a9799735b",
@@ -15045,6 +15500,19 @@
       "durationSec": 1.115,
       "speechDurationSec": 1.115,
       "rms": 5298.6
+    },
+    {
+      "id": "v-486754970929a1ae590c",
+      "text": "Chasse aux différences",
+      "spokenText": "Chasse aux différences",
+      "role": "child",
+      "file": "v-486754970929a1ae590c.mp3",
+      "inputSha256": "9c64a3d826ab575c13d6bbc289fb6119d396a837f52760a141308a5ac7704d09",
+      "sha256": "f8f645f9ffe6d0cc9bb8731a99a19c1a14ae3d90f56392cb1dc191548584e4e3",
+      "bytes": 9874,
+      "durationSec": 1.579,
+      "speechDurationSec": 1.579,
+      "rms": 4869.0
     },
     {
       "id": "v-487d23ce85ad06be6248",
@@ -15658,6 +16126,19 @@
       "rms": 5147.4
     },
     {
+      "id": "v-4b46af5ad36fb017f724",
+      "text": "Touche le parapluie, puis les chaussettes, puis le livre.",
+      "spokenText": "Touche le parapluie, puis les chaussettes, puis le livre.",
+      "role": "child",
+      "file": "v-4b46af5ad36fb017f724.mp3",
+      "inputSha256": "d8cab4358a64203f4337be230c70832d036d15ebccddcbc4cf03692c2522fecb",
+      "sha256": "a8d883c1e1e8464b9174f754e49ca6f69592944d7eacd80477de74622967bf3a",
+      "bytes": 21002,
+      "durationSec": 3.425,
+      "speechDurationSec": 3.425,
+      "rms": 3602.6
+    },
+    {
       "id": "v-4b4b72cf2d039141e02c",
       "text": "toupie. Un jouet qui tourne sur lui-même. Si ce mot est nouveau pour toi, tu peux demander à un adulte de t’en parler.",
       "spokenText": "toupie. Un jouet qui tourne sur lui-même. Si ce mot est nouveau pour toi, tu peux demander à un adulte de t’en parler.",
@@ -15669,6 +16150,19 @@
       "durationSec": 7.366,
       "speechDurationSec": 7.366,
       "rms": 4936.8
+    },
+    {
+      "id": "v-4b591de3ee9e7eed003e",
+      "text": "la tomate",
+      "spokenText": "la tomate",
+      "role": "child",
+      "file": "v-4b591de3ee9e7eed003e.mp3",
+      "inputSha256": "7e01eabef9d690f8f3933aa7c7b8cf7a1e7bbc031769828609a0c0729f431934",
+      "sha256": "80b7ecfbecfcce53449f727c07a65ef974f73dee568b0c8b51fe82138cd4e246",
+      "bytes": 7366,
+      "durationSec": 1.161,
+      "speechDurationSec": 1.161,
+      "rms": 4334.2
     },
     {
       "id": "v-4b70218db22b321872b1",
@@ -15773,6 +16267,19 @@
       "durationSec": 2.438,
       "speechDurationSec": 2.438,
       "rms": 6057.9
+    },
+    {
+      "id": "v-4bbb18e9dab48564b756",
+      "text": "la pluie",
+      "spokenText": "la pluie",
+      "role": "child",
+      "file": "v-4bbb18e9dab48564b756.mp3",
+      "inputSha256": "e58d23c00437823eeaddc7e25ad06e8a6c4cad5519811bf7cf70eaa5678cc7ba",
+      "sha256": "ddfec7c269dc4d9ae68bd389a4638310fe6168c149782ae8c0819f1066f127c6",
+      "bytes": 5799,
+      "durationSec": 0.906,
+      "speechDurationSec": 0.906,
+      "rms": 3471.1
     },
     {
       "id": "v-4bd4497ddbbb3074577b",
@@ -16802,6 +17309,19 @@
       "rms": 3487.6
     },
     {
+      "id": "v-4ffa5f4bc6157e3d0b8e",
+      "text": "Il joue au ballon.",
+      "spokenText": "Il joue au ballon.",
+      "role": "child",
+      "file": "v-4ffa5f4bc6157e3d0b8e.mp3",
+      "inputSha256": "5f006912bfbea5d39914a24f716dc24bf4b27db5b8766a90425794889fc15ec2",
+      "sha256": "e42ee66dc7ed5630b1c2f3f763fc934c107cfe02ac5f081f7ec842655f879b0a",
+      "bytes": 8150,
+      "durationSec": 1.289,
+      "speechDurationSec": 1.289,
+      "rms": 4631.5
+    },
+    {
       "id": "v-50001af893744683d048",
       "text": "la trompette",
       "spokenText": "la trompette",
@@ -16969,6 +17489,19 @@
       "durationSec": 1.242,
       "speechDurationSec": 1.242,
       "rms": 4646.8
+    },
+    {
+      "id": "v-50883ddcde5fc9901b2d",
+      "text": "Touche le poisson, puis le ballon de fête, puis la banane.",
+      "spokenText": "Touche le poisson, puis le ballon de fête, puis la banane.",
+      "role": "child",
+      "file": "v-50883ddcde5fc9901b2d.mp3",
+      "inputSha256": "fce073091563c0e21a97940b04b63ba226b2cb12b04829f973ee2c658f5abca3",
+      "sha256": "556120277568c7a6d445d70dd23f41f33b0dd8f58ddb7405b0331cbc43af08d4",
+      "bytes": 21316,
+      "durationSec": 3.483,
+      "speechDurationSec": 3.483,
+      "rms": 4577.2
     },
     {
       "id": "v-5089a0341de9f5181944",
@@ -17216,6 +17749,19 @@
       "durationSec": 0.615,
       "speechDurationSec": 0.615,
       "rms": 4864.5
+    },
+    {
+      "id": "v-5193130bd99797a5f89e",
+      "text": "Case 2",
+      "spokenText": "Case 2",
+      "role": "child",
+      "file": "v-5193130bd99797a5f89e.mp3",
+      "inputSha256": "bf925f925120770616cd2dd5937bfee01e22119b720678bcb904d3a541fbe858",
+      "sha256": "7b30a73e843fc1aefc1bff5fffcde538622acd1a384c55526e9b963059be47c0",
+      "bytes": 5956,
+      "durationSec": 0.917,
+      "speechDurationSec": 0.917,
+      "rms": 5583.8
     },
     {
       "id": "v-51b045df1a0d6e2d4ec6",
@@ -17530,6 +18076,19 @@
       "rms": 5188.3
     },
     {
+      "id": "v-541ea83819fb6c00cc7c",
+      "text": "Parce qu’il fait beau",
+      "spokenText": "Parce qu’il fait beau",
+      "role": "child",
+      "file": "v-541ea83819fb6c00cc7c.mp3",
+      "inputSha256": "2a1bfc157254584bf4b079fc628d8c223cc51288c4c3269c81901c163ec934a3",
+      "sha256": "95b042b8529160930e5106c806a65db5e4011d1f9afe527d88df921c8b5454de",
+      "bytes": 7836,
+      "durationSec": 1.231,
+      "speechDurationSec": 1.231,
+      "rms": 3642.4
+    },
+    {
       "id": "v-54595f4a3512a58664ef",
       "text": "Le nombre 55",
       "spokenText": "Le nombre 55",
@@ -17541,6 +18100,19 @@
       "durationSec": 1.683,
       "speechDurationSec": 1.683,
       "rms": 5744.0
+    },
+    {
+      "id": "v-545e1435a09f84371fad",
+      "text": "Dans le parc",
+      "spokenText": "Dans le parc",
+      "role": "child",
+      "file": "v-545e1435a09f84371fad.mp3",
+      "inputSha256": "0aefc2e8cff4c39b2866004676c59d9ab17047dab1bb9b29b05b5f96202f17ee",
+      "sha256": "88686066aa35195e93241345065b6c0e36d230415c98893960e9a74b612f2fae",
+      "bytes": 6896,
+      "durationSec": 1.091,
+      "speechDurationSec": 1.091,
+      "rms": 4626.2
     },
     {
       "id": "v-545e91841a1a7206049f",
@@ -17738,6 +18310,19 @@
       "rms": 5245.6
     },
     {
+      "id": "v-55235ab77b5858de2da2",
+      "text": "la lune",
+      "spokenText": "la lune",
+      "role": "child",
+      "file": "v-55235ab77b5858de2da2.mp3",
+      "inputSha256": "2b15fc8981734edba7eee7952811b697da24a2a06f4a5f1c8fac309b79cfb188",
+      "sha256": "39e06346b64c0c5ccfae41e9141449b050c41216c428a16a5c565a99e309a809",
+      "bytes": 6269,
+      "durationSec": 0.987,
+      "speechDurationSec": 0.987,
+      "rms": 6583.5
+    },
+    {
       "id": "v-552c3bf8796e7539f0f8",
       "text": "Frotter",
       "spokenText": "Frotter",
@@ -17775,6 +18360,19 @@
       "durationSec": 3.335,
       "speechDurationSec": 3.335,
       "rms": 4841.5
+    },
+    {
+      "id": "v-554660aaf88bea52d7f1",
+      "text": "Le boulanger prépare du pain. Les clients arrivent à sept heures.",
+      "spokenText": "Le boulanger prépare du pain. Les clients arrivent à sept heures.",
+      "role": "child",
+      "file": "v-554660aaf88bea52d7f1.mp3",
+      "inputSha256": "8a0ee113aeded50a81abb42d6b3cd265d599c0fbb9e7aa19d88c93683d85268d",
+      "sha256": "da87e6ebfbf7b36022a01ab41920f834df0683d3df39ec8f162b8d44ba26a297",
+      "bytes": 24921,
+      "durationSec": 4.101,
+      "speechDurationSec": 4.101,
+      "rms": 4760.0
     },
     {
       "id": "v-5551c2fc801455ea2569",
@@ -18128,6 +18726,19 @@
       "rms": 3582.6
     },
     {
+      "id": "v-56a5168b9e3385e0dd66",
+      "text": "Note 2",
+      "spokenText": "Note 2",
+      "role": "child",
+      "file": "v-56a5168b9e3385e0dd66.mp3",
+      "inputSha256": "42c8cad2543e0e5d0489b8f8fd946b92c6c6ae31498cc158760115f5e1a10be2",
+      "sha256": "94fdff77f832f6f6470f3d64633e862dd0cc6b1740751af16782308997a02892",
+      "bytes": 6426,
+      "durationSec": 0.998,
+      "speechDurationSec": 0.998,
+      "rms": 4991.2
+    },
+    {
       "id": "v-56bafed12b6d1ebee16f",
       "text": "Pense à ce que tu as appris sur la Terre et le vivant.",
       "spokenText": "Pense à ce que tu as appris sur la Terre et le vivant.",
@@ -18334,6 +18945,19 @@
       "durationSec": 4.832,
       "speechDurationSec": 4.832,
       "rms": 5481.0
+    },
+    {
+      "id": "v-579eba5e358fd63b5d72",
+      "text": "Je tombe du ciel en petits flocons blancs. Qui suis-je ?",
+      "spokenText": "Je tombe du ciel en petits flocons blancs. Qui suis-je ?",
+      "role": "child",
+      "file": "v-579eba5e358fd63b5d72.mp3",
+      "inputSha256": "fd7b28612ec4d7f193555304c9575d9e69c3ed06d808a5b8a310317e63fab700",
+      "sha256": "1d037363dba906aebb5ea678c2ca590032f7ae0c2bf7014b8a056bc73cdd2f74",
+      "bytes": 21786,
+      "durationSec": 3.579,
+      "speechDurationSec": 3.579,
+      "rms": 4670.3
     },
     {
       "id": "v-57a3e8a4c6db12387c03",
@@ -18555,6 +19179,19 @@
       "durationSec": 1.486,
       "speechDurationSec": 1.486,
       "rms": 4432.3
+    },
+    {
+      "id": "v-58d4c47f6314764f84b2",
+      "text": "Que mange Mila ?",
+      "spokenText": "Que mange Mila ?",
+      "role": "child",
+      "file": "v-58d4c47f6314764f84b2.mp3",
+      "inputSha256": "28ee7b2fad892fd5d749d4000445c268943e88b4e91c1670887a778d66aab21e",
+      "sha256": "f69bc157084d035954794133537f54d08f7422215593c1e3f53e12e6a676eb02",
+      "bytes": 6896,
+      "durationSec": 1.08,
+      "speechDurationSec": 1.08,
+      "rms": 5065.5
     },
     {
       "id": "v-58f6f20f6072dea6f4f9",
@@ -18973,6 +19610,19 @@
       "rms": 4480.9
     },
     {
+      "id": "v-5a90f9e76d09550b07bf",
+      "text": "Après le repas, Sam range son assiette. Il se lave les dents. Puis il va se coucher. Que fait Sam juste après le repas ?",
+      "spokenText": "Après le repas, Sam range son assiette. Il se lave les dents. Puis il va se coucher. Que fait Sam juste après le repas ?",
+      "role": "child",
+      "file": "v-5a90f9e76d09550b07bf.mp3",
+      "inputSha256": "28b2765d00bffee8601f118c8f6a6969e7547777a23bcca2cd6824d9bbf409ca",
+      "sha256": "8921ec766b705102c412db2a55125f87ea0007bb6bc1e262ec3123e3e7ca510f",
+      "bytes": 50625,
+      "durationSec": 8.367,
+      "speechDurationSec": 8.367,
+      "rms": 4403.6
+    },
+    {
       "id": "v-5a9b068a84db9206788c",
       "text": "Écoute bien : « tambour ». Touche l’image de tambour.",
       "spokenText": "Écoute bien : « tambour ». Touche l’image de tambour.",
@@ -19101,6 +19751,19 @@
       "durationSec": 1.66,
       "speechDurationSec": 1.66,
       "rms": 4176.2
+    },
+    {
+      "id": "v-5b61dd42ecdd248c1c69",
+      "text": "Devine qui, où, pourquoi",
+      "spokenText": "Devine qui, où, pourquoi",
+      "role": "child",
+      "file": "v-5b61dd42ecdd248c1c69.mp3",
+      "inputSha256": "aaebadc604c9b94508d30307d78bda5fe1581a688505ddff33540979db14a13b",
+      "sha256": "d38e12121b61944a9495c4745e387454e8332736c5df5a471e1ff94192ceb8f8",
+      "bytes": 13165,
+      "durationSec": 2.136,
+      "speechDurationSec": 2.136,
+      "rms": 4132.2
     },
     {
       "id": "v-5ba0a6508b62dacb2940",
@@ -20102,6 +20765,19 @@
       "durationSec": 0.975,
       "speechDurationSec": 0.975,
       "rms": 3530.7
+    },
+    {
+      "id": "v-6014af615f2f6d326d7f",
+      "text": "Écoute tous les indices.",
+      "spokenText": "Écoute tous les indices.",
+      "role": "child",
+      "file": "v-6014af615f2f6d326d7f.mp3",
+      "inputSha256": "9e35508d057e58d7c324d008553485df0785dd1f551dfa9cb3377ecac67f552f",
+      "sha256": "b6516fa6406e876f2bff29288a9af821cf61538df2bc13b4cdf59bc7a71716d4",
+      "bytes": 11128,
+      "durationSec": 1.8,
+      "speechDurationSec": 1.8,
+      "rms": 4854.2
     },
     {
       "id": "v-602b1be402045935a80b",
@@ -21521,6 +22197,19 @@
       "rms": 5003.9
     },
     {
+      "id": "v-663246440bcbb5c83876",
+      "text": "À pied",
+      "spokenText": "À pied",
+      "role": "child",
+      "file": "v-663246440bcbb5c83876.mp3",
+      "inputSha256": "33f18171516c6b0a2d7c1b7a4dbfd5c4df1b7d1e8632a2299bd6328bc98e0e0e",
+      "sha256": "dbcb73e993fdfff84adc639fea3affea3cb13bfdf0217f99281f98a239b3f220",
+      "bytes": 5642,
+      "durationSec": 0.882,
+      "speechDurationSec": 0.882,
+      "rms": 3799.1
+    },
+    {
       "id": "v-66390d9db44e5f0f34d8",
       "text": "Détective : retrouve tournesol.",
       "spokenText": "Détective : retrouve tournesol.",
@@ -21545,6 +22234,19 @@
       "durationSec": 2.394,
       "speechDurationSec": 2.394,
       "rms": 5469.4
+    },
+    {
+      "id": "v-669906adc54dc48bc454",
+      "text": "Qui prépare le pain ?",
+      "spokenText": "Qui prépare le pain ?",
+      "role": "child",
+      "file": "v-669906adc54dc48bc454.mp3",
+      "inputSha256": "004bc01a5730a3a35061e3c6bed79627d390ed183d56c51fe201c6afee4a7c1a",
+      "sha256": "0438b8595d3f6b0e29fdefc8d1adc118a6dd80eb674b37a8ad3a04472c7b1856",
+      "bytes": 8307,
+      "durationSec": 1.312,
+      "speechDurationSec": 1.312,
+      "rms": 4811.0
     },
     {
       "id": "v-669c52b813b65ec0db8c",
@@ -22197,6 +22899,19 @@
       "rms": 4236.9
     },
     {
+      "id": "v-69abb3fbc3b650bf86a7",
+      "text": "En bus",
+      "spokenText": "En bus",
+      "role": "child",
+      "file": "v-69abb3fbc3b650bf86a7.mp3",
+      "inputSha256": "6f001e5e6a181391bf7ef6de8719a07485ba750cc0cd822a50c68431ddf454b9",
+      "sha256": "c239ac5a035d03f8fe6905dd7bb496774debc86559f0141ca513117d598fd5ed",
+      "bytes": 6583,
+      "durationSec": 1.022,
+      "speechDurationSec": 1.022,
+      "rms": 5334.8
+    },
+    {
       "id": "v-69b323cda4a50436735f",
       "text": "Écoute bien le nombre.",
       "spokenText": "Écoute bien le nombre.",
@@ -22366,6 +23081,19 @@
       "rms": 6356.1
     },
     {
+      "id": "v-6a8ed517fb807aac71ae",
+      "text": "Je suis jaune et les singes m’adorent. Qui suis-je ?",
+      "spokenText": "Je suis jaune et les singes m’adorent. Qui suis-je ?",
+      "role": "child",
+      "file": "v-6a8ed517fb807aac71ae.mp3",
+      "inputSha256": "36f49a44ac06cc12bce7d8e2dd06225b1daca02ecf50ae74226464e715ba9371",
+      "sha256": "48878f480a5697402e50cadb4a4c489009ab5e1ccb8046e19cf416448bd9339b",
+      "bytes": 20219,
+      "durationSec": 3.311,
+      "speechDurationSec": 3.311,
+      "rms": 4862.5
+    },
+    {
       "id": "v-6aba2eee78375e04e818",
       "text": "Papa prépare une bonne soupe.",
       "spokenText": "Papa prépare une bonne soupe.",
@@ -22377,6 +23105,19 @@
       "durationSec": 1.765,
       "speechDurationSec": 1.765,
       "rms": 4316.8
+    },
+    {
+      "id": "v-6adb29261f92038a416f",
+      "text": "Sur la chaise",
+      "spokenText": "Sur la chaise",
+      "role": "child",
+      "file": "v-6adb29261f92038a416f.mp3",
+      "inputSha256": "bb0978904d463929cc50c8c63aff2cfbdd0942b7d2dc83c1ade4e557ea2008a6",
+      "sha256": "80ed6a975ef524dc114b00dcb50f3962ea2bb980e4c8c7ac6e860b1639a4d73d",
+      "bytes": 8620,
+      "durationSec": 1.382,
+      "speechDurationSec": 1.382,
+      "rms": 4132.1
     },
     {
       "id": "v-6ae5a285491d41ab15c8",
@@ -22442,6 +23183,19 @@
       "durationSec": 1.904,
       "speechDurationSec": 1.904,
       "rms": 6205.6
+    },
+    {
+      "id": "v-6b9c65ce2008abb3a7e6",
+      "text": "Où était chaque objet ?",
+      "spokenText": "Où était chaque objet ?",
+      "role": "child",
+      "file": "v-6b9c65ce2008abb3a7e6.mp3",
+      "inputSha256": "9604d2f0c7562caf6148bb28c3682a9776b4bb53c56268c76108cb1a4a5dbd18",
+      "sha256": "c4fbef7f3c4279e46fe0fd9115139b76a52beb7aea179587c71fc6bde170722c",
+      "bytes": 9090,
+      "durationSec": 1.463,
+      "speechDurationSec": 1.463,
+      "rms": 5669.7
     },
     {
       "id": "v-6ba99efd86c8d5998b4a",
@@ -22520,6 +23274,19 @@
       "durationSec": 2.101,
       "speechDurationSec": 2.101,
       "rms": 6033.7
+    },
+    {
+      "id": "v-6c1196f0b7ee953ccbdc",
+      "text": "Où était le chat ?",
+      "spokenText": "Où était le chat ?",
+      "role": "child",
+      "file": "v-6c1196f0b7ee953ccbdc.mp3",
+      "inputSha256": "0d95f9655b06204577234e3c8257bbed8471c64de44a471b27ab740b97407914",
+      "sha256": "1bab1ea48565fcf8e54bbf1316a5f00f771ba4796b4819603c8bd69e2e21fe8b",
+      "bytes": 7680,
+      "durationSec": 1.219,
+      "speechDurationSec": 1.219,
+      "rms": 6071.3
     },
     {
       "id": "v-6c278766d7a9fb90daac",
@@ -24251,6 +25018,19 @@
       "rms": 4166.0
     },
     {
+      "id": "v-74ff570e5791064d2c82",
+      "text": "Il fait beau",
+      "spokenText": "Il fait beau",
+      "role": "child",
+      "file": "v-74ff570e5791064d2c82.mp3",
+      "inputSha256": "2e33f031ff4ea3dc12e8dee483805c39974daf16c9d5431be04d21e13a45ee5d",
+      "sha256": "60dbe0742bada5691c48015fbfad288ce5dd766a69f733b892b0d4efc2c5d068",
+      "bytes": 6426,
+      "durationSec": 1.01,
+      "speechDurationSec": 1.01,
+      "rms": 5925.7
+    },
+    {
       "id": "v-75041ed89563a9772e1e",
       "text": "La lettre S",
       "spokenText": "La lettre S",
@@ -24301,6 +25081,19 @@
       "durationSec": 6.904,
       "speechDurationSec": 6.904,
       "rms": 4833.7
+    },
+    {
+      "id": "v-75479971c46ceb8a8d6a",
+      "text": "Sur un banc",
+      "spokenText": "Sur un banc",
+      "role": "child",
+      "file": "v-75479971c46ceb8a8d6a.mp3",
+      "inputSha256": "3d62766fc5e4d397c6c09dea63517554c0a14b6f993421a1e3dc3ea5cbe9e274",
+      "sha256": "bd279444bdc212c04496ad55aa86dd7d3cd9d63f131a7c17d28718c3e633fa08",
+      "bytes": 7210,
+      "durationSec": 1.138,
+      "speechDurationSec": 1.138,
+      "rms": 5615.4
     },
     {
       "id": "v-756e7e06c34e273af92b",
@@ -24511,6 +25304,19 @@
       "rms": 5135.8
     },
     {
+      "id": "v-763f1308154795eda542",
+      "text": "Touche la voiture, puis le chat, puis l’étoile.",
+      "spokenText": "Touche la voiture, puis le chat, puis l’étoile.",
+      "role": "child",
+      "file": "v-763f1308154795eda542.mp3",
+      "inputSha256": "4e9af22d770f6030884806a773b0b85571f4dcf631cf67af58618277bae3f033",
+      "sha256": "be117470843d1333522bd2d03d3e6c485738c3e3951d3a95dad43fe57d4c6b19",
+      "bytes": 21002,
+      "durationSec": 3.425,
+      "speechDurationSec": 3.425,
+      "rms": 3361.0
+    },
+    {
       "id": "v-7658e144d258d751a576",
       "text": "Les feuilles tombent des arbres. Quelle saison est-ce ?",
       "spokenText": "Les feuilles tombent des arbres. Quelle saison est-ce ?",
@@ -24652,6 +25458,19 @@
       "durationSec": 1.335,
       "speechDurationSec": 1.335,
       "rms": 4733.5
+    },
+    {
+      "id": "v-76f14bdbdc67b2b84908",
+      "text": "Après l’école, Tom se lave les mains. Puis il goûte.",
+      "spokenText": "Après l’école, Tom se lave les mains. Puis il goûte.",
+      "role": "child",
+      "file": "v-76f14bdbdc67b2b84908.mp3",
+      "inputSha256": "538837d988ce1daa1c4d691b66024303a0bc5fc2d0908501b5762f14a1b37461",
+      "sha256": "dd9851e4c39d848dd464fbbd72d7ebc89d19a8d92d384c893b5764c758e475c9",
+      "bytes": 24137,
+      "durationSec": 3.962,
+      "speechDurationSec": 3.962,
+      "rms": 4753.6
     },
     {
       "id": "v-76f843ddf40a9d1c5e05",
@@ -27423,6 +28242,19 @@
       "rms": 4751.3
     },
     {
+      "id": "v-82c31de43a4eb4ab81fd",
+      "text": "le soleil",
+      "spokenText": "le soleil",
+      "role": "child",
+      "file": "v-82c31de43a4eb4ab81fd.mp3",
+      "inputSha256": "875233f793135dee6d9ba2f3cd4469b9aa6ff45cece669ba273c7de29b8bccb8",
+      "sha256": "0a1f97fd3509a55be40acfbd95006f67dc826dfab42183225759e8997ed77a6f",
+      "bytes": 7210,
+      "durationSec": 1.149,
+      "speechDurationSec": 1.149,
+      "rms": 4387.4
+    },
+    {
       "id": "v-82cf210b21a9c29530df",
       "text": "Quel mot rime le mieux avec « boussole » ?",
       "spokenText": "Quel mot rime le mieux avec « boussole » ?",
@@ -28240,6 +29072,19 @@
       "durationSec": 1.474,
       "speechDurationSec": 1.474,
       "rms": 5532.5
+    },
+    {
+      "id": "v-86ae4672ac3bf1fe65ae",
+      "text": "Une pizza",
+      "spokenText": "Une pizza",
+      "role": "child",
+      "file": "v-86ae4672ac3bf1fe65ae.mp3",
+      "inputSha256": "c31a863605f337e2535547bfafe403a0838ebe5b4461de64b253eff272908fd2",
+      "sha256": "eafc2a7d8b7cffffe795df073cff145dd4a0bfa71bf999945f4b554199b2a5f4",
+      "bytes": 7053,
+      "durationSec": 1.103,
+      "speechDurationSec": 1.103,
+      "rms": 4788.0
     },
     {
       "id": "v-86bc5051e2483ec32178",
@@ -29308,6 +30153,19 @@
       "rms": 5606.5
     },
     {
+      "id": "v-8b49e57fde61f8b27ab9",
+      "text": "Oui, tu as bien compris l’histoire !",
+      "spokenText": "Oui, tu as bien compris l’histoire !",
+      "role": "child",
+      "file": "v-8b49e57fde61f8b27ab9.mp3",
+      "inputSha256": "06899de19d313af8c291aad39a08597b0848654b37dd6975d90c0e465edc1345",
+      "sha256": "dd8b61b8ab52e41487324e6d6827da9cd48c38586ffc91cf7afe50c1475e5f14",
+      "bytes": 14890,
+      "durationSec": 2.415,
+      "speechDurationSec": 2.415,
+      "rms": 4195.0
+    },
+    {
       "id": "v-8b4c58a14f31a7d00cd2",
       "text": "Combien font 2 fois 3 ?",
       "spokenText": "Combien font 2 fois 3 ?",
@@ -29410,6 +30268,19 @@
       "durationSec": 2.531,
       "speechDurationSec": 2.531,
       "rms": 5341.9
+    },
+    {
+      "id": "v-8bafde1e92d09d831dd9",
+      "text": "Consignes à étapes",
+      "spokenText": "Consignes à étapes",
+      "role": "child",
+      "file": "v-8bafde1e92d09d831dd9.mp3",
+      "inputSha256": "b26873f7e96bd6c31001d9b9cf4c59785aeba325d69243cf518c17405585022f",
+      "sha256": "c25dff2d30b23ea1d31beb91695ad96b11f7c3e624b0c95aba450de2997232e6",
+      "bytes": 8463,
+      "durationSec": 1.358,
+      "speechDurationSec": 1.358,
+      "rms": 6567.4
     },
     {
       "id": "v-8bc461cc596cfc465c99",
@@ -29607,6 +30478,19 @@
       "rms": 4943.5
     },
     {
+      "id": "v-8c8f29dcb964954fb6fd",
+      "text": "Trois",
+      "spokenText": "Trois",
+      "role": "child",
+      "file": "v-8c8f29dcb964954fb6fd.mp3",
+      "inputSha256": "aef98105cf439a7f3e5fceb4867908c4a98d7c516aa382072e7288271f9d51af",
+      "sha256": "3f01132c95d3db9906083acbe1c3b5156e3397070a5426f9083be6da7f3e1a09",
+      "bytes": 4702,
+      "durationSec": 0.731,
+      "speechDurationSec": 0.731,
+      "rms": 3952.0
+    },
+    {
       "id": "v-8caf6e8166d16290d3ee",
       "text": "Ses",
       "spokenText": "Ses",
@@ -29711,6 +30595,19 @@
       "rms": 5176.1
     },
     {
+      "id": "v-8d1adeb57bf88a01e9cf",
+      "text": "Sous le lit",
+      "spokenText": "Sous le lit",
+      "role": "child",
+      "file": "v-8d1adeb57bf88a01e9cf.mp3",
+      "inputSha256": "77aca133d4c46ab1cb0bcaa34d70c6e29d1e9cd22b28917da5c11f01d7c8a9b0",
+      "sha256": "77db12496421784943a206c33daf9143238ff75fb96a8a33918a8f055560da9f",
+      "bytes": 6269,
+      "durationSec": 0.975,
+      "speechDurationSec": 0.975,
+      "rms": 5785.7
+    },
+    {
       "id": "v-8d2f2254b4ea4afec2d3",
       "text": "Oui ! Il y a 6 poissons.",
       "spokenText": "Oui ! Il y a 6 poissons.",
@@ -29787,6 +30684,19 @@
       "durationSec": 2.496,
       "speechDurationSec": 2.496,
       "rms": 5152.2
+    },
+    {
+      "id": "v-8d6cf09339af411b363e",
+      "text": "Dans la maison",
+      "spokenText": "Dans la maison",
+      "role": "child",
+      "file": "v-8d6cf09339af411b363e.mp3",
+      "inputSha256": "10175d1379da13e11601b8fbe205e2b4b80082bd8ef86820c1328cb962fefa60",
+      "sha256": "d6717861e145109d741b22d60d84c1c1e15bd73039e898a1f3c23d63d2194c5b",
+      "bytes": 7053,
+      "durationSec": 1.115,
+      "speechDurationSec": 1.115,
+      "rms": 4778.7
     },
     {
       "id": "v-8d71061ca065b28c7d3f",
@@ -29891,6 +30801,19 @@
       "durationSec": 1.068,
       "speechDurationSec": 1.068,
       "rms": 6634.1
+    },
+    {
+      "id": "v-8db93c06449e1a621c17",
+      "text": "Note 1",
+      "spokenText": "Note 1",
+      "role": "child",
+      "file": "v-8db93c06449e1a621c17.mp3",
+      "inputSha256": "26995080ec0dd8294a17408924235c6f2cd1bb865bce01678e359a69e9292c81",
+      "sha256": "11b96e0f975b80a3b75e3db2a76f413f2e8318515f960f91de0bff9ec8444f66",
+      "bytes": 6269,
+      "durationSec": 0.975,
+      "speechDurationSec": 0.975,
+      "rms": 5272.6
     },
     {
       "id": "v-8dcf577aa850b632c2c8",
@@ -30764,6 +31687,19 @@
       "rms": 5478.9
     },
     {
+      "id": "v-91edd24f5bec531addb3",
+      "text": "Touche le chat, puis le poisson, puis le ballon de fête.",
+      "spokenText": "Touche le chat, puis le poisson, puis le ballon de fête.",
+      "role": "child",
+      "file": "v-91edd24f5bec531addb3.mp3",
+      "inputSha256": "8d6212b0b07c6225efcf00c2d57657bf5fd83a0c27768a4bfb16a9d11c11ae3e",
+      "sha256": "ff8cac87df6582b451b4319fff7fb20f72c36b46d87464219c251891399f7864",
+      "bytes": 19592,
+      "durationSec": 3.204,
+      "speechDurationSec": 3.204,
+      "rms": 4273.1
+    },
+    {
       "id": "v-91f27e49249e91fb9844",
       "text": "Quel nombre vient après 2, 5, 8, 11 ?",
       "spokenText": "Quel nombre vient après 2, 5, 8, 11 ?",
@@ -30853,6 +31789,19 @@
       "durationSec": 1.498,
       "speechDurationSec": 1.498,
       "rms": 4654.4
+    },
+    {
+      "id": "v-9245c3bdc22aaa178f11",
+      "text": "À toi ! Reproduis-les dans l’ordre.",
+      "spokenText": "À toi ! Reproduis-les dans l’ordre.",
+      "role": "child",
+      "file": "v-9245c3bdc22aaa178f11.mp3",
+      "inputSha256": "f035b0e822fb12fa10a0c96170f0d8ceb8f6ab11c15947aa03d79a467699be5d",
+      "sha256": "b84ae3ab418923b4456e7fa2c38895761bf618c3b623688cd72a67b2c5987583",
+      "bytes": 17397,
+      "durationSec": 2.824,
+      "speechDurationSec": 2.824,
+      "rms": 4538.6
     },
     {
       "id": "v-925352a0638f59c0b321",
@@ -31063,6 +32012,19 @@
       "rms": 5671.2
     },
     {
+      "id": "v-9347ed77bbd721d998ef",
+      "text": "la neige",
+      "spokenText": "la neige",
+      "role": "child",
+      "file": "v-9347ed77bbd721d998ef.mp3",
+      "inputSha256": "8ae87ea48b2302e1cee41ca5ebb9d029fe87666063b46f9b95852e90f8783ff9",
+      "sha256": "b74fa4e4c34a4835077fbddc969c53f1870ad58c10662431039558be046b4ec8",
+      "bytes": 6739,
+      "durationSec": 1.057,
+      "speechDurationSec": 1.057,
+      "rms": 5037.4
+    },
+    {
       "id": "v-9351cb0967af8d90f4b4",
       "text": "Quel nombre vient après 20, 18, 16, 14 ?",
       "spokenText": "Quel nombre vient après 20, 18, 16, 14 ?",
@@ -31191,6 +32153,19 @@
       "durationSec": 1.265,
       "speechDurationSec": 1.265,
       "rms": 4226.5
+    },
+    {
+      "id": "v-93ad6402de4a265e9c49",
+      "text": "Où était la pomme ?",
+      "spokenText": "Où était la pomme ?",
+      "role": "child",
+      "file": "v-93ad6402de4a265e9c49.mp3",
+      "inputSha256": "3aff10fe86fa71a7fc684dd31b8cf59bca7f0be05e85a71e53afbad9dd5842df",
+      "sha256": "b76d1673c94d82e4566f92e8a2fa1ff14859620d07eead0df806e469e0be4f4d",
+      "bytes": 8463,
+      "durationSec": 1.347,
+      "speechDurationSec": 1.347,
+      "rms": 6217.8
     },
     {
       "id": "v-93b09b46709a8528c123",
@@ -31386,6 +32361,19 @@
       "durationSec": 3.344,
       "speechDurationSec": 3.344,
       "rms": 4272.6
+    },
+    {
+      "id": "v-94a2869f0c02522c80d9",
+      "text": "Papa prend le bus pour aller au travail. Il lit son journal.",
+      "spokenText": "Papa prend le bus pour aller au travail. Il lit son journal.",
+      "role": "child",
+      "file": "v-94a2869f0c02522c80d9.mp3",
+      "inputSha256": "2926d632256eb465b435a9196ac12469db6edc762f30ea68cdf970b6c1bc5480",
+      "sha256": "1bb401a00f54b3d701b6f6d99d15c6cf996c949f17eca024a7e919239f9dd8a2",
+      "bytes": 24764,
+      "durationSec": 4.066,
+      "speechDurationSec": 4.066,
+      "rms": 5263.7
     },
     {
       "id": "v-94a4adf72aba242d8c19",
@@ -31739,6 +32727,19 @@
       "rms": 6390.8
     },
     {
+      "id": "v-95dba689a3c539df99f3",
+      "text": "Comment Papa va-t-il au travail ?",
+      "spokenText": "Comment Papa va-t-il au travail ?",
+      "role": "child",
+      "file": "v-95dba689a3c539df99f3.mp3",
+      "inputSha256": "0da5f97b85590e43ed8470e2fc50df2b02171df439df950868702fc568f2110d",
+      "sha256": "e4c1fbe9c389a54dc6cea087481cc04d302b564257050484179002d2b46cd55e",
+      "bytes": 11912,
+      "durationSec": 1.927,
+      "speechDurationSec": 1.927,
+      "rms": 5356.7
+    },
+    {
       "id": "v-95dc9e172e2b18e19dca",
       "text": "74",
       "spokenText": "74",
@@ -31763,6 +32764,19 @@
       "durationSec": 1.997,
       "speechDurationSec": 1.997,
       "rms": 4155.4
+    },
+    {
+      "id": "v-95eafb26540e637eb40c",
+      "text": "Changer de classe",
+      "spokenText": "Changer de classe",
+      "role": "child",
+      "file": "v-95eafb26540e637eb40c.mp3",
+      "inputSha256": "d0b0553f2020dccb2507ffb2ae1b5e66b53bcaddc09d7ed8162a78a98079d71f",
+      "sha256": "ef208f9d282cfe6287dc652c094200d0cfc3eda1f08d2f0f36f651f57c757d11",
+      "bytes": 8934,
+      "durationSec": 1.428,
+      "speechDurationSec": 1.428,
+      "rms": 4753.7
     },
     {
       "id": "v-95ebdd8b71be60636616",
@@ -32415,6 +33429,19 @@
       "rms": 5254.8
     },
     {
+      "id": "v-986b1ebb8f59b83c0d5f",
+      "text": "Regarde bien où sont les objets.",
+      "spokenText": "Regarde bien où sont les objets.",
+      "role": "child",
+      "file": "v-986b1ebb8f59b83c0d5f.mp3",
+      "inputSha256": "d88ccbe0f0f3af9465e104f40bf48953491169196f3e667d71c15dbe43aebecb",
+      "sha256": "7215aa0228dde3452c68acc7222b8e420e714892db1e240dea6957d572fd3808",
+      "bytes": 13165,
+      "durationSec": 2.136,
+      "speechDurationSec": 2.136,
+      "rms": 5326.3
+    },
+    {
       "id": "v-9874a7576bf4ff4ddfbc",
       "text": "Pompon montre trottinette.",
       "spokenText": "Pompon montre trottinette.",
@@ -32504,6 +33531,19 @@
       "durationSec": 3.088,
       "speechDurationSec": 3.088,
       "rms": 4435.9
+    },
+    {
+      "id": "v-98e921fdbf54843f5519",
+      "text": "Il va au lit",
+      "spokenText": "Il va au lit",
+      "role": "child",
+      "file": "v-98e921fdbf54843f5519.mp3",
+      "inputSha256": "1c97436b2c4926bb1eb6a4789221c14da3b38b865be36e2ec72f5a1e1bee49d5",
+      "sha256": "8631dff3cc63260362813cab9ceeb3f938f3a57ddf9ea1e700dd335a42d47584",
+      "bytes": 6583,
+      "durationSec": 1.045,
+      "speechDurationSec": 1.045,
+      "rms": 3908.0
     },
     {
       "id": "v-98f07287ffa9ede6ca7f",
@@ -33221,6 +34261,19 @@
       "rms": 4374.2
     },
     {
+      "id": "v-9ce3ff01eeeef1756462",
+      "text": "Oui, tu as bien compris le texte !",
+      "spokenText": "Oui, tu as bien compris le texte !",
+      "role": "child",
+      "file": "v-9ce3ff01eeeef1756462.mp3",
+      "inputSha256": "c8078efc709d8f20a449f65b23327f154bf23e5af813df997c93bb57a975315b",
+      "sha256": "392583924a5753d942da900ef5f99f330d1b929b5e5c651edd8121f45c682202",
+      "bytes": 15360,
+      "durationSec": 2.508,
+      "speechDurationSec": 2.508,
+      "rms": 4166.5
+    },
+    {
       "id": "v-9d03a8036a08f4b37d6c",
       "text": "Écoute : « car ». Trouve toutes les images dont le mot commence par « car ».",
       "spokenText": "Écoute : [[kaʁ]]. Trouve toutes les images dont le mot commence par [[kaʁ]].",
@@ -33661,6 +34714,19 @@
       "durationSec": 1.149,
       "speechDurationSec": 1.149,
       "rms": 4330.4
+    },
+    {
+      "id": "v-9f3ba41e1fcaa5b50149",
+      "text": "Il range son assiette",
+      "spokenText": "Il range son assiette",
+      "role": "child",
+      "file": "v-9f3ba41e1fcaa5b50149.mp3",
+      "inputSha256": "c6f2134d4140e8edf8a5f7b622dc6b19ef3edf4f9d6dc6caae2f9bf7604fc196",
+      "sha256": "c292b3543690936875b2b008d63a3a7d9b708fdeb2af0f04767dd0f2567a1cc9",
+      "bytes": 10501,
+      "durationSec": 1.683,
+      "speechDurationSec": 1.683,
+      "rms": 5381.1
     },
     {
       "id": "v-9f5d81cfe91908060cbd",
@@ -34131,6 +35197,19 @@
       "rms": 4631.9
     },
     {
+      "id": "v-a145fd4b5a26b0b39605",
+      "text": "Je donne de l’ombre et j’ai des feuilles. Qui suis-je ?",
+      "spokenText": "Je donne de l’ombre et j’ai des feuilles. Qui suis-je ?",
+      "role": "child",
+      "file": "v-a145fd4b5a26b0b39605.mp3",
+      "inputSha256": "3acd1b8841c72b64a611ffddf43242fcfb1ff924a55e27c3b0c813a32542398d",
+      "sha256": "1b46b1618eca269c82ef3c30075512e467bc54b8b5b3561d726b36ca711e023a",
+      "bytes": 23510,
+      "durationSec": 3.857,
+      "speechDurationSec": 3.857,
+      "rms": 4997.5
+    },
+    {
       "id": "v-a153959f3332aaa25a62",
       "text": "Trouve train.",
       "spokenText": "Trouve train.",
@@ -34337,6 +35416,19 @@
       "durationSec": 0.871,
       "speechDurationSec": 0.871,
       "rms": 5452.7
+    },
+    {
+      "id": "v-a253c7480a1bc26c37d0",
+      "text": "Sur le canapé",
+      "spokenText": "Sur le canapé",
+      "role": "child",
+      "file": "v-a253c7480a1bc26c37d0.mp3",
+      "inputSha256": "e513d226c6547fcd8edb672104a73a043bbe8d1dbb3c7b83d86517f08889e719",
+      "sha256": "db90ab4334a2e3a8919e1f2ec6a2af049ae2213da799c594f19cbb88ea1c8523",
+      "bytes": 8307,
+      "durationSec": 1.324,
+      "speechDurationSec": 1.324,
+      "rms": 5388.3
     },
     {
       "id": "v-a254226c15526c88f612",
@@ -35340,6 +36432,19 @@
       "rms": 5642.8
     },
     {
+      "id": "v-a6a1faadecbac8958442",
+      "text": "Ce matin, le jardin est blanc. Mia met ses gants et son bonnet. Elle fait un bonhomme de neige. Quel temps fait-il ?",
+      "spokenText": "Ce matin, le jardin est blanc. Mia met ses gants et son bonnet. Elle fait un bonhomme de neige. Quel temps fait-il ?",
+      "role": "child",
+      "file": "v-a6a1faadecbac8958442.mp3",
+      "inputSha256": "5d225b71f47be617c416d4fcc1f6db85a4ee4d4949bfc9cbbb9d009d1281462d",
+      "sha256": "d2af784a2bc7f3f331fae93d97f04017db15a390c1159d2fcc5be5b8df1d84c5",
+      "bytes": 49214,
+      "durationSec": 8.146,
+      "speechDurationSec": 8.146,
+      "rms": 4591.4
+    },
+    {
       "id": "v-a6c976b8d983feb5d25d",
       "text": "Quel nombre vient après 2, 4, 6, 8 ?",
       "spokenText": "Quel nombre vient après 2, 4, 6, 8 ?",
@@ -35598,6 +36703,19 @@
       "durationSec": 5.404,
       "speechDurationSec": 5.404,
       "rms": 4542.8
+    },
+    {
+      "id": "v-a7f7a0655d751a51c8aa",
+      "text": "Où était le livre ?",
+      "spokenText": "Où était le livre ?",
+      "role": "child",
+      "file": "v-a7f7a0655d751a51c8aa.mp3",
+      "inputSha256": "bf0e01c1c3c205c6ae71f05c0cb9f6ceadbd4a5df3917b727a2f41e296222a5e",
+      "sha256": "b27a7f85c2188809bab682e5d19b804186b50a6db3a413d907977ada24c918a7",
+      "bytes": 8777,
+      "durationSec": 1.393,
+      "speechDurationSec": 1.393,
+      "rms": 5870.7
     },
     {
       "id": "v-a80561d2355af85e3f88",
@@ -35860,6 +36978,19 @@
       "rms": 5100.2
     },
     {
+      "id": "v-a970eec97f3aa60e69ee",
+      "text": "Pourquoi les enfants mettent-ils des gants ?",
+      "spokenText": "Pourquoi les enfants mettent-ils des gants ?",
+      "role": "child",
+      "file": "v-a970eec97f3aa60e69ee.mp3",
+      "inputSha256": "471a897c69da6885b424eab4f8249a63fec2de12c5298849b6e64edcbcb593bb",
+      "sha256": "4d4ea2c73b4b955df6c5e1823979d61fa60978edf460610ddd40c2d813693698",
+      "bytes": 11755,
+      "durationSec": 1.892,
+      "speechDurationSec": 1.892,
+      "rms": 5328.3
+    },
+    {
       "id": "v-a975a91d6d10e1098dca",
       "text": "Pourquoi faut-il économiser l’eau ?",
       "spokenText": "Pourquoi faut-il économiser l’eau ?",
@@ -35936,6 +37067,19 @@
       "durationSec": 1.01,
       "speechDurationSec": 1.01,
       "rms": 5927.6
+    },
+    {
+      "id": "v-a9d67129b8719f218689",
+      "text": "Pompon montre la bonne réponse.",
+      "spokenText": "Pompon montre la bonne réponse.",
+      "role": "child",
+      "file": "v-a9d67129b8719f218689.mp3",
+      "inputSha256": "619a84d40ca038775775604534d6d014113abdaefc2a6f30277d35e7ff0e3607",
+      "sha256": "b10b78e64d5c2aafbd70ef570230bdfbeadbdb8b121b06fb9888b8f92456fd22",
+      "bytes": 13322,
+      "durationSec": 2.159,
+      "speechDurationSec": 2.159,
+      "rms": 4750.0
     },
     {
       "id": "v-a9decbb2c5b04dec7df2",
@@ -36341,6 +37485,19 @@
       "rms": 4493.3
     },
     {
+      "id": "v-abc0212662f8f6aa0bab",
+      "text": "Note 4",
+      "spokenText": "Note 4",
+      "role": "child",
+      "file": "v-abc0212662f8f6aa0bab.mp3",
+      "inputSha256": "7555ac0a29c23fb6f554601ecdfc47abe7800fdf499fa9fb21574cbb14d7c2c9",
+      "sha256": "bcd2d66e3d4fcc22fc56b0b2eada6ae6847e4a8ec46e08d93e8dbd86844c83f3",
+      "bytes": 7993,
+      "durationSec": 1.277,
+      "speechDurationSec": 1.277,
+      "rms": 4207.1
+    },
+    {
       "id": "v-abc3cbbd3e4fb0537518",
       "text": "Carte 21 face cachée",
       "spokenText": "Carte 21 face cachée",
@@ -36432,6 +37589,19 @@
       "rms": 5085.7
     },
     {
+      "id": "v-ac25bf3b001d27b3a112",
+      "text": "Deux",
+      "spokenText": "Deux",
+      "role": "child",
+      "file": "v-ac25bf3b001d27b3a112.mp3",
+      "inputSha256": "640aef5d2fa5eb5af5fabbd37d67f80b9164903ec07a023b8cbdd4fb9caf0739",
+      "sha256": "c04c78293849faa73f8c97c252ca184201a8e667935bdec9eb201e0d0a922700",
+      "bytes": 4702,
+      "durationSec": 0.72,
+      "speechDurationSec": 0.72,
+      "rms": 4599.6
+    },
+    {
       "id": "v-ac2efcdbef2d0943fffe",
       "text": "Quel mot rime le mieux avec « pantalon » ?",
       "spokenText": "Quel mot rime le mieux avec « pantalon » ?",
@@ -36521,6 +37691,19 @@
       "durationSec": 1.08,
       "speechDurationSec": 1.08,
       "rms": 4044.2
+    },
+    {
+      "id": "v-ac727430291a2931bc6d",
+      "text": "Touche la carotte, puis la pomme.",
+      "spokenText": "Touche la carotte, puis la pomme.",
+      "role": "child",
+      "file": "v-ac727430291a2931bc6d.mp3",
+      "inputSha256": "aa38979e50860ab72e0f58855fa31f5e44ca95c0b21745ab4f25ea24723cdba9",
+      "sha256": "3167741d386365fd6df3d0576f1b15f7ad8c3164ee8531778bd6c574c1b3b718",
+      "bytes": 13949,
+      "durationSec": 2.252,
+      "speechDurationSec": 2.252,
+      "rms": 4290.7
     },
     {
       "id": "v-ac7b607dcb0bb050ffec",
@@ -37719,6 +38902,19 @@
       "rms": 4567.5
     },
     {
+      "id": "v-b177aacf40952a1b9b0c",
+      "text": "Touche le nounours, puis la voiture.",
+      "spokenText": "Touche le nounours, puis la voiture.",
+      "role": "child",
+      "file": "v-b177aacf40952a1b9b0c.mp3",
+      "inputSha256": "1c9d6a47a877ea49fe4df38e8147679ac27a3f085d71fd247f1d811a859925d0",
+      "sha256": "77318a1eac8864a378a908196decf9d73407a87aaa0d0b4d8d9b786c7ee557ac",
+      "bytes": 14890,
+      "durationSec": 2.415,
+      "speechDurationSec": 2.415,
+      "rms": 4622.5
+    },
+    {
       "id": "v-b1793765847cec8b8951",
       "text": "sale",
       "spokenText": "sale",
@@ -38161,6 +39357,19 @@
       "rms": 4552.9
     },
     {
+      "id": "v-b31e5fbaf88c873d6efa",
+      "text": "Lila cherche son chat. Elle regarde sous le lit. Le chat dort dans le panier. Où est le chat ?",
+      "spokenText": "Lila cherche son chat. Elle regarde sous le lit. Le chat dort dans le panier. Où est le chat ?",
+      "role": "child",
+      "file": "v-b31e5fbaf88c873d6efa.mp3",
+      "inputSha256": "132b8de0803cd0f65d40d44444249654a9e8ff21becdfd6ec8f8908f88884e13",
+      "sha256": "9d004eee0c07c782cd5fec955f83179a962f3c99791d473861dd4bdd8223ebdc",
+      "bytes": 39967,
+      "durationSec": 6.591,
+      "speechDurationSec": 6.591,
+      "rms": 4863.8
+    },
+    {
       "id": "v-b328057d5b4c178b6ee5",
       "text": "Oui ! chocolat est un aliment.",
       "spokenText": "Oui ! chocolat est un aliment.",
@@ -38447,6 +39656,19 @@
       "rms": 5423.1
     },
     {
+      "id": "v-b47987e01e8928ffb744",
+      "text": "Où roule Léo ?",
+      "spokenText": "Où roule Léo ?",
+      "role": "child",
+      "file": "v-b47987e01e8928ffb744.mp3",
+      "inputSha256": "6ab056b0b1495f7f6e3b681797d510373c22d163bd5852051d06e72856159a45",
+      "sha256": "601e67dca9736b779d29fa281471c086919394ca766ead9c954f96e2e3cda018",
+      "bytes": 7523,
+      "durationSec": 1.184,
+      "speechDurationSec": 1.184,
+      "rms": 8041.6
+    },
+    {
       "id": "v-b47b23936891f5210dd2",
       "text": "Trouve les deux papillon.",
       "spokenText": "Trouve les deux papillon.",
@@ -38458,6 +39680,19 @@
       "durationSec": 1.556,
       "speechDurationSec": 1.556,
       "rms": 6203.3
+    },
+    {
+      "id": "v-b47b6d7f5676116031b4",
+      "text": "Sur la table",
+      "spokenText": "Sur la table",
+      "role": "child",
+      "file": "v-b47b6d7f5676116031b4.mp3",
+      "inputSha256": "ac4e814664ca9cabd4a6ca4792ac031dcfce06f5398cbedf241b6ca79648818c",
+      "sha256": "b7e94e2c8fadcfcef615ba323fc1570de31af055e7b892722e0e084bfbaa0471",
+      "bytes": 8307,
+      "durationSec": 1.312,
+      "speechDurationSec": 1.312,
+      "rms": 4603.6
     },
     {
       "id": "v-b48ef74ba99045192002",
@@ -38811,6 +40046,19 @@
       "rms": 5168.1
     },
     {
+      "id": "v-b6154d99d2590d7e4418",
+      "text": "Case 3",
+      "spokenText": "Case 3",
+      "role": "child",
+      "file": "v-b6154d99d2590d7e4418.mp3",
+      "inputSha256": "ef695554d69929bb48a35bbc1d448ac8b9ef005cdda887d03380d7e82d810839",
+      "sha256": "e9817e6af682fbc409ca36093c4af9ae042ea31fd2f1a7c6fb8c054b3933618f",
+      "bytes": 6426,
+      "durationSec": 1.01,
+      "speechDurationSec": 1.01,
+      "rms": 4849.4
+    },
+    {
       "id": "v-b6379147f6e183b6d9af",
       "text": "Léa arrose les fleurs. Le soleil brille. Les fleurs poussent.",
       "spokenText": "Léa arrose les fleurs. Le soleil brille. Les fleurs poussent.",
@@ -39004,6 +40252,19 @@
       "durationSec": 1.858,
       "speechDurationSec": 1.858,
       "rms": 4997.1
+    },
+    {
+      "id": "v-b7386eb4209d5a8c81d0",
+      "text": "Je nage dans l’eau et j’ai des écailles. Qui suis-je ?",
+      "spokenText": "Je nage dans l’eau et j’ai des écailles. Qui suis-je ?",
+      "role": "child",
+      "file": "v-b7386eb4209d5a8c81d0.mp3",
+      "inputSha256": "04ff2fcd023adb68270b1454f26bbd518a19604ff82ed01c237ecd3b62e1be73",
+      "sha256": "c24ac56955015586ff58e9e19081c1784ebe4ee9bc35308b93aeca5edfadcfc9",
+      "bytes": 20845,
+      "durationSec": 3.404,
+      "speechDurationSec": 3.404,
+      "rms": 5130.0
     },
     {
       "id": "v-b7425d40374979bd3e7e",
@@ -39500,6 +40761,19 @@
       "rms": 5734.8
     },
     {
+      "id": "v-b962f1a4296b116b474b",
+      "text": "Où était la fleur ?",
+      "spokenText": "Où était la fleur ?",
+      "role": "child",
+      "file": "v-b962f1a4296b116b474b.mp3",
+      "inputSha256": "ac6def6c29bb95cd5fab9f24606969eee26ee0da53ea34ca5c4b55c01ff9e110",
+      "sha256": "02f1a19f38013f866970280fc6ba68d6bd230022903811d2cbd2defe1e401a1c",
+      "bytes": 8463,
+      "durationSec": 1.335,
+      "speechDurationSec": 1.335,
+      "rms": 5780.2
+    },
+    {
       "id": "v-b97bb08da7e605e08bc8",
       "text": "Pompon montre marionnette.",
       "spokenText": "Pompon montre marionnette.",
@@ -39994,6 +41268,19 @@
       "rms": 4308.6
     },
     {
+      "id": "v-bc331fd59c612d65fbd8",
+      "text": "Case 4",
+      "spokenText": "Case 4",
+      "role": "child",
+      "file": "v-bc331fd59c612d65fbd8.mp3",
+      "inputSha256": "3afffc37cb38049d21d38ef93992c3647f12e40475168ae32e3fb526c82f4c33",
+      "sha256": "6a64259f398c5bb0fb48c9f079479c83016c5a872177e7b679fa83c079dd465e",
+      "bytes": 7836,
+      "durationSec": 1.242,
+      "speechDurationSec": 1.242,
+      "rms": 4755.8
+    },
+    {
       "id": "v-bc3f9f55d7855e95db3a",
       "text": "Oui ! « chat » devient « rat » : on a changé le premier son.",
       "spokenText": "Oui ! « chat » devient « rat » : on a changé le premier son.",
@@ -40135,6 +41422,19 @@
       "durationSec": 3.996,
       "speechDurationSec": 3.996,
       "rms": 5728.6
+    },
+    {
+      "id": "v-bc98ff22fadd8d9ab67f",
+      "text": "Cinq",
+      "spokenText": "Cinq",
+      "role": "child",
+      "file": "v-bc98ff22fadd8d9ab67f.mp3",
+      "inputSha256": "c6a375478c3ee82facdcbb3cb89eec38266bddaeae001c777cd5227b54b36e42",
+      "sha256": "b7fd6d5882869bd91d1d47dfbbbaedf084c88e6980071d74e45ea50738d26a01",
+      "bytes": 5485,
+      "durationSec": 0.848,
+      "speechDurationSec": 0.848,
+      "rms": 3473.1
     },
     {
       "id": "v-bca71b8349432e4817dc",
@@ -40369,6 +41669,19 @@
       "durationSec": 3.021,
       "speechDurationSec": 3.021,
       "rms": 4795.1
+    },
+    {
+      "id": "v-be4c8c2c3b2eb7df660a",
+      "text": "Lina plante trois graines. Elle les arrose chaque jour.",
+      "spokenText": "Lina plante trois graines. Elle les arrose chaque jour.",
+      "role": "child",
+      "file": "v-be4c8c2c3b2eb7df660a.mp3",
+      "inputSha256": "a751db0980b6aaf49394649e81dab091d19932dbeff418552e125fad7af5e364",
+      "sha256": "34e2c23e07592843cf0f18cedae6aaeca0d9ea3525604bc132309d5063a41dae",
+      "bytes": 23667,
+      "durationSec": 3.869,
+      "speechDurationSec": 3.869,
+      "rms": 5231.5
     },
     {
       "id": "v-be6744218281f2526db6",
@@ -40707,6 +42020,19 @@
       "durationSec": 1.033,
       "speechDurationSec": 1.033,
       "rms": 4432.8
+    },
+    {
+      "id": "v-c02447e77ed1ca37914d",
+      "text": "Il va se coucher",
+      "spokenText": "Il va se coucher",
+      "role": "child",
+      "file": "v-c02447e77ed1ca37914d.mp3",
+      "inputSha256": "7fdea81ccc0371eb95b7586af09bcafa029260b8990293bfeb777787156eb821",
+      "sha256": "85630a1f599e6a75ff8a20bf5351c764a43f0eaacb8b15f07f3577a08443d9c0",
+      "bytes": 8307,
+      "durationSec": 1.312,
+      "speechDurationSec": 1.312,
+      "rms": 3715.4
     },
     {
       "id": "v-c058e2367151618ca852",
@@ -41918,6 +43244,19 @@
       "rms": 7061.3
     },
     {
+      "id": "v-c5eed765cfcf844809ea",
+      "text": "Le facteur",
+      "spokenText": "Le facteur",
+      "role": "child",
+      "file": "v-c5eed765cfcf844809ea.mp3",
+      "inputSha256": "a45774fe7569df23698f2651050290c2671a40bb19310f5fb8e2cdc8f5d50561",
+      "sha256": "1ecb2799434628226cc4d1b66e5af8d9518527940621f5f6fa24e6165bd2a7ee",
+      "bytes": 7836,
+      "durationSec": 1.231,
+      "speechDurationSec": 1.231,
+      "rms": 4272.9
+    },
+    {
       "id": "v-c5fa6309f2623649f9c6",
       "text": "Quel mot commence comme « éléphant » ?",
       "spokenText": "Quel mot commence comme « éléphant » ?",
@@ -42152,6 +43491,19 @@
       "rms": 5030.8
     },
     {
+      "id": "v-c6a59788a4eaa826704a",
+      "text": "Il neige dans la cour. Les enfants mettent leurs gants.",
+      "spokenText": "Il neige dans la cour. Les enfants mettent leurs gants.",
+      "role": "child",
+      "file": "v-c6a59788a4eaa826704a.mp3",
+      "inputSha256": "2881e1297e76a0f57b44cfc1778a4b32ec81fe131e42e43c64c2f4dd130c450a",
+      "sha256": "6a1868d0935b26bbea8f741824443093e121028fae104d2c810aa10f12fef3e1",
+      "bytes": 20219,
+      "durationSec": 3.3,
+      "speechDurationSec": 3.3,
+      "rms": 5297.1
+    },
+    {
       "id": "v-c6a72466d804c4f77b6f",
       "text": "Oui, c’est le groupe qui en a le plus : 4 fraises.",
       "spokenText": "Oui, c’est le groupe qui en a le plus : 4 fraises.",
@@ -42306,6 +43658,19 @@
       "durationSec": 1.416,
       "speechDurationSec": 1.416,
       "rms": 4333.5
+    },
+    {
+      "id": "v-c748235876a7c3e74581",
+      "text": "Bravo, tu as reproduit les sons !",
+      "spokenText": "Bravo, tu as reproduit les sons !",
+      "role": "child",
+      "file": "v-c748235876a7c3e74581.mp3",
+      "inputSha256": "1c9def694f1eba9c625f3e4dfd11963c7d3b8f7f8c140e8e64c68f4c120b2824",
+      "sha256": "d31045fc9e27fe34c28c5efaf7e0f3f28407840179fd0f6b1dd6f067667e7262",
+      "bytes": 15360,
+      "durationSec": 2.508,
+      "speechDurationSec": 2.508,
+      "rms": 4075.7
     },
     {
       "id": "v-c74868ba928e65706da1",
@@ -43608,6 +44973,19 @@
       "rms": 4551.9
     },
     {
+      "id": "v-cd49699f11e7638c8670",
+      "text": "Touche la pomme, puis le livre, puis la fleur.",
+      "spokenText": "Touche la pomme, puis le livre, puis la fleur.",
+      "role": "child",
+      "file": "v-cd49699f11e7638c8670.mp3",
+      "inputSha256": "4eb11e5c14d0b7768b0d0615a21223cdb6180c71ba8022ccac9c4ec0895cb6f9",
+      "sha256": "e5a310a416b80db3c0d4d2c6c6e491e12536338edfa2b783ac13f5be64e9f878",
+      "bytes": 19121,
+      "durationSec": 3.135,
+      "speechDurationSec": 3.135,
+      "rms": 4855.7
+    },
+    {
       "id": "v-cd4f60030d06c7d4adc7",
       "text": "Oui ! croissant est un aliment.",
       "spokenText": "Oui ! croissant est un aliment.",
@@ -43710,6 +45088,19 @@
       "durationSec": 3.622,
       "speechDurationSec": 3.622,
       "rms": 5325.8
+    },
+    {
+      "id": "v-ce0ca6d386ed35c12753",
+      "text": "Un gâteau",
+      "spokenText": "Un gâteau",
+      "role": "child",
+      "file": "v-ce0ca6d386ed35c12753.mp3",
+      "inputSha256": "35c44e61c00176464bda172a5dc904a1673a63a2890d57fa2e5ee683e26111d7",
+      "sha256": "f38ebf809b84f9960b8da178371aa985fa5748b3b8cba5acfc1f2cee5c3bab13",
+      "bytes": 6583,
+      "durationSec": 1.033,
+      "speechDurationSec": 1.033,
+      "rms": 4587.0
     },
     {
       "id": "v-ce11600aceb7bbaad32d",
@@ -44011,6 +45402,19 @@
       "rms": 5183.3
     },
     {
+      "id": "v-cef987b44c589f5520e8",
+      "text": "Que fait Tom avant de goûter ?",
+      "spokenText": "Que fait Tom avant de goûter ?",
+      "role": "child",
+      "file": "v-cef987b44c589f5520e8.mp3",
+      "inputSha256": "b9ab3a06e396c3e0d8af192340b76cbf37dc47787dd3de572dfb0fd3c13e6850",
+      "sha256": "70a5bedea17e7b9c0dcd45bf5b1184d385011bfb303baa299d3d7143e6a7bb44",
+      "bytes": 11598,
+      "durationSec": 1.881,
+      "speechDurationSec": 1.881,
+      "rms": 5878.1
+    },
+    {
       "id": "v-cf16f32d80379ba90e74",
       "text": "Écoute le mot « arrosoir ».",
       "spokenText": "Écoute le mot « arrosoir ».",
@@ -44167,6 +45571,19 @@
       "rms": 5174.2
     },
     {
+      "id": "v-d003ef86f212bd62e238",
+      "text": "Où était le ballon ?",
+      "spokenText": "Où était le ballon ?",
+      "role": "child",
+      "file": "v-d003ef86f212bd62e238.mp3",
+      "inputSha256": "32653e802c9742e95453182e9a2f20dc3f49d8918231f907a17d1a92be70ecb0",
+      "sha256": "5ba99f616b77b17b18895a9ca00a3c52d3fe9701e46505b2bc74cedd0a0a66dd",
+      "bytes": 7366,
+      "durationSec": 1.173,
+      "speechDurationSec": 1.173,
+      "rms": 5438.5
+    },
+    {
       "id": "v-d0065df47ee5a5f8396e",
       "text": "Trouve les deux étoile brillante.",
       "spokenText": "Trouve les deux étoile brillante.",
@@ -44269,6 +45686,19 @@
       "durationSec": 2.09,
       "speechDurationSec": 2.09,
       "rms": 3880.5
+    },
+    {
+      "id": "v-d031248c3a2033fa60e2",
+      "text": "le canard",
+      "spokenText": "le canard",
+      "role": "child",
+      "file": "v-d031248c3a2033fa60e2.mp3",
+      "inputSha256": "c3bba1b0aca9558a80d4999c7bbd5c038cd8ee95599f1af59079a61ee82b73e2",
+      "sha256": "714ab15eff7c8c10414c8ac9a912d41e03c172a47ca3ad57ea422877aad59a24",
+      "bytes": 7210,
+      "durationSec": 1.149,
+      "speechDurationSec": 1.149,
+      "rms": 5462.2
     },
     {
       "id": "v-d03f0e5a4cee127ba4d2",
@@ -44635,6 +46065,19 @@
       "rms": 4530.9
     },
     {
+      "id": "v-d184c52dbe3ca4a9f101",
+      "text": "Parce qu’il fait chaud",
+      "spokenText": "Parce qu’il fait chaud",
+      "role": "child",
+      "file": "v-d184c52dbe3ca4a9f101.mp3",
+      "inputSha256": "3ec53a51edb152cc76a8816e648a9a3f5608d299eacb888f0cc068894e032fec",
+      "sha256": "6a5a0ba21fda696e0f6c82bf20d2be9175ef4b3dfdf224c5671ed8926909bae6",
+      "bytes": 7993,
+      "durationSec": 1.265,
+      "speechDurationSec": 1.265,
+      "rms": 3367.4
+    },
+    {
       "id": "v-d199e7c68561167d9233",
       "text": "9 ballons",
       "spokenText": "9 ballons",
@@ -44737,6 +46180,19 @@
       "durationSec": 0.894,
       "speechDurationSec": 0.894,
       "rms": 4329.4
+    },
+    {
+      "id": "v-d1d422480ef985c7e662",
+      "text": "Écoute le mot dans le bruit.",
+      "spokenText": "Écoute le mot dans le bruit.",
+      "role": "child",
+      "file": "v-d1d422480ef985c7e662.mp3",
+      "inputSha256": "c59487d82d110dcfa88304d3ac4ab8df6aefdb0565f29eb985e1dab280253087",
+      "sha256": "adbd5a00f516380e327ebc57d651153e3a517c7a6b8756bd2f4027bd89c5c260",
+      "bytes": 10031,
+      "durationSec": 1.614,
+      "speechDurationSec": 1.614,
+      "rms": 5762.4
     },
     {
       "id": "v-d1d8cbc5bf82acd34ab3",
@@ -44958,6 +46414,19 @@
       "durationSec": 7.203,
       "speechDurationSec": 7.203,
       "rms": 4500.9
+    },
+    {
+      "id": "v-d33a6bfc8ae346a6a792",
+      "text": "La petite histoire",
+      "spokenText": "La petite histoire",
+      "role": "child",
+      "file": "v-d33a6bfc8ae346a6a792.mp3",
+      "inputSha256": "33c5eebf7c03151cee9c4fc004ec750c37a5fd635a2b167f07bab24d3cac7451",
+      "sha256": "e4128634b8445be8aa82dd4c9a7a051082029ef7f8a7c4dbb2fd103ab27094b3",
+      "bytes": 9561,
+      "durationSec": 1.521,
+      "speechDurationSec": 1.521,
+      "rms": 4414.2
     },
     {
       "id": "v-d3842f22bc247fd69f95",
@@ -46169,6 +47638,19 @@
       "rms": 5528.3
     },
     {
+      "id": "v-d86019a96fd8fb6e29a9",
+      "text": "Le chat de Zoé dort sur le canapé. Il rêve de poisson.",
+      "spokenText": "Le chat de Zoé dort sur le canapé. Il rêve de poisson.",
+      "role": "child",
+      "file": "v-d86019a96fd8fb6e29a9.mp3",
+      "inputSha256": "12be52b272de777ab1dc5b9d69db8bd5b9e21d05f32ae7361a5d84f58211b7b7",
+      "sha256": "8ce8f29a55c5bf778cbc80bbfeb468d5bb165713c57166348153a007543e3eee",
+      "bytes": 24294,
+      "durationSec": 3.973,
+      "speechDurationSec": 3.973,
+      "rms": 5172.4
+    },
+    {
       "id": "v-d86db5565d9301d6c78c",
       "text": "Oui ! a s’écrit A en majuscule.",
       "spokenText": "Oui ! a s’écrit A en majuscule.",
@@ -46245,6 +47727,19 @@
       "durationSec": 2.113,
       "speechDurationSec": 2.113,
       "rms": 5159.0
+    },
+    {
+      "id": "v-d8aa9c014f9bb45762b0",
+      "text": "Papa prépare une soupe. Il ajoute des carottes et des pommes de terre. Toute la famille mange ensemble. Qu’est-ce que papa prépare ?",
+      "spokenText": "Papa prépare une soupe. Il ajoute des carottes et des pommes de terre. Toute la famille mange ensemble. Qu’est-ce que papa prépare ?",
+      "role": "child",
+      "file": "v-d8aa9c014f9bb45762b0.mp3",
+      "inputSha256": "d8bb611d6dc53f67a193b1b69d94bded330d294523647bfdefe9e55dae750fcc",
+      "sha256": "9334d11d9e12f1d22a340af525af8ad2ac68cc2267e9b3efbbd7d940aebb545e",
+      "bytes": 48274,
+      "durationSec": 7.984,
+      "speechDurationSec": 7.984,
+      "rms": 4362.6
     },
     {
       "id": "v-d902533398c55b034787",
@@ -46453,6 +47948,19 @@
       "durationSec": 2.113,
       "speechDurationSec": 2.113,
       "rms": 4821.7
+    },
+    {
+      "id": "v-d9e0c421ddcf4f3c92d7",
+      "text": "Mila mange une pomme. Elle donne le trognon au compost.",
+      "spokenText": "Mila mange une pomme. Elle donne le trognon au compost.",
+      "role": "child",
+      "file": "v-d9e0c421ddcf4f3c92d7.mp3",
+      "inputSha256": "e80351dbd330fbb8981cf3a418ff286efed54a9cb5d034b719093d74b1820351",
+      "sha256": "8a0688ccf019bf8bfe79c68cfceec4c805c047a38b336b61976cb2a35fd8b753",
+      "bytes": 24137,
+      "durationSec": 3.95,
+      "speechDurationSec": 3.95,
+      "rms": 4950.6
     },
     {
       "id": "v-d9ea3a8ed0e142a1f574",
@@ -46882,6 +48390,19 @@
       "durationSec": 1.045,
       "speechDurationSec": 1.045,
       "rms": 4004.8
+    },
+    {
+      "id": "v-dbd8f7bd70b38da3e545",
+      "text": "Il lit un livre",
+      "spokenText": "Il lit un livre",
+      "role": "child",
+      "file": "v-dbd8f7bd70b38da3e545.mp3",
+      "inputSha256": "d73c8e764732ac2e1aeb3ccf8e5b097180e8ae404bb5d94605a5f31934d53b9f",
+      "sha256": "6ee298f9c73c2392b0d4297c496e23791c2ee5b9769ebe159700e13350bfbfb0",
+      "bytes": 8934,
+      "durationSec": 1.428,
+      "speechDurationSec": 1.428,
+      "rms": 6103.3
     },
     {
       "id": "v-dbe02868cff9df89faab",
@@ -47573,6 +49094,19 @@
       "rms": 4905.9
     },
     {
+      "id": "v-de8e5bb7029ffd7d416c",
+      "text": "Il se lave les mains",
+      "spokenText": "Il se lave les mains",
+      "role": "child",
+      "file": "v-de8e5bb7029ffd7d416c.mp3",
+      "inputSha256": "b8940317d44286b85987f46c9d99b715fe5e123844f4efaa8e44592954b7cf5b",
+      "sha256": "5f572ff30a856ee2146e28c7d67deeb2afa4f716132093f807574261ef6ed799",
+      "bytes": 8463,
+      "durationSec": 1.358,
+      "speechDurationSec": 1.358,
+      "rms": 5190.4
+    },
+    {
       "id": "v-de92d56d80ff3ccf70e8",
       "text": "Oui ! Il y a 9 fraises.",
       "spokenText": "Oui ! Il y a 9 fraises.",
@@ -47597,6 +49131,19 @@
       "durationSec": 0.755,
       "speechDurationSec": 0.755,
       "rms": 4142.5
+    },
+    {
+      "id": "v-dee8317a2ae013676af1",
+      "text": "l’ours",
+      "spokenText": "l’ours",
+      "role": "child",
+      "file": "v-dee8317a2ae013676af1.mp3",
+      "inputSha256": "7ff04d4444a59d66597022fa8b7f83fd2a405a68189debaf472399bd34381727",
+      "sha256": "7860cce3795efa0c8f149ebe1e9de6eb954820fc6e145004868cd8cd5b05798e",
+      "bytes": 6269,
+      "durationSec": 0.975,
+      "speechDurationSec": 0.975,
+      "rms": 4957.1
     },
     {
       "id": "v-deefebb6b7db5e37684f",
@@ -47688,6 +49235,19 @@
       "durationSec": 1.3,
       "speechDurationSec": 1.3,
       "rms": 4639.8
+    },
+    {
+      "id": "v-df779ca4fdbc7bcf2978",
+      "text": "Le maître",
+      "spokenText": "Le maître",
+      "role": "child",
+      "file": "v-df779ca4fdbc7bcf2978.mp3",
+      "inputSha256": "f70625ae4a1a9df39374ea38486ffa77e80398a289ee8735b2b8d96a4fd12a86",
+      "sha256": "f2e946e01c27b3ed455e32eca8c2ed4ba32a56e972755e456ffd62ead3fe1b3d",
+      "bytes": 6739,
+      "durationSec": 1.068,
+      "speechDurationSec": 1.068,
+      "rms": 5129.6
     },
     {
       "id": "v-df886d6aaa5a90447e5e",
@@ -47831,6 +49391,19 @@
       "durationSec": 1.649,
       "speechDurationSec": 1.649,
       "rms": 5199.0
+    },
+    {
+      "id": "v-e083cb4d977db9e25580",
+      "text": "Parce qu’il neige",
+      "spokenText": "Parce qu’il neige",
+      "role": "child",
+      "file": "v-e083cb4d977db9e25580.mp3",
+      "inputSha256": "3b5a950dac2fd377ad5befaa4d77182f6f88b2e1c8e316f63dbfd15adfe24522",
+      "sha256": "3667fd724356d684d2d4ab0a4ee2b65a8cda50a76f13ce5230238756b007b71a",
+      "bytes": 8307,
+      "durationSec": 1.324,
+      "speechDurationSec": 1.324,
+      "rms": 3263.8
     },
     {
       "id": "v-e08f621475de7a06d8ac",
@@ -48327,6 +49900,19 @@
       "rms": 3630.0
     },
     {
+      "id": "v-e2e7107985e3f0fd9f66",
+      "text": "Simon des sons",
+      "spokenText": "Simon des sons",
+      "role": "child",
+      "file": "v-e2e7107985e3f0fd9f66.mp3",
+      "inputSha256": "49539bf885e6810b20d6bf33844fe4ae1546b1d6ba6e38852eb4a46c6ba728ca",
+      "sha256": "a6392421b9f6c43ad95c506bb0986892ceb09d662436a9c5b6ac0f99c39cdaf6",
+      "bytes": 7993,
+      "durationSec": 1.265,
+      "speechDurationSec": 1.265,
+      "rms": 5900.8
+    },
+    {
       "id": "v-e2f9a72f6e228c8ece54",
       "text": "Réécouter « fro »",
       "spokenText": "Réécouter « fro »",
@@ -48390,6 +49976,19 @@
       "durationSec": 2.38,
       "speechDurationSec": 2.38,
       "rms": 4250.0
+    },
+    {
+      "id": "v-e323ddedb079306032da",
+      "text": "Je fais miaou et j’ai des moustaches. Qui suis-je ?",
+      "spokenText": "Je fais miaou et j’ai des moustaches. Qui suis-je ?",
+      "role": "child",
+      "file": "v-e323ddedb079306032da.mp3",
+      "inputSha256": "e8e033f0aae691d9ab5cf7422bcb57224ec693e159eae8b6efb7c597adfaa6d4",
+      "sha256": "17ba07c0de6b69c2f7c32a7a067539fa629d44b61c29755a9614315bffa2a9b9",
+      "bytes": 23040,
+      "durationSec": 3.776,
+      "speechDurationSec": 3.776,
+      "rms": 5066.2
     },
     {
       "id": "v-e32899df3e8e83f6aebd",
@@ -48559,6 +50158,19 @@
       "durationSec": 1.811,
       "speechDurationSec": 1.811,
       "rms": 5462.3
+    },
+    {
+      "id": "v-e3971a599645110f656b",
+      "text": "Dans le jardin",
+      "spokenText": "Dans le jardin",
+      "role": "child",
+      "file": "v-e3971a599645110f656b.mp3",
+      "inputSha256": "d10ae700c993ffe06a43c4d2349af88a349215b58e636c1f96d8bffab7ca8582",
+      "sha256": "8c2227d72951ccfa67e9268f8da4a46dde4375ae329cfdf05b590b6f03090c9f",
+      "bytes": 7680,
+      "durationSec": 1.207,
+      "speechDurationSec": 1.207,
+      "rms": 5119.7
     },
     {
       "id": "v-e3ab040f4cf9ca2d7f49",
@@ -48795,6 +50407,19 @@
       "rms": 5231.6
     },
     {
+      "id": "v-e4f9e0f5aa7647949c5c",
+      "text": "Il met ses chaussures",
+      "spokenText": "Il met ses chaussures",
+      "role": "child",
+      "file": "v-e4f9e0f5aa7647949c5c.mp3",
+      "inputSha256": "5446fdc0c641728d85fa806f7f48762ce434d99d1b51e193ac98a0b80d241cf5",
+      "sha256": "73211ac9856a20664bfddb64cd47454d7f674184273aab60f0bdc6fa5efcfaf9",
+      "bytes": 9561,
+      "durationSec": 1.521,
+      "speechDurationSec": 1.521,
+      "rms": 5716.3
+    },
+    {
       "id": "v-e4f9e54d9989a468c3e6",
       "text": "Cherche un objet de découverte.",
       "spokenText": "Cherche un objet de découverte.",
@@ -48936,6 +50561,19 @@
       "durationSec": 1.126,
       "speechDurationSec": 1.126,
       "rms": 4627.5
+    },
+    {
+      "id": "v-e5523c426872579d5d77",
+      "text": "Dans un arbre",
+      "spokenText": "Dans un arbre",
+      "role": "child",
+      "file": "v-e5523c426872579d5d77.mp3",
+      "inputSha256": "0c24d400a3484c10923f9abef062ad22dd5446336b40c9d6e1df87ca02105396",
+      "sha256": "a74b49be847636e1bda1c96f5fe489dc5d9c1fa30a5190f4f32c835f9b90a8c2",
+      "bytes": 7993,
+      "durationSec": 1.265,
+      "speechDurationSec": 1.265,
+      "rms": 4471.2
     },
     {
       "id": "v-e55d4dce201fc5a58a92",
@@ -49430,6 +51068,19 @@
       "durationSec": 2.171,
       "speechDurationSec": 2.171,
       "rms": 5812.6
+    },
+    {
+      "id": "v-e785b917fdcda8f2af23",
+      "text": "Dans une voiture",
+      "spokenText": "Dans une voiture",
+      "role": "child",
+      "file": "v-e785b917fdcda8f2af23.mp3",
+      "inputSha256": "f2cf43bd3df45dfd49ab95bac2311e3fe34406e997cacbfa092ba21ab0c6703e",
+      "sha256": "d549fa7dd7b33f0d5fc76772fef44d7375c29c713dfd425c92a963bdb9af92a1",
+      "bytes": 8463,
+      "durationSec": 1.335,
+      "speechDurationSec": 1.335,
+      "rms": 5562.5
     },
     {
       "id": "v-e796c64ddf17045f4bf4",
@@ -50615,6 +52266,19 @@
       "rms": 4490.9
     },
     {
+      "id": "v-ed91d655a08c610c1267",
+      "text": "Note 3",
+      "spokenText": "Note 3",
+      "role": "child",
+      "file": "v-ed91d655a08c610c1267.mp3",
+      "inputSha256": "a5f766745afed47df7d7c082033e8a3499aa3ea11f12b993e85869c4c6084006",
+      "sha256": "a910dd3d36d20e4fbd23728cf90d1c546905b1970afb137426b36278ae16c82d",
+      "bytes": 6426,
+      "durationSec": 1.01,
+      "speechDurationSec": 1.01,
+      "rms": 4526.7
+    },
+    {
       "id": "v-ed96b62acf8c829d6215",
       "text": "Une fleur pousse",
       "spokenText": "Une fleur pousse",
@@ -50769,6 +52433,19 @@
       "durationSec": 2.685,
       "speechDurationSec": 2.685,
       "rms": 4758.5
+    },
+    {
+      "id": "v-ee4e7dd3c36e3daad822",
+      "text": "Nino plante une graine. Chaque matin, il lui donne un peu d’eau. Une semaine plus tard, une petite fleur pousse. Que fait Nino chaque matin ?",
+      "spokenText": "Nino plante une graine. Chaque matin, il lui donne un peu d’eau. Une semaine plus tard, une petite fleur pousse. Que fait Nino chaque matin ?",
+      "role": "child",
+      "file": "v-ee4e7dd3c36e3daad822.mp3",
+      "inputSha256": "da616f50a42a9410d979e758cce8304648311a732f93d454094b51aa4b40a248",
+      "sha256": "30cb9d216414d2b6be1a0fc81bb8a26af00d93983f3ca7169a51d900810456b5",
+      "bytes": 57835,
+      "durationSec": 9.575,
+      "speechDurationSec": 9.575,
+      "rms": 5259.9
     },
     {
       "id": "v-ee52c71a82015a5ea419",
@@ -51161,6 +52838,19 @@
       "rms": 6039.0
     },
     {
+      "id": "v-f085dfe7920943181ebf",
+      "text": "Je lis et je comprends",
+      "spokenText": "Je lis et je comprends",
+      "role": "child",
+      "file": "v-f085dfe7920943181ebf.mp3",
+      "inputSha256": "ca4bcdae2b409b340619a7697fb0d6c9d335b2dcf9d01b8cfd8bb08a7dad5835",
+      "sha256": "1819a422739942279448168861e9257fc3d97340bafaaffed3e48345ba84f132",
+      "bytes": 9404,
+      "durationSec": 1.509,
+      "speechDurationSec": 1.509,
+      "rms": 5088.7
+    },
+    {
       "id": "v-f0888c1114206b9cbab4",
       "text": "Avoir un chat dans la gorge",
       "spokenText": "Avoir un chat dans la gorge",
@@ -51172,6 +52862,19 @@
       "durationSec": 1.788,
       "speechDurationSec": 1.788,
       "rms": 4025.0
+    },
+    {
+      "id": "v-f09ad435840528e75800",
+      "text": "Je suis rond et je rebondis quand on me lance. Qui suis-je ?",
+      "spokenText": "Je suis rond et je rebondis quand on me lance. Qui suis-je ?",
+      "role": "child",
+      "file": "v-f09ad435840528e75800.mp3",
+      "inputSha256": "cc028f23d3413fccea5dfc0e9984d02d9a8a964db432ce345a323f3788221e5d",
+      "sha256": "1112d5972481072313acf252d6e0722587821bdde9de2fc55018fd714d1e0c8b",
+      "bytes": 25704,
+      "durationSec": 4.217,
+      "speechDurationSec": 4.217,
+      "rms": 5032.6
     },
     {
       "id": "v-f0ae4cd23e26e6f9cadc",
@@ -51211,6 +52914,19 @@
       "durationSec": 4.18,
       "speechDurationSec": 4.18,
       "rms": 4108.2
+    },
+    {
+      "id": "v-f13b520c03cd7598955b",
+      "text": "Écoute l’histoire jusqu’au bout.",
+      "spokenText": "Écoute l’histoire jusqu’au bout.",
+      "role": "child",
+      "file": "v-f13b520c03cd7598955b.mp3",
+      "inputSha256": "380831cac56ac4eb9609198b991e08859bbdd4e4f704910bd94b299fd326c1f4",
+      "sha256": "1d48d26af6ec61c5906257e88e618aeff05e219d361d6afc1b0fbb415b7f95fc",
+      "bytes": 11441,
+      "durationSec": 1.846,
+      "speechDurationSec": 1.846,
+      "rms": 4522.6
     },
     {
       "id": "v-f1415eccf34a2090d68d",
@@ -51302,6 +53018,19 @@
       "durationSec": 2.415,
       "speechDurationSec": 2.415,
       "rms": 6366.4
+    },
+    {
+      "id": "v-f1c23ae1f3f8188be5e6",
+      "text": "Parce qu’il pleut",
+      "spokenText": "Parce qu’il pleut",
+      "role": "child",
+      "file": "v-f1c23ae1f3f8188be5e6.mp3",
+      "inputSha256": "0118e8bb535e76df4543b2d50d4798c02e5a55cc2e09a9f30487d0e179ad0e07",
+      "sha256": "f60997032c5f36241e355fd43d08ae37e1d07423ed2877a430b8b2828c949a4a",
+      "bytes": 7366,
+      "durationSec": 1.173,
+      "speechDurationSec": 1.173,
+      "rms": 3795.2
     },
     {
       "id": "v-f1c8ef60f1ddb531ab6e",
@@ -51679,6 +53408,19 @@
       "durationSec": 0.72,
       "speechDurationSec": 0.72,
       "rms": 4966.6
+    },
+    {
+      "id": "v-f34a6d51fe02ce355a5d",
+      "text": "Le boulanger",
+      "spokenText": "Le boulanger",
+      "role": "child",
+      "file": "v-f34a6d51fe02ce355a5d.mp3",
+      "inputSha256": "6a5e160e95c7a02b8731855ebb68c699509de3d42cec027c6407ffce8393c6fc",
+      "sha256": "6eefbf917a776a4717d53a23f1ad2da748e3a6c94f9237aae1fc9faa8baa3668",
+      "bytes": 7523,
+      "durationSec": 1.196,
+      "speechDurationSec": 1.196,
+      "rms": 5318.3
     },
     {
       "id": "v-f37fd0c88385dfe7c112",
@@ -53722,6 +55464,19 @@
       "rms": 4125.7
     },
     {
+      "id": "v-fdeeb3d2a0571d9f87a2",
+      "text": "Il se lave les dents",
+      "spokenText": "Il se lave les dents",
+      "role": "child",
+      "file": "v-fdeeb3d2a0571d9f87a2.mp3",
+      "inputSha256": "e19838001ee584f2a6e6a28565d7d4f223178b98d93cd9772eb2c613de3b8fee",
+      "sha256": "4a3f512b94a12f693c45257ef6a8e002f562c37dafdfffcb3aee0ea9eeb03ba7",
+      "bytes": 8620,
+      "durationSec": 1.37,
+      "speechDurationSec": 1.37,
+      "rms": 4998.2
+    },
+    {
       "id": "v-fdf0aa6ab796be716d93",
       "text": "5 fraises",
       "spokenText": "5 fraises",
@@ -53772,6 +55527,19 @@
       "durationSec": 0.998,
       "speechDurationSec": 0.998,
       "rms": 3193.9
+    },
+    {
+      "id": "v-fe41f38aa162e464d655",
+      "text": "Combien de graines Lina a-t-elle plantées ?",
+      "spokenText": "Combien de graines Lina a-t-elle plantées ?",
+      "role": "child",
+      "file": "v-fe41f38aa162e464d655.mp3",
+      "inputSha256": "fddfb1932e95823a7b171ba20e597433dc25f6a694217986de7640c75351eccc",
+      "sha256": "6c8eb94683c5a7e5c17dfbf54ac9959ec48a3350a4d13a38cd8e9727b226390f",
+      "bytes": 13479,
+      "durationSec": 2.171,
+      "speechDurationSec": 2.171,
+      "rms": 5276.1
     },
     {
       "id": "v-fe578cb028023f4686f6",

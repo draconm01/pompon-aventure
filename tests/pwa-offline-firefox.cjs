@@ -91,7 +91,7 @@ async function probeHash(name){const p=await ctx.newPage();try{await p.goto(base
  let storedA;
  await t('PWA03','Réseau coupé : recharge et partie réelle en 5 manches, progression persistée',async()=>{
    await setOffline(true);const before=requests.length;await page.reload({waitUntil:'domcontentloaded'});await waitText(page,'Prêt hors connexion');assert.equal(await marker(page),'A');
-   await page.locator('[data-world=section]').click();await page.locator('[data-game=ms_formes]').click();
+   await page.locator('[data-world=section]').click();await page.locator('[data-domain-tab=decouverte]').click();await page.locator('[data-game=ms_formes]').click();
    for(let round=0;round<5;round++){
     await page.waitForFunction(r=>__pompon.game&&__pompon.game.round===r&&!__pompon.game.locked&&__pompon.game.data,round,{timeout:10000});
     const correct=await page.evaluate(()=>__pompon.game.data.correct);

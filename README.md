@@ -1,17 +1,20 @@
 # Pompon Aventure — dépôt public
 
-## Version courante — 31 décembre 2026 (parcours PS → CM2, audio et hors connexion)
+## Version courante — 1er janvier 2027 (changement de classe, attention, mémoire, compréhension)
 
-Cette version, publiée sur `main`, intègre les priorités PA-AUD-01 à 05 et le **décloisonnement par progression** : 8 niveaux (PS, MS, GS, CP, CE1, CE2, CM1, CM2), 4 domaines (Maths, Langage, Logique, Découverte) et 37 activités. Les activités de la classe et des niveaux inférieurs sont ouvertes ; un niveau supérieur d’un domaine s’ouvre quand **toutes les activités du niveau précédent dans ce domaine ont au moins 1 étoile**.
+Cette version, publiée sur `main`, complète le parcours PS → CM2 avec un accès visible au changement de classe et huit nouvelles activités.
 
-- **Parcours « Mon parcours »** : 37 activités (16 historiques + 21 nouvelles : « Les jours de la semaine » en GS et 4 activités par niveau de CP à CM2), 5 manches par activité. L’écran remplace les onglets PS/MS/GS par 4 domaines et un chemin de 8 niveaux ; les activités verrouillées affichent le niveau à terminer.
-- **Écriture corrigée (PA-ECR-01, commit `e616758`)** : la validation des lettres I, L, T et A repose sur la géométrie du tracé (couverture des branches, rejet des gribouillages, des traits manquants et des répétitions excessives) ; `tests/writing-geometry.cjs` exécute 47 contrôles géométriques et un test d’intégration du score.
-- **Voix préenregistrées Piper/Siwis** : 4 203 MP3 (60 565 153 octets, 9 825,0 secondes ; dont 699 nouveaux clips pour le parcours et ses titres) et 21 effets/notes WAV, identiques dans `docs/audio`, `app/www/audio` et les assets Android. Aucune synthèse vocale dynamique ni API distante dans l'application ; aucun prénom réel n'est prononcé. Voix validées par le porteur du projet.
-- **Hors connexion** : pack volontaire vérifié par empreinte (4 230 ressources, 64 494 506 octets), service worker et manifeste PWA. L'accès Web à froid sans préparation n'est pas garanti.
-- **HTML courant** : 600 493 octets, SHA-256 `b6e7912e418946bb68ec25e8d9b7ea216257f94a03754d663b20b7c4a78539a1`, identique dans `app/www/index.html`, `docs/index.html` (publié) et `app/android/app/src/main/assets/public/index.html`.
-- **Tests** : 86/86 contrôles Chrome en local et 86/86 sur l’URL publiée (13 specs, dont la spec 13 « Décloisonnement ») et 47 contrôles géométriques + intégration de l’écriture (`tests/writing-geometry.cjs`) ; les campagnes Firefox complémentaires et la recette Android physique ne sont pas rejouées par ce lot.
+- **Changer de classe** : un bouton « Changer de classe » sur l’accueil ouvre le portail parent (multiplication ou code parental), puis l’espace parent permet de changer la classe ou le pseudonyme sans perdre la progression.
+- **Clairière de l’Attention — 19 activités (4 nouvelles)** : « Chasse aux différences » (repérer l’image modifiée), « Écoute dans le bruit » (reconnaître un mot avec un bruit de fond local `noise-doux.wav`), « Où était chaque objet ? » (grille mémoire 2 × 3), « Simon des sons » (reproduire une suite de notes dans l’ordre).
+- **Cahier des sons — 13 étapes (4 nouvelles)** : « La petite histoire » (histoire courte et question), « Devine qui, où, pourquoi » (devinettes), « Je lis et je comprends » (texte affiché et question, CP/CE1), « Consignes à étapes » (suivre 2 ou 3 consignes dans l’ordre).
+- **Parcours PS → CM2** : 8 niveaux, 4 domaines (Maths, Langage, Logique, Découverte) et 37 activités ; un niveau supérieur d’un domaine s’ouvre quand toutes les activités du niveau précédent dans ce domaine ont au moins 1 étoile.
+- **Écriture corrigée (PA-ECR-01, commit `e616758`)** : validation géométrique des lettres I, L, T et A ; `tests/writing-geometry.cjs` exécute 47 contrôles et un test d’intégration du score.
+- **Voix préenregistrées Piper/Siwis** : 4 339 MP3 (62 413 335 octets, 10 124,4 secondes ; +136 clips pour ce lot) et 22 WAV (dont `noise-doux.wav`, 192 044 octets), identiques dans `docs/audio`, `app/www/audio` et les assets Android. Aucune synthèse vocale dynamique ni API distante dans l'application ; aucun prénom réel n'est prononcé.
+- **Hors connexion** : pack volontaire vérifié par empreinte (4 367 ressources, 66 649 468 octets), service worker et manifeste PWA. L'accès Web à froid sans préparation n'est pas garanti.
+- **HTML courant** : 632 416 octets, SHA-256 `acaa7e277de2c90a46ae42c8ae18a1e4ddb7a2379770252b7c31212f50eebb79`, identique dans `app/www/index.html`, `docs/index.html` (publié) et `app/android/app/src/main/assets/public/index.html`.
+- **Tests** : 98/98 contrôles Chrome en local (14 specs, dont la spec 14 « Nouveautés ») et 47 contrôles géométriques + intégration de l’écriture ; campagnes Firefox complémentaires : 8/8 stockage, 5/5 corpus PWA réel, 10/10 cycle PWA hors ligne. Recette Android physique non rejouée.
 - **Documents** : `PA_AUDIO_PRE_ENREGISTRES.md`, `PA_AUD_01_05_STOCKAGE.md`, `PA-AUD-02-03-RAPPORT.md`, `PA-AUD-04_OFFLINE.md`, `QA_PA_AUD_01_05_20261231.md`, `LICENSE`, `PRIVACY.md`, `SECURITY.md`, `CREDITS.md`, `ARCHIVES.md`, `CHANGELOG.md`.
-- L'APK archivée du 10 décembre ne contient pas cette évolution. La recette Android physique, TalkBack et la compilation d'une nouvelle APK signée restent à faire ; aucune APK n'a été compilée pour ce lot.
+- L'APK archivée du 10 décembre ne contient pas ces évolutions. La recette Android physique, TalkBack et la compilation d'une nouvelle APK signée restent à faire ; aucune APK n'a été compilée pour ce lot.
 
 Les sections datées ci-dessous sont historiques : les empreintes, états et tests qu'elles décrivent ne s'appliquent qu'aux versions correspondantes.
 

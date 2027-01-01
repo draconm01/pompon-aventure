@@ -6,17 +6,16 @@ Le dépôt est **public** et le reste. L'application courante est `app/www/index
 - Voix préenregistrées Piper/Siwis validées par le porteur du projet ; plus de synthèse dynamique dans l'application.
 - Qualification Web PA-AUD-01 à 05 : 81/81 contrôles Chrome historiques (104/104 avec les campagnes Firefox complémentaires).
 - Audit du dépôt public corrigé : `LICENSE`, `PRIVACY.md`, `SECURITY.md`, `CHANGELOG.md`, `ARCHIVES.md`.
-- **Décloisonnement par progression livré (31 décembre 2026)** : 8 niveaux de la PS au CM2, 4 domaines (Maths, Langage, Logique, Découverte), 37 activités (« Mon parcours »), 4 203 MP3 + 21 WAV. Règle appliquée : activités de la classe et des niveaux inférieurs ouvertes ; niveau supérieur d'un domaine ouvert quand toutes les activités du niveau précédent dans ce domaine ont au moins 1 étoile. 86/86 contrôles Chrome en local et 86/86 sur l'URL publiée (13 specs, dont la spec 13 dédiée) + 47 contrôles géométriques de l'écriture.
+- **Décloisonnement par progression** : 8 niveaux de la PS au CM2, 4 domaines (Maths, Langage, Logique, Découverte), 37 activités (« Mon parcours »), règle d'ouverture par étoiles confirmée par le porteur.
 - **Écriture corrigée (PA-ECR-01, commit `e616758`)** : validation géométrique des tracés I, L, T, A et test `tests/writing-geometry.cjs` (47 contrôles + intégration).
+- **Changer de classe et lot attention/mémoire/compréhension (1er janvier 2027)** : bouton « Changer de classe » sur l'accueil ; 4 activités Clairière (Chasse aux différences, Écoute dans le bruit, Où était chaque objet ?, Simon des sons) et 4 étapes du Cahier des sons (La petite histoire, Devine qui, où, pourquoi, Je lis et je comprends, Consignes à étapes). 4 339 MP3 + 22 WAV ; 4 367 ressources hors connexion.
+- **Recette du lot** : 98/98 contrôles Chrome locaux (14 specs), 47 contrôles géométriques, Firefox 8/8 stockage, 5/5 corpus PWA réel, 10/10 cycle PWA hors ligne.
 
 ## Priorités en cours
-1. **Activités suivantes** (après le lot mémoire/attention/compréhension déjà livré) :
-   - Attention : Chasse aux différences, Écoute dans le bruit, Stop ou continue enrichi.
-   - Mémoire : Où était chaque objet ?, Simon des sons, La consigne retardée.
-   - Compréhension : La petite histoire, Devine qui/où/pourquoi, Je lis et je comprends (CP/CE1), Consignes à étapes.
-2. **Recette navigateur et mobile** : rejouer les campagnes Firefox complémentaires sur le nouveau pack (4 230 ressources) et refaire un essai mobile du parcours ; vérifier l'annonce vocale des nouveaux titres.
-3. **Recette Android physique** : démarrage, écriture et persistance, audio audible hors ligne, WebView, rotation native, arrière-plan, tablette ; TalkBack et texte 200 %.
-4. **Finition commerciale** : mentions légales/CGV, disponibilité de la marque, vérification orthophonique indépendante des prononciations, décision sur une éventuelle nouvelle APK signée (aucune APK compilée pour l'instant).
+1. **Recette Android physique** : démarrer sur un appareil, vérifier écriture et persistance, audio audible hors ligne (dont le bruit de fond de « Écoute dans le bruit »), WebView, rotation native, arrière-plan, tablette ; TalkBack et texte 200 %.
+2. **Finition commerciale** : mentions légales/CGV, disponibilité de la marque, vérification orthophonique indépendante des prononciations, décision sur une éventuelle nouvelle APK signée (aucune APK compilée pour l'instant).
+3. **Activités optionnelles suivantes** : Stop ou continue enrichi, La consigne retardée, autres textes de compréhension CE1/CE2, si le porteur le souhaite.
+4. **Après toute évolution** : rejouer les campagnes Firefox et la vérification de l'URL publiée ; ne pas oublier la régénération du pack PWA et des trois copies.
 
 ## Règles de travail
 - Toute modification du HTML : recalcul CSP, synchronisation `docs/` + assets Android, tests `node tests/run.cjs`, puis commit/push et vérification du SHA publié.

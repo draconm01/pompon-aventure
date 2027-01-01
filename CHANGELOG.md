@@ -2,6 +2,12 @@
 
 Format court, par date. Le détail technique et les chiffres sont dans `PROJECT_STATE.md`.
 
+## 1er janvier 2027
+- **Changer de classe** : bouton visible sur l’accueil ouvrant le portail parent, puis l’espace parent pour modifier la classe ou le pseudonyme sans perdre la progression.
+- **Clairière de l’Attention (19 activités)** : Chasse aux différences, Écoute dans le bruit (bruit de fond local `noise-doux.wav`), Où était chaque objet ?, Simon des sons.
+- **Cahier des sons (13 étapes)** : La petite histoire, Devine qui, où, pourquoi, Je lis et je comprends (CP/CE1), Consignes à étapes.
+- **Ressources** : 4 339 MP3 + 22 WAV, pack hors connexion de 4 367 ressources (66 649 468 octets) ; 98/98 contrôles Chrome, 47 contrôles géométriques, campagnes Firefox 8/8, 5/5 et 10/10.
+
 ## 31 décembre 2026
 - **Parcours PS → CM2 et décloisonnement** : 8 classes (PS, MS, GS, CP, CE1, CE2, CM1, CM2), 4 domaines (Maths, Langage, Logique, Découverte), 37 activités dont 21 nouvelles avec voix Piper/Siwis (4 203 MP3 + 21 WAV). Les activités de la classe et des niveaux inférieurs sont ouvertes ; un niveau supérieur d’un domaine s’ouvre quand toutes les activités du niveau précédent dans ce domaine ont au moins 1 étoile. L’écran « Mon parcours » remplace les onglets PS/MS/GS. 86/86 contrôles Chrome en local ; recette Firefox et Android physique non rejouées.
 - **Écriture corrigée (PA-ECR-01, commit `e616758`)** : validation géométrique des tracés des lettres I, L, T et A (couverture des branches, rejet des gribouillages, traits manquants et répétitions excessives) ; `tests/writing-geometry.cjs` (47 contrôles + intégration du score).
