@@ -13,7 +13,7 @@ Le dépôt est **public** et le reste. L'application courante est `app/www/index
 
 ## Priorités en cours
 1. **Recette Android physique** : démarrer sur un appareil, vérifier écriture et persistance, audio audible hors ligne (dont le bruit de fond de « Écoute dans le bruit »), WebView, rotation native, arrière-plan, tablette ; TalkBack et texte 200 %.
-2. **Finition commerciale** : mentions légales/CGV, disponibilité de la marque, vérification orthophonique indépendante des prononciations, décision sur une éventuelle nouvelle APK signée (aucune APK compilée pour l'instant).
+2. **Finition commerciale** : les modèles `MENTIONS-LEGALES.md`, `CGU.md`, `CGV.md` et `PRIVACY.md` sont rédigés dans le dépôt ; il reste à compléter les champs entre crochets (identité, adresse, e-mail, statut professionnel, SIREN/TVA, prix, prestataire de paiement, médiateur), à faire valider par un juriste, puis à vérifier la disponibilité de la marque et la revue orthophonique indépendante. Décider aussi d'une éventuelle nouvelle APK signée (aucune APK compilée pour l'instant).
 3. **Activités optionnelles suivantes** : Stop ou continue enrichi, La consigne retardée, autres textes de compréhension CE1/CE2, si le porteur le souhaite.
 4. **Après toute évolution** : rejouer les campagnes Firefox et la vérification de l'URL publiée ; ne pas oublier la régénération du pack PWA et des trois copies.
 

@@ -13,7 +13,8 @@ Cette version, publiée sur `main`, complète le parcours PS → CM2 avec un acc
 - **Hors connexion** : pack volontaire vérifié par empreinte (4 367 ressources, 66 649 468 octets), service worker et manifeste PWA. L'accès Web à froid sans préparation n'est pas garanti.
 - **HTML courant** : 632 416 octets, SHA-256 `acaa7e277de2c90a46ae42c8ae18a1e4ddb7a2379770252b7c31212f50eebb79`, identique dans `app/www/index.html`, `docs/index.html` (publié) et `app/android/app/src/main/assets/public/index.html`.
 - **Tests** : 98/98 contrôles Chrome en local et 98/98 sur l’URL publiée (14 specs, dont la spec 14 « Nouveautés ») et 47 contrôles géométriques + intégration de l'écriture ; campagnes Firefox complémentaires : 8/8 stockage, 5/5 corpus PWA réel, 10/10 cycle PWA hors ligne. Recette Android physique non rejouée.
-- **Documents** : `PA_AUDIO_PRE_ENREGISTRES.md`, `PA_AUD_01_05_STOCKAGE.md`, `PA-AUD-02-03-RAPPORT.md`, `PA-AUD-04_OFFLINE.md`, `QA_PA_AUD_01_05_20261231.md`, `LICENSE`, `PRIVACY.md`, `SECURITY.md`, `CREDITS.md`, `ARCHIVES.md`, `CHANGELOG.md`.
+- **Documents juridiques (modèles à compléter et à faire valider)** : `MENTIONS-LEGALES.md`, `CGU.md`, `CGV.md` (future offre payante) et `PRIVACY.md`. Les champs entre crochets (identité, adresse, e-mail, statut professionnel, prix, prestataire de paiement, médiateur) restent à renseigner avant toute publication commerciale ; voir aussi `LICENSE`, `SECURITY.md` et `CREDITS.md`.
+- **Documents techniques** : `PA_AUDIO_PRE_ENREGISTRES.md`, `PA_AUD_01_05_STOCKAGE.md`, `PA-AUD-02-03-RAPPORT.md`, `PA-AUD-04_OFFLINE.md`, `QA_PA_AUD_01_05_20261231.md`, `ARCHIVES.md`, `CHANGELOG.md`.
 - L'APK archivée du 10 décembre ne contient pas ces évolutions. La recette Android physique, TalkBack et la compilation d'une nouvelle APK signée restent à faire ; aucune APK n'a été compilée pour ce lot.
 
 Les sections datées ci-dessous sont historiques : les empreintes, états et tests qu'elles décrivent ne s'appliquent qu'aux versions correspondantes.
@@ -58,4 +59,4 @@ Consulter PROJECT_STATE.md, NEXT_STEPS.md, CHANGELOG.md, ARCHIVES.md, REPRODUCTI
 ## Gouvernance et documents
 Dépôt **public** (code, documentation et archives historiques consultables par tous). Pas de GitHub Actions, pas de publication Google Play, pas de clé privée dans le dépôt, pas de données d'enfants réelles. Toute nouvelle compilation, installation sur appareil ou promotion produit relève d'un mandat distinct. Les sources et preuves sont préservées à l'identique.
 
-Documents de référence : `LICENSE` (tous droits réservés), `PRIVACY.md`, `SECURITY.md`, `CREDITS.md`, `ARCHIVES.md`, `CHANGELOG.md`, `VOICE-PILOT.md`.
+Documents de référence : `LICENSE` (tous droits réservés), `MENTIONS-LEGALES.md`, `CGU.md`, `CGV.md`, `PRIVACY.md`, `SECURITY.md`, `CREDITS.md`, `ARCHIVES.md`, `CHANGELOG.md`, `VOICE-PILOT.md`.

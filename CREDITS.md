@@ -22,7 +22,7 @@ Ce document accompagne la visée commerciale de l'application. Le dépôt GitHub
 ## Points à vérifier avant exploitation commerciale
 - **Marque** : vérifier la disponibilité de « Pompon Aventure » (et des noms d'activités) auprès de l'INPI / de l'EUIPO, puis déposer si nécessaire.
 - **Licence du code** : `LICENSE` fixe « tous droits réservés » ; remplacer par une licence libre si ce choix évolue.
-- **Mentions légales / CGV / confidentialité** : éditeur, hébergeur, conditions de vente, absence de collecte de données (stockage local uniquement, pas de compte, pas de publicité, pas d'analytics).
+- **Mentions légales / CGV / confidentialité** : modèles rédigés dans `MENTIONS-LEGALES.md`, `CGU.md`, `CGV.md` et `PRIVACY.md` ; compléter l'identité de l'éditeur, l'adresse, l'e-mail, le statut professionnel et, pour la future offre payante, le prix, le prestataire de paiement et le médiateur de la consommation, puis faire valider par un juriste.
 - **RGPD et enfants** : documenter le traitement 100 % local ; si un service en ligne est ajouté (comptes, sauvegarde cloud), prévoir le consentement parental et une analyse d'impact.
 - **Accessibilité** : conserver les efforts contraste, clavier, libellés `aria` et mouvement réduit ; envisager un audit RGAA/EN 301 549 si diffusion publique.
 - **Partenariats** : toute mention d'un éditeur ou d'une méthode pédagogique tierce devra faire l'objet d'une autorisation écrite.

@@ -1,6 +1,12 @@
 # État de reprise — 27 décembre 2026
 
-## Version courante du 1er janvier 2027 — changement de classe et lot attention/mémoire/compréhension (suite 21)
+## Documents juridiques — 1er janvier 2027 (suite 22)
+
+- **Pack livré** : `MENTIONS-LEGALES.md`, `CGU.md`, `CGV.md` (future offre payante) et `PRIVACY.md` refondu. Ces documents sont des **modèles de travail à compléter et à faire valider par un juriste** ; les champs entre crochets (identité, adresse, e-mail, statut professionnel, SIREN/TVA, prix, prestataire de paiement, médiateur) restent à renseigner.
+- **Choix retenus par le porteur** : pack complet, statut actuel **particulier**, modèle **gratuit + version payante à venir**. Les documents rappellent qu’une vente régulière nécessite un statut professionnel et les obligations associées (TVA, médiation de la consommation, rétractation pour contenu numérique).
+- **Aucun changement du HTML, des ressources audio ou du pack PWA** pour ce lot ; les tests et empreintes de la suite 21 restent valables. Les documents ne sont pas encore reliés depuis l’interface publiée : un lien visible vers les mentions légales/CGU devra être ajouté lors de leur finalisation (avec régénération CSP/PWA et tests).
+
+## Version du 1er janvier 2027 — changement de classe et lot attention/mémoire/compréhension (suite 21, historique)
 
 - **Accueil** : bouton « Changer de classe » ajouté sous la pastille de classe ; il ouvre le portail parent existant (`openParentGate`) puis l’espace parent permet de modifier la classe ou le pseudonyme sans perdre la progression. Le bouton est annoncé vocalement (clip ajouté) et testé dans la spec 14.
 - **Clairière de l’Attention (19 activités, +4)** : `difference_hunt` (Chasse aux différences, 4 images à comparer), `listen_noise` (Écoute dans le bruit, mot cible + bruit de fond local `noise-doux.wav`, bouton Réécouter), `memory_places` (Où était chaque objet ?, grille 2 × 3 affichée puis cachée), `simon_sons` (Simon des sons, suites de 3 ou 4 notes, 4 boutons colorés). Les 4 activités sont dans `cognitiveTypes` et ont une maîtrise par niveau.
